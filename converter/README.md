@@ -2,7 +2,7 @@
 
 **English** · [Español](#conversor-de-modelos-de-zzf)
 
-An optional tool for anyone who wants to add their own models to MHGU. It turns a 3D model (`.glb`) into an archive (`.arc`) the game can read: weapons, armour for both bodies, moving parts, glowing parts, sheaths and hanging capes. **ZZF does not need it to be installed or played.** It holds no game files: it reads the material templates and the hunter's skin from your own copy of MHGU.
+An optional tool for anyone who wants to add their own models to MHGU. It turns a 3D model (`.glb`) into an archive (`.arc`) the game can read: weapons, armour for both bodies, moving parts, glowing parts, sheaths and hanging capes. **ZZF does not need it to be played;** only `MAKE-PLAYER-FILES.bat` uses it, to make ZZF's own Accel Axes. It holds no game files: it reads the material templates and the hunter's skin from your own copy of MHGU.
 
 1. Put your `.glb` files in a folder called `models`, next to `CONVERT-MODELS.bat`. They must be uncompressed and use PNG textures.
 2. Describe each model in `models.json` (below). The file already describes Voljang's gear, as an example. Models that are not in the folder are skipped.
@@ -21,14 +21,14 @@ Each entry is one archive, with one or more parts:
 | `archive` | Name of the `.arc` file |
 | `name` | Name of the model inside the game. Armour: `armor\<piece>\<body>_<number>`, with the piece `head`, `body`, `arm`, `wst` or `leg` and the body `m` or `f` |
 | `file` | The `.glb` file |
-| `kind` | `weapon`, `switch-axe`, `heavy-bowgun`, `hunting-horn` or `armour` |
+| `kind` | `weapon`, `switch-axe`, `accel-axe`, `heavy-bowgun`, `hunting-horn` or `armour` |
 | `meshes` | Which meshes of the file to use, counting from 0. Without it, all |
 | `scale` | Size, 1 by default |
 | `glow` | Which of the meshes used shine and pulse, counting from 0 |
 | `cape` | The bone a hanging cape is tied to |
 | `raise` | Curves that lift the edge of a sheath, in centimetres along the blade |
 
-The joints it knows are those of Monster Hunter Frontier's models.
+The joints it knows are those of Monster Hunter Frontier's models. `accel-axe` is for own designs, like the two in [`axes`](axes): nodes whose names end in `lever`, `drum`, `lid` and `pistons` move, the rest stays fixed.
 
 ## Build it
 
@@ -40,7 +40,7 @@ Rust's nightly toolchain: `cargo build --release` and `cargo test` in this folde
 
 [English](#zzf-model-converter) · **Español**
 
-Una herramienta opcional para quien quiera añadir sus propios modelos a MHGU. Convierte un modelo 3D (`.glb`) en un archivo (`.arc`) que el juego puede leer: armas, armaduras para los dos cuerpos, piezas que se mueven, partes que brillan, fundas y capas que cuelgan. **ZZF no lo necesita para instalarse ni para jugar.** No contiene archivos del juego: toma las plantillas de materiales y la piel del cazador de tu propia copia de MHGU.
+Una herramienta opcional para quien quiera añadir sus propios modelos a MHGU. Convierte un modelo 3D (`.glb`) en un archivo (`.arc`) que el juego puede leer: armas, armaduras para los dos cuerpos, piezas que se mueven, partes que brillan, fundas y capas que cuelgan. **ZZF no lo necesita para jugar;** solo lo usa `MAKE-PLAYER-FILES.bat`, para crear las Accel Axe propias de ZZF. No contiene archivos del juego: toma las plantillas de materiales y la piel del cazador de tu propia copia de MHGU.
 
 1. Pon tus archivos `.glb` en una carpeta llamada `models`, junto a `CONVERT-MODELS.bat`. Tienen que estar sin comprimir y con las texturas en PNG.
 2. Describe cada modelo en `models.json` (abajo). El archivo ya describe el equipo de Voljang, como ejemplo. Los modelos que no estén en la carpeta se saltan.
@@ -59,11 +59,11 @@ Cada entrada es un archivo, con una o varias partes:
 | `archive` | Nombre del archivo `.arc` |
 | `name` | Nombre del modelo dentro del juego. Armaduras: `armor\<pieza>\<cuerpo>_<número>`, con la pieza `head`, `body`, `arm`, `wst` o `leg` y el cuerpo `m` o `f` |
 | `file` | El archivo `.glb` |
-| `kind` | `weapon`, `switch-axe`, `heavy-bowgun`, `hunting-horn` o `armour` |
+| `kind` | `weapon`, `switch-axe`, `accel-axe`, `heavy-bowgun`, `hunting-horn` o `armour` |
 | `meshes` | Qué mallas del archivo se usan, contando desde 0. Si no está, todas |
 | `scale` | Tamaño, 1 si no se dice nada |
 | `glow` | Cuáles de las mallas usadas brillan y laten, contando desde 0 |
 | `cape` | El hueso del que cuelga una capa |
 | `raise` | Curvas que levantan el borde de una funda, en centímetros a lo largo de la hoja |
 
-Conoce las articulaciones de los modelos de Monster Hunter Frontier.
+Conoce las articulaciones de los modelos de Monster Hunter Frontier. `accel-axe` es para diseños propios, como los dos de [`axes`](axes): se mueven los nodos cuyo nombre acaba en `lever`, `drum`, `lid` y `pistons`, y el resto queda fijo.

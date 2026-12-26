@@ -25,8 +25,8 @@ pub struct Mesh {
 
 /// A model in GU's space, in centimetres.
 pub struct Raw {
-    /// Where the moving parts of a weapon rest, or the joints of a cape.
-    pub parts: [Vec3; 4],
+    /// GU's joints of a weapon, or those of a cape: number and where it rests.
+    pub parts: Vec<(u8, Vec3)>,
     pub meshes: Vec<Mesh>,
     pub images: Vec<Image>,
 }
@@ -213,13 +213,13 @@ fn convert(name: &str, raw: Raw, glow: &[usize], game: &Game) -> Result<Vec<Asse
     let armour = name.starts_with("armor");
     let female = name.contains(r"\f_");
     let mut joints = hunter(female);
-    let hanging = armour && parts[0] != Vec3::ZERO;
+    let hanging = armour && parts[0].1 != Vec3::ZERO;
     if hanging {
-        for (i, p) in parts.iter().enumerate() {
+        for (i, (_, p)) in parts.iter().enumerate() {
             let (parent, from) = if i == 0 {
                 (2, Vec3::new(0., 14.4, 0.))
             } else {
-                (19 + i as u8, parts[i - 1])
+                (19 + i as u8, parts[i - 1].1)
             };
             joints.push(Joint(
                 20 + i as u8,
@@ -344,20 +344,21 @@ fn convert(name: &str, raw: Raw, glow: &[usize], game: &Game) -> Result<Vec<Asse
             })
             .unzip()
     } else {
-        (0..4u8)
-            .map(|i| {
-                let at = Mat4::from_translation(parts[i as usize]);
+        parts
+            .iter()
+            .map(|&(id, rest)| {
+                let at = Mat4::from_translation(rest);
                 let bone = Bone {
-                    parent: (i != 0).then_some(0),
+                    parent: (id != 0).then_some(0),
                     local: at,
                     world: at,
                 };
-                (bone, i)
+                (bone, id)
             })
             .unzip()
     };
     if hanging {
-        let data = chain(&parts.map(|p| p + Vec3::Y));
+        let data = chain(&parts.iter().map(|p| p.1 + Vec3::Y).collect::<Vec<_>>());
         assets.push(Asset {
             name: name.to_owned(),
             kind: CHAIN,

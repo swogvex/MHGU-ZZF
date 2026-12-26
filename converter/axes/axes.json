@@ -1,0 +1,10 @@
+[
+  {
+    "archive": "volja_kaldera",
+    "parts": [{ "name": "weapon\\volja\\kaldera", "file": "volja_kaldera.glb", "kind": "accel-axe", "glow": [1] }]
+  },
+  {
+    "archive": "zinogre_accel",
+    "parts": [{ "name": "weapon\\zinogre\\accel", "file": "zinogre_accel.glb", "kind": "accel-axe", "glow": [1] }]
+  }
+]
