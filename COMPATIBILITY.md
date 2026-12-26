@@ -26,7 +26,7 @@ ZZF stays on these versions on purpose: it moves to a newer one only after testi
 
 **Never beside ZZF:** Definitive Edition, 403JT's Magnet Spike + Tonfa, or another copy of mhgu-mods' plugins. They change the same game code. The installer refuses the first and takes the second out.
 
-**Online.** Everyone in a lobby needs the same Recomp and ZZF versions and the same player files.
+**Online.** Everyone in a lobby needs the same Recomp and ZZF versions and the same player files. The maps and hunts new in 0.6.0 have not been played online yet: reports are welcome.
 
 **Voljang's health.** It is set for MHGU Recomp's default `HubHP = 1.5` (`[Village Quests]` in `mhgurecomp.ini`), which also applies to Fists of Fire and The Lion That Swallowed the Sun. The quests new in 0.6.0 do not depend on it. With another value, Voljang has more or less health than intended; in a lobby, the host's value counts.
 

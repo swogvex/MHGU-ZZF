@@ -6,7 +6,7 @@
 
 </div>
 
-Every Frontier monster in ZZF, with where to find it and what it gives. Quests from Mezeporta will be listed here too when that base arrives (0.7.0).
+Every Frontier monster in ZZF, with where to find it and what it gives. Quests from Mezeporta will be listed here too when that base arrives.
 
 ## Voljang
 
