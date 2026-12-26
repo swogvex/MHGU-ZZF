@@ -29,6 +29,17 @@ const CAPE: [[f32; 3]; 4] = [
     [0., -60., -39.],
 ];
 
+/// The joints of mhgu-mods' Accel Axes: grip, lever, drum, lid, both ends of the blast and pistons.
+const ACCEL_AXE: [(u8, [f32; 3]); 7] = [
+    (0, [0., 0., 0.]),
+    (1, [0., -14.6, 71.8]),
+    (2, [0., -17., 80.]),
+    (3, [0., -27., 122.]),
+    (4, [0., -9., 100.]),
+    (5, [0., -20., 126.]),
+    (7, [0., 0., 0.]),
+];
+
 /// A list of mesh numbers in models.json; `None` when it is not there.
 pub fn numbers(v: &Value) -> Result<Option<Vec<usize>>> {
     v.as_array()
@@ -115,7 +126,7 @@ impl<'a> Nodes<'a> {
     }
 }
 
-/// A moving part: Frontier's bone, GU's joint, where GU rests it (`None`: where Frontier does) and its turn.
+/// A moving part: Frontier's bone, GU's joint (its place in the list), where GU rests it (`None`: where Frontier does) and its turn.
 type Moving = (&'static str, u8, Option<[f64; 3]>, f64);
 fn moving(kind: &str) -> Result<&'static [Moving]> {
     Ok(match kind {
@@ -127,6 +138,12 @@ fn moving(kind: &str) -> Result<&'static [Moving]> {
         // GU's barrel rests open and Frontier's folded: half a turn round x
         "heavy-bowgun" => &[("02", 1, Some([0., -40., 12.]), -1.)],
         "hunting-horn" => &[("02", 1, None, 1.)],
+        "accel-axe" => &[
+            ("lever", 1, None, 1.),
+            ("drum", 2, None, 1.),
+            ("lid", 3, None, 1.),
+            ("pistons", 6, None, 1.),
+        ],
         _ => anyhow::bail!("models.json: unknown kind {kind:?}"),
     })
 }
@@ -250,7 +267,11 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
     let raise = Raise::read(&part["raise"])?;
     let pick = numbers(&part["meshes"])?;
     let nodes = Nodes::new(json)?;
-    let mut parts = [Vec3::ZERO; 4];
+    let mut parts: Vec<_> = if kind == "accel-axe" {
+        ACCEL_AXE.map(|(id, at)| (id, at.into())).into()
+    } else {
+        (0..4).map(|id| (id, Vec3::ZERO)).collect()
+    };
     let mut meshes = Vec::new();
     let images = glb.images()?;
     for (k, m) in json["meshes"]
@@ -319,7 +340,7 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
                     .into();
                 joint[i] = to;
             }
-            parts[usize::from(to)] = rest.as_vec3();
+            parts[usize::from(to)].1 = rest.as_vec3();
         }
         let hunter = if armour {
             bones
@@ -359,7 +380,7 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
                 })
                 .collect();
             if cape(&mut vertices, &indices, &own) {
-                parts = CAPE.map(Vec3::from);
+                parts = (0..).zip(CAPE.map(Vec3::from)).collect();
             }
         }
         let material = &json["materials"][index(&p["material"])?];
@@ -393,6 +414,26 @@ mod tests {
             [-5., 0., 5., 10., 99.].map(|x| curve(&c, x)),
             [1., 1., 2., 3., 3.]
         );
+    }
+
+    #[test]
+    fn zzf_own_axes_have_every_moving_part() {
+        for file in ["volja_kaldera.glb", "zinogre_accel.glb"] {
+            let data =
+                std::fs::read(format!("{}/axes/{file}", env!("CARGO_MANIFEST_DIR"))).unwrap();
+            let part = serde_json::json!({ "kind": "accel-axe" });
+            let raw = build(&Glb::parse(&data).unwrap(), &part).unwrap();
+            assert!(
+                raw.parts
+                    .iter()
+                    .zip(ACCEL_AXE)
+                    .all(|(a, b)| { a.0 == b.0 && a.1.distance(b.1.into()) < 0.001 })
+            );
+            assert_eq!(raw.meshes.len(), 2);
+            for bone in [0, 1, 2, 3, 6] {
+                assert!(raw.meshes[0].vertices.iter().any(|v| v.bones[0] == bone));
+            }
+        }
     }
 
     #[test]

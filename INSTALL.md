@@ -70,7 +70,7 @@ You need these files only once: updates reuse the ones already installed, and th
 - **Voljang's texts, rewards, health and G Rank attack:** `python prepare_voljang.py <mhgu-mods' nativeNX folder> <player-files nativeNX folder>`.
 - **Tonfa and Magnet Spike models:** 403JT's [Magnet Spike + Tonfa](https://github.com/403JT/MHGURecomp-Magnet-Spike) v0.5.2. Run `python fix_weapon_models.py <403JT's folder> <player-files folder>` once for `arc\weapon\tf01` and once for `arc\weapon\w05`.
 - **Voljang's quests:** the same command also makes the hunts with Howling Zinogre and the one in the volcanic arena.
-- **The two Frontier maps, Volja Kaldera and Howling Boltaxe (0.6.0):** there is no published tool for them yet. For now they come only from the files page.
+- **The two Frontier maps, Volja Kaldera and Howling Boltaxe (0.6.0):** extract the ZZF zip and double-click `MAKE-PLAYER-FILES.bat`. It asks for your MHGU Recomp folder and your Monster Hunter Frontier folder (the one with `dat`, or with `Client` inside), only reads them, and leaves the files, already checked, in `player-files`. The maps need your own Frontier client; the two Accel Axes do not: press Enter without a folder to make only them. Updating with `UPDATE-ZZF.bat`? Copy that `player-files` folder next to `mhgurecomp.exe` first.
 - **Voljang's gear:** your own models, turned into game archives with ZZF's [model converter](converter/README.md).
 
 ## 3. ZZF

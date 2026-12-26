@@ -54,7 +54,8 @@ BLOCKED_MAGIC: tuple[tuple[bytes, str], ...] = (
 
 # Files bigger than this are refused unless they sit under an allowed folder.
 MAX_BYTES = 1_048_576
-LARGE_FILE_DIRS = ("assets/branding/", "assets/readme/")
+# converter/axes/ holds the models of ZZF's own Accel Axes: shapes and textures made for ZZF.
+LARGE_FILE_DIRS = ("assets/branding/", "assets/readme/", "converter/axes/")
 
 
 @dataclass(frozen=True)

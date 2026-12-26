@@ -154,16 +154,19 @@ def test_release_zip_holds_the_plugin_and_title_in_the_install_folder(tmp_path: 
     sdk.write_bytes(b"NRO0 test SDK")
     converter = tmp_path / "zzf-convert.exe"
     converter.write_bytes(b"MZ test bytes")
+    maps = tmp_path / "zzf-maps.exe"
+    maps.write_bytes(b"MZ test maps")
     built = {
         build_plugin.PLUGIN_PATH: nro,
         build_plugin.SDK_PATH: sdk,
         build_plugin.TITLE_PATH: title,
     }
-    first = build_plugin.package(built, converter, tmp_path, "9.9.9")
+    first = build_plugin.package(built, [converter, maps], tmp_path, "9.9.9")
     assert first.name == "MHGU-ZZF-9.9.9.zip"
     with zipfile.ZipFile(first) as z:
         assert z.namelist() == [
             "INSTALL-ZZF.bat",
+            "MAKE-PLAYER-FILES.bat",
             "INSTRUCCIONES.txt",
             "IMPORTANT.txt",
             "zzf-files/MHGU-ZZF/romfs/nativeNX/plugins/zzf.nro",
@@ -191,20 +194,25 @@ def test_release_zip_holds_the_plugin_and_title_in_the_install_folder(tmp_path: 
             "zzf-files/MHGU-ZZF/version.txt",
             "zzf-files/MHGU-ZZF/update-zzf.ps1",
             "zzf-files/install-zzf.ps1",
+            "zzf-files/make-player-files.ps1",
             "zzf-files/player-files.sha256",
             "zzf-files/UPDATE-ZZF.bat",
             "zzf-files/LICENSE",
             "zzf-files/THIRD_PARTY_NOTICES.md",
             "converter/zzf-convert.exe",
+            "converter/zzf-maps.exe",
             "converter/CONVERT-MODELS.bat",
             "converter/models.json",
             "converter/README.md",
+            "converter/axes/axes.json",
+            "converter/axes/volja_kaldera.glb",
+            "converter/axes/zinogre_accel.glb",
         ]
-        assert z.read(z.namelist()[3]) == nro.read_bytes()
-        assert z.read(z.namelist()[4]) == sdk.read_bytes()
-        assert z.read(z.namelist()[5]) == title.read_bytes()
+        assert z.read(z.namelist()[4]) == nro.read_bytes()
+        assert z.read(z.namelist()[5]) == sdk.read_bytes()
+        assert z.read(z.namelist()[6]) == title.read_bytes()
     again = first.read_bytes()
-    build_plugin.package(built, converter, tmp_path, "9.9.9")
+    build_plugin.package(built, [converter, maps], tmp_path, "9.9.9")
     assert first.read_bytes() == again
 
 

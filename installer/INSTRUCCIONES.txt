@@ -22,5 +22,6 @@ QUITARLO
 
 QUÉ HAY EN ESTE ZIP
   INSTALL-ZZF.bat   instala ZZF
+  MAKE-PLAYER-FILES.bat   crea los mapas y las Accel Axe nuevas de la 0.6.0 con tu MHGU y tu Frontier
   zzf-files         el mod; no cambies nada dentro
-  converter         una herramienta opcional para quien quiera añadir sus propios modelos
+  converter         lo que usa MAKE-PLAYER-FILES.bat; también para quien quiera añadir sus propios modelos

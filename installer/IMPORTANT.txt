@@ -21,5 +21,6 @@ REMOVE IT
 
 WHAT IS IN THIS ZIP
   INSTALL-ZZF.bat   installs ZZF
+  MAKE-PLAYER-FILES.bat   makes the new maps and Accel Axes of 0.6.0 from your own MHGU and Frontier
   zzf-files         the mod itself; do not change it
-  converter         an optional tool for people who want to add their own models
+  converter         what MAKE-PLAYER-FILES.bat uses; also for people who want to add their own models
