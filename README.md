@@ -23,11 +23,11 @@ ZZF is one mod that runs by itself on MHGU Recomp. The zip holds ZZF's own work;
 
 Version 0.1.0 was a first step inside another mod. ZZF is now a mod of its own:
 
-| | 0.1.0 | From 0.5.0 |
+| | 0.1.0 | Now |
 |---|---|---|
 | **Needs** | Definitive Edition and 403JT's Magnet Spike + Tonfa | Neither: ZZF runs without them, never beside them |
 | **Built on** | Definitive Edition | [mhgu-mods](https://github.com/super-wzk/mhgu-mods), with ZZF's own changes |
-| **Adds** | Nothing yet, only a line in `log.txt` | A monster, three weapon types, six styles, gear and quests |
+| **Adds** | Nothing yet, only a line in `log.txt` | Two monsters, two maps, three weapon types, six styles, gear and quests |
 | **Installed** | By hand, third in the load order | `INSTALL-ZZF.bat`, everything in one folder |
 | **Updated** | By hand | `UPDATE-ZZF.bat` |
 
@@ -56,6 +56,7 @@ Frontier opens beside the base game and grows with it:
 
 - **Three weapon types:** Magnet Spike, Tonfa and Accel Axe, each with weapons to forge and upgrade up to G Rank.
 - **Six Extreme styles:** Great Sword, Dual Blades, Long Sword, Switch Axe, Sword & Shield and Gunlance.
+- **Two Frontier maps:** the Fortress Ruins, with its whole camp, and the volcanic arena.
 - **Every language MHGU has**, always the one the game is set to.
 
 ## Install
@@ -87,7 +88,7 @@ Either way, the game itself has to be your own copy.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/roadmap-dark.svg">
-  <img src="assets/readme/roadmap-light.svg" width="100%" alt="Roadmap. Done: 0.1 to 0.4 foundations, 0.5.0 Voljang with three weapon types and six styles. Next: 0.6.0 first maps, new quests and weapons. Planned: 0.7.0 Mezeporta and Palico gear, 0.8.0 and later more monsters, 1.0.0 the full journey">
+  <img src="assets/readme/roadmap-light.svg" width="100%" alt="Roadmap. Done: 0.1 to 0.4 foundations, 0.5.0 Voljang with three weapon types and six styles, 0.6.0 first maps, new quests and weapons. Next: 0.7.0 Palico gear. Planned: 0.8.0 and later more monsters and Mezeporta, 1.0.0 the full journey">
 </picture>
 
 A version ships only after the in-game test at **30 and 60 FPS**, the automatic checks and a review that tries to break it. What each one brought is in the [CHANGELOG](CHANGELOG.md).

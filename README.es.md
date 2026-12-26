@@ -23,11 +23,11 @@ ZZF es un solo mod que funciona por sí mismo sobre MHGU Recomp. El zip contiene
 
 La 0.1.0 fue un primer paso dentro de otro mod. Ahora ZZF es un mod propio:
 
-| | 0.1.0 | Desde la 0.5.0 |
+| | 0.1.0 | Ahora |
 |---|---|---|
 | **Necesita** | Definitive Edition y el Magnet Spike + Tonfa de 403JT | Ninguno de los dos: ZZF funciona sin ellos, nunca a su lado |
 | **Construido sobre** | Definitive Edition | [mhgu-mods](https://github.com/super-wzk/mhgu-mods), con cambios propios de ZZF |
-| **Añade** | Nada todavía, solo una línea en `log.txt` | Un monstruo, tres tipos de arma, seis estilos, equipo y misiones |
+| **Añade** | Nada todavía, solo una línea en `log.txt` | Dos monstruos, dos mapas, tres tipos de arma, seis estilos, equipo y misiones |
 | **Se instala** | A mano, tercero en el orden de carga | Con `INSTALL-ZZF.bat`, todo en una carpeta |
 | **Se actualiza** | A mano | Con `UPDATE-ZZF.bat` |
 
@@ -56,6 +56,7 @@ Frontier se abre junto al juego base y crece con él:
 
 - **Tres tipos de arma:** Magnet Spike, Tonfa y Accel Axe, cada uno con armas para forjar y mejorar hasta el rango G.
 - **Seis estilos Extreme:** gran espada, espadas dobles, espada larga, hacha espada, espada y escudo y lanza pistola.
+- **Dos mapas de Frontier:** las Ruinas del fuerte, con su campamento completo, y la arena volcánica.
 - **Todos los idiomas de MHGU**, siempre el que tenga puesto el juego.
 
 ## Instalar
@@ -87,7 +88,7 @@ En los dos casos, el juego tiene que ser una copia propia.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/roadmap-dark.es.svg">
-  <img src="assets/readme/roadmap-light.es.svg" width="100%" alt="Hoja de ruta. Hecho: de la 0.1 a la 0.4 los cimientos, 0.5.0 Voljang con tres tipos de arma y seis estilos. Siguiente: 0.6.0 primeros mapas, misiones y armas nuevas. Previsto: 0.7.0 Mezeporta y equipo de felyne, 0.8.0 y siguientes más monstruos, 1.0.0 el viaje completo">
+  <img src="assets/readme/roadmap-light.es.svg" width="100%" alt="Hoja de ruta. Hecho: de la 0.1 a la 0.4 los cimientos, 0.5.0 Voljang con tres tipos de arma y seis estilos, 0.6.0 primeros mapas, misiones y armas nuevas. Siguiente: 0.7.0 equipo de felyne. Previsto: 0.8.0 y siguientes más monstruos y Mezeporta, 1.0.0 el viaje completo">
 </picture>
 
 Una versión solo sale después de la prueba en el juego a **30 y 60 FPS**, las comprobaciones automáticas y una revisión que intenta romperla. Lo que trajo cada una está en el [CHANGELOG](CHANGELOG.md) (en inglés).

@@ -2,7 +2,7 @@
 
 All notable changes to ZZF are listed here, newest first. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
 
-## [Unreleased] - 0.6.0
+## [0.6.0] - 2026-12-26
 
 The first maps from Frontier. **This version needs new player files:** put them in a `player-files` folder next to `mhgurecomp.exe` before you update, or the updater stops and changes nothing.
 
@@ -17,7 +17,7 @@ The first maps from Frontier. **This version needs new player files:** put them 
 
 ### Changed
 
-- Online, everyone needs 0.6.0: Voljang's quests changed place.
+- Online, everyone needs 0.6.0: Voljang's quests changed place. The new maps and hunts have not been played online yet.
 - Voljang's two first quests moved to the game's volcano, Ingle Isle, where he belongs. The blue box brings Cool Drinks.
 
 ### Fixed

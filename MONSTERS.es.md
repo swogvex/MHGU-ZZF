@@ -6,7 +6,7 @@
 
 </div>
 
-Todos los monstruos de Frontier que hay en ZZF, con dónde encontrarlos y qué dan. Las misiones de Mezeporta también estarán aquí cuando llegue esa base (0.7.0).
+Todos los monstruos de Frontier que hay en ZZF, con dónde encontrarlos y qué dan. Las misiones de Mezeporta también estarán aquí cuando llegue esa base.
 
 ## Voljang
 

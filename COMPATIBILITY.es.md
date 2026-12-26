@@ -26,7 +26,7 @@ ZZF se queda en estas versiones a propósito: solo pasa a una nueva después de 
 
 **Nunca junto a ZZF:** Definitive Edition, el Magnet Spike + Tonfa de 403JT u otra copia de los plugins de mhgu-mods. Cambian el mismo código del juego. El instalador rechaza la primera y retira el segundo.
 
-**En línea.** Todos los jugadores de una sala necesitan las mismas versiones de Recomp y ZZF y los mismos archivos del jugador.
+**En línea.** Todos los jugadores de una sala necesitan las mismas versiones de Recomp y ZZF y los mismos archivos del jugador. Los mapas y las cacerías nuevos de la 0.6.0 aún no se han jugado en línea: cualquier informe ayuda.
 
 **Vida de Voljang.** Está ajustada para el valor normal de MHGU Recomp, `HubHP = 1.5` (`[Village Quests]` en `mhgurecomp.ini`), que también afecta a Puños de fuego y El león que se tragó el sol. Las misiones nuevas de la 0.6.0 no dependen de él. Con otro valor, Voljang tendrá más o menos vida de la prevista; en una sala cuenta el valor del anfitrión.
 
