@@ -1,6 +1,7 @@
-"""Build ZZF's copy of the MHGU SDK, ``build/sdk/mhgu-sdk.nro``, and of its maps plugin,
-``frontier_maps.nro``: super-wzk/mhgu-mods (MIT) at the commit below, with ``sdk/zzf.patch`` on top.
-They hold no game data: the maps themselves are the player's own files.
+"""Build ZZF's copy of the MHGU SDK, ``build/sdk/mhgu-sdk.nro``, of its maps plugin,
+``frontier_maps.nro``, and of the program that makes the maps, ``zzf-maps.exe``: super-wzk/mhgu-mods
+(MIT) at the commit below, with ``sdk/zzf.patch`` on top. They hold no game data: each player makes
+the maps from their own files.
 
 Needs Git, Rust's nightly toolchain with ``rust-src``, ``cargo-mhgu-forge`` 2.0.0 and, on Windows,
 an LLVM ``dlltool`` on PATH (CONTRIBUTING.md). Usage::
@@ -19,6 +20,8 @@ PATCH = ROOT / "sdk" / "zzf.patch"
 OUT = ROOT / "build" / "sdk"
 NRO = OUT / "mhgu-sdk.nro"
 MAPS = OUT / "frontier_maps.nro"
+MAPS_TOOL = OUT / "zzf-maps.exe"
+BUILT = (NRO, MAPS, MAPS_TOOL)
 PLUGINS = {  # crate of mhgu-mods: the file it builds, where it goes
     "mhgu-sdk-runtime": ("mhgu_sdk_runtime.nro", NRO),
     "frontier-maps": ("frontier_maps.nro", MAPS),
@@ -35,9 +38,16 @@ def refuse_paths(nro: bytes, folders: list[Path]) -> None:
 
 
 def up_to_date() -> bool:
-    """The built plugins exist and are newer than what they are made from."""
-    made = min(p.stat().st_mtime if p.exists() else 0.0 for p in (NRO, MAPS))
+    """The built files exist and are newer than what they are made from."""
+    made = min(p.stat().st_mtime if p.exists() else 0.0 for p in BUILT)
     return made > max(PATCH.stat().st_mtime, Path(__file__).stat().st_mtime)
+
+
+def keep(built: Path, target: Path) -> None:
+    data = built.read_bytes()
+    refuse_paths(data, [Path.home(), ROOT])
+    target.write_bytes(data)
+    print(f"{target}: {len(data)} bytes, SHA-256 {hashlib.sha256(data).hexdigest()}")
 
 
 def build() -> None:
@@ -58,10 +68,10 @@ def build() -> None:
     for name, (file, target) in PLUGINS.items():
         crate = source / "plugins" / name
         subprocess.run(["cargo", "forge", "build", "--release"], cwd=crate, env=env, check=True)
-        data = (crate / file).read_bytes()
-        refuse_paths(data, [home, ROOT])
-        target.write_bytes(data)
-        print(f"{target}: {len(data)} bytes, SHA-256 {hashlib.sha256(data).hexdigest()}")
+        keep(crate / file, target)
+    crate = source / "tools" / "mhfz-stage-port"
+    subprocess.run(["cargo", "build", "--release", "--locked"], cwd=crate, env=env, check=True)
+    keep(crate / "target" / "release" / "mhfz-stage-port.exe", MAPS_TOOL)
 
 
 if __name__ == "__main__":

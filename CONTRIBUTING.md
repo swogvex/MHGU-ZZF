@@ -58,7 +58,7 @@ needs Rust's nightly toolchain (tested: rustc of 2026-12-22) with `rust-src` and
 PATH. The first build takes about six minutes. CI does not build it:
 
 ```bash
-python tools/build_sdk.py                     # writes build/sdk/mhgu-sdk.nro and frontier_maps.nro
+python tools/build_sdk.py                     # writes build/sdk/mhgu-sdk.nro, frontier_maps.nro and zzf-maps.exe
 ```
 
 To change the SDK, edit the clone in `build/sdk/mhgu-mods` and run `git add -N . && git diff > ../../../sdk/zzf.patch`

@@ -13,6 +13,7 @@ The first maps from Frontier. **This version needs new player files:** put them 
 - **"The Forge Beneath the Clouds"** (Pub G★4), a Voljang hunt in the volcanic arena.
 - **Volja Kaldera**, Voljang's Accel Axe, from High Rank to the end of G Rank. Frontier has none: this one is ZZF's own design, from the blade to the grip.
 - **Two weapons of Zinogre**, forged with the game's Zinogre materials from High Rank to the end of G Rank: **Despot's Tusks**, the Tonfa Frontier made for it, and **Howling Boltaxe**, an Accel Axe of ZZF's own design.
+- **`MAKE-PLAYER-FILES.bat`**, in the zip, makes the two maps from your own MHGU and Frontier, and ZZF's two Accel Axes from your own MHGU.
 
 ### Changed
 

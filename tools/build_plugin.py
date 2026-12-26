@@ -11,7 +11,7 @@ LLVM is looked for on PATH, then in its default Windows folder. ``--package`` al
 release zip, ``MHGU-ZZF-<version>.zip``: the ``MHGU-ZZF`` folder (the plugin, the SDK and maps
 plugin of tools/build_sdk.py, which must be built first, the title picture of
 tools/make_title.py, the monster icons of ``assets/monsters`` and the tables of ``content/``),
-the installer and the licences, and prints its SHA-256."""
+the installer, the converters and the licences, and prints its SHA-256."""
 
 from __future__ import annotations
 
@@ -32,11 +32,23 @@ PLUGIN = ROOT / "plugin"
 VERSION_FILE = PLUGIN / "VERSION"
 INSTALLER = ROOT / "installer"
 CONVERTER = ROOT / "converter"
-CONVERTER_FILES = ("CONVERT-MODELS.bat", "models.json", "README.md")
+CONVERTER_FILES = (
+    "CONVERT-MODELS.bat",
+    "models.json",
+    "README.md",
+    "axes/axes.json",
+    "axes/volja_kaldera.glb",
+    "axes/zinogre_accel.glb",
+)
 LICENCES = ("LICENSE", "THIRD_PARTY_NOTICES.md")
 FILES = "zzf-files"  # everything of the zip that the player does not open
-GUIDES = ("INSTALL-ZZF.bat", "INSTRUCCIONES.txt", "IMPORTANT.txt")
-INSTALLER_FILES = ("install-zzf.ps1", "player-files.sha256", "UPDATE-ZZF.bat")
+GUIDES = ("INSTALL-ZZF.bat", "MAKE-PLAYER-FILES.bat", "INSTRUCCIONES.txt", "IMPORTANT.txt")
+INSTALLER_FILES = (
+    "install-zzf.ps1",
+    "make-player-files.ps1",
+    "player-files.sha256",
+    "UPDATE-ZZF.bat",
+)
 WINDOWS_LLVM = Path(os.environ.get("PROGRAMFILES", r"C:\Program Files")) / "LLVM" / "bin"
 TARGET = "armv7a-none-eabi"
 CFLAGS = [
@@ -150,7 +162,7 @@ def build_converter() -> Path:
     return exe
 
 
-def package(built: dict[str, Path], converter: Path, out: Path, ver: str) -> Path:
+def package(built: dict[str, Path], programs: list[Path], out: Path, ver: str) -> Path:
     """Write the release zip. ``built``: path in the mod folder -> built file."""
     archive = out / f"{MOD_FOLDER}-{ver}.zip"
     mod = f"{FILES}/{MOD_FOLDER}"
@@ -165,7 +177,7 @@ def package(built: dict[str, Path], converter: Path, out: Path, ver: str) -> Pat
     files.append((f"{mod}/{UPDATER}", (INSTALLER / UPDATER).read_bytes()))
     files += [(f"{FILES}/{name}", (INSTALLER / name).read_bytes()) for name in INSTALLER_FILES]
     files += [(f"{FILES}/{name}", (ROOT / name).read_bytes()) for name in LICENCES]
-    files.append((f"converter/{converter.name}", converter.read_bytes()))
+    files += [(f"converter/{exe.name}", exe.read_bytes()) for exe in programs]
     files += [(f"converter/{name}", (CONVERTER / name).read_bytes()) for name in CONVERTER_FILES]
     with zipfile.ZipFile(archive, "w") as z:
         for path, data in files:
@@ -206,7 +218,7 @@ def main(argv: list[str]) -> int:
             built[path] = args.out / Path(path).name
             with Image.open(ROOT / "assets" / "monsters" / picture) as icon:
                 built[path].write_bytes(make_icon.tex_rgba(icon))
-        package(built, build_converter(), args.out, version())
+        package(built, [build_converter(), build_sdk.MAPS_TOOL], args.out, version())
     return 0
 
 
