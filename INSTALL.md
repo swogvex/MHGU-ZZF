@@ -105,7 +105,8 @@ Close the game and double-click `UPDATE-ZZF.bat`, which the installer leaves nex
 Read the release notes first: they say if the version needs another Recomp or new player files. New player files go in a `player-files` folder next to `mhgurecomp.exe`; if they are missing or old, the updater stops, lists them and changes nothing. If you make your own player files, keep your copies there for every update.
 
 > [!IMPORTANT]
-> **Version 0.6.0 needs new player files** (the maps, the quests and the new weapons). Put the new `player-files` folder in place first, then open `UPDATE-ZZF.bat`.
+> - **From 0.6.0 to 0.6.1:** no new player files. Update MHGU Recomp to the version in [COMPATIBILITY.md](COMPATIBILITY.md) too: `mhgurecomp-updater.exe` does it and keeps your `mods` and `data` folders.
+> - **From 0.5.0 or older: you need the player files of 0.6.0** (the maps, the quests and the new weapons). Put the new `player-files` folder in place first, then open `UPDATE-ZZF.bat`.
 
 You can also update by hand: extract the new zip into a new folder and run its `INSTALL-ZZF.bat`.
 

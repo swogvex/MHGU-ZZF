@@ -14,7 +14,9 @@ INSTALL
 
 UPDATE
   Double-click UPDATE-ZZF.bat, which the installer leaves next to mhgurecomp.exe. It never touches your save.
-  Version 0.6.0 needs NEW player files: put the new "player-files" folder next to mhgurecomp.exe first.
+  Coming from 0.5.0 or older? You need NEW player files: put the new "player-files" folder next to
+  mhgurecomp.exe first. From 0.6.0 you need none.
+  Then update MHGU Recomp with mhgurecomp-updater.exe: this version is tested on 0.24.2.
 
 REMOVE IT
   Never just delete the mod folder: follow https://github.com/swogvex/MHGU-ZZF/blob/main/UNINSTALL.md
