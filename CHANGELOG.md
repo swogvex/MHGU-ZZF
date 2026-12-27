@@ -2,6 +2,16 @@
 
 All notable changes to ZZF are listed here, newest first. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+**This version needs new player files.**
+
+### Added
+
+- **Howling Zinogre alone**, in three hunts: "A Howl in the Ruins" (Hub 3★, ZZF's first Low Rank hunt), "The Storm That Walks" (Hub 7★) and "Where Thunder Is Born" (Pub G★4). Its health and attack follow the game's own quests of the same rank.
+- **The Ancient Ruins**, Frontier's third map in ZZF, with its whole camp. `MAKE-PLAYER-FILES.bat` makes it too.
+- Low Rank materials of the game's Zinogre, from its breaks, its carves and its 3★ quest.
+
 ## [0.6.1] - 2026-12-27
 
 A small version. No new player files: close the game and open `UPDATE-ZZF.bat`.

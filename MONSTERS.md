@@ -61,11 +61,21 @@ Frontier has no Accel Axe of Voljang: Volja Kaldera is ZZF's own design, made to
 
 <img src="assets/monsters/howling_zinogre.png" width="96" align="right" alt="">
 
-The thunder wolf of Frontier, whose howl calls the lightning. **In ZZF since 0.6.0, as Voljang's rival.**
+The thunder wolf of Frontier, whose howl calls the lightning. **In ZZF since 0.6.0, as Voljang's rival, and with its own quests since 0.7.0.**
 
-**Quests:** When Thunder Answers Fire (Hub 7★) and A Storm of Fire and Thunder (Pub G★4), in the tables of [Voljang](#voljang).
+**Quests**
 
-**Materials:** breaking its parts and cutting its tail give the materials of the game's Zinogre, each rank its own. Both hunts also pay with them at the end, beside Voljang's: at least four every time. Its own quests come with its own version.
+| Quest | Where | Goal | Opens |
+|---|---|---|---|
+| **A Howl in the Ruins** | Hunters Hub 3★ | Slay a Howling Zinogre | With the 3★ Hub quests (new in 0.7.0) |
+| **The Storm That Walks** | Hunters Hub 7★ | Slay a Howling Zinogre | At HR 7 (new in 0.7.0) |
+| **Where Thunder Is Born** | Hunters' Pub G★4 | Slay a Howling Zinogre | At HR 12 (new in 0.7.0) |
+
+It also hunts beside Voljang in When Thunder Answers Fire (Hub 7★) and A Storm of Fire and Thunder (Pub G★4), in the tables of [Voljang](#voljang).
+
+**Where it lives:** its three quests are in Frontier's Ancient Ruins, with their own camp.
+
+**Materials:** breaking its parts and cutting its tail give the materials of the game's Zinogre, each rank its own. Its own quests pay with them too. Both hunts with Voljang give at least four of them every time, beside his.
 
 **Gear**, forged in High Rank and upgraded up to G Rank, with the materials of the game's Zinogre
 

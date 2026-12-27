@@ -197,6 +197,9 @@ def test_voljang_items_quests_and_rewards_fit_the_game() -> None:
                 assert all(0 < len(row) <= limit for row in rows), value
     quests = {quest["quest_id"]: quest for quest in table("quest")["quests"]}
     assert {number: quest["star"] for number, quest in quests.items()} == {
+        11000001: 3,
+        11000002: 7,
+        11000003: 14,
         11000011: 7,
         11000012: 14,
         11020011: 7,
@@ -218,13 +221,16 @@ def test_voljang_items_quests_and_rewards_fit_the_game() -> None:
                 assert (items[entry["item"]]["rarity"] in G_RANK) == (row["rank"] == G4)
 
 
-def test_howling_zinogre_s_breaks_pay_no_g_rank_material_in_high_rank() -> None:
-    g_rank = {1240, 1243, 1246, 1249, 1251, 1254, 1257}  # GU's Zinogre Cortex to Skymerald
+def test_howling_zinogre_s_breaks_pay_the_materials_of_each_rank() -> None:
+    # GU's Zinogre: Shell to Plate, and Cortex to Skymerald
+    low_rank = {1238, 1241, 1244, 1247, 1250, 1252, 1255}
+    g_rank = {1240, 1243, 1246, 1249, 1251, 1254, 1257}
     path = CONTENT / "monster_reward" / "howling_zinogre.json"
     rewards = json.loads(path.read_text(encoding="utf-8"))["rewards"]
-    assert [row["rank"] for row in rewards] == [2, G4]
+    assert [row["rank"] for row in rewards] == [1, 2, G4]
     for row in rewards:
         for group in row["groups"]:
             assert sum(entry["weight"] for entry in group["entries"]) == FULL
             paid = {entry["item"] for entry in group["entries"]}
             assert bool(paid & g_rank) == (row["rank"] == G4)
+            assert (paid <= low_rank) == (row["rank"] == 1)

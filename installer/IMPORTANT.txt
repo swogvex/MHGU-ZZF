@@ -14,8 +14,8 @@ INSTALL
 
 UPDATE
   Double-click UPDATE-ZZF.bat, which the installer leaves next to mhgurecomp.exe. It never touches your save.
-  Coming from 0.5.0 or older? You need NEW player files: put the new "player-files" folder next to
-  mhgurecomp.exe first. From 0.6.0 you need none.
+  Coming from 0.6.1 or older? You need NEW player files: put the new "player-files" folder next to
+  mhgurecomp.exe first.
   Then update MHGU Recomp with mhgurecomp-updater.exe: this version is tested on 0.24.2.
 
 REMOVE IT
@@ -23,6 +23,6 @@ REMOVE IT
 
 WHAT IS IN THIS ZIP
   INSTALL-ZZF.bat   installs ZZF
-  MAKE-PLAYER-FILES.bat   makes the new maps and Accel Axes of 0.6.0 from your own MHGU and Frontier
+  MAKE-PLAYER-FILES.bat   makes the Frontier maps and ZZF's own Accel Axes from your own MHGU and Frontier
   zzf-files         the mod itself; do not change it
   converter         what MAKE-PLAYER-FILES.bat uses; also for people who want to add their own models

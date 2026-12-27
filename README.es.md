@@ -27,7 +27,7 @@ La 0.1.0 fue un primer paso dentro de otro mod. Ahora ZZF es un mod propio:
 |---|---|---|
 | **Necesita** | Definitive Edition y el Magnet Spike + Tonfa de 403JT | Ninguno de los dos: ZZF funciona sin ellos, nunca a su lado |
 | **Construido sobre** | Definitive Edition | [mhgu-mods](https://github.com/super-wzk/mhgu-mods), con cambios propios de ZZF |
-| **Añade** | Nada todavía, solo una línea en `log.txt` | Dos monstruos, dos mapas, tres tipos de arma, seis estilos, equipo y misiones |
+| **Añade** | Nada todavía, solo una línea en `log.txt` | Dos monstruos, tres mapas, tres tipos de arma, seis estilos, equipo y misiones |
 | **Se instala** | A mano, tercero en el orden de carga | Con `INSTALL-ZZF.bat`, todo en una carpeta |
 | **Se actualiza** | A mano | Con `UPDATE-ZZF.bat` |
 
@@ -56,7 +56,7 @@ Frontier se abre junto al juego base y crece con él:
 
 - **Tres tipos de arma:** Magnet Spike, Tonfa y Accel Axe, cada uno con armas para forjar y mejorar hasta el rango G.
 - **Seis estilos Extreme:** gran espada, espadas dobles, espada larga, hacha espada, espada y escudo y lanza pistola.
-- **Dos mapas de Frontier:** las Ruinas del fuerte, con su campamento completo, y la arena volcánica.
+- **Tres mapas de Frontier:** las Ruinas antiguas y las Ruinas del fuerte, con sus campamentos completos, y la arena volcánica.
 - **Todos los idiomas de MHGU**, siempre el que tenga puesto el juego.
 
 ## Instalar

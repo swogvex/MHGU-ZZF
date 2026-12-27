@@ -9,7 +9,8 @@ half as much health again: this brings them to the level of the game's own quest
 to the game's volcano island (map 19), with its Cool Drinks. Two new quests join Voljang and Howling
 Zinogre in the Fortress Ruins (map 71), built like the game's own quests with two monsters. A third
 one is Voljang alone in Frontier's volcanic arena (map 72).
-mhgu-mods gives Howling Zinogre's G Rank carves in High Rank too: there it gets the High Rank ones.
+Howling Zinogre's three quests, in the Ancient Ruins (map 70), come down to the game's level too.
+mhgu-mods gives his G Rank materials in every rank: each rank gets its own ones.
 The files are the player's own: neither folder belongs in this repository.
 """
 
@@ -43,7 +44,7 @@ ARRIVALS = 179  # rows of 5: when a monster comes (0: from the start or with its
 VOLJANG, ZINOGRE = 0x6F, 0xB39
 VOLJANG_SPOT, ZINOGRE_SPOT = "em111_00", "b_m70em057_11"  # how their places end
 POSITION = 0x14  # in a place
-HIGH_CARVES, FIRST_CARVE = "_s2_em057_11", 26  # rows of 4: chance, how many, item
+FIRST_CARVE = 26  # rows of 4: chance, how many, item
 HIGH_ITEM = {  # Zinogre's G Rank material: its High Rank one
     1240: 1239,
     1243: 1242,
@@ -53,6 +54,16 @@ HIGH_ITEM = {  # Zinogre's G Rank material: its High Rank one
     1254: 1253,
     1257: 1256,
 }
+LOW_ITEM = {  # and its Low Rank one; there is no jewel: he gives his plate
+    1240: 1238,
+    1243: 1241,
+    1246: 1244,
+    1249: 1247,
+    1251: 1250,
+    1254: 1252,
+    1256: 1255,
+    1257: 1255,
+}
 FIRST_REWARD = 24  # rows of 4: item, how many, chance
 # GU pays the first monster in one row, the second in the other, and in a third what is always given
 MAIN, SECOND_LANE, FIXED_LANE = "rem_7", "rem_8", "rem_9"
@@ -61,15 +72,27 @@ SUPPLY_ROWS, SUPPLY_COUNT = 8, 40  # item and quantity
 COOL_DRINK = struct.pack("<2H", 23, 1)
 VOLCANO, VOLCANO_SPOT = 19, (226.0, -23.0, 2647.0)  # where the game's own quests put theirs
 RUINS, ARENA = 71, 72
+HIS_TABLES = {  # what his body and his quests give in Low and in High Rank: how the name ends
+    "_s0_em057_11": LOW_ITEM,
+    "_s1_em057_11": LOW_ITEM,
+    "_s2_em057_11": HIGH_ITEM,
+    "rem_700001": LOW_ITEM,
+    "rem_700002": HIGH_ITEM,
+}
 # Rank 122 is x12.8. The game's G-star 4 quests go from 97 (x6.2) to 120, and Voljang's own hits
 # are about 40 % stronger than its monsters': 105 (x7.0) leaves it a little above their Rajang.
 # MHGU Recomp takes a quest number like 11000012 for a village quest and multiplies its health by
 # 1.5 in the Hub ([Village Quests] HubHP): 30 (x1.0) and 52 (x1.66) give back mhgu-mods' x1.5 and
-# x2.5, in line with the game's own 7-star and G-star 4 quests.
+# x2.5, in line with the game's own 7-star and G-star 4 quests. Howling Zinogre has Voljang's health
+# (7200) and hits a little harder than the game's Zinogre, whose 3-star quest is x0.76 and x1.26.
 RANKS = {  # quest: rank: mhgu-mods' value, ZZF's
     11000011: {HEALTH: (47, 30)},
     11000012: {HEALTH: (80, 52), ATTACK: (122, 105)},
+    11000001: {HEALTH: (24, 10), ATTACK: (26, 20)},
+    11000002: {HEALTH: (47, 30)},
+    11000003: {HEALTH: (80, 52), ATTACK: (122, 105)},
 }
+HIS_QUESTS = (11000001, 11000002, 11000003)
 # New quest: Voljang's quest and Zinogre's it is made from, whether Zinogre is a second wave,
 # health and attack. Recomp leaves these numbers alone; the ranks are the middle of the
 # game's own quests with two monsters: 7-star (36 health) and G-star 4 (62 health, 105 attack).
@@ -141,7 +164,7 @@ def quest_data(data: bytes) -> bytes:
         if data[at] not in (theirs, ours):
             raise ValueError("not the quest data ZZF knows")
         out[at] = ours
-    if quest in RANKS:
+    if quest in RANKS and quest not in HIS_QUESTS:
         out[MAP] = VOLCANO
     return bytes(out)
 
@@ -150,12 +173,12 @@ def moved(data: bytes, spot: tuple[float, float, float]) -> bytes:
     return data[:POSITION] + struct.pack("<3f", *spot) + data[POSITION + 12 :]
 
 
-def high_rank(data: bytes, first: int) -> bytes:
-    """The table with High Rank items: one every 4 bytes, starting at the first."""
+def of_rank(data: bytes, first: int, items: dict[int, int]) -> bytes:
+    """The table with the items of another rank: one every 4 bytes, starting at the first."""
     out = bytearray(data)
     for at in range(first, len(data) - 1, 4):
         (item,) = struct.unpack_from("<H", data, at)
-        struct.pack_into("<H", out, at, HIGH_ITEM.get(item, item))
+        struct.pack_into("<H", out, at, items.get(item, item))
     return bytes(out)
 
 
@@ -229,7 +252,7 @@ def pair_archive(voljang: bytes, zinogre: bytes, quest: int) -> dict[str, tuple[
     spot = next(x for x in theirs if x[0].endswith(ZINOGRE_SPOT))
     pay = next(x[2] for x in theirs if x[1] == REWARDS and MAIN in x[0])
     if PAIRS[quest][2]:  # the High Rank one: his table has G Rank materials in both
-        pay = high_rank(pay, FIRST_REWARD)
+        pay = of_rank(pay, FIRST_REWARD, HIGH_ITEM)
     old, new = str(PAIRS[quest][0]), str(quest)
     lanes = {  # empty in Voljang's own quest: the new name and what it gives now
         f"{SECOND_LANE}{old[3:]}": (f"{SECOND_LANE}{new[3:]}", pay),
@@ -270,9 +293,11 @@ def change(name: str, kind: int, data: bytes) -> bytes:
         return quest_text(data, json.loads(TEXTS.read_text(encoding="utf-8"))[quest][language])
     if kind == SPOT and name.endswith(VOLJANG_SPOT):
         return moved(data, VOLCANO_SPOT)
-    if kind == CARVES and name.endswith(HIGH_CARVES):
-        data = high_rank(data, FIRST_CARVE + 2)
-    if kind == SUPPLIES:
+    if kind in (CARVES, REWARDS):
+        first = FIRST_CARVE + 2 if kind == CARVES else FIRST_REWARD
+        items = next((x for end, x in HIS_TABLES.items() if name.endswith(end)), {})
+        data = of_rank(data, first, items)
+    if kind == SUPPLIES and not name.endswith(tuple(map(str, HIS_QUESTS))):
         return cool_drinks(data)
     return data
 

@@ -82,7 +82,8 @@ def test_quest_ranks_change_and_nothing_else() -> None:
     for number, theirs, ours in (
         (11000011, (16, 47, 69, 62), (19, 30, 69, 62)),
         (11000012, (16, 80, 122, 118), (19, 52, 105, 118)),
-        (11000001, (70, 24, 26, 20), (70, 24, 26, 20)),
+        (11000001, (70, 24, 26, 20), (70, 10, 20, 20)),
+        (11020013, (72, 24, 26, 20), (72, 24, 26, 20)),
     ):
         after = change("questData_x", QUEST, ranks(number, *theirs))
         assert after == ranks(number, *ours)
@@ -186,11 +187,22 @@ def test_a_quest_with_both_monsters() -> None:
         pair_archive(pack({"q": (QUEST, quest(1, (5, 1, 1)))}), zinogre, 11020011)
 
 
-def test_zinogre_gives_high_rank_carves_in_high_rank() -> None:
+def test_zinogre_gives_the_materials_of_each_rank() -> None:
     rows = struct.pack("<26x2BH2BH4B", 12, 1, 1240, 68, 1, 1251, 255, 255, 0, 0)
     high = change("enemy\\hagi\\hagi_s2_em057_11", CARVES, rows)
     assert struct.unpack("<26x2BH2BH4B", high) == (12, 1, 1239, 68, 1, 1250, 255, 255, 0, 0)
+    low = change("enemy\\hagi\\hagi_s1_em057_11", CARVES, rows)
+    assert struct.unpack("<26x2BH2BH4B", low) == (12, 1, 1238, 68, 1, 1250, 255, 255, 0, 0)
     assert change("enemy\\hagi\\hagi_s4_em057_11", CARVES, rows) == rows
+    pay = struct.pack("<24xH2BH2B", 1240, 1, 30, 1256, 1, 4)
+    for number, plate in (("1", 1255), ("2", 1256), ("3", 1256)):
+        after = change(f"quest\\rem\\rem_70000{number}", REWARDS, pay)
+        assert struct.unpack("<24xH2BH2B", after) == (1237 + int(number), 1, 30, plate, 1, 4)
+
+
+def test_zinogre_s_own_quests_get_no_cool_drinks() -> None:
+    box = struct.pack("<8x2H", 1716, 3) + bytes(156)
+    assert change("quest\\supp\\supp_11000001", SUPPLIES, box) == box
 
 
 def test_a_quest_archive_must_be_whole_and_voljang_s() -> None:

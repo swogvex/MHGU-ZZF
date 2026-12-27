@@ -1,4 +1,136 @@
 {
+  "11000001": {
+    "eng": {
+      "title": "A Howl in the Ruins",
+      "client": "Lost Mapmaker",
+      "objective": "Slay a Howling Zinogre",
+      "description": "I was drawing a map of the Ancient\nRuins when the hair on my arms stood\nup. Then came the howl! A Zinogre, but\nnot like the ones in your books: the\nsky itself answered it. My map is half\ndone and my legs will not go back.\nHunter, could you quiet it down?"
+    },
+    "fre": {
+      "title": "Un hurlement dans les ruines",
+      "client": "Cartographe égaré",
+      "objective": "Tuer 1 Howling Zinogre",
+      "description": "Je dessinais la carte des ruines\nanciennes quand mes poils se sont\ndressés. Puis ce hurlement ! Un\nZinogre, mais pas celui de vos livres :\nle ciel lui a répondu. Ma carte est à\nmoitié faite et mes jambes refusent d'y\nretourner. Faites-le taire !"
+    },
+    "spa": {
+      "title": "Un aullido en las ruinas",
+      "client": "Cartógrafo perdido",
+      "objective": "Abate un Howling Zinogre",
+      "description": "Dibujaba el mapa de las ruinas\nantiguas cuando se me erizó el pelo de\nlos brazos. ¡Y entonces aulló! Era un\nZinogre, pero no como los de tus\nlibros: el cielo le respondió. Tengo el\nmapa a medias y mis piernas no quieren\nvolver. ¿Puedes hacer que se calle?"
+    },
+    "ger": {
+      "title": "Ein Heulen in den Ruinen",
+      "client": "Verirrter Kartenzeichner",
+      "objective": "Erlege einen Howling Zinogre.",
+      "description": "Ich zeichnete eine Karte der alten\nRuinen, als sich mir die Haare\naufstellten. Dann das Heulen! Ein\nZinogre, aber keiner aus euren Büchern:\nDer Himmel gab ihm Antwort. Die Karte\nist halb fertig, doch meine Beine\nwollen nicht zurück. Bring ihn zur Ruhe!"
+    },
+    "ita": {
+      "title": "Un ululato tra le rovine",
+      "client": "Cartografo smarrito",
+      "objective": "Uccidi un Howling Zinogre",
+      "description": "Disegnavo la mappa delle rovine\nantiche quando mi si sono rizzati i\npeli. Poi l'ululato! Uno Zinogre, ma\nnon come quelli dei tuoi libri: il\ncielo gli ha risposto. La mappa è a\nmetà e le mie gambe non vogliono\ntornare. Puoi farlo tacere?"
+    },
+    "chT": {
+      "title": "遺跡中的長嚎",
+      "client": "迷路的製圖師",
+      "objective": "討伐1頭極吼雷狼龍",
+      "description": "我正在畫古代遺跡的地圖，\n手臂上的汗毛突然豎了起來。\n接著就是那聲長嚎！\n是雷狼龍，卻和書上的不同，\n連天空都在回應牠。\n地圖才畫了一半，我不敢回去。\n獵人，能讓牠安靜下來嗎？"
+    },
+    "chS": {
+      "title": "遗迹中的长嚎",
+      "client": "迷路的制图师",
+      "objective": "讨伐1头极吼雷狼龙",
+      "description": "我正在画古代遗迹的地图，\n手臂上的汗毛突然竖了起来。\n接着就是那声长嚎！\n是雷狼龙，却和书上的不同，\n连天空都在回应它。\n地图才画了一半，我不敢回去。\n猎人，能让它安静下来吗？"
+    }
+  },
+  "11000002": {
+    "eng": {
+      "title": "The Storm That Walks",
+      "client": "Weather Watcher",
+      "objective": "Slay a Howling Zinogre",
+      "description": "For nine nights I have written \"clear\nsky, thunder\". My teacher says I need\nsleep. But I followed the lightning: it\ndoes not fall on the Ancient Ruins, it\nclimbs out of them, from the back of a\nHowling Zinogre! Stop it, hunter, and\nbring my good name back with you."
+    },
+    "fre": {
+      "title": "L'orage qui marche",
+      "client": "Guetteur du temps",
+      "objective": "Tuer 1 Howling Zinogre",
+      "description": "Neuf nuits que je note « ciel clair,\ntonnerre ». Mon maître me dit de\ndormir. Mais j'ai suivi les éclairs :\nils ne tombent pas sur les ruines\nanciennes, ils en montent, du dos d'un\nHowling Zinogre ! Arrêtez-le et sauvez\nma réputation."
+    },
+    "spa": {
+      "title": "La tormenta que camina",
+      "client": "Vigía del tiempo",
+      "objective": "Abate un Howling Zinogre",
+      "description": "Llevo nueve noches apuntando \"cielo\ndespejado, truenos\". Mi maestro dice\nque duerma más. Pero seguí los rayos:\nno caen sobre las ruinas antiguas, ¡es\nque salen de ellas, del lomo de un\nHowling Zinogre! Páralo, cazador, y de\npaso salva mi buen nombre."
+    },
+    "ger": {
+      "title": "Das wandelnde Gewitter",
+      "client": "Wetterbeobachter",
+      "objective": "Erlege einen Howling Zinogre.",
+      "description": "Neun Nächte schreibe ich nun \"klarer\nHimmel, Donner\". Mein Meister sagt, ich\nbrauche Schlaf. Doch ich folgte den\nBlitzen: Sie fallen nicht auf die alten\nRuinen, sie steigen daraus auf, vom\nRücken eines Howling Zinogre! Halte ihn\nauf und rette meinen guten Ruf."
+    },
+    "ita": {
+      "title": "La tempesta che cammina",
+      "client": "Osservatore del tempo",
+      "objective": "Uccidi un Howling Zinogre",
+      "description": "Da nove notti scrivo \"cielo sereno,\ntuoni\". Il maestro dice che devo\ndormire. Ma ho seguito i fulmini: non\ncadono sulle rovine antiche, salgono da\nlì, dalla schiena di un Howling\nZinogre! Fermalo, cacciatore, e salva\nil mio buon nome."
+    },
+    "chT": {
+      "title": "行走的雷暴",
+      "client": "觀測天氣的人",
+      "objective": "討伐1頭極吼雷狼龍",
+      "description": "我連續九晚都寫下\n「晴朗，有雷」。\n師父說我該多睡一點。\n可是我追著閃電走，它並非落在遺跡，\n而是從極吼雷狼龍的背上升起！\n獵人，請阻止牠，\n順便挽回我的名聲吧。"
+    },
+    "chS": {
+      "title": "行走的雷暴",
+      "client": "观测天气的人",
+      "objective": "讨伐1头极吼雷狼龙",
+      "description": "我连续九晚都写下\n“晴朗，有雷”。\n师父说我该多睡一点。\n可是我追着闪电走，它并非落在遗迹，\n而是从极吼雷狼龙的背上升起！\n猎人，请阻止它，\n顺便挽回我的名声吧。"
+    }
+  },
+  "11000003": {
+    "eng": {
+      "title": "Where Thunder Is Born",
+      "client": "Last of the Ruin Wardens",
+      "objective": "Slay a Howling Zinogre",
+      "description": "My people raised those pillars to call\nthe rain. We were too good at it. The\nHowling Zinogre there now is the oldest\nof them all, and when it howls every\nstone we carved hums along. I am too\nold to face it. Go, hunter, and let the\nAncient Ruins sleep again."
+    },
+    "fre": {
+      "title": "Là où naît le tonnerre",
+      "client": "Dernier gardien des ruines",
+      "objective": "Tuer 1 Howling Zinogre",
+      "description": "Mon peuple dressa ces piliers pour\nappeler la pluie. Trop bien, hélas. Le\nHowling Zinogre qui y règne est le plus\nvieux de tous : quand il hurle, chaque\npierre vibre avec lui. Je suis trop âgé\npour l'affronter. Allez, et rendez leur\nsommeil aux ruines anciennes."
+    },
+    "spa": {
+      "title": "Donde nace el trueno",
+      "client": "Último guardián de las ruinas",
+      "objective": "Abate un Howling Zinogre",
+      "description": "Mi pueblo alzó esos pilares para llamar\na la lluvia. Se nos dio demasiado bien.\nEl Howling Zinogre que vive allí es el\nmás viejo de todos: cuando aúlla, cada\npiedra que tallamos vibra con él. Yo ya\nno tengo edad para esto. Ve, cazador, y\ndeja dormir a las ruinas antiguas."
+    },
+    "ger": {
+      "title": "Wo der Donner geboren wird",
+      "client": "Letzter Hüter der Ruinen",
+      "objective": "Erlege einen Howling Zinogre.",
+      "description": "Mein Volk errichtete jene Säulen, um\nden Regen zu rufen. Es gelang zu gut.\nDer Howling Zinogre dort ist der\nälteste von allen: Heult er, so summt\njeder Stein mit ihm. Ich bin zu alt für\nihn. Geh, Jäger, und lass die alten\nRuinen wieder schlafen."
+    },
+    "ita": {
+      "title": "Dove nasce il tuono",
+      "client": "Ultimo custode delle rovine",
+      "objective": "Uccidi un Howling Zinogre",
+      "description": "Il mio popolo alzò quei pilastri per\nchiamare la pioggia. Ci riuscì fin\ntroppo bene. Lo Howling Zinogre che\nvive lì è il più vecchio di tutti:\nquando ulula, ogni pietra vibra con\nlui. Io sono troppo anziano. Va',\ne ridai il sonno alle rovine antiche."
+    },
+    "chT": {
+      "title": "雷鳴誕生之地",
+      "client": "遺跡最後的守護者",
+      "objective": "討伐1頭極吼雷狼龍",
+      "description": "我的族人立起石柱來祈雨，\n沒想到祈來了雷。\n如今盤踞在那裡的極吼雷狼龍，\n是牠們之中最年長的一頭。\n牠一長嚎，每塊石頭都隨之共鳴。\n我已經老得無法面對牠了。\n獵人，請讓古代遺跡再次沉睡。"
+    },
+    "chS": {
+      "title": "雷鸣诞生之地",
+      "client": "遗迹最后的守护者",
+      "objective": "讨伐1头极吼雷狼龙",
+      "description": "我的族人立起石柱来祈雨，\n没想到祈来了雷。\n如今盘踞在那里的极吼雷狼龙，\n是它们之中最年长的一头。\n它一长嚎，每块石头都随之共鸣。\n我已经老得无法面对它了。\n猎人，请让古代遗迹再次沉睡。"
+    }
+  },
   "11000011": {
     "eng": {
       "title": "Fists of Fire",

@@ -61,11 +61,21 @@ Frontier no tiene ninguna Accel Axe de Voljang: Volja Kaldera es un diseño prop
 
 <img src="assets/monsters/howling_zinogre.png" width="96" align="right" alt="">
 
-El lobo del trueno de Frontier, que llama a los rayos con su aullido. **En ZZF desde la 0.6.0, como rival de Voljang.**
+El lobo del trueno de Frontier, que llama a los rayos con su aullido. **En ZZF desde la 0.6.0, como rival de Voljang, y con misiones propias desde la 0.7.0.**
 
-**Misiones:** Cuando el trueno responde (Campamento 7★) y Tormenta de fuego y trueno (Taberna G★4), en las tablas de [Voljang](#voljang).
+**Misiones**
 
-**Materiales:** al romper sus partes y cortarle la cola da los materiales del Zinogre del juego, los de cada rango. Las dos misiones también los dan al terminar, junto a los de Voljang: al menos cuatro cada vez. Sus misiones propias llegarán con su propia versión.
+| Misión | Dónde | Objetivo | Se abre |
+|---|---|---|---|
+| **Un aullido en las ruinas** | Campamento de cazadores 3★ | Abate un Howling Zinogre | Junto a las misiones de campamento de 3★ (nueva en la 0.7.0) |
+| **La tormenta que camina** | Campamento de cazadores 7★ | Abate un Howling Zinogre | Con RC 7 (nueva en la 0.7.0) |
+| **Donde nace el trueno** | Taberna de cazadores G★4 | Abate un Howling Zinogre | Con RC 12 (nueva en la 0.7.0) |
+
+También sale junto a Voljang en Cuando el trueno responde (Campamento 7★) y Tormenta de fuego y trueno (Taberna G★4), en las tablas de [Voljang](#voljang).
+
+**Dónde vive:** sus tres misiones son en las Ruinas antiguas de Frontier, con su propio campamento.
+
+**Materiales:** al romper sus partes y cortarle la cola da los materiales del Zinogre del juego, los de cada rango. Sus misiones propias también los dan al terminar. Las dos con Voljang dan al menos cuatro cada vez, junto a los de él.
 
 **Equipo**, que se forja en rango alto y se mejora hasta el rango G, con los materiales del Zinogre del juego
 
