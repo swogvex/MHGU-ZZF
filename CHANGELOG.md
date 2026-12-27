@@ -2,6 +2,19 @@
 
 All notable changes to ZZF are listed here, newest first. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.6.1] - 2026-12-27
+
+A small version. No new player files: close the game and open `UPDATE-ZZF.bat`.
+
+### Changed
+
+- **ZZF is now tested on MHGU Recomp 0.24.2.** It fixes crashes that other players can cause online, so update Recomp too. The first start is slow while it builds its cache.
+
+### Fixed
+
+- **Slain Voljang and Howling Zinogre no longer block the way:** you walk through their bodies, as with the game's own monsters.
+- ZZF's weapons keep their place in the equipment box when you load your game. If yours are already out of order, sort the box and save once.
+
 ## [0.6.0] - 2026-12-26
 
 The first maps from Frontier. **This version needs new player files:** put them in a `player-files` folder next to `mhgurecomp.exe` before you update, or the updater stops and changes nothing.
