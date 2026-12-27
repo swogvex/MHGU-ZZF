@@ -329,3 +329,42 @@ def test_list_names_only_files_inside_the_mod() -> None:
         assert re.fullmatch(r"[0-9a-f]{64}  ", line[:66])
         assert name.startswith("romfs/nativeNX/")
         assert ".." not in name
+
+
+def test_changes_the_accel_axe_once(tmp_path: Path) -> None:
+    rel, recomp = setup(tmp_path)
+    before = bytes(0x20000)
+    after = bytearray(before)
+    for offset, word in {
+        0x2DD0: 0xEEB21A08,  # vmov s2, #12
+        0x2D34: 0xEEB21A00,  # 8
+        0x2DC8: 0xEEB31A04,  # 20
+        0x2D70: 0xEEB21A0E,  # 15
+        0x3FE0: 0xEEB31A06,  # 22
+        0x167A4: 0xEEB42A00,  # vmov s4, #0.125
+    }.items():
+        after[offset : offset + 4] = word.to_bytes(4, "little")
+    old, new = (hashlib.sha256(b).hexdigest() for b in (before, after))
+    script = rel / "zzf-files" / "install-zzf.ps1"
+    text = re.sub(r"(AXE_FROM = ')\w+", rf"\g<1>{old}", script.read_text(encoding="utf-8"))
+    script.write_text(re.sub(r"(AXE_TO = ')\w+", rf"\g<1>{new}", text), encoding="utf-8")
+    axe = f"{PLUGINS}/accel_axe.nro"
+    (rel / "player-files" / axe).write_bytes(before)
+    (rel / "player-files" / axe).chmod(0o444)  # as copied from a disc
+    with (rel / "zzf-files" / "player-files.sha256").open("a", encoding="ascii") as table:
+        table.write(f"{old}  {axe}\n")
+    assert run(rel, recomp, "-Yes")[0] == 0
+    assert (recomp / "mods" / "MHGU-ZZF" / axe).read_bytes() == after
+    assert (rel / "player-files" / axe).read_bytes() == before
+    (rel / "player-files" / axe).chmod(0o644)
+    shutil.rmtree(rel / "player-files")  # an update takes the changed one from the installed ZZF
+    code, out = run(rel, recomp, "-Yes")
+    assert (code, "NOTE" in out) == (0, False)
+    assert (recomp / "mods" / "MHGU-ZZF" / axe).read_bytes() == after
+
+
+def test_the_list_has_the_accel_axe_the_installer_changes() -> None:
+    script = (ROOT / "installer" / "install-zzf.ps1").read_text(encoding="utf-8")
+    values = dict(re.findall(r"\$(AXE\w*) = '([^']+)'", script))
+    table = (ROOT / "installer" / "player-files.sha256").read_text(encoding="ascii")
+    assert f"{values['AXE_FROM']}  {values['AXE']}\n" in table

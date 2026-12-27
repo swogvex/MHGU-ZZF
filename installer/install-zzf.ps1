@@ -21,6 +21,26 @@ function Stop-Install([string]$en, [string]$es) {
     exit 1
 }
 function Get-Sha([string]$path) { (Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash.ToLowerInvariant() }
+# ZZF's balance of the Accel Axe (MIT, knivesphere): its plugin cannot be built without Monster Hunter Explore's files, so
+# these instructions, each one a number, change in the installed copy. Offset = new ARM instruction.
+$AXE = 'romfs/nativeNX/plugins/accel_axe.nro'
+$AXE_FROM = 'bf7f5580549f8d6cd953486c65e8e771ed581f614a59cad64b42b59aed9c6e35'
+$AXE_TO = '14cad8f35b1dfadf0237f3b703fca8e6bfb6713c6c2b96522c27b280e12f30ff'
+$AXE_WORDS = [ordered]@{
+    0x2dd0 = [byte[]](0x08, 0x1a, 0xb2, 0xee)   # fuel of a hit, first slash: 25 -> 12
+    0x2d34 = [byte[]](0x00, 0x1a, 0xb2, 0xee)   # second slash: 15 -> 8
+    0x2dc8 = [byte[]](0x04, 0x1a, 0xb3, 0xee)   # third slash: 40 -> 20
+    0x2d70 = [byte[]](0x0e, 0x1a, 0xb2, 0xee)   # dash slash: 30 -> 15
+    0x3fe0 = [byte[]](0x06, 0x1a, 0xb3, 0xee)   # falling slash: 45 -> 22
+    0x167a4 = [byte[]](0x00, 0x2a, 0xb4, 0xee)  # what a hit gives back during Full Accel: x1.5 -> x0.125
+}
+function Set-AxeBalance([string]$path) {
+    (Get-Item -LiteralPath $path).IsReadOnly = $false  # Copy-Item keeps the player's flag
+    $bytes = [IO.File]::ReadAllBytes($path)
+    foreach ($word in $AXE_WORDS.GetEnumerator()) { $word.Value.CopyTo($bytes, $word.Key) }
+    [IO.File]::WriteAllBytes($path, $bytes)
+    if ((Get-Sha $path) -ne $AXE_TO) { throw "$AXE could not be changed / no se ha podido cambiar" }
+}
 # Empty, or a game archive (header, then 80 bytes an entry) that ends before its contents do
 function Test-Cut([string]$path) {
     $data = [IO.File]::ReadAllBytes($path)
@@ -92,7 +112,9 @@ $list = @($table | Where-Object { $_ -notlike '#*' } |
 $files = @(foreach ($line in $list) {
         $found = @($sources | ForEach-Object { Join-Path $_ $line[1] } |
             Where-Object { Test-Path -LiteralPath $_ -PathType Leaf })
-        $right = @($found | Where-Object { (Get-Sha $_) -eq $line[0] })  # an old player-files folder never wins
+        $good = @($line[0])
+        if ($line[0] -eq $AXE_FROM) { $good += $AXE_TO }  # the one an earlier install changed
+        $right = @($found | Where-Object { $good -contains (Get-Sha $_) })  # an old player-files folder never wins
         [pscustomobject]@{ Name = $line[1]; Right = $right.Count -gt 0; From = @($right + $found)[0] }
     })
 $missing = @($files | Where-Object { -not $_.From })
@@ -142,6 +164,7 @@ try {
         $to = Join-Path $new $file.Name
         New-Item -ItemType Directory -Path (Split-Path $to) -Force | Out-Null
         Copy-Item -LiteralPath $file.From -Destination $to
+        if ($file.Name -eq $AXE -and (Get-Sha $to) -eq $AXE_FROM) { Set-AxeBalance $to }
     }
     # with no load_order.txt Recomp loads every folder: list them, so the new file turns none off
     if (-not $hadOrder) { $lines = $there }

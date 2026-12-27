@@ -12,6 +12,11 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 - **The Ancient Ruins**, Frontier's third map in ZZF, with its whole camp. `MAKE-PLAYER-FILES.bat` makes it too.
 - Low Rank materials of the game's Zinogre, from its breaks, its carves and its 3★ quest.
 
+### Changed
+
+- **The Accel Axe's blasts are no longer endless:** slashes give about half the fuel (12, 8 and 20 instead of 25, 15 and 40), and hits during Full Accel barely prolong it. The installer changes the tested `accel_axe.nro` by itself; one you built yourself with other contents stays as it is.
+- **ZZF's two Accel Axes are rebuilt**, so every piece is joined to the next, closed and open: the lid turns on an arm, the drum on two pins, and the nozzles sit on a plate.
+
 ## [0.6.1] - 2026-12-27
 
 A small version. No new player files: close the game and open `UPDATE-ZZF.bat`.
