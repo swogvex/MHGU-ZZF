@@ -57,7 +57,7 @@ Frontier opens beside the base game and grows with it:
 - **Three weapon types:** Magnet Spike, Tonfa and Accel Axe, each with weapons to forge and upgrade up to G Rank.
 - **Six Extreme styles:** Great Sword, Dual Blades, Long Sword, Switch Axe, Sword & Shield and Gunlance.
 - **Three Frontier maps:** the Ancient Ruins and the Fortress Ruins, with their whole camps, and the volcanic arena.
-- **Three Palicos when you hunt alone and offline:** the next one of your list joins your two. With two hunters each brings one, and with three or four none come, as in the game.
+- **Three Palicos when you hunt alone,** and in the villages: the next one of your list joins your two and earns experience like them. With two hunters each brings one, and with three or four none come, as in the game.
 - **Drink on the move:** every potion, juice and drug lets you keep walking or running.
 - **Every language MHGU has**, always the one the game is set to.
 
