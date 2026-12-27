@@ -67,6 +67,163 @@ index e97d7f7..06a639a 100644
  
  角色存档版本仍为 `2`。V1 和早期 V2 的 `weapons` 数组在读取时忽略，下次成功保存时移除。旧数组中的扩展风格选择不迁移，首次读档沿用 GU 的原版风格和当前狩技。组合上单独保存的风格、狩技和 SP 标记不受影响。
  
+diff --git a/plugins/mhgu-sdk-runtime/src/drink.rs b/plugins/mhgu-sdk-runtime/src/drink.rs
+new file mode 100644
+index 0000000..167ffc8
+--- /dev/null
++++ b/plugins/mhgu-sdk-runtime/src/drink.rs
+@@ -0,0 +1,151 @@
++//! Drink on the move. GU's own item action keeps running (effect, bottle, sound, item count and
++//! cancels are untouched); the hunter's second motion layer, free in that action, plays GU's walk
++//! or run on the hip and the legs only. That clip also moves the hunter, as in GU's own running.
++use mhgu_sdk::{
++    hunter::{Hunter, party},
++    sync::Shared,
++    weapon::style::{action, movement},
++};
++
++use crate::weapon::{gu, read, set};
++
++/// Group 1: 85 drinks (every potion, juice, drug and powder), 87 puts the bottle away.
++const DRINK: [(u16, u16); 2] = [(1, 85), (1, 87)];
++const LAYER: u32 = 1;
++const LAYERS: u32 = 1188;
++const JOINTS: u32 = 1168;
++const JOINT_MAP: u32 = 1176;
++const PACKED: u32 = 1204 + 320 * LAYER;
++/// GU 29BF54 copies this rate, next to layer 0's, to the layer each frame.
++const RATE: u32 = 5300;
++const TRACKS: u32 = 1504 + 320 * LAYER;
++const NONE: u32 = 0xffff;
++const WALK: u32 = 0x25;
++const RUN: u32 = 0x04;
++/// Drinking costs a quarter of the speed.
++const PACE: f32 = 0.75;
++const BLEND: f32 = 8.;
++/// Joint numbers of the hip and both legs.
++const LEGS: [u32; 7] = [0, 14, 15, 16, 17, 18, 19];
++
++/// A hunter in the drinking action and where it stood at the last update.
++type Drinker = (u32, [f32; 3]);
++static DRINKERS: Shared<[Drinker; party::PLAYER_COUNT]> =
++    Shared::new([(0, [0.; 3]); party::PLAYER_COUNT]);
++
++core::arch::global_asm!(
++    ".syntax unified",
++    ".arm",
++    ".fpu vfpv3",
++    ".text",
++    ".align 2",
++    ".global zzf_play_layer",
++    ".hidden zzf_play_layer",
++    ".type zzf_play_layer,%function",
++    // (actor, layer, packed, blend, GU 954640), from the first frame at the normal rate
++    "zzf_play_layer:",
++    "vmov s0,r3",
++    "mov r3,#0",
++    "vmov s1,r3",
++    "vmov.f32 s2,#1.0",
++    "ldr ip,[sp]",
++    "bx ip",
++);
++unsafe extern "C" {
++    fn zzf_play_layer(actor: u32, layer: u32, packed: u32, blend: u32, entry: usize);
++}
++
++unsafe fn play(actor: u32, motion: u32) {
++    unsafe {
++        if u32::from(read::<u16>(actor, PACKED)) != motion {
++            let entry = forge::mem::text_addr() as usize + 0x954640;
++            zzf_play_layer(actor, LAYER, motion, BLEND.to_bits(), entry);
++        }
++        set(actor, RATE, if motion == NONE { 1. } else { PACE });
++    }
++}
++
++/// Run before GU's action update.
++///
++/// # Safety
++/// `actor` must be the live hunter whose action GU is about to update.
++pub unsafe fn update(actor: u32) {
++    let Some(hunter) = (unsafe { Hunter::from_raw(actor) }) else {
++        return;
++    };
++    DRINKERS.with(|drinkers| unsafe {
++        let known = drinkers.iter().position(|d| d.0 == actor);
++        if !DRINK.contains(&action::current(actor)) {
++            if let Some(i) = known {
++                play(actor, NONE);
++                drinkers[i].0 = 0;
++            }
++            return;
++        }
++        // A free place, or the one of a hunter that left in the middle of a drink.
++        let free = || drinkers.iter().position(|d| party::member(d.0).is_none());
++        let Some(i) = known.or_else(free) else {
++            return;
++        };
++        let position = hunter.character().position();
++        let (_, last) = core::mem::replace(&mut drinkers[i], (actor, position));
++        let frames = hunter.character().scene_frames();
++        if known.is_none() || read::<u32>(actor, LAYERS) <= LAYER || !(frames > 0.) {
++            return;
++        }
++        let motion = if party::member(actor).is_some_and(|m| m.role.controlled()) {
++            steer(actor, frames)
++        } else {
++            // Another player's hunter: its legs follow the pace of its position.
++            let [x, z] = [0, 2].map(|k| (position[k] - last[k]) / frames);
++            match x * x + z * z {
++                ..1. => NONE,
++                ..12. => WALK,
++                _ => RUN,
++            }
++        };
++        play(actor, motion);
++    });
++}
++
++/// Turn toward the stick. No step at a ledge: GU's drop would cut the drink.
++unsafe fn steer(actor: u32, frames: f32) -> u32 {
++    unsafe {
++        let stick = gu!(0x27e608, actor, 0);
++        if stick == 0 {
++            return NONE;
++        }
++        let turn = gu!(0x27f678, actor).wrapping_sub(read::<u32>(actor, 4076)) as i16;
++        let most = (1280. * frames) as i32;
++        movement::turn(actor, i32::from(turn).clamp(-most, most) as u16);
++        match (gu!(0x2a8458, actor), stick) {
++            (1, _) => NONE,
++            (_, 1) => WALK,
++            _ => RUN,
++        }
++    }
++}
++
++/// GU binds a clip's tracks to the joints of a layer. Ours keeps only the hip and the legs.
++#[forge::hook(offset = 0x952c7c)]
++unsafe fn bind_tracks(actor: u32, layer: u32, clip: u32) -> u32 {
++    let result = original!(actor, layer, clip);
++    if layer == LAYER && DRINKERS.with(|drinkers| drinkers.iter().any(|d| d.0 == actor)) {
++        unsafe {
++            let map = read::<u32>(actor, JOINT_MAP);
++            let keep = LEGS.map(|joint| u32::from(read::<u8>(map, joint)));
++            let tracks = read::<u32>(actor, TRACKS);
++            for joint in (0..read::<u32>(actor, JOINTS)).filter(|joint| !keep.contains(joint)) {
++                // The fields GU itself clears (951624) before it binds a clip.
++                for field in [0, 12, 16, 28, 32, 44, 48] {
++                    set(tracks + 52 * joint, field, 0u32);
++                }
++            }
++        }
++    }
++    result
++}
++
++pub(super) fn install(base: u32) {
++    forge::install_hook!(base, bind_tracks);
++}
 diff --git a/plugins/mhgu-sdk-runtime/src/equipment/grid.rs b/plugins/mhgu-sdk-runtime/src/equipment/grid.rs
 index 12db928..4c30a87 100644
 --- a/plugins/mhgu-sdk-runtime/src/equipment/grid.rs
@@ -556,10 +713,19 @@ index e5af14f..190d484 100644
          offhand: w.secondary_model.map(keep),
          pwl: w.pwl,
 diff --git a/plugins/mhgu-sdk-runtime/src/lib.rs b/plugins/mhgu-sdk-runtime/src/lib.rs
-index 0b8f9f0..fcbe7e7 100644
+index 0b8f9f0..127a506 100644
 --- a/plugins/mhgu-sdk-runtime/src/lib.rs
 +++ b/plugins/mhgu-sdk-runtime/src/lib.rs
-@@ -15,6 +15,8 @@ mod hunter_interaction;
+@@ -2,6 +2,8 @@
+ extern crate alloc;
+ #[cfg(all(target_arch = "arm", target_endian = "little"))]
+ mod bgm;
++#[cfg(all(target_arch = "arm", target_endian = "little"))]
++mod drink;
+ #[cfg(any(test, all(target_arch = "arm", target_endian = "little")))]
+ mod equipment;
+ #[cfg(all(target_arch = "arm", target_endian = "little"))]
+@@ -15,6 +17,8 @@ mod hunter_interaction;
  #[cfg(any(test, all(target_arch = "arm", target_endian = "little")))]
  mod item;
  #[cfg(all(target_arch = "arm", target_endian = "little"))]
@@ -568,6 +734,24 @@ index 0b8f9f0..fcbe7e7 100644
  mod monster;
  #[cfg(all(target_arch = "arm", target_endian = "little"))]
  mod monster_ailments;
+@@ -22,6 +26,8 @@ mod monster_ailments;
+ mod monster_native;
+ #[cfg(any(test, all(target_arch = "arm", target_endian = "little")))]
+ mod monster_rewards;
++#[cfg(all(target_arch = "arm", target_endian = "little"))]
++mod palicos;
+ #[cfg(any(test, all(target_arch = "arm", target_endian = "little")))]
+ mod quest;
+ #[cfg(any(test, all(target_arch = "arm", target_endian = "little")))]
+@@ -54,6 +60,8 @@ mod entry {
+         save::install(base);
+         world_contact::install(base);
+         ground_hold::install(base);
++        crate::drink::install(base);
++        crate::palicos::install(base);
+         crate::hunter_interaction::install();
+         crate::quest::install();
+         crate::stage::install();
 diff --git a/plugins/mhgu-sdk-runtime/src/localization.rs b/plugins/mhgu-sdk-runtime/src/localization.rs
 new file mode 100644
 index 0000000..41b1242
@@ -887,6 +1071,198 @@ index e7c040e..b5fdf58 100644
      forge::install_hook!(base, enemy_cmd_tables);
      forge::install_hook!(base, emc_interpret);
      forge::install_hook!(base, enemy_dtor);
+diff --git a/plugins/mhgu-sdk-runtime/src/palicos.rs b/plugins/mhgu-sdk-runtime/src/palicos.rs
+new file mode 100644
+index 0000000..cf5fe3a
+--- /dev/null
++++ b/plugins/mhgu-sdk-runtime/src/palicos.rs
+@@ -0,0 +1,160 @@
++//! A third Palico on quests played alone. GU keeps room for four Palicos (one per hunter online)
++//! but fills two. After it brings out the pair, the next Palico of the player's list takes the
++//! third place. It lives on a copy of its record, so nothing it does reaches the save.
++use mhgu_sdk::sync::Shared;
++
++use crate::weapon::{gu, read, set};
++
++/// GU's pointer to its Palico manager, then that manager's fields: the list (record numbers in the
++/// player's order), the records and the live Palicos.
++const MANAGER: u32 = 0x1885468;
++const LIST: u32 = 0x1384e;
++const LIST_LEN: u32 = 84;
++const RECORDS: u32 = 0x13938;
++const RECORD_SIZE: u32 = 1376;
++/// Record: first (1) or second (2) of the pair, and its live actor.
++const PLACE: u32 = 0x300;
++const ACTOR: u32 = 0x50c;
++/// Palico: its record, and its mind with the hunter it follows.
++const RECORD: u32 = 0x13c4;
++const MIND: u32 = 0x3328;
++const HUNTER: u32 = 0x6f0;
++const SIDE: u32 = 0x3c1;
++const FACING: u32 = 0xfec;
++const SECOND_TO_BEHIND: u32 = 0x18000 - 0xb1c7;
++const SLOTS: u32 = 0x1c;
++const THIRD: u32 = 2;
++
++#[repr(C, align(8))]
++struct Record([u8; RECORD_SIZE as usize]);
++static COPY: Shared<Record> = Shared::new(Record([0; RECORD_SIZE as usize]));
++/// While GU sets out to make the third Palico it takes its place from the player number, as it does
++/// online, and its hunter is the one playing.
++static BY_NUMBER: Shared<Step> = Shared::new(Step::Off);
++
++/// GU asks for the hunter first, then whether it is online.
++#[derive(Clone, Copy, PartialEq)]
++enum Step {
++    Off,
++    Hunter,
++    Online,
++}
++
++unsafe fn is_third(palico: u32) -> bool {
++    unsafe { read::<u32>(palico, RECORD) == COPY.with(|copy| copy.0.as_ptr() as u32) }
++}
++
++/// The record of the first Palico in the player's own order that GU itself would let them choose:
++/// not one of the pair, not busy elsewhere, not the Prowler being played.
++unsafe fn next_in_list(manager: u32) -> Option<u32> {
++    unsafe {
++        let place = (0..LIST_LEN).find(|&place| gu!(0x25f34c, manager, place) == 1)?;
++        Some(manager + RECORDS + RECORD_SIZE * u32::from(read::<u8>(manager, LIST + place)))
++    }
++}
++
++/// GU's entry for the hunter's own Palicos at the start of a quest (0) and in town (1).
++#[forge::hook(offset = 0x2596d0)]
++unsafe fn bring_pair(manager: u32, town: u32) {
++    original!(manager, town);
++    unsafe {
++        if town != 0
++            || crate::quest::intro::online()
++            || (0..2).any(|i| read::<u32>(manager, SLOTS + 4 * i) == 0)
++            || read::<u32>(manager, SLOTS + 4 * THIRD) != 0
++        {
++            return;
++        }
++        let Some(record) = next_in_list(manager) else {
++            return;
++        };
++        let copy = COPY.with(|copy| {
++            let to = copy.0.as_mut_ptr();
++            core::ptr::copy_nonoverlapping(record as *const u8, to, RECORD_SIZE as usize);
++            to as u32
++        });
++        set(copy, PLACE, read::<u32>(copy, PLACE) | 2);
++        set(copy, ACTOR, 0u32);
++        BY_NUMBER.with(|step| *step = Step::Hunter);
++        let palico = gu!(0x259894, manager, THIRD, copy, 0);
++        BY_NUMBER.with(|step| *step = Step::Off);
++        if palico != 0 {
++            // Its owner is the hunter playing, not player three.
++            gu!(0x269530, palico, 0);
++            // It follows as GU's lone Palico does, behind the hunter, not at the second's side.
++            set(read(palico, MIND), SIDE, 0u8);
++        }
++    }
++}
++
++fn advance(from: Step, to: Step) -> bool {
++    BY_NUMBER.with(|step| {
++        let here = *step == from;
++        if here {
++            *step = to;
++        }
++        here
++    })
++}
++
++#[forge::hook(offset = 0x227ba8)]
++unsafe fn is_online(network: u32) -> u32 {
++    if advance(Step::Online, Step::Off) {
++        return 1;
++    }
++    original!(network)
++}
++
++/// GU's hunter by player number.
++#[forge::hook(offset = 0x274ce4)]
++unsafe fn hunter_by_number(manager: u32, number: u32) -> u32 {
++    let third = number == THIRD && advance(Step::Hunter, Step::Online);
++    original!(manager, if third { 0 } else { number })
++}
++
++/// GU puts a Palico beside its hunter, the first at 110 degrees to one side and the second at 110
++/// to the other. The third would stand inside the second: it goes straight behind.
++#[forge::hook(offset = 0x11243a8)]
++unsafe fn stand_by_hunter(palico: u32) {
++    unsafe {
++        let hunter = read::<u32>(read(palico, MIND), HUNTER);
++        if !is_third(palico) || hunter == 0 {
++            return original!(palico);
++        }
++        let facing = read::<u32>(hunter, FACING);
++        set(
++            hunter,
++            FACING,
++            facing.wrapping_add(SECOND_TO_BEHIND) & 0xffff,
++        );
++        original!(palico);
++        set(hunter, FACING, facing);
++        set(palico, FACING, facing);
++    }
++}
++
++/// GU lists the living Palicos when a quest ends, to pay each one's record in the save. The third
++/// would pay the second again.
++#[forge::hook(offset = 0x3c6294)]
++unsafe fn list_for_pay(result: u32) {
++    unsafe {
++        let place = read::<u32>(forge::mem::text_addr(), MANAGER) + SLOTS + 4 * THIRD;
++        let palico = read::<u32>(place, 0);
++        let hide = palico != 0 && is_third(palico);
++        if hide {
++            set(place, 0, 0u32);
++        }
++        original!(result);
++        if hide {
++            set(place, 0, palico);
++        }
++    }
++}
++
++pub(super) fn install(base: u32) {
++    forge::install_hook!(base, bring_pair);
++    forge::install_hook!(base, is_online);
++    forge::install_hook!(base, hunter_by_number);
++    forge::install_hook!(base, stand_by_hunter);
++    forge::install_hook!(base, list_for_pay);
++}
+diff --git a/plugins/mhgu-sdk-runtime/src/quest/intro.rs b/plugins/mhgu-sdk-runtime/src/quest/intro.rs
+index 76b3ee5..817c058 100644
+--- a/plugins/mhgu-sdk-runtime/src/quest/intro.rs
++++ b/plugins/mhgu-sdk-runtime/src/quest/intro.rs
+@@ -403,7 +403,7 @@ unsafe fn scene() -> Option<&'static Intro> {
+     }
+ }
+ 
+-unsafe fn online() -> bool {
++pub(crate) unsafe fn online() -> bool {
+     unsafe {
+         let network: u32 = read(forge::mem::text_addr(), 0x18843f0);
+         network != 0 && gu!(0x227ba8, network) != 0
+diff --git a/plugins/mhgu-sdk-runtime/src/quest/mod.rs b/plugins/mhgu-sdk-runtime/src/quest/mod.rs
+index 3fdfba7..f2d1dd6 100644
+--- a/plugins/mhgu-sdk-runtime/src/quest/mod.rs
++++ b/plugins/mhgu-sdk-runtime/src/quest/mod.rs
+@@ -16,7 +16,7 @@ mod capacity;
+ #[cfg(all(target_arch = "arm", target_endian = "little"))]
+ mod flags;
+ #[cfg(all(target_arch = "arm", target_endian = "little"))]
+-mod intro;
++pub(crate) mod intro;
+ pub mod manifest;
+ 
+ #[cfg(all(target_arch = "arm", target_endian = "little"))]
 diff --git a/plugins/mhgu-sdk-runtime/src/save/fs.rs b/plugins/mhgu-sdk-runtime/src/save/fs.rs
 index b65b494..6bc1821 100644
 --- a/plugins/mhgu-sdk-runtime/src/save/fs.rs
@@ -2719,7 +3095,7 @@ index b7a6b10..9936bdc 100644
              ))
              .unwrap();
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/style/mod.rs b/plugins/mhgu-sdk-runtime/src/weapon/style/mod.rs
-index 14c8ccc..a435384 100644
+index 14c8ccc..4159f7b 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/style/mod.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/style/mod.rs
 @@ -1,5 +1,6 @@
@@ -2782,6 +3158,14 @@ index 14c8ccc..a435384 100644
              name,
              details,
              next: unsafe { head.as_ref() },
+@@ -568,6 +575,7 @@ static API: ServiceV4 = ServiceV4 {
+ 
+ #[forge::hook(offset = 0x282da8)]
+ unsafe fn dispatch(actor: u32) -> u32 {
++    unsafe { crate::drink::update(actor) };
+     unsafe { multiplayer::observe_peers(actor) };
+     unsafe { controller::before_dispatch(actor) };
+     let (group, slot) = unsafe { action::current(actor) };
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/trade/menu.rs b/plugins/mhgu-sdk-runtime/src/weapon/trade/menu.rs
 index a100247..5cb2cea 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/trade/menu.rs

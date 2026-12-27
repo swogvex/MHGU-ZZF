@@ -57,6 +57,8 @@ Frontier se abre junto al juego base y crece con él:
 - **Tres tipos de arma:** Magnet Spike, Tonfa y Accel Axe, cada uno con armas para forjar y mejorar hasta el rango G.
 - **Seis estilos Extreme:** gran espada, espadas dobles, espada larga, hacha espada, espada y escudo y lanza pistola.
 - **Tres mapas de Frontier:** las Ruinas antiguas y las Ruinas del fuerte, con sus campamentos completos, y la arena volcánica.
+- **Tres camaradas cuando cazas en solitario y sin conexión:** el siguiente de tu lista se une a tus dos. Con dos cazadores cada uno lleva uno, y con tres o cuatro no va ninguno, como en el juego.
+- **Beber en marcha:** con cualquier poción, zumo o droga puedes seguir andando o corriendo.
 - **Todos los idiomas de MHGU**, siempre el que tenga puesto el juego.
 
 ## Instalar
