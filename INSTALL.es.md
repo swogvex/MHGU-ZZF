@@ -105,7 +105,7 @@ Cierra el juego y haz doble clic en `UPDATE-ZZF.bat`, que el instalador deja jun
 Lee antes las notas de la versión: dicen si necesita otro Recomp o archivos del jugador nuevos. Los archivos nuevos van en una carpeta `player-files` junto a `mhgurecomp.exe`; si faltan o son antiguos, el actualizador se detiene, te dice cuáles son y no cambia nada. Si haces tú los archivos del jugador, deja ahí tus copias en cada actualización.
 
 > [!IMPORTANT]
-> - **De la 0.6.0 a la 0.6.1:** no hacen falta archivos del jugador nuevos. Actualiza también MHGU Recomp a la versión de [COMPATIBILITY.es.md](COMPATIBILITY.es.md): lo hace `mhgurecomp-updater.exe`, que conserva tus carpetas `mods` y `data`.
+> - **De la 0.6.0 a la 0.6.1:** no hacen falta archivos del jugador nuevos. Actualiza también MHGU Recomp a la versión de [COMPATIBILITY.es.md](COMPATIBILITY.es.md): lo hace `mhgurecomp-updater.exe`, que conserva tus carpetas `mods` y `data`. Si en `mhgurecomp.ini` pone `Updates = Off`, cámbialo antes a `Ask`: con `Off` solo abre el juego.
 > - **Desde la 0.5.0 o anterior: necesitas los archivos del jugador de la 0.6.0** (los mapas, las misiones y las armas nuevas). Pon primero la carpeta `player-files` nueva y después abre `UPDATE-ZZF.bat`.
 
 También puedes actualizar a mano: extrae el zip nuevo en una carpeta nueva y abre su `INSTALL-ZZF.bat`.
