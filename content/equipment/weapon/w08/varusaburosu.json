@@ -1,0 +1,144 @@
+{
+  "weapon": 8,
+  "archive": "arc\\frontier\\varu_sa",
+  "equipments": [
+    {
+      "id": 25072,
+      "rarity": 5,
+      "name": {
+        "default": "Inferno Horn Axe",
+        "fre": "Hache corne infernale",
+        "spa": "Hacha Cuerno Infernal",
+        "ger": "Höllenhorn-Axt",
+        "ita": "Ascia corno infernale",
+        "chT": "獄角斬擊斧",
+        "chS": "狱角斩击斧"
+      },
+      "details": {
+        "default": "The axe charges and the sword burns.\nBetween them there is no way out.",
+        "fre": "La hache charge et l'épée brûle.\nEntre les deux, nulle issue.",
+        "spa": "El hacha embiste y la espada quema.\nEntre las dos no hay salida.",
+        "ger": "Die Axt stürmt, das Schwert brennt.\nDazwischen gibt es kein Entkommen.",
+        "ita": "L'ascia carica e la spada brucia.\nFra le due non c'è via d'uscita.",
+        "chT": "斧在衝撞，劍在燃燒。\n兩者之間，無路可逃。",
+        "chS": "斧在冲撞，剑在燃烧。\n两者之间，无路可逃。"
+      },
+      "price": 7500,
+      "element": 1,
+      "bin_type": 1,
+      "sound_request": 6,
+      "sound_material": 0,
+      "model": "weapon\\varu\\wi703",
+      "pwl": {
+        "gmk_mot_no": 20
+      },
+      "forge_recipe": {
+        "materials": [
+          [31188, 3],
+          [31184, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 5,
+          "element_value": 20,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [31188, 4],
+              [31184, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 5,
+          "element_value": 23,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [31185, 2],
+              [31188, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 10,
+          "element_value": 26,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31185, 3],
+              [31186, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 10,
+          "element_value": 29,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31189, 3],
+              [31190, 2],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 260,
+          "affinity": 15,
+          "element_value": 36,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31193, 2],
+              [31191, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 290,
+          "affinity": 15,
+          "element_value": 39,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31194, 2],
+              [31192, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 315,
+          "affinity": 15,
+          "element_value": 42,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

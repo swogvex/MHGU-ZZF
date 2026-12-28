@@ -137,3 +137,47 @@ La espada larga y el hacha espada son una sola arma cada una, del rango bajo al 
 |---|---|---|
 | Veldora (filos y proyectiles) | Alto, y hasta G | Concentración, y ataque o resistencia Dragón |
 | Doragyurosu Z (filos y proyectiles) | G | Golpes críticos |
+
+## Varusaburosu
+
+<img src="assets/monsters/varusaburosu.png" width="96" align="right" alt="">
+
+Un wyvern rojo de dos grandes cuernos que nada por la roca y prende fuego a sus propios cuernos y a su cola. **En ZZF desde la 0.7.0.**
+
+**Misiones**
+
+| Misión | Dónde | Objetivo | Se abre |
+|---|---|---|---|
+| **Debilidad por el cactus** | Campamento de cazadores 3★ | Abate un Varusaburosu | Junto a las misiones de campamento de 3★ |
+| **Cuernos desde abajo** | Campamento de cazadores 7★ | Abate un Varusaburosu | Con RC 7 |
+| **El infierno sale a respirar** | Taberna de cazadores G★4 | Abate un Varusaburosu | Con RC 12 |
+
+No se puede capturar, y las trampas y las bombas de destello no le hacen nada.
+
+**El fruto del cactus:** cuando se enciende, crece un cactus rojo en la arena. Si se come el fruto, su fuego empeora. Guarda el arma, pulsa A junto al cactus para coger el fruto y A otra vez para echarlo a rodar lejos: sin nada que comer se enfría y pierde una décima parte de su vida. Las espinas te hacen daño mientras lo llevas.
+
+**Dónde vive:** en la arena volcánica de Frontier, como Voljang.
+
+**Materiales**
+
+| Rango bajo | Rango alto | Rango G |
+|---|---|---|
+| Caparazón, colmillo, cola y cuerno de Varusa | Los mismos, y sangre y gema escarlata de Varusa | Caparazón feroz, colmillo feroz, sangre ardiente, gema carmesí, cola infernal y cuernos gemelos de Varusa |
+
+Puedes romperle los cuernos, y cortarle la cola cuando le queda un 30 % de vida o menos.
+
+**Equipo:** el propio de Frontier, siete tipos de arma con elemento Fuego. Cada arma va del rango bajo al rango G.
+
+| Arma | Tipo |
+|---|---|
+| Mandoble Fuego Infernal | Gran espada |
+| Espada Fuego Infernal | Espada y escudo |
+| Martillo Fuego Infernal | Martillo |
+| Lanza Fuego Infernal | Lanza |
+| Hacha Cuerno Infernal | Hacha espada |
+| Arco Cuerno Ígneo | Arco |
+| Ballesta Cuerno Ígneo | Ballesta pesada |
+
+| Armadura, para los dos cuerpos | Rango | Pensada para |
+|---|---|---|
+| Varusa (filos y proyectiles) | Alto, y hasta G | Afinidad y ataque de Fuego, con resistencia o retroceso |

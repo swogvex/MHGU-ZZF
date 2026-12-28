@@ -275,25 +275,25 @@ source = "[DE] notes/items-append.md: rItemData holds 2991 records (2977..2990 D
 space = "sdk_item"
 by = "mhgu-mods"
 range = [20000, 39999]
-source = "mhgu-mods bb7437a, docs/content-ids.md: 20000 + Frontier's item ID; Voljang 31714 and 33346-33359 (content/item/voljang.json); Doragyurosu 22954-22963, 25423, 26114, 32816 and 32820 (content/item/doragyurosu.json)"
+source = "mhgu-mods bb7437a, docs/content-ids.md: 20000 + Frontier's item ID; Voljang 31714 and 33346-33359 (content/item/voljang.json); Doragyurosu 22954-22963, 25423, 26114, 32816 and 32820 (content/item/doragyurosu.json); Varusaburosu 31183-31194 (content/item/varusaburosu.json)"
 
 [[taken]]
 space = "sdk_quest"
 by = "mhgu-mods"
 range = [11000000, 11999999]
-source = "mhgu-mods bb7437a, docs/content-ids.md: its Frontier quests; Howling Zinogre 11000001-11000003, Doragyurosu 11000007-11000009 and Voljang 11000010-11000012, ZZF uses all but 11000010; ZZF's own 11020011-11020013, outside the numbers MHGU Recomp counts as village quests (content/quest/voljang.json)"
+source = "mhgu-mods bb7437a, docs/content-ids.md: its Frontier quests; Howling Zinogre 11000001-11000003, Doragyurosu 11000007-11000009, Voljang 11000010-11000012 and Varusaburosu 11000013-11000015, ZZF uses all but 11000010; ZZF's own 11020011-11020013, outside the numbers MHGU Recomp counts as village quests (content/quest/voljang.json)"
 
 [[taken]]
 space = "sdk_weapon"
 by = "mhgu-mods"
 range = [0, 49999]
-source = "mhgu-mods bb7437a, tools/weapon_ids.py: below 256 GU's own; 4097-4867 its prototypes; 10000-49999 its ranges, partly used. ZZF follows its rule 10000 + Frontier's number for Voljang's weapons: 13530, 24735, 24741, 24750, 24756, and Doragyurosu's: 10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917, 14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300, 24690 (content/equipment/weapon/)"
+source = "mhgu-mods bb7437a, tools/weapon_ids.py: below 256 GU's own; 4097-4867 its prototypes; 10000-49999 its ranges, partly used. ZZF follows its rule 10000 + Frontier's number for Voljang's weapons: 13530, 24735, 24741, 24750, 24756, and Doragyurosu's: 10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917, 14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300, 24690, and Varusaburosu's: 12922, 12927, 22813, 22818, 22823, 22828, 25072 (content/equipment/weapon/)"
 
 [[taken]]
 space = "sdk_armor"
 by = "mhgu-mods"
 range = [0, 19999]
-source = "mhgu-mods bb7437a, docs/content-ids.md: below 1287 GU's own; 10000 + Frontier's armour number up to 19999; ZZF follows it for Voljang's sets: 11877, 11878, and Doragyurosu's: 10634, 10635, 12117, 12118 (content/equipment/armor/)"
+source = "mhgu-mods bb7437a, docs/content-ids.md: below 1287 GU's own; 10000 + Frontier's armour number up to 19999; ZZF follows it for Voljang's sets: 11877, 11878, and Doragyurosu's: 10634, 10635, 12117, 12118, and Varusaburosu's: 11656, 11657 (content/equipment/armor/)"
 
 [[taken]]
 space = "registry_index"

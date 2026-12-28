@@ -329,5 +329,90 @@
       {"name": "armor\\wst\\f_12118", "file": "doraz-g_f_waist.glb", "kind": "armour", "dim": 0.3},
       {"name": "armor\\leg\\f_12118", "file": "doraz-g_f_legs.glb", "kind": "armour", "dim": 0.3}
     ]
+  },
+  {
+    "archive": "varu_gs",
+    "parts": [
+      {"name": "weapon\\varu\\wi159", "file": "wi159.glb", "kind": "weapon", "glow": [1, 2]}
+    ]
+  },
+  {
+    "archive": "varu_sns",
+    "parts": [
+      {"name": "weapon\\varu\\wi158", "file": "wi158.glb", "kind": "weapon", "meshes": [0, 1, 2], "scale": 0.72, "glow": [1, 2]},
+      {"name": "weapon\\varu\\wi158_off", "file": "wi158.glb", "kind": "weapon", "meshes": [3, 4, 5], "scale": 0.72, "glow": [1, 2]}
+    ]
+  },
+  {
+    "archive": "varu_hammer",
+    "parts": [
+      {"name": "weapon\\varu\\wi160", "file": "wi160.glb", "kind": "weapon", "scale": 0.92, "glow": [1, 2]}
+    ]
+  },
+  {
+    "archive": "varu_lance",
+    "parts": [
+      {"name": "weapon\\varu\\wi161", "file": "wi161.glb", "kind": "lance", "meshes": [0, 1], "scale": 0.8, "glow": [1]},
+      {"name": "weapon\\varu\\wi161_off", "file": "wi161.glb", "kind": "weapon", "meshes": [2, 3], "glow": [1]}
+    ]
+  },
+  {
+    "archive": "varu_sa",
+    "parts": [
+      {"name": "weapon\\varu\\wi703", "file": "wi703.glb", "kind": "switch-axe", "glow": [1, 2]}
+    ]
+  },
+  {
+    "archive": "varu_hbg",
+    "parts": [
+      {"name": "weapon\\varu\\wi162", "file": "wi162.glb", "kind": "heavy-bowgun", "groups": [0, 1, 2, 0, 0, 0, 0, 0, 0], "glow": [3, 4, 5, 6, 7, 8]}
+    ]
+  },
+  {
+    "archive": "varu_bow",
+    "parts": [
+      {"name": "weapon\\varu\\wi163", "file": "wi163.glb", "kind": "bow", "meshes": [1, 2, 3, 4, 5, 6, 7, 8, 9], "glow": [8]},
+      {"name": "weapon\\varu\\wi163_off", "file": "wi163.glb", "kind": "weapon", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "varu_11656_m",
+    "parts": [
+      {"name": "armor\\head\\m_11656", "file": "varusa_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_11656", "file": "varusa_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_11656", "file": "varusa_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_11656", "file": "varusa_m_waist.glb", "kind": "armour", "hang": ["bone07", "bone10"]},
+      {"name": "armor\\leg\\m_11656", "file": "varusa_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "varu_11656_f",
+    "parts": [
+      {"name": "armor\\head\\f_11656", "file": "varusa_f_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\f_11656", "file": "varusa_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_11656", "file": "varusa_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_11656", "file": "varusa_f_waist.glb", "kind": "armour", "hang": ["bone07", "bone10"]},
+      {"name": "armor\\leg\\f_11656", "file": "varusa_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "varu_11657_m",
+    "parts": [
+      {"name": "armor\\head\\m_11657", "file": "varusa-g_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_11657", "file": "varusa-g_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_11657", "file": "varusa-g_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_11657", "file": "varusa-g_m_waist.glb", "kind": "armour", "hang": ["bone07", "bone10"]},
+      {"name": "armor\\leg\\m_11657", "file": "varusa-g_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "varu_11657_f",
+    "parts": [
+      {"name": "armor\\head\\f_11657", "file": "varusa-g_f_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\f_11657", "file": "varusa-g_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_11657", "file": "varusa-g_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_11657", "file": "varusa-g_f_waist.glb", "kind": "armour", "hang": ["bone07", "bone10"]},
+      {"name": "armor\\leg\\f_11657", "file": "varusa-g_f_legs.glb", "kind": "armour"}
+    ]
   }
 ]

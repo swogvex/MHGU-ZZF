@@ -137,3 +137,47 @@ The Long Sword and the Switch Axe are one weapon each, from Low Rank up to G Ran
 |---|---|---|
 | Veldora (Blademaster and Gunner) | High, and up to G | Focus, and Dragon attack or resistance |
 | Doragyurosu Z (Blademaster and Gunner) | G | Critical hits |
+
+## Varusaburosu
+
+<img src="assets/monsters/varusaburosu.png" width="96" align="right" alt="">
+
+A red wyvern with two great horns that swims through rock and sets its own horns and tail on fire. **In ZZF since 0.7.0.**
+
+**Quests**
+
+| Quest | Where | Goal | Opens |
+|---|---|---|---|
+| **A Taste for Cactus** | Hunters Hub 3★ | Slay a Varusaburosu | With the 3★ Hub quests |
+| **Horns From Below** | Hunters Hub 7★ | Slay a Varusaburosu | At HR 7 |
+| **Hellfire Comes Up for Air** | Hunters' Pub G★4 | Slay a Varusaburosu | At HR 12 |
+
+It cannot be captured, and traps and Flash Bombs do nothing to it.
+
+**The cactus fruit:** when it catches fire, a red cactus grows in the arena. If it eats the fruit, its fire gets worse. Sheathe your weapon, press A beside the cactus to carry the fruit and A again to roll it away: with nothing to eat, it cools down and loses a tenth of its health. The thorns hurt you while you hold the fruit.
+
+**Where it lives:** in Frontier's volcanic arena, like Voljang.
+
+**Materials**
+
+| Low Rank | High Rank | G Rank |
+|---|---|---|
+| Varusa Shell, Fang, Tail and Horn | The same, and Varusa Blood and Scarlet Gem | Varusa Fierce Shell, Fierce Fang, Searing Blood, Crimson Gem, Inferno Tail and Twin Horns |
+
+You can break its horns, and cut its tail once it has 30% of its health or less.
+
+**Gear:** Frontier's own, seven weapon classes with the Fire element. Each weapon goes from Low Rank up to G Rank.
+
+| Weapon | Type |
+|---|---|
+| Hellfire Buster | Great Sword |
+| Hellfire Sword | Sword and Shield |
+| Hellfire Hammer | Hammer |
+| Hellfire Lance | Lance |
+| Inferno Horn Axe | Switch Axe |
+| Flamehorn Bow | Bow |
+| Flamehorn Gun | Heavy Bowgun |
+
+| Armour set, for both bodies | Rank | Made for |
+|---|---|---|
+| Varusa (Blademaster and Gunner) | High, and up to G | Affinity and Fire attack, with stamina or recoil |

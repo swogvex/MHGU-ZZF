@@ -1,0 +1,668 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\varu_11656_m",
+    "female": "arc\\frontier\\varu_11656_f"
+  },
+  "equipments": [
+    {
+      "id": 11656,
+      "part": 0,
+      "sort_id": 11656,
+      "symbol_color": 10,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Varusa Helm",
+        "fre": "Heaume Varusa",
+        "spa": "Casco de Varusa",
+        "ger": "Varusa-Helm",
+        "ita": "Elmo Varusa",
+        "chT": "炎角頭盔",
+        "chS": "炎角头盔"
+      },
+      "details": {
+        "default": "Wear it and you will want to charge\nat every wall. Please resist.",
+        "fre": "Avec lui, on a envie de charger\nles murs. Merci de résister.",
+        "spa": "Con él te dan ganas de embestir las\nparedes. Aguántate, por favor.",
+        "ger": "Damit will man gegen jede Wand\nstürmen. Bitte widerstehen.",
+        "ita": "Con questo viene voglia di caricare\nogni muro. Resisti, per favore.",
+        "chT": "戴上後會想衝撞每一面牆。\n請忍住。",
+        "chS": "戴上后会想冲撞每一面墙。\n请忍住。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [4, -3, -3, -1, 4],
+      "slots": 1,
+      "skills": [
+        [70, 2],
+        [27, 2],
+        [78, 2]
+      ],
+      "model": {
+        "male": "armor\\head\\m_11656",
+        "female": "armor\\head\\f_11656"
+      },
+      "forge_recipe": {
+        "materials": [
+          [31188, 3],
+          [31185, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 56,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 80,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 96,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 100,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31189, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31190, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31194, 1]
+            ]
+          }
+        },
+        {
+          "defense": 128,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11656,
+      "part": 1,
+      "sort_id": 11656,
+      "symbol_color": 10,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Varusa Mail",
+        "fre": "Cotte Varusa",
+        "spa": "Malla de Varusa",
+        "ger": "Varusa-Harnisch",
+        "ita": "Cotta Varusa",
+        "chT": "炎角鎧甲",
+        "chS": "炎角铠甲"
+      },
+      "details": {
+        "default": "Horns on the shoulders, a furnace\ninside. A coat is not needed.",
+        "fre": "Des cornes aux épaules, un four à\nl'intérieur. Manteau inutile.",
+        "spa": "Cuernos en los hombros y un horno\ndentro. El abrigo sobra.",
+        "ger": "Hörner auf den Schultern, ein Ofen\ndarin. Ein Mantel ist unnötig.",
+        "ita": "Corna sulle spalle, una fornace\ndentro. Il cappotto non serve.",
+        "chT": "肩上有角，體內如爐。\n不必再穿外套了。",
+        "chS": "肩上有角，体内如炉。\n不必再穿外套了。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [4, -3, -3, -1, 4],
+      "slots": 1,
+      "skills": [
+        [70, 2],
+        [27, 2],
+        [78, 2]
+      ],
+      "model": {
+        "male": "armor\\body\\m_11656",
+        "female": "armor\\body\\f_11656"
+      },
+      "forge_recipe": {
+        "materials": [
+          [31183, 5],
+          [31185, 2],
+          [31186, 1],
+          [329, 4]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 56,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 80,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 96,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 100,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31189, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31190, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31194, 1]
+            ]
+          }
+        },
+        {
+          "defense": 128,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11656,
+      "part": 2,
+      "sort_id": 11656,
+      "symbol_color": 10,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Varusa Arms",
+        "fre": "Avant-bras Varusa",
+        "spa": "Brazales de Varusa",
+        "ger": "Varusa-Armschienen",
+        "ita": "Parabraccia Varusa",
+        "chT": "炎角腕甲",
+        "chS": "炎角腕甲"
+      },
+      "details": {
+        "default": "They never drop a sword. They have\nmelted a spoon or two.",
+        "fre": "Ils ne lâchent jamais l'épée.\nIls ont fondu quelques cuillers.",
+        "spa": "Nunca sueltan la espada. Alguna\ncuchara sí la han derretido.",
+        "ger": "Sie lassen nie ein Schwert fallen.\nEin paar Löffel sind geschmolzen.",
+        "ita": "Non lasciano mai la spada. Qualche\ncucchiaio, però, l'hanno fuso.",
+        "chT": "絕不會讓劍脫手。\n倒是燒壞過幾支湯匙。",
+        "chS": "绝不会让剑脱手。\n倒是烧坏过几支汤匙。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [4, -3, -3, -1, 4],
+      "slots": 0,
+      "skills": [
+        [70, 2],
+        [27, 2],
+        [78, 2]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_11656",
+        "female": "armor\\arm\\f_11656"
+      },
+      "forge_recipe": {
+        "materials": [
+          [31184, 4],
+          [31185, 1],
+          [329, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 56,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 80,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 96,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 100,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31189, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31190, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31194, 1]
+            ]
+          }
+        },
+        {
+          "defense": 128,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11656,
+      "part": 3,
+      "sort_id": 11656,
+      "symbol_color": 10,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Varusa Coil",
+        "fre": "Tassette Varusa",
+        "spa": "Muslera de Varusa",
+        "ger": "Varusa-Beinzeug",
+        "ita": "Falda Varusa",
+        "chT": "炎角護裙",
+        "chS": "炎角护裙"
+      },
+      "details": {
+        "default": "His tail hangs at the back and\nsways when the hunt gets warm.",
+        "fre": "Sa queue pend dans le dos et se\nbalance quand la chasse s'anime.",
+        "spa": "Su cola cuelga por detrás y se\nmueve cuando la caza se calienta.",
+        "ger": "Hinten hängt sein Schweif. Er\npendelt, wenn die Jagd heiß wird.",
+        "ita": "Dietro pende la sua coda. Oscilla\nquando la caccia si scalda.",
+        "chT": "背後垂著牠的尾巴。\n狩獵愈烈，擺動愈大。",
+        "chS": "背后垂着它的尾巴。\n狩猎愈烈，摆动愈大。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [4, -3, -3, -1, 4],
+      "slots": 1,
+      "skills": [
+        [70, 2],
+        [27, 2],
+        [78, 2]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_11656",
+        "female": "armor\\wst\\f_11656"
+      },
+      "chain": {
+        "male": "armor\\wst\\m_11656",
+        "female": "armor\\wst\\f_11656"
+      },
+      "forge_recipe": {
+        "materials": [
+          [31187, 2],
+          [31185, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 56,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 80,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 96,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 100,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31189, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31190, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31194, 1]
+            ]
+          }
+        },
+        {
+          "defense": 128,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11656,
+      "part": 4,
+      "sort_id": 11656,
+      "symbol_color": 10,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Varusa Greaves",
+        "fre": "Grèves Varusa",
+        "spa": "Grebas de Varusa",
+        "ger": "Varusa-Beinschienen",
+        "ita": "Schinieri Varusa",
+        "chT": "炎角護腿",
+        "chS": "炎角护腿"
+      },
+      "details": {
+        "default": "They walk over embers without a\nsound. The rug is another story.",
+        "fre": "Elles marchent sur la braise sans\nbruit. Le tapis, lui, s'en plaint.",
+        "spa": "Pisan brasas sin hacer ruido.\nLa alfombra es otra historia.",
+        "ger": "Sie gehen lautlos über Glut.\nDer Teppich ist eine andere Sache.",
+        "ita": "Camminano sulle braci senza rumore.\nIl tappeto è un'altra storia.",
+        "chT": "踏過餘燼也悄然無聲。\n地板就另當別論了。",
+        "chS": "踏过余烬也悄然无声。\n地板就另当别论了。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [4, -3, -3, -1, 4],
+      "slots": 1,
+      "skills": [
+        [70, 2],
+        [27, 2],
+        [78, 2]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_11656",
+        "female": "armor\\leg\\f_11656"
+      },
+      "forge_recipe": {
+        "materials": [
+          [31183, 4],
+          [31185, 1],
+          [329, 3]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 56,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 80,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 96,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 100,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31189, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31190, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31194, 1]
+            ]
+          }
+        },
+        {
+          "defense": 128,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

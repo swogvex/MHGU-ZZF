@@ -1,0 +1,141 @@
+{
+  "weapon": 1,
+  "archive": "arc\\frontier\\varu_sns",
+  "equipments": [
+    {
+      "id": 22813,
+      "rarity": 5,
+      "name": {
+        "default": "Hellfire Sword",
+        "fre": "Épée du feu infernal",
+        "spa": "Espada Fuego Infernal",
+        "ger": "Höllenfeuer-Schwert",
+        "ita": "Spada fuoco infernale",
+        "chT": "獄炎劍",
+        "chS": "狱炎剑"
+      },
+      "details": {
+        "default": "Its shield is a head with two horns.\nThe sword is only the tongue.",
+        "fre": "Son bouclier est une tête cornue.\nL'épée n'en est que la langue.",
+        "spa": "El escudo es una cabeza con cuernos.\nLa espada es solo la lengua.",
+        "ger": "Der Schild ist ein gehörnter Kopf.\nDas Schwert ist nur die Zunge.",
+        "ita": "Lo scudo è una testa con le corna.\nLa spada ne è solo la lingua.",
+        "chT": "盾是長著雙角的頭顱，\n劍不過是它的舌頭。",
+        "chS": "盾是长着双角的头颅，\n剑不过是它的舌头。"
+      },
+      "price": 7500,
+      "element": 1,
+      "sound_request": 16,
+      "sound_material": 0,
+      "model": "weapon\\varu\\wi158",
+      "offhand_model": "weapon\\varu\\wi158_off",
+      "forge_recipe": {
+        "materials": [
+          [31184, 3],
+          [31183, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 5,
+          "element_value": 18,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [31184, 4],
+              [31183, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 5,
+          "element_value": 21,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [31185, 2],
+              [31184, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 10,
+          "element_value": 23,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31185, 3],
+              [31186, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "affinity": 10,
+          "element_value": 26,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31189, 3],
+              [31190, 2],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 15,
+          "element_value": 31,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31193, 2],
+              [31191, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 285,
+          "affinity": 15,
+          "element_value": 34,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31194, 2],
+              [31192, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 315,
+          "affinity": 15,
+          "element_value": 36,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

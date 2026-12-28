@@ -58,7 +58,8 @@ def test_every_weapon_has_its_own_id_and_text_in_every_language() -> None:
         *(10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917),
         *(14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300, 24690),
     ]
-    classes = sorted(voljang + doragyurosu)
+    varusaburosu = [12922, 12927, 22813, 22818, 22823, 22828, 25072]
+    classes = sorted(voljang + doragyurosu + varusaburosu)
     assert sorted(ids) == prototypes + classes + tonfas + magnet_spikes + accel_axes
 
 
@@ -165,6 +166,18 @@ def test_doragyurosu_weapons_climb_the_three_ranks() -> None:
             }
 
 
+def test_varusaburosu_weapons_climb_the_three_ranks() -> None:
+    files = sorted((CONTENT / "equipment" / "weapon").rglob("varusaburosu.json"))
+    assert [path.parent.name for path in files] == ["w00", "w01", "w02", "w03", "w04", "w08", "w10"]
+    for path in files:
+        (weapon,) = json.loads(path.read_text(encoding="utf-8"))["equipments"]
+        recipes = [weapon["forge_recipe"], *(x["upgrade_recipe"] for x in weapon["levels"][:-1])]
+        used = [used_ranks([recipe], "varusaburosu") for recipe in recipes]
+        assert all(ranks == set(LOW_RANK) for ranks in used[:2]), path
+        assert used[2:4] == [{*LOW_RANK, 6}, {6}], path
+        assert all(ranks and ranks <= set(G_RANK) for ranks in used[4:]), path
+
+
 def test_zinogre_weapons_ask_for_the_parts_of_their_rank() -> None:
     high, g_rank = {1239, 1242, 1245, 1248, 1253, 1256}, {1240, 1243, 1246, 1249, 1251, 1254, 1257}
     for path, number in (("w17/frontier_tonfa.json", 50170), ("w18/zinogre.json", 50401)):
@@ -205,12 +218,14 @@ def test_voljang_armour_has_whole_sets_that_reach_g_rank() -> None:
         assert set(points.values()) == {activates}
 
 
-def test_doragyurosu_armour_has_whole_sets_of_two_ranks() -> None:
+def test_frontier_armour_has_whole_sets_of_its_ranks() -> None:
     sets = (  # file, number, gunners, skill points, first level past the limit
         ("veldora_blademaster", 10634, False, [10, 15], 7),
         ("veldora_gunner", 10635, True, [10, 15], 7),
         ("doragyurosu_z_blademaster", 12117, False, [10] * 4, 4),
         ("doragyurosu_z_gunner", 12118, True, [10] * 4, 4),
+        ("varusaburosu_blademaster", 11656, False, [10] * 3, 7),
+        ("varusaburosu_gunner", 11657, True, [10] * 3, 7),
     )
     for name, number, gunner, skills, limit in sets:
         path = CONTENT / "equipment" / "armor" / f"{name}.json"
@@ -233,8 +248,12 @@ def test_doragyurosu_armour_has_whole_sets_of_two_ranks() -> None:
             assert defense == sorted(set(defense))
             assert all("upgrade_recipe" in x for x in levels[:-1])
             assert "upgrade_recipe" not in levels[-1]
-            used = used_ranks([part["forge_recipe"]], "doragyurosu")
-            assert used and used <= set(HIGH_RANK if "veldora" in name else G_RANK), name
+            varusa = name.startswith("varusaburosu")
+            used = used_ranks([part["forge_recipe"]], "varusaburosu" if varusa else "doragyurosu")
+            if varusa:  # its High Rank also gives the Low Rank ones
+                assert used == {*LOW_RANK, 6}, name
+            else:
+                assert used and used <= set(HIGH_RANK if "veldora" in name else G_RANK), name
         assert sorted(points.values()) == skills
 
 
@@ -255,15 +274,16 @@ def test_hanging_armour_has_the_same_pieces_in_the_converter_and_the_tables() ->
     assert hangs == chains
 
 
-def test_doragyurosu_s_breaks_pay_the_materials_of_each_rank() -> None:
+@pytest.mark.parametrize(("monster", "parts"), [("doragyurosu", "12345"), ("varusaburosu", "1")])
+def test_breaks_pay_the_materials_of_each_rank(monster: str, parts: str) -> None:
     def table(name: str) -> Any:
-        return json.loads((CONTENT / name / "doragyurosu.json").read_text(encoding="utf-8"))
+        return json.loads((CONTENT / name / f"{monster}.json").read_text(encoding="utf-8"))
 
     rarity = {item["id"]: item["rarity"] for item in table("item")["items"]}
     rewards = table("monster_reward")["rewards"]
     assert [row["rank"] for row in rewards] == [1, 2, G4]
     for row, ranks in zip(rewards, (LOW_RANK, LOW_RANK + HIGH_RANK, G_RANK), strict=True):
-        assert [group["condition"][-1] for group in row["groups"]] == list("12345")
+        assert [group["condition"][-1] for group in row["groups"]] == list(parts)
         for group in row["groups"]:
             assert sum(entry["weight"] for entry in group["entries"]) == FULL
             paid = {rarity[entry["item"]] for entry in group["entries"]}
@@ -308,6 +328,7 @@ ITEM_LANGUAGES = LANGUAGES - {"default"} | {"eng"}  # the SDK's item tables name
             [*range(22954, 22964), 25423, 26114, 32816, 32820],
             LOW_RANK + HIGH_RANK + G_RANK,
         ),
+        ("varusaburosu", [*range(31183, 31195)], LOW_RANK + HIGH_RANK + G_RANK),
     ],
 )
 def test_materials_fit_the_game(monster: str, numbers: list[int], ranks: tuple[int, ...]) -> None:
@@ -344,6 +365,9 @@ def test_voljang_quests_and_rewards_fit_the_game() -> None:
         11000009: 7,
         11000011: 7,
         11000012: 14,
+        11000013: 3,
+        11000014: 7,
+        11000015: 14,
         11020011: 7,
         11020012: 14,
         11020013: 14,

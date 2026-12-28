@@ -27,7 +27,7 @@ Version 0.1.0 was a first step inside another mod. ZZF is now a mod of its own:
 |---|---|---|
 | **Needs** | Definitive Edition and 403JT's Magnet Spike + Tonfa | Neither: ZZF runs without them, never beside them |
 | **Built on** | Definitive Edition | [mhgu-mods](https://github.com/super-wzk/mhgu-mods), with ZZF's own changes |
-| **Adds** | Nothing yet, only a line in `log.txt` | Three monsters, four maps, three weapon types, six styles, gear and quests |
+| **Adds** | Nothing yet, only a line in `log.txt` | Four monsters, four maps, three weapon types, six styles, gear and quests |
 | **Installed** | By hand, third in the load order | `INSTALL-ZZF.bat`, everything in one folder |
 | **Updated** | By hand | `UPDATE-ZZF.bat` |
 
@@ -41,6 +41,7 @@ Moving from 0.1.0: [Coming from Definitive Edition](INSTALL.md#coming-from-defin
 <td align="center" valign="top" width="110"><a href="MONSTERS.md#voljang"><img src="assets/monsters/voljang.png" width="72" alt=""><br>Voljang</a></td>
 <td align="center" valign="top" width="110"><a href="MONSTERS.md#howling-zinogre"><img src="assets/monsters/howling_zinogre.png" width="72" alt=""><br>Howling Zinogre</a></td>
 <td align="center" valign="top" width="110"><a href="MONSTERS.md#doragyurosu"><img src="assets/monsters/doragyurosu.png" width="72" alt=""><br>Doragyurosu</a></td>
+<td align="center" valign="top" width="110"><a href="MONSTERS.md#varusaburosu"><img src="assets/monsters/varusaburosu.png" width="72" alt=""><br>Varusaburosu</a></td>
 </tr>
 </table>
 

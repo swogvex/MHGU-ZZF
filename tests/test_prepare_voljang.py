@@ -27,6 +27,7 @@ from prepare_voljang import (
     SPOT,
     SUPPLIES,
     TEXTURE,
+    VARU_LOW,
     VOLCANO,
     VOLJANG,
     ZINOGRE,
@@ -97,6 +98,9 @@ def test_quest_ranks_change_and_nothing_else() -> None:
         (11000008, (16, 24, 26, 20), (PEAK, 10, 20, 20)),
         (11000009, (16, 47, 69, 62), (PEAK, 30, 69, 62)),
         (11000007, (16, 80, 122, 118), (PEAK, 52, 105, 118)),
+        (11000013, (ARENA, 24, 26, 20), (ARENA, 10, 20, 20)),
+        (11000014, (ARENA, 47, 69, 62), (ARENA, 30, 69, 62)),
+        (11000015, (ARENA, 80, 122, 118), (ARENA, 52, 105, 118)),
     ):
         after = change("questData_x", QUEST, ranks(number, *theirs))
         assert after == ranks(number, *ours)
@@ -236,6 +240,25 @@ def test_doragyurosu_gives_the_materials_of_each_rank() -> None:
         assert struct.unpack("<24xH2B", paid) == (items_[26114], 1, 22), rank
 
 
+def test_varusaburosu_keeps_his_blood_and_gem_out_of_low_rank() -> None:
+    low_rank, fang = 4, 31184
+    items = json.loads((CONTENT / "item" / "varusaburosu.json").read_text(encoding="utf-8"))
+    rarity = {item["id"]: item["rarity"] for item in items["items"]}
+    assert {number for number, value in rarity.items() if value > low_rank} == set(VARU_LOW)
+    assert {rarity[number] for number in VARU_LOW.values()} == {low_rank}
+    rows = struct.pack("<26x2BH", 5, 1, 31186)
+    low = change("enemy\\hagi\\hagi_s1_em007_11", CARVES, rows)
+    assert struct.unpack("<26x2BH", low) == (5, 1, 31188)
+    pay = struct.pack("<24xH2B", 31185, 1, 15)
+    assert struct.unpack("<24xH2B", change("quest\\rem\\rem_700013", REWARDS, pay))[0] == fang
+    for name, kind, data in (
+        ("enemy\\hagi\\hagi_s2_em007_11", CARVES, rows),
+        ("quest\\rem\\rem_700014", REWARDS, pay),
+        ("enemy\\dt_base\\em007_11_dtbparts", PARTS, parts((6, 2))),
+    ):
+        assert change(name, kind, data) == data
+
+
 def test_doragyurosu_stands_on_the_peak_and_keeps_its_breaks() -> None:
     place = change("quest\\boss\\setEmMain\\b_m16em110_09", SPOT, bytes(32))
     assert struct.unpack_from("<3f", place, 0x14) == PEAK_SPOT
@@ -243,7 +266,7 @@ def test_doragyurosu_stands_on_the_peak_and_keeps_its_breaks() -> None:
     assert change("enemy\\dt_base\\em110_09_dtbparts", PARTS, slots) == slots
 
 
-@pytest.mark.parametrize("number", [11000001, 11000008])
+@pytest.mark.parametrize("number", [11000001, 11000008, 11000013])
 def test_quests_away_from_the_heat_get_no_cool_drinks(number: int) -> None:
     box = struct.pack("<8x2H", 1716, 3) + bytes(156)
     assert change(f"quest\\supp\\supp_{number}", SUPPLIES, box) == box

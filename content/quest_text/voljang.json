@@ -351,6 +351,138 @@
       "description": "在地底挖了四十年，\n我只逃过一次。\n那是头血中带火的黑狮子，\n它从天而降，岩石都熔化了。\n听说熔岩岛又出现一头，\n比我见过的还大。\n猎人，替我了结它吧。"
     }
   },
+  "11000013": {
+    "eng": {
+      "title": "A Taste for Cactus",
+      "client": "Dried-Up Botanist",
+      "objective": "Slay a Varusaburosu",
+      "description": "A red cactus sprouts in the Volcanic\nArena, but a Varusaburosu eats its\nfruit, and every bite feeds its fire.\nPut your weapon away, carry the fruit\noff and roll it far from him. If he\ngoes hungry, he goes cold. Mind the\nthorns!"
+    },
+    "fre": {
+      "title": "Un faible pour le cactus",
+      "client": "Botaniste desséché",
+      "objective": "Tuer 1 Varusaburosu",
+      "description": "Un cactus rouge pousse dans l'Arène\nvolcanique, mais un Varusaburosu en\nmange le fruit, et son feu grandit.\nRengainez, emportez le fruit et faites-\nle rouler au loin. S'il a faim, il\nrefroidit. Et gare aux épines !"
+    },
+    "spa": {
+      "title": "Debilidad por el cactus",
+      "client": "Botánico reseco",
+      "objective": "Abate un Varusaburosu",
+      "description": "En la Arena volcánica brota un cactus\nrojo, pero un Varusaburosu se come su\nfruto y cada bocado aviva su fuego.\nGuarda el arma, coge el fruto y échalo\na rodar lejos de él. Si pasa hambre, se\nenfría. ¡Ojo con las espinas!"
+    },
+    "ger": {
+      "title": "Appetit auf Kaktus",
+      "client": "Vertrockneter Botaniker",
+      "objective": "Erlege einen Varusaburosu.",
+      "description": "In der Vulkanarena sprießt ein roter\nKaktus. Ein Varusaburosu frisst seine\nFrucht und nährt damit sein Feuer.\nWaffe weg, Frucht nehmen und weit weg\nrollen! Hungert er, kühlt er ab.\nVorsicht vor den Dornen!"
+    },
+    "ita": {
+      "title": "Un debole per il cactus",
+      "client": "Botanico rinsecchito",
+      "objective": "Uccidi un Varusaburosu",
+      "description": "Nell'Arena vulcanica spunta un cactus\nrosso, ma un Varusaburosu ne mangia il\nfrutto e il suo fuoco cresce. Riponi\nl'arma, prendi il frutto e fallo\nrotolare lontano. Se ha fame, si\nraffredda. Attento alle spine!"
+    },
+    "chT": {
+      "title": "愛吃仙人掌的龍",
+      "client": "曬乾的植物學者",
+      "objective": "討伐1頭炎角龍",
+      "description": "火山競技場長出了紅色仙人掌，\n炎角龍卻總來吃它的果實，\n每吃一口，火焰就更旺。\n請收起武器，抱走果實，\n再把它滾到遠處。\n只要牠餓肚子，身體就會變冷。\n小心果實上的刺！"
+    },
+    "chS": {
+      "title": "爱吃仙人掌的龙",
+      "client": "晒干的植物学者",
+      "objective": "讨伐1头炎角龙",
+      "description": "火山竞技场长出了红色仙人掌，\n炎角龙却总来吃它的果实，\n每吃一口，火焰就更旺。\n请收起武器，抱走果实，\n再把它滚到远处。\n只要它饿肚子，身体就会变冷。\n小心果实上的刺！"
+    }
+  },
+  "11000014": {
+    "eng": {
+      "title": "Horns From Below",
+      "client": "Sleepless Geologist",
+      "objective": "Slay a Varusaburosu",
+      "description": "I listen to the ground for a living.\nLast night it listened back, and then\ntwo burning horns came up under my bed.\nA Varusaburosu! It swims through rock\nas if it were water. Stop it before it\nfinds the town. I will take the sofa."
+    },
+    "fre": {
+      "title": "Des cornes sous terre",
+      "client": "Géologue insomniaque",
+      "objective": "Tuer 1 Varusaburosu",
+      "description": "Mon métier, c'est d'écouter le sol.\nHier soir, il a répondu : deux cornes\nen feu sous mon lit ! Un Varusaburosu,\nqui nage dans la roche comme dans\nl'eau. Arrêtez-le avant qu'il ne trouve\nla ville. Je dormirai au salon."
+    },
+    "spa": {
+      "title": "Cuernos desde abajo",
+      "client": "Geóloga sin sueño",
+      "objective": "Abate un Varusaburosu",
+      "description": "Me gano la vida escuchando el suelo.\nAnoche el suelo contestó: dos cuernos\nen llamas salieron bajo mi cama. ¡Un\nVarusaburosu! Nada por la roca como si\nfuera agua. Detenlo antes de que llegue\nal pueblo. Yo dormiré en el sofá."
+    },
+    "ger": {
+      "title": "Hörner aus der Tiefe",
+      "client": "Schlaflose Geologin",
+      "objective": "Erlege einen Varusaburosu.",
+      "description": "Ich horche beruflich am Boden. Gestern\nNacht kam eine Antwort: zwei brennende\nHörner unter meinem Bett! Ein\nVarusaburosu schwimmt durch Fels wie\ndurch Wasser. Halte ihn auf, ehe er die\nStadt findet. Ich nehme das Sofa."
+    },
+    "ita": {
+      "title": "Corna dal profondo",
+      "client": "Geologa insonne",
+      "objective": "Uccidi un Varusaburosu",
+      "description": "Di mestiere ascolto il terreno. Ieri\nnotte ha risposto: due corna in fiamme\nsotto il mio letto! Un Varusaburosu\nnuota nella roccia come nell'acqua.\nFermalo prima che trovi il villaggio.\nIo dormirò sul divano."
+    },
+    "chT": {
+      "title": "來自地底的雙角",
+      "client": "失眠的地質學者",
+      "objective": "討伐1頭炎角龍",
+      "description": "我的工作是傾聽大地的聲音。\n前晚大地回應了我，\n兩支燃燒的角從床下冒了出來！\n是炎角龍！\n牠在岩石裡就像在水中游泳。\n請在牠找到村子之前阻止牠。\n我今晚睡沙發。"
+    },
+    "chS": {
+      "title": "来自地底的双角",
+      "client": "失眠的地质学者",
+      "objective": "讨伐1头炎角龙",
+      "description": "我的工作是倾听大地的声音。\n前晚大地回应了我，\n两支燃烧的角从床下冒了出来！\n是炎角龙！\n它在岩石里就像在水中游泳。\n请在它找到村子之前阻止它。\n我今晚睡沙发。"
+    }
+  },
+  "11000015": {
+    "eng": {
+      "title": "Hellfire Comes Up for Air",
+      "client": "Retired Lancer",
+      "objective": "Slay a Varusaburosu",
+      "description": "I broke eleven lances on that\nVarusaburosu and it only grew hotter.\nMy advice? Starve it. Take its cactus\nfruit before it eats. And when it is on\nits last legs, go for the tail. That is\nall I learned in eleven lances. Make it\ncheaper."
+    },
+    "fre": {
+      "title": "L'enfer reprend son souffle",
+      "client": "Lancier à la retraite",
+      "objective": "Tuer 1 Varusaburosu",
+      "description": "J'ai brisé onze lances sur ce\nVarusaburosu, et il n'en brûlait que\nplus fort. Mon conseil : affamez-le,\nprenez-lui son fruit de cactus. Et\nquand il faiblit, visez la queue. Voilà\nce que m'ont appris onze lances."
+    },
+    "spa": {
+      "title": "El infierno sale a respirar",
+      "client": "Lancero jubilado",
+      "objective": "Abate un Varusaburosu",
+      "description": "Rompí once lanzas contra ese\nVarusaburosu y solo ardía más. ¿Mi\nconsejo? Mátalo de hambre: quítale el\nfruto del cactus antes de que coma. Y\ncuando ya no pueda más, ve a por la\ncola. Eso aprendí en once lanzas."
+    },
+    "ger": {
+      "title": "Die Hölle holt Luft",
+      "client": "Lanzenreiter a. D.",
+      "objective": "Erlege einen Varusaburosu.",
+      "description": "Elf Lanzen zerbrach ich an diesem\nVarusaburosu, und er brannte nur\nheißer. Mein Rat: Lass ihn hungern,\nnimm ihm die Kaktusfrucht weg. Und wenn\ner am Ende ist, ziele auf den Schweif.\nDas lehrten mich elf Lanzen."
+    },
+    "ita": {
+      "title": "L'inferno prende fiato",
+      "client": "Lanciere in pensione",
+      "objective": "Uccidi un Varusaburosu",
+      "description": "Ho spezzato undici lance su quel\nVarusaburosu e bruciava sempre di più.\nIl mio consiglio? Affamalo: togligli il\nfrutto del cactus. E quando è allo\nstremo, mira alla coda. È ciò che ho\nimparato in undici lance."
+    },
+    "chT": {
+      "title": "地獄之火浮出地面",
+      "client": "退休的槍使",
+      "objective": "討伐1頭炎角龍",
+      "description": "我在那頭炎角龍身上\n折斷了十一把槍，牠卻越燒越旺。\n我的建議是讓牠餓肚子：\n搶在牠之前拿走仙人掌的果實。\n等牠快倒下時，再斬下尾巴。\n這就是十一把槍教會我的事。"
+    },
+    "chS": {
+      "title": "地狱之火浮出地面",
+      "client": "退休的枪使",
+      "objective": "讨伐1头炎角龙",
+      "description": "我在那头炎角龙身上\n折断了十一把枪，它却越烧越旺。\n我的建议是让它饿肚子：\n抢在它之前拿走仙人掌的果实。\n等它快倒下时，再斩下尾巴。\n这就是十一把枪教会我的事。"
+    }
+  },
   "11020011": {
     "eng": {
       "title": "When Thunder Answers Fire",

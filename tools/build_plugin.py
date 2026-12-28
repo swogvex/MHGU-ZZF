@@ -87,6 +87,7 @@ ICONS = {
     "voljang.png": "romfs/nativeNX/GUI/frontier/species/em111_00.tex",
     "howling_zinogre.png": "romfs/nativeNX/GUI/frontier/species/em057_11.tex",
     "doragyurosu.png": "romfs/nativeNX/GUI/frontier/species/em110_09.tex",
+    "varusaburosu.png": "romfs/nativeNX/GUI/frontier/species/em007_11.tex",
 }
 # The tables the MHGU SDK reads (weapons, styles, texts); in the repository, without game folders.
 CONTENT = ROOT / "content"

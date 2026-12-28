@@ -14,6 +14,8 @@ mhgu-mods gives his G Rank materials in every rank: each rank gets its own ones.
 Doragyurosu's three quests move to the Great Forest Peak (map 73) with the same health and attack,
 and pay the materials of content/item/doragyurosu.json by rank, High Rank also some Low Rank ones.
 The whites of his skin come down, as in his armour; the reds of his rage stay.
+Varusaburosu's three quests, in Voljang's volcanic arena, get the same health and attack too. His
+blood and gem stay out of Low Rank.
 The files are the player's own: neither folder belongs in this repository.
 """
 
@@ -95,6 +97,16 @@ DORA_ITEMS = {  # Low Rank, High Rank, G Rank
 DORA_LOW, DORA_HIGH, DORA_G = (
     {theirs: ours[rank] for theirs, ours in DORA_ITEMS.items()} for rank in range(3)
 )
+VARU_LOW = {  # Varusaburosu's blood and gem, and the G Rank carves mhgu-mods puts first
+    31185: 31184,
+    31186: 31188,
+    31189: 31183,
+    31190: 31184,
+    31191: 31184,
+    31192: 31188,
+    31193: 31187,
+    31194: 31188,
+}
 FIRST_REWARD = 24  # rows of 4: item, how many, chance
 # GU pays the first monster in one row, the second in the other, and in a third what is always given
 MAIN, SECOND_LANE, FIXED_LANE = "rem_7", "rem_8", "rem_9"
@@ -119,6 +131,9 @@ RANK_TABLES = {  # what their bodies and quests give in each rank: how the name 
     "rem_700008": DORA_LOW,
     "rem_700009": DORA_HIGH,
     "rem_700007": DORA_G,
+    "_s0_em007_11": VARU_LOW,
+    "_s1_em007_11": VARU_LOW,
+    "rem_700013": VARU_LOW,
 }
 # Rank 122 is x12.8. The game's G-star 4 quests go from 97 (x6.2) to 120, and Voljang's own hits
 # are about 40 % stronger than its monsters': 105 (x7.0) leaves it a little above their Rajang.
@@ -126,7 +141,7 @@ RANK_TABLES = {  # what their bodies and quests give in each rank: how the name 
 # 1.5 in the Hub ([Village Quests] HubHP): 30 (x1.0) and 52 (x1.66) give back mhgu-mods' x1.5 and
 # x2.5, in line with the game's own 7-star and G-star 4 quests. Howling Zinogre has Voljang's health
 # (7200) and hits a little harder than the game's Zinogre, whose 3-star quest is x0.76 and x1.26.
-# Doragyurosu has that health too, and the same ranks as him.
+# Doragyurosu and Varusaburosu have that health too, and the same ranks as him.
 RANKS = {  # quest: rank: mhgu-mods' value, ZZF's
     11000011: {HEALTH: (47, 30)},
     11000012: {HEALTH: (80, 52), ATTACK: (122, 105)},
@@ -136,6 +151,9 @@ RANKS = {  # quest: rank: mhgu-mods' value, ZZF's
     11000008: {HEALTH: (24, 10), ATTACK: (26, 20)},
     11000009: {HEALTH: (47, 30)},
     11000007: {HEALTH: (80, 52), ATTACK: (122, 105)},
+    11000013: {HEALTH: (24, 10), ATTACK: (26, 20)},
+    11000014: {HEALTH: (47, 30)},
+    11000015: {HEALTH: (80, 52), ATTACK: (122, 105)},
 }
 MAPS = {11000011: VOLCANO, 11000012: VOLCANO, 11000007: PEAK, 11000008: PEAK, 11000009: PEAK}
 NOT_HOT = tuple(str(quest) for quest in RANKS if MAPS.get(quest) != VOLCANO)
@@ -148,6 +166,7 @@ PAIRS = {
 }
 ALONE = {11020013: (11000012, 80, 105)}  # the G-star 4 quest again, free of that x1.5
 SOURCES = {x for pair in PAIRS.values() for x in pair[:2]} | {x for x, *_ in ALONE.values()}
+HAVE_SLOTS = "em057_11", "em110_09", "em007_11"  # monsters whose breaks have reward slots already
 LOOSE = {QUEST: ".ext", LINK: ".qdl", MESSAGE: ".gmd"}  # files that also go outside the archive
 
 
@@ -343,7 +362,7 @@ def dimmed(texture: bytes) -> bytes:
 
 
 def change(name: str, kind: int, data: bytes) -> bytes:
-    if kind == PARTS and not any(x in name for x in ("em057_11", "em110_09")):  # these have slots
+    if kind == PARTS and not any(x in name for x in HAVE_SLOTS):
         return reward_breaks(data)
     if kind == TEXTURE:
         return dimmed(data) if SKIN in name and not name.endswith(FLASH) else data
@@ -382,7 +401,7 @@ def main() -> int:
         print("the output folder must be another one")
         return 2
     quests = json.loads(TEXTS.read_text(encoding="utf-8"))
-    files = [source / f"arc/enemy/{x}.arc" for x in ("em111_00", "em057_11", "em110_09")]
+    files = [source / f"arc/enemy/{x}.arc" for x in ("em111_00", *HAVE_SLOTS)]
     files += [source / f"loc/quest/questData/questData_{quest}.ext" for quest in RANKS]
     for quest in map(str, RANKS):
         texts = quests[quest]
