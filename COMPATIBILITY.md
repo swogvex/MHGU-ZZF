@@ -14,7 +14,7 @@ ZZF adds to the game and never replaces a base-game file. It stands alone: it do
 |---|---|:-:|
 | MHGU | 1.4.0, build `FB08F1D20FD1204FE7070672777F869B` | ![required](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | MHGU Recomp | 0.24.2 | ![tested](https://img.shields.io/badge/-test%20bench-f5b93a?style=flat-square) |
-| Player files | the 307 files that ZZF cannot include ([INSTALL.md](INSTALL.md), section 2); SHA-256 in [`player-files.sha256`](installer/player-files.sha256) | ![required](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
+| Player files | the 308 files that ZZF cannot include ([INSTALL.md](INSTALL.md), section 2); SHA-256 in [`player-files.sha256`](installer/player-files.sha256) | ![required](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | MHGU SDK | mhgu-mods `bb7437a` with ZZF's changes (`sdk/zzf.patch`), in the ZZF zip | ![required](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | Magnet Spike + Tonfa (403JT) | any | ![not compatible](https://img.shields.io/badge/-not%20compatible-555?style=flat-square) |
 | MHGU Definitive Edition | any | ![not compatible](https://img.shields.io/badge/-not%20compatible-555?style=flat-square) |
@@ -40,7 +40,7 @@ ZZF stays on these versions on purpose: it moves to a newer one only after testi
 | Tonfa | weapon type 17, weapons 4353 and 4354, and ZZF's own in 50000 to 50299 |
 | Accel Axe | weapon type 18, weapons 4609 to 4611 and 4865 to 4867 |
 | Voljang's gear | weapons 13530, 24735, 24741, 24750 and 24756, and ZZF's own Accel Axe 50400, armour sets 11877 and 11878 |
-| Doragyurosu's gear | weapons 10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917, 14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300 and 24690, armour sets 10634, 10635, 12117 and 12118 |
+| Doragyurosu's gear | weapons 10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917, 14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300 and 24690, and ZZF's own Accel Axe 50402, armour sets 10634, 10635, 12117 and 12118 |
 | Zinogre's gear | Tonfa 50170 and ZZF's own Accel Axe 50401 |
 | Maps | 70 (Ancient Ruins), 71 (Fortress Ruins), 72 (volcanic arena) and 73 (Great Forest Peak) |
 | Quests | 11000001 to 11000003, 11000007 to 11000009, 11000011 and 11000012, and ZZF's own 11020011 to 11020013 |

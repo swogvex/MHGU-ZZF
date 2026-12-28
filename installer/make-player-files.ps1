@@ -1,4 +1,4 @@
-# Makes some of the player files (player-files.sha256) on the player's own PC: ZZF's two Accel Axes, from the player's
+# Makes some of the player files (player-files.sha256) on the player's own PC: ZZF's three Accel Axes, from the player's
 # MHGU, and the four Frontier maps, from the player's MHGU and Frontier client. Both games are only read.
 param(
     [string]$RecompDir = '',   # the folder with mhgurecomp.exe; default: the folder of MAKE-PLAYER-FILES.bat, else asked
@@ -64,7 +64,8 @@ try {
     }
     $list = @([IO.File]::ReadAllLines((Join-Path $PSScriptRoot 'player-files.sha256')))
     $made = @(Get-ChildItem -LiteralPath $work -Recurse -File)
-    $expected = if ($dat) { 110 } else { 2 }  # 2 axes, 108 files of the maps
+    $expected = (Get-Content -LiteralPath (Join-Path $axes 'axes.json') -Raw | ConvertFrom-Json).Count
+    if ($dat) { $expected += 108 }  # files of the maps
     if ($made.Count -ne $expected) {
         Stop-Make "$($made.Count) files made instead of $expected. Is your game complete?" "se han creado $($made.Count) archivos en vez de $expected. Tu juego esta completo?"
     }

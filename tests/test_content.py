@@ -53,7 +53,7 @@ def test_every_weapon_has_its_own_id_and_text_in_every_language() -> None:
     magnet_spikes = [50300 + model for model in (2, 3, 5, 8, 19, 26, 37, 38, 39)]
     # game classes: 10000 + Frontier's number (Heavy Bowgun, Dual Blades, Long Sword, Horn, Axe)
     voljang = [13530, 24735, 24741, 24750, 24756]
-    accel_axes = [50400, 50401]  # ZZF's own designs, one per monster
+    accel_axes = [50400, 50401, 50402]  # ZZF's own designs, one per monster
     doragyurosu = [
         *(10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917),
         *(14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300, 24690),
@@ -132,8 +132,14 @@ def test_voljang_weapons_ask_for_the_parts_of_their_rank() -> None:
 
 def test_doragyurosu_weapons_climb_the_three_ranks() -> None:
     files = sorted((CONTENT / "equipment" / "weapon").rglob("doragyurosu.json"))
-    classes = (0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12)
+    classes = (0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 18)
     assert [path.parent.name for path in files] == [f"w{number:02}" for number in classes]
+    *files, accel_axe = files  # ZZF's own: forged in High Rank
+    weapon = json.loads(accel_axe.read_text(encoding="utf-8"))["equipments"][0]
+    steps = [weapon["forge_recipe"], *(x["upgrade_recipe"] for x in weapon["levels"][:-1])]
+    assert used_ranks(steps[:1], "doragyurosu") == {4, 6}  # wing and claw, and the marrow
+    assert used_ranks(steps[1:2], "doragyurosu") <= set(HIGH_RANK)
+    assert used_ranks(steps[2:], "doragyurosu") <= set(G_RANK)
     for path in files:
         weapons = json.loads(path.read_text(encoding="utf-8"))["equipments"]
         recipes = [

@@ -131,6 +131,8 @@ You can break its horn, back, wings, wing claws and feet, and cut its tail.
 
 The Long Sword and the Switch Axe are one weapon each, from Low Rank up to G Rank.
 
+**Dark Thunder Reaper** is its Accel Axe, forged in High Rank and upgraded up to G Rank. Frontier has no Accel Axe: this one is ZZF's own design, made after its wing arm.
+
 | Armour set, for both bodies | Rank | Made for |
 |---|---|---|
 | Veldora (Blademaster and Gunner) | High, and up to G | Focus, and Dragon attack or resistance |

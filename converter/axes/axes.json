@@ -6,5 +6,9 @@
   {
     "archive": "zinogre_accel",
     "parts": [{ "name": "weapon\\zinogre\\accel", "file": "zinogre_accel.glb", "kind": "accel-axe", "glow": [1] }]
+  },
+  {
+    "archive": "dora_accel",
+    "parts": [{ "name": "weapon\\dora\\accel", "file": "dora_accel.glb", "kind": "accel-axe", "glow": [1] }]
   }
 ]

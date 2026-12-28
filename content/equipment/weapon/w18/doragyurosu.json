@@ -1,0 +1,110 @@
+{
+  "weapon": 18,
+  "archive": "arc\\frontier\\dora_accel",
+  "equipments": [
+    {
+      "id": 50402,
+      "rarity": 7,
+      "name": {
+        "default": "Dark Thunder Reaper",
+        "fre": "Faucheuse du tonnerre noir",
+        "spa": "Segadora del Trueno Oscuro",
+        "ger": "Dunkeldonner-Sense",
+        "ita": "Mietitrice tuono oscuro",
+        "chT": "冥雷加速斧",
+        "chS": "冥雷加速斧"
+      },
+      "details": {
+        "default": "A dark wing arm with one great claw.\nBlack lightning sleeps in its engine.",
+        "fre": "Un bras d'aile à une seule griffe.\nUn éclair noir dort dans son moteur.",
+        "spa": "Un brazo de ala con una sola garra.\nUn rayo negro duerme en su motor.",
+        "ger": "Ein Flügelarm mit einer großen Klaue.\nSchwarzer Blitz schläft im Motor.",
+        "ita": "Un braccio d'ala con un solo artiglio.\nNel motore dorme un fulmine nero.",
+        "chT": "翼臂上僅有一枚巨爪。\n引擎之中，黑雷沉睡。",
+        "chS": "翼臂上仅有一枚巨爪。\n引擎之中，黑雷沉睡。"
+      },
+      "price": 20000,
+      "element": 4,
+      "model": "weapon\\dora\\accel",
+      "forge_recipe": {
+        "materials": [
+          [22959, 3],
+          [22957, 2],
+          [22960, 2],
+          [329, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 180,
+          "affinity": 15,
+          "element_value": 28,
+          "sharpness": [55, 100, 175, 285, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [22960, 3],
+              [22961, 3],
+              [22962, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "affinity": 15,
+          "element_value": 30,
+          "sharpness": [55, 100, 175, 280, 340, 450, 450],
+          "sharpness_level": 7,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [32816, 4],
+              [32820, 2],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 245,
+          "affinity": 25,
+          "element_value": 33,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [32816, 5],
+              [32820, 3],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 280,
+          "affinity": 25,
+          "element_value": 36,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [22963, 3],
+              [25423, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 25,
+          "element_value": 40,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

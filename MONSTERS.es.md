@@ -131,6 +131,8 @@ Puedes romperle el cuerno, el lomo, las alas, las garras de las alas y las patas
 
 La espada larga y el hacha espada son una sola arma cada una, del rango bajo al rango G.
 
+**Segadora del Trueno Oscuro** es su Accel Axe: se forja en rango alto y se mejora hasta el rango G. Frontier no tiene ninguna Accel Axe; esta es un diseño propio de ZZF, inspirado en el brazo de su ala.
+
 | Armadura, para los dos cuerpos | Rango | Pensada para |
 |---|---|---|
 | Veldora (filos y proyectiles) | Alto, y hasta G | Concentración, y ataque o resistencia Dragón |
