@@ -137,7 +137,8 @@ fn moving(kind: &str) -> Result<&'static [Moving]> {
         ],
         // GU's barrel rests open and Frontier's folded: half a turn round x
         "heavy-bowgun" => &[("02", 1, Some([0., -40., 12.]), -1.)],
-        "hunting-horn" => &[("02", 1, None, 1.)],
+        "hunting-horn" | "lance" => &[("02", 1, None, 1.)],
+        "gunlance" | "light-bowgun" | "bow" => &[("02", 1, None, 1.), ("03", 2, None, 1.)],
         "accel-axe" => &[
             ("lever", 1, None, 1.),
             ("drum", 2, None, 1.),
@@ -266,6 +267,7 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
     ensure!(scale > 0., "models.json: bad scale");
     let raise = Raise::read(&part["raise"])?;
     let pick = numbers(&part["meshes"])?;
+    let groups = numbers(&part["groups"])?.unwrap_or_default();
     let nodes = Nodes::new(json)?;
     let mut parts: Vec<_> = if kind == "accel-axe" {
         ACCEL_AXE.map(|(id, at)| (id, at.into())).into()
@@ -388,7 +390,10 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
         let image = index(&json["textures"][texture]["source"])?;
         ensure!(image < images.len(), "mesh {k}: missing texture");
         let cutout = material["alphaMode"].as_str().unwrap_or("OPAQUE") != "OPAQUE";
+        let group = groups.get(meshes.len()).copied().unwrap_or(0);
+        ensure!(group <= 2, "models.json: a group is 0, 1 or 2");
         meshes.push(Mesh {
+            group: group as u8,
             vertices,
             indices,
             image: Some(image),
@@ -396,8 +401,14 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
         });
     }
     ensure!(!meshes.is_empty(), "no mesh was picked");
+    ensure!(
+        groups.is_empty() || groups.len() == meshes.len(),
+        "models.json: groups needs one number for each mesh used"
+    );
     Ok(Raw {
         parts,
+        // GU hangs a gunlance's bolt from its barrel
+        hung: (kind == "gunlance").then_some((2, 1)),
         meshes,
         images,
     })
@@ -434,6 +445,19 @@ mod tests {
                 assert!(raw.meshes[0].vertices.iter().any(|v| v.bones[0] == bone));
             }
         }
+    }
+
+    #[test]
+    fn groups_name_every_mesh() {
+        let file = concat!(env!("CARGO_MANIFEST_DIR"), "/axes/volja_kaldera.glb");
+        let data = std::fs::read(file).unwrap();
+        let glb = Glb::parse(&data).unwrap();
+        let read = |groups: &[u8]| {
+            let part = serde_json::json!({ "kind": "accel-axe", "groups": groups });
+            build(&glb, &part).map(|raw| raw.meshes.iter().map(|m| m.group).collect::<Vec<_>>())
+        };
+        assert_eq!(read(&[0, 2]).unwrap(), [0, 2]);
+        assert!(read(&[1]).is_err() && read(&[0, 3]).is_err() && read(&[0, 1, 2]).is_err());
     }
 
     #[test]

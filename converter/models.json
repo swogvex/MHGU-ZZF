@@ -156,5 +156,98 @@
       {"name": "armor\\wst\\f_11878", "file": "Voljang Coat (waist 10172, female).glb", "kind": "armour"},
       {"name": "armor\\leg\\f_11878", "file": "Voljang Leggings (legs 9974, female).glb", "kind": "armour"}
     ]
+  },
+  {
+    "archive": "dora_gs",
+    "parts": [
+      {"name": "weapon\\dora\\wf576", "file": "wf576.glb", "kind": "weapon"},
+      {"name": "weapon\\dora\\wf577", "file": "wf577.glb", "kind": "weapon"}
+    ]
+  },
+  {
+    "archive": "dora_sns",
+    "parts": [
+      {"name": "weapon\\dora\\wf572", "file": "wf572.glb", "kind": "weapon", "meshes": [0], "scale": 0.72},
+      {"name": "weapon\\dora\\wf572_off", "file": "wf572.glb", "kind": "weapon", "meshes": [1], "scale": 0.72},
+      {"name": "weapon\\dora\\wf573", "file": "wf573.glb", "kind": "weapon", "meshes": [0], "scale": 0.72},
+      {"name": "weapon\\dora\\wf573_off", "file": "wf573.glb", "kind": "weapon", "meshes": [1], "scale": 0.72}
+    ]
+  },
+  {
+    "archive": "dora_db",
+    "parts": [
+      {"name": "weapon\\dora\\wf574", "file": "wf574.glb", "kind": "weapon", "meshes": [0], "scale": 0.78},
+      {"name": "weapon\\dora\\wf574_off", "file": "wf574.glb", "kind": "weapon", "meshes": [1], "scale": 0.78},
+      {"name": "weapon\\dora\\wf575", "file": "wf575.glb", "kind": "weapon", "meshes": [0], "scale": 0.78},
+      {"name": "weapon\\dora\\wf575_off", "file": "wf575.glb", "kind": "weapon", "meshes": [1], "scale": 0.78}
+    ]
+  },
+  {
+    "archive": "dora_hammer",
+    "parts": [
+      {"name": "weapon\\dora\\wf582", "file": "wf582.glb", "kind": "weapon", "scale": 0.92},
+      {"name": "weapon\\dora\\wf583", "file": "wf583.glb", "kind": "weapon", "scale": 0.92}
+    ]
+  },
+  {
+    "archive": "dora_horn",
+    "parts": [
+      {"name": "weapon\\dora\\wf584", "file": "wf584.glb", "kind": "hunting-horn"},
+      {"name": "weapon\\dora\\wf585", "file": "wf585.glb", "kind": "hunting-horn"}
+    ]
+  },
+  {
+    "archive": "dora_lance",
+    "parts": [
+      {"name": "weapon\\dora\\wf578", "file": "wf578.glb", "kind": "lance", "meshes": [0], "scale": 0.8},
+      {"name": "weapon\\dora\\wf578_off", "file": "wf578.glb", "kind": "weapon", "meshes": [1]},
+      {"name": "weapon\\dora\\wf579", "file": "wf579.glb", "kind": "lance", "meshes": [0], "scale": 0.8},
+      {"name": "weapon\\dora\\wf579_off", "file": "wf579.glb", "kind": "weapon", "meshes": [1]}
+    ]
+  },
+  {
+    "archive": "dora_gunlance",
+    "parts": [
+      {"name": "weapon\\dora\\wf580", "file": "wf580.glb", "kind": "gunlance", "meshes": [1, 2, 3]},
+      {"name": "weapon\\dora\\wf580_off", "file": "wf580.glb", "kind": "weapon", "meshes": [0]},
+      {"name": "weapon\\dora\\wf581", "file": "wf581.glb", "kind": "gunlance", "meshes": [1, 2, 3]},
+      {"name": "weapon\\dora\\wf581_off", "file": "wf581.glb", "kind": "weapon", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "dora_lbg",
+    "parts": [
+      {"name": "weapon\\dora\\wf588", "file": "wf588.glb", "kind": "light-bowgun", "groups": [0, 1, 2]},
+      {"name": "weapon\\dora\\wf589", "file": "wf589.glb", "kind": "light-bowgun", "groups": [0, 1, 2]}
+    ]
+  },
+  {
+    "archive": "dora_hbg",
+    "parts": [
+      {"name": "weapon\\dora\\wf586", "file": "wf586.glb", "kind": "heavy-bowgun", "groups": [0, 1, 2]},
+      {"name": "weapon\\dora\\wf587", "file": "wf587.glb", "kind": "heavy-bowgun", "groups": [0, 1, 2]}
+    ]
+  },
+  {
+    "archive": "dora_bow",
+    "parts": [
+      {"name": "weapon\\dora\\wf590", "file": "wf590.glb", "kind": "bow", "meshes": [1, 2, 3, 4]},
+      {"name": "weapon\\dora\\wf590_off", "file": "wf590.glb", "kind": "weapon", "meshes": [0]},
+      {"name": "weapon\\dora\\wf591", "file": "wf591.glb", "kind": "bow", "meshes": [1, 2, 3, 4]},
+      {"name": "weapon\\dora\\wf591_off", "file": "wf591.glb", "kind": "weapon", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "dora_ls",
+    "parts": [
+      {"name": "weapon\\dora\\wi164", "file": "wi164.glb", "kind": "weapon", "meshes": [0], "scale": 0.76},
+      {"name": "weapon\\dora\\wi164_off", "file": "wi164.glb", "kind": "weapon", "meshes": [3, 4], "scale": 0.76}
+    ]
+  },
+  {
+    "archive": "dora_sa",
+    "parts": [
+      {"name": "weapon\\dora\\wi699", "file": "wi699.glb", "kind": "switch-axe"}
+    ]
   }
 ]

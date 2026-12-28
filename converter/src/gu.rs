@@ -15,6 +15,8 @@ use std::{
 };
 
 pub struct Mesh {
+    /// 0: always shown. GU shows the others with a bowgun's long barrel (1) and its silencer or shield (2).
+    pub group: u8,
     pub vertices: Vec<Vertex>,
     /// Three for each triangle.
     pub indices: Vec<u16>,
@@ -27,6 +29,8 @@ pub struct Mesh {
 pub struct Raw {
     /// GU's joints of a weapon, or those of a cape: number and where it rests.
     pub parts: Vec<(u8, Vec3)>,
+    /// A joint of a weapon that follows another instead of the grip: both numbers.
+    pub hung: Option<(u8, u8)>,
     pub meshes: Vec<Mesh>,
     pub images: Vec<Image>,
 }
@@ -198,9 +202,11 @@ fn chain(at: &[Vec3]) -> Vec<u8> {
 fn convert(name: &str, raw: Raw, glow: &[usize], game: &Game) -> Result<Vec<Asset>> {
     let Raw {
         parts,
+        hung,
         meshes,
         images,
     } = raw;
+    let groups: Vec<u8> = meshes.iter().map(|m| m.group).collect();
     let mut objects = Vec::new();
     let mut rows = Vec::new();
     let mut layers = SkinLayers {
@@ -347,11 +353,14 @@ fn convert(name: &str, raw: Raw, glow: &[usize], game: &Game) -> Result<Vec<Asse
         parts
             .iter()
             .map(|&(id, rest)| {
-                let at = Mat4::from_translation(rest);
+                let from = hung.filter(|h| h.0 == id).map_or(0, |h| h.1);
+                let parent = parts.iter().position(|p| p.0 == from).unwrap_or(0);
                 let bone = Bone {
-                    parent: (id != 0).then_some(0),
-                    local: at,
-                    world: at,
+                    parent: (id != 0).then_some(parent as u8),
+                    local: Mat4::from_translation(
+                        rest - if id == 0 { Vec3::ZERO } else { parts[parent].1 },
+                    ),
+                    world: Mat4::from_translation(rest),
                 };
                 (bone, id)
             })
@@ -367,10 +376,11 @@ fn convert(name: &str, raw: Raw, glow: &[usize], game: &Game) -> Result<Vec<Asse
     }
     let names: Vec<_> = rows.into_iter().map(|m| m.name).collect();
     let mut data = encode_layered_skin(&bones, &objects, &names, &ids, &BTreeMap::new(), &layers)?;
-    // Draw group 0 is always shown; GU switches others (a bowgun's long barrel is 1, its shield 2).
     let at = u32::from_le_bytes(data[0x30..0x34].try_into()?) as usize;
-    for i in 0..usize::from(u16::from_le_bytes([data[8], data[9]])) {
-        data[at + 48 * i + 4] = 0;
+    let count = usize::from(u16::from_le_bytes([data[8], data[9]]));
+    ensure!(count == groups.len(), "unexpected number of meshes");
+    for (i, group) in groups.into_iter().enumerate() {
+        data[at + 48 * i + 4] = group;
     }
     assets.push(Asset {
         name: name.to_owned(),
