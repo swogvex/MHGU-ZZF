@@ -1,5 +1,5 @@
 diff --git a/plugins/frontier-maps/src/lib.rs b/plugins/frontier-maps/src/lib.rs
-index 10626d8..9a0bca2 100644
+index 10626d8..595bbcd 100644
 --- a/plugins/frontier-maps/src/lib.rs
 +++ b/plugins/frontier-maps/src/lib.rs
 @@ -13,16 +13,58 @@ const MAPS: &[Map] = &[Map {
@@ -57,10 +57,10 @@ index 10626d8..9a0bca2 100644
 +    names: [
 +        Some(c"Great Forest Peak"),
 +        Some(c"Great Forest Peak"),
-+        Some(c"Cime de la Grande Forêt"),
-+        Some(c"Cima del Gran Bosque"),
-+        Some(c"Gipfel des Großen Waldes"),
-+        Some(c"Cima della Grande Foresta"),
++        Some(c"Cime de la forêt"),
++        Some(c"Cima del bosque"),
++        Some(c"Waldgipfel"),
++        Some(c"Cima del bosco"),
 +        Some(c"Great Forest Peak"),
 +        Some(c"大森林頂峰"),
 +        Some(c"大森林顶峰"),
@@ -6051,7 +6051,7 @@ index 08c5b8d..9ce78d1 100644
      }
      if group == 3 {
 diff --git a/plugins/mhgu-sdk-runtime/src/species/mod.rs b/plugins/mhgu-sdk-runtime/src/species/mod.rs
-index 8c9aadc..1b0e7a6 100644
+index 8c9aadc..98332e1 100644
 --- a/plugins/mhgu-sdk-runtime/src/species/mod.rs
 +++ b/plugins/mhgu-sdk-runtime/src/species/mod.rs
 @@ -14,6 +14,7 @@ use mhgu_sdk::{
@@ -6062,7 +6062,29 @@ index 8c9aadc..1b0e7a6 100644
  mod custom;
  mod hunt;
  pub(crate) mod icon;
-@@ -298,6 +299,7 @@ unsafe extern "C" fn register_species(raw: *const SpeciesRegistration) -> i32 {
+@@ -127,10 +128,19 @@ unsafe extern "C" fn register_species(raw: *const SpeciesRegistration) -> i32 {
+                     continue;
+                 }
+                 let s = unsafe { CStr::from_ptr(ptr) };
+-                if s.is_empty() || s.to_str().is_err() {
++                let Ok(text) = s.to_str() else {
++                    return 2;
++                };
++                // Frontier's title of its strongest monsters, which ZZF also has in lower ranks. The
++                // plugins give it in English to every European language.
++                let text = ["Supremacy ", "霸種", "霸种"]
++                    .iter()
++                    .find_map(|title| text.strip_prefix(title))
++                    .unwrap_or(text);
++                if text.is_empty() {
+                     return 2;
+                 }
+-                *dst = Some(s.into());
++                *dst = CString::new(text).ok();
+                 any = true;
+             }
+             if !any {
+@@ -298,6 +308,7 @@ unsafe extern "C" fn register_species(raw: *const SpeciesRegistration) -> i32 {
          let base = forge::mem::text_addr();
          forge::install_hook!(base, index);
          hunt::install(base);

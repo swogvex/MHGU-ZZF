@@ -42,7 +42,7 @@ ZZF se queda en estas versiones a propósito: solo pasa a una nueva después de 
 | Equipo de Voljang | armas 13530, 24735, 24741, 24750 y 24756, y la Accel Axe propia de ZZF, 50400; armaduras 11877 y 11878 |
 | Equipo de Doragyurosu | armas 10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917, 14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300 y 24690, armaduras 10634, 10635, 12117 y 12118 |
 | Equipo de Zinogre | Tonfa 50170 y la Accel Axe propia de ZZF, 50401 |
-| Mapas | 70 (Ruinas antiguas), 71 (Ruinas del fuerte), 72 (arena volcánica) y 73 (Cima del Gran Bosque) |
+| Mapas | 70 (Ruinas antiguas), 71 (Ruinas del fuerte), 72 (arena volcánica) y 73 (Cima del bosque) |
 | Misiones | 11000001 a 11000003, 11000007 a 11000009, 11000011 y 11000012, y las propias de ZZF, 11020011 a 11020013 |
 | Estilos Extreme | estilos 10 a 15: gran espada, espadas dobles, espada larga, hacha espada, espada y escudo, lanza pistola |
 

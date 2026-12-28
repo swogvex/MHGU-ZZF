@@ -102,7 +102,7 @@ Un wyvern pálido que hace caer rayos negros del cielo. En Frontier es su forma 
 
 No se puede capturar.
 
-**Dónde vive:** en la Cima del Gran Bosque de Frontier, con su propio campamento.
+**Dónde vive:** en la Cima del bosque de Frontier, con su propio campamento.
 
 **Materiales**
 

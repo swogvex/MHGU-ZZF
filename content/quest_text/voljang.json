@@ -186,25 +186,25 @@
       "title": "La foudre noire",
       "client": "Bûcheron grelottant",
       "objective": "Tuer 1 Doragyurosu",
-      "description": "J'étais monté à la Cime de la Grande\nForêt pour un bon tronc. Et la foudre\nest tombée, noire ! Une wyverne vert\npâle l'a suivie : un Doragyurosu. J'ai\nlaissé là-haut ma hache, mon tronc et\nune botte. Ramenez la paix. Et la\nbotte."
+      "description": "J'étais monté à la Cime de la forêt\npour un bon tronc. Et la foudre est\ntombée, noire ! Une wyverne vert pâle\nl'a suivie : un Doragyurosu. J'ai\nlaissé là-haut ma hache, mon tronc et\nune botte. Ramenez la paix. Et la\nbotte."
     },
     "spa": {
       "title": "Relámpago oscuro",
       "client": "Leñador tembloroso",
       "objective": "Abate un Doragyurosu",
-      "description": "Subí a la Cima del Gran Bosque a por un\nbuen tronco. Entonces cayó un rayo. ¡Un\nrayo negro! Con él bajó un wyvern de\ncolor verde pálido: un Doragyurosu.\nAllí dejé el hacha, el tronco y una\nbota. Tráeme la paz, cazador. Y la\nbota."
+      "description": "Subí a la Cima del bosque a por un buen\ntronco. Entonces cayó un rayo. ¡Un rayo\nnegro! Con él bajó un wyvern de color\nverde pálido: un Doragyurosu. Allí dejé\nel hacha, el tronco y una bota. Tráeme\nla paz, cazador. Y la bota."
     },
     "ger": {
       "title": "Dunkler Blitz",
       "client": "Zitternder Holzfäller",
       "objective": "Erlege einen Doragyurosu.",
-      "description": "Ich wollte nur einen guten Stamm vom\nGipfel des Großen Waldes. Da schlug ein\nBlitz ein. Ein schwarzer! Mit ihm kam\nein blassgrüner Wyvern: ein\nDoragyurosu. Axt, Stamm und ein Stiefel\nliegen noch dort. Bring mir Frieden,\nJäger. Und den Stiefel."
+      "description": "Ich wollte nur einen guten Stamm vom\nWaldgipfel. Da schlug ein Blitz ein.\nEin schwarzer! Mit ihm kam ein\nblassgrüner Wyvern: ein Doragyurosu.\nAxt, Stamm und ein Stiefel liegen noch\ndort. Bring mir Frieden, Jäger. Und den\nStiefel."
     },
     "ita": {
       "title": "Fulmine oscuro",
       "client": "Taglialegna tremante",
       "objective": "Uccidi un Doragyurosu",
-      "description": "Ero salito sulla Cima della Grande\nForesta per un buon tronco. Poi è\ncaduto un fulmine. Un fulmine nero! Con\nesso è sceso un wyvern verde pallido:\nun Doragyurosu. Lassù ho lasciato\nl'ascia, il tronco e uno stivale.\nPortami la pace. E lo stivale."
+      "description": "Ero salito sulla Cima del bosco per un\nbuon tronco. Poi è caduto un fulmine.\nUn fulmine nero! Con esso è sceso un\nwyvern verde pallido: un Doragyurosu.\nLassù ho lasciato l'ascia, il tronco e\nuno stivale. Portami la pace. E lo\nstivale."
     },
     "chT": {
       "title": "漆黑的閃電",
@@ -230,25 +230,25 @@
       "title": "Le silence de la cime",
       "client": "Ornithologue de la Guilde",
       "objective": "Tuer 1 Doragyurosu",
-      "description": "Dix ans que je compte les oiseaux de la\nCime de la Grande Forêt. Ce matin,\naucun. Un Doragyurosu y a fait son nid,\net la nuit ses ailes brillent d'un\ntonnerre sombre. Chassez cet orage du\nciel, que je puisse compter à nouveau."
+      "description": "Dix ans que je compte les oiseaux de la\nCime de la forêt. Ce matin, aucun. Un\nDoragyurosu y a fait son nid, et la\nnuit ses ailes brillent d'un tonnerre\nsombre. Chassez cet orage du ciel, que\nje puisse compter à nouveau."
     },
     "spa": {
       "title": "La cima se quedó muda",
       "client": "Observador de aves",
       "objective": "Abate un Doragyurosu",
-      "description": "Llevo diez años contando las aves de la\nCima del Gran Bosque. Esta mañana no he\nvisto ni una. Un Doragyurosu ha hecho\nallí su nido, y de noche sus alas\nbrillan con un trueno oscuro. Limpia el\ncielo de esa tormenta y podré volver a\ncontar."
+      "description": "Llevo diez años contando las aves de la\nCima del bosque. Esta mañana no he\nvisto ni una. Un Doragyurosu ha hecho\nallí su nido, y de noche sus alas\nbrillan con un trueno oscuro. Limpia el\ncielo de esa tormenta y podré volver a\ncontar."
     },
     "ger": {
       "title": "Der stumme Gipfel",
       "client": "Vogelkundler der Gilde",
       "objective": "Erlege einen Doragyurosu.",
-      "description": "Zehn Jahre lang zählte ich die Vögel\nauf dem Gipfel des Großen Waldes. Heute\nfrüh war es keiner. Ein Doragyurosu\nnistet dort, und nachts glühen seine\nFlügel vor dunklem Donner. Vertreibe\ndiesen Sturm, damit ich wieder zählen\nkann."
+      "description": "Zehn Jahre lang zählte ich die Vögel\nauf dem Waldgipfel. Heute früh war es\nkeiner. Ein Doragyurosu nistet dort,\nund nachts glühen seine Flügel vor\ndunklem Donner. Vertreibe diesen Sturm,\ndamit ich wieder zählen kann."
     },
     "ita": {
       "title": "La cima è muta",
       "client": "Ornitologo della Gilda",
       "objective": "Uccidi un Doragyurosu",
-      "description": "Da dieci anni conto gli uccelli della\nCima della Grande Foresta. Stamattina,\nnessuno. Un Doragyurosu ha fatto lì il\nnido, e di notte le sue ali brillano di\nun tuono oscuro. Scaccia quella\ntempesta dal cielo, così potrò contare\ndi nuovo."
+      "description": "Da dieci anni conto gli uccelli della\nCima del bosco. Stamattina, nessuno. Un\nDoragyurosu ha fatto lì il nido, e di\nnotte le sue ali brillano di un tuono\noscuro. Scaccia quella tempesta dal\ncielo, così potrò contare di nuovo."
     },
     "chT": {
       "title": "寂靜的山頂",
