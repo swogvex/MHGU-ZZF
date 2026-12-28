@@ -40,12 +40,13 @@ ZZF stays on these versions on purpose: it moves to a newer one only after testi
 | Tonfa | weapon type 17, weapons 4353 and 4354, and ZZF's own in 50000 to 50299 |
 | Accel Axe | weapon type 18, weapons 4609 to 4611 and 4865 to 4867 |
 | Voljang's gear | weapons 13530, 24735, 24741, 24750 and 24756, and ZZF's own Accel Axe 50400, armour sets 11877 and 11878 |
+| Doragyurosu's gear | weapons 10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917, 14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300 and 24690 |
 | Zinogre's gear | Tonfa 50170 and ZZF's own Accel Axe 50401 |
 | Maps | 70 (Ancient Ruins), 71 (Fortress Ruins) and 72 (volcanic arena) |
 | Quests | 11000001 to 11000003, 11000011 and 11000012, and ZZF's own 11020011 to 11020013 |
 | Extreme styles | styles 10 to 15: Great Sword, Dual Blades, Long Sword, Switch Axe, Sword & Shield, Gunlance |
 
-Except for ZZF's own weapons, maps and quests and Voljang's gear, these are mhgu-mods' numbers, so its saves and ZZF's agree on them. mhgu-mods alone does not know ZZF's own gear: do not play a save that has it without ZZF. Weapons and items are kept in the save folder in `mhgu-sdk-<slot>.json`, beside the game's save; the armour is in the game's own save, so follow [UNINSTALL.md](UNINSTALL.md) before you remove ZZF.
+Except for ZZF's own weapons, maps and quests and the gear of Voljang and Doragyurosu, these are mhgu-mods' numbers, so its saves and ZZF's agree on them. mhgu-mods alone does not know ZZF's own gear: do not play a save that has it without ZZF. Weapons and items are kept in the save folder in `mhgu-sdk-<slot>.json`, beside the game's save; the armour is in the game's own save, so follow [UNINSTALL.md](UNINSTALL.md) before you remove ZZF.
 
 ## Not tested
 

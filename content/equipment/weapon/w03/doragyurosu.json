@@ -1,0 +1,182 @@
+{
+  "weapon": 3,
+  "archive": "arc\\frontier\\dora_lance",
+  "equipments": [
+    {
+      "id": 15054,
+      "rarity": 5,
+      "name": {
+        "default": "Dark Thunder Lance",
+        "fre": "Lance du tonnerre noir",
+        "spa": "Lanza trueno oscuro",
+        "ger": "Dunkeldonner-Lanze",
+        "ita": "Lancia tuono oscuro",
+        "chT": "冥雷槍",
+        "chS": "冥雷枪"
+      },
+      "details": {
+        "default": "A black bolt that was made to stand\nstill. It still wants to fall.",
+        "fre": "Un éclair noir figé dans la forge.\nIl rêve encore de tomber.",
+        "spa": "Un rayo negro obligado a estarse\nquieto. Aún tiene ganas de caer.",
+        "ger": "Ein schwarzer Blitz, zum Stillstehen\ngezwungen. Er will noch fallen.",
+        "ita": "Un fulmine nero costretto a stare\nfermo. Vuole ancora cadere.",
+        "chT": "被迫靜止的黑色閃電。\n它仍渴望落下。",
+        "chS": "被迫静止的黑色闪电。\n它仍渴望落下。"
+      },
+      "price": 9000,
+      "element": 4,
+      "sound_request": 32,
+      "sound_material": 0,
+      "model": "weapon\\dora\\wf578",
+      "offhand_model": "weapon\\dora\\wf578_off",
+      "forge_recipe": {
+        "materials": [
+          [22958, 3],
+          [22955, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 15,
+          "element_value": 16,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [22958, 4],
+              [22955, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 15,
+          "element_value": 19,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [22960, 2],
+              [22961, 1],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 15,
+          "element_value": 22,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [22961, 3],
+              [22962, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "affinity": 15,
+          "element_value": 25,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 15057,
+      "rarity": 7,
+      "name": {
+        "default": "Dark Zhenniao Lance",
+        "fre": "Lance du Zhenniao noir",
+        "spa": "Lanza Zhenniao oscuro",
+        "ger": "Dunkle Zhenniao-Lanze",
+        "ita": "Lancia Zhenniao oscuro",
+        "chT": "冥雷槍【毒鳥】",
+        "chS": "冥雷枪【毒鸟】"
+      },
+      "details": {
+        "default": "The feathers of the Zhenniao poison\nwine. Its point needs no wine.",
+        "fre": "Les plumes du Zhenniao gâtent le vin.\nSa pointe se passe de vin.",
+        "spa": "Las plumas del Zhenniao envenenan el\nvino. A su punta no le hace falta.",
+        "ger": "Zhenniao-Federn vergiften Wein.\nDiese Spitze braucht keinen Wein.",
+        "ita": "Le piume dello Zhenniao avvelenano il\nvino. La punta non ne ha bisogno.",
+        "chT": "以其羽浸酒可奪命。\n此槍之鋒，無須酒。",
+        "chS": "以其羽浸酒可夺命。\n此枪之锋，无须酒。"
+      },
+      "price": 20000,
+      "element": 4,
+      "sound_request": 32,
+      "sound_material": 0,
+      "model": "weapon\\dora\\wf579",
+      "offhand_model": "weapon\\dora\\wf579_off",
+      "forge_recipe": {
+        "materials": [
+          [32816, 3],
+          [32820, 2],
+          [330, 4]
+        ]
+      },
+      "derived_from": {
+        "from": 15054,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [32816, 3],
+            [32820, 2],
+            [330, 4]
+          ]
+        }
+      },
+      "levels": [
+        {
+          "attack": 250,
+          "affinity": 30,
+          "element_value": 30,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [32816, 5],
+              [32820, 3],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 280,
+          "affinity": 30,
+          "element_value": 34,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [22963, 3],
+              [25423, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "affinity": 30,
+          "element_value": 38,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

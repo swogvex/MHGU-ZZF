@@ -1,0 +1,144 @@
+{
+  "weapon": 8,
+  "archive": "arc\\frontier\\dora_sa",
+  "equipments": [
+    {
+      "id": 24690,
+      "rarity": 7,
+      "name": {
+        "default": "Darkbolt Switch Axe",
+        "fre": "Morpho-hache foudre noire",
+        "spa": "Hacha espada rayo oscuro",
+        "ger": "Dunkelblitz-Morph-Axt",
+        "ita": "Spadascia folgore nera",
+        "chT": "冥雷斬擊斧",
+        "chS": "冥雷斩击斧"
+      },
+      "details": {
+        "default": "White mane, black storm. The axe\ngrowls and the sword answers.",
+        "fre": "Crinière blanche, orage noir. La\nhache gronde et l'épée répond.",
+        "spa": "Melena blanca, tormenta negra. El\nhacha gruñe y la espada responde.",
+        "ger": "Weiße Mähne, schwarzer Sturm. Die\nAxt knurrt, das Schwert antwortet.",
+        "ita": "Criniera bianca, tempesta nera.\nL'ascia ringhia, la spada risponde.",
+        "chT": "白鬃，黑嵐。\n斧低吼，劍回應。",
+        "chS": "白鬃，黑岚。\n斧低吼，剑回应。"
+      },
+      "price": 7500,
+      "element": 4,
+      "bin_type": 1,
+      "sound_request": 44,
+      "sound_material": 1,
+      "model": "weapon\\dora\\wi699",
+      "pwl": {
+        "gmk_mot_no": 20
+      },
+      "forge_recipe": {
+        "materials": [
+          [22954, 3],
+          [22956, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 10,
+          "element_value": 18,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [22954, 4],
+              [22956, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 10,
+          "element_value": 21,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [22960, 2],
+              [22961, 1],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 15,
+          "element_value": 25,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [22961, 3],
+              [22962, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 15,
+          "element_value": 28,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [32816, 3],
+              [32820, 2],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 25,
+          "element_value": 32,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [32816, 5],
+              [32820, 3],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 285,
+          "affinity": 25,
+          "element_value": 36,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [22963, 3],
+              [25423, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 25,
+          "element_value": 39,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

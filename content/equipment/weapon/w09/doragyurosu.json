@@ -1,0 +1,191 @@
+{
+  "weapon": 9,
+  "archive": "arc\\frontier\\dora_gunlance",
+  "equipments": [
+    {
+      "id": 15090,
+      "rarity": 5,
+      "name": {
+        "default": "Dark Thunder Gunlance",
+        "fre": "Lancecanon tonnerre noir",
+        "spa": "Lanza pist. trueno osc.",
+        "ger": "Dunkeldonner-Gewehrlanze",
+        "ita": "Lancia-fucile tuono osc.",
+        "chT": "冥雷銃槍",
+        "chS": "冥雷铳枪"
+      },
+      "details": {
+        "default": "A storm loaded into a barrel. Keep\nyour face away from the vents.",
+        "fre": "Un orage chargé dans un canon.\nGardez le visage loin des évents.",
+        "spa": "Una tormenta metida en un cañón.\nAparta la cara de las toberas.",
+        "ger": "Ein Sturm, in ein Rohr geladen.\nGesicht weg von den Schlitzen!",
+        "ita": "Una tempesta caricata in una canna.\nTieni il viso lontano dagli sfiati.",
+        "chT": "把暴風裝進砲管。\n臉請離排氣口遠一點。",
+        "chS": "把暴风装进炮管。\n脸请离排气口远一点。"
+      },
+      "price": 9000,
+      "element": 4,
+      "shoot_type": 2,
+      "sound_request": 12,
+      "sound_material": 0,
+      "model": "weapon\\dora\\wf580",
+      "offhand_model": "weapon\\dora\\wf580_off",
+      "forge_recipe": {
+        "materials": [
+          [22954, 3],
+          [22958, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 10,
+          "element_value": 14,
+          "shoot_level": 1,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [22954, 4],
+              [22958, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 10,
+          "element_value": 17,
+          "shoot_level": 1,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [22960, 2],
+              [22961, 1],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 10,
+          "element_value": 20,
+          "shoot_level": 2,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [22961, 3],
+              [22962, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "affinity": 10,
+          "element_value": 23,
+          "shoot_level": 2,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 15093,
+      "rarity": 7,
+      "name": {
+        "default": "Dark Suzaku Gunlance",
+        "fre": "Lancecanon Suzaku noir",
+        "spa": "Lanza pistola Suzaku",
+        "ger": "Suzaku-Gewehrlanze",
+        "ita": "Lancia-fucile Suzaku",
+        "chT": "冥雷銃槍【朱雀】",
+        "chS": "冥雷铳枪【朱雀】"
+      },
+      "details": {
+        "default": "Suzaku guards the south. With this,\nthe other three sides are safe too.",
+        "fre": "Suzaku garde le sud. Avec elle, les\ntrois autres côtés sont sûrs aussi.",
+        "spa": "Suzaku guarda el sur. Con ella, los\notros tres lados también lo están.",
+        "ger": "Suzaku wacht im Süden. Damit sind\nauch die anderen Seiten sicher.",
+        "ita": "Suzaku veglia a sud. Con questa sono\nal sicuro anche gli altri lati.",
+        "chT": "朱雀鎮守南方。\n有它在手，其餘三方亦安。",
+        "chS": "朱雀镇守南方。\n有它在手，其余三方亦安。"
+      },
+      "price": 20000,
+      "element": 4,
+      "shoot_type": 2,
+      "sound_request": 12,
+      "sound_material": 0,
+      "model": "weapon\\dora\\wf581",
+      "offhand_model": "weapon\\dora\\wf581_off",
+      "forge_recipe": {
+        "materials": [
+          [32816, 3],
+          [32820, 2],
+          [330, 4]
+        ]
+      },
+      "derived_from": {
+        "from": 15090,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [32816, 3],
+            [32820, 2],
+            [330, 4]
+          ]
+        }
+      },
+      "levels": [
+        {
+          "attack": 250,
+          "affinity": 30,
+          "element_value": 27,
+          "shoot_level": 3,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [32816, 5],
+              [32820, 3],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 275,
+          "affinity": 30,
+          "element_value": 30,
+          "shoot_level": 3,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [22963, 3],
+              [25423, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 300,
+          "affinity": 30,
+          "element_value": 34,
+          "shoot_level": 4,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

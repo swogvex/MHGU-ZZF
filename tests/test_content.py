@@ -7,6 +7,8 @@ from itertools import pairwise
 from pathlib import Path
 from typing import Any
 
+import pytest
+
 CONTENT = Path(__file__).resolve().parent.parent / "content"
 MAX_ROWS = 9  # rows under a heading on a control page
 MAX_LINE = 38  # the smithy box (CONTRIBUTING.md, "Text and languages")
@@ -16,7 +18,11 @@ MAX_STYLE_LINE = 39  # the Change Style box
 LANGUAGES = {"default", "fre", "spa", "ger", "ita", "chT", "chS"}
 COLOURS, FULL_BAR = 7, 450  # of a sharpness bar
 GREEN, WHITE = 3, 5  # red is 0
-HIGH_RANK, G_RANK = (5, 6), (7, 8)  # rarities of materials, from 0 as GU stores them
+LOW_RANK, HIGH_RANK, G_RANK = (
+    (4,),
+    (5, 6),
+    (7, 8),
+)  # rarities of materials, from 0 as GU stores them
 G4, FULL = 4, 100  # the reward rank of G-star 4; what a reward group's weights add up to
 MAX_QUEST_LINES = 7
 LOW_RANK_RARITY = 3  # these start in Low Rank, where GU has almost no blue
@@ -48,7 +54,12 @@ def test_every_weapon_has_its_own_id_and_text_in_every_language() -> None:
     # game classes: 10000 + Frontier's number (Heavy Bowgun, Dual Blades, Long Sword, Horn, Axe)
     voljang = [13530, 24735, 24741, 24750, 24756]
     accel_axes = [50400, 50401]  # ZZF's own designs, one per monster
-    assert sorted(ids) == prototypes + voljang + tonfas + magnet_spikes + accel_axes
+    doragyurosu = [
+        *(10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917),
+        *(14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300, 24690),
+    ]
+    classes = sorted(voljang + doragyurosu)
+    assert sorted(ids) == prototypes + classes + tonfas + magnet_spikes + accel_axes
 
 
 def test_every_weapon_level_costs_materials_and_hits_harder() -> None:
@@ -74,14 +85,23 @@ def top_colour(level: dict[str, Any]) -> tuple[int, int]:
 
 def test_every_upgrade_improves_the_sharpness_and_loses_nothing() -> None:
     for path in sorted((CONTENT / "equipment" / "weapon").rglob("*.json")):
-        for weapon in json.loads(path.read_text(encoding="utf-8"))["equipments"]:
+        weapons = json.loads(path.read_text(encoding="utf-8"))["equipments"]
+        becomes_another = {x["derived_from"]["from"] for x in weapons if "derived_from" in x}
+        for weapon in weapons:
             levels = weapon["levels"]
             for key in ("slots", "affinity", "element_value"):
                 values = [level.get(key, 0) for level in levels]
                 assert values == sorted(values), (weapon["id"], key)
-            if path.parent.name == "w04":  # no sharpness: each level loads as much or more
+            if path.parent.name in ("w04", "w06"):  # no sharpness: each level loads as much or more
                 loads = [level["load_shell_count"] for level in levels]
                 assert all(a <= b for x, y in pairwise(loads) for a, b in zip(x, y, strict=True))
+                for level, load in zip(
+                    levels, loads, strict=True
+                ):  # no shot with an empty magazine
+                    usable = zip(level["load_enable_shell"], load, strict=True)
+                    assert all(count for enabled, count in usable if enabled), weapon["id"]
+                continue
+            if path.parent.name == "w10":
                 continue
             for level in levels:
                 bounds = level["sharpness"]
@@ -91,12 +111,13 @@ def test_every_upgrade_improves_the_sharpness_and_loses_nothing() -> None:
             assert tops == sorted(set(tops)), weapon["id"]
             if weapon["rarity"] <= LOW_RANK_RARITY:
                 assert tops[0][0] <= GREEN, weapon["id"]
-            assert tops[-1][0] >= WHITE, weapon["id"]  # all of them end in G Rank
+            if weapon["id"] not in becomes_another:
+                assert tops[-1][0] >= WHITE, weapon["id"]  # all of them end in G Rank
 
 
-def used_ranks(recipes: list[dict[str, Any]]) -> set[int]:
-    """The rarities of the Voljang materials these recipes ask for."""
-    file = json.loads((CONTENT / "item" / "voljang.json").read_text(encoding="utf-8"))
+def used_ranks(recipes: list[dict[str, Any]], monster: str = "voljang") -> set[int]:
+    """The rarities of the monster's materials these recipes ask for."""
+    file = json.loads((CONTENT / "item" / f"{monster}.json").read_text(encoding="utf-8"))
     rarity = {item["id"]: item["rarity"] for item in file["items"]}
     return {rarity[i] for recipe in recipes for i, _ in recipe["materials"] if i in rarity}
 
@@ -107,6 +128,35 @@ def test_voljang_weapons_ask_for_the_parts_of_their_rank() -> None:
         recipes = [weapon["forge_recipe"], *(x["upgrade_recipe"] for x in weapon["levels"][:-1])]
         assert used_ranks(recipes[:2]) <= set(HIGH_RANK), path
         assert used_ranks(recipes[2:]) <= set(G_RANK), path
+
+
+def test_doragyurosu_weapons_climb_the_three_ranks() -> None:
+    files = sorted((CONTENT / "equipment" / "weapon").rglob("doragyurosu.json"))
+    classes = (0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12)
+    assert [path.parent.name for path in files] == [f"w{number:02}" for number in classes]
+    for path in files:
+        weapons = json.loads(path.read_text(encoding="utf-8"))["equipments"]
+        recipes = [
+            recipe
+            for weapon in weapons
+            for recipe in (
+                weapon["forge_recipe"],
+                *(level["upgrade_recipe"] for level in weapon["levels"][:-1]),
+            )
+        ]
+        ranks = (LOW_RANK, LOW_RANK, HIGH_RANK, HIGH_RANK, G_RANK, G_RANK, G_RANK)
+        for recipe, rank in zip(recipes, ranks, strict=True):
+            used = used_ranks([recipe], "doragyurosu")
+            assert used and used <= set(rank), (path, recipe)
+        attack = [level["attack"] for weapon in weapons for level in weapon["levels"]]
+        assert attack == sorted(set(attack)), path
+        if len(weapons) > 1:  # the first weapon, at its last level, becomes the second
+            first, second = weapons
+            assert second["derived_from"] == {
+                "from": first["id"],
+                "level": len(first["levels"]),
+                "recipe": second["forge_recipe"],
+            }
 
 
 def test_zinogre_weapons_ask_for_the_parts_of_their_rank() -> None:
@@ -175,26 +225,44 @@ def test_every_style_has_text_and_controls_in_every_language() -> None:
         assert all(0 < len(x) <= MAX_LINE for x in text.values()), source
 
 
-def test_voljang_items_quests_and_rewards_fit_the_game() -> None:
-    def table(name: str) -> Any:
-        return json.loads((CONTENT / name / "voljang.json").read_text(encoding="utf-8"))
+ITEM_LANGUAGES = LANGUAGES - {"default"} | {"eng"}  # the SDK's item tables name English
 
-    languages = LANGUAGES - {"default"} | {"eng"}  # the SDK's item tables name English
-    items = {item["id"]: item for item in table("item")["items"]}
+
+@pytest.mark.parametrize(
+    ("monster", "numbers", "ranks"),
+    [
+        ("voljang", [31714, *range(33346, 33360)], HIGH_RANK + G_RANK),
+        (
+            "doragyurosu",
+            [*range(22954, 22964), 25423, 26114, 32816, 32820],
+            LOW_RANK + HIGH_RANK + G_RANK,
+        ),
+    ],
+)
+def test_materials_fit_the_game(monster: str, numbers: list[int], ranks: tuple[int, ...]) -> None:
+    path = CONTENT / "item" / f"{monster}.json"
+    items = json.loads(path.read_text(encoding="utf-8"))["items"]
     # mhgu-mods' own numbers for these materials: a save keeps them, so they never move
-    assert sorted(items) == [31714, *range(33346, 33360)]
-    for item in items.values():
-        assert item["rarity"] in HIGH_RANK + G_RANK
+    assert sorted(item["id"] for item in items) == numbers
+    for item in items:
+        assert item["rarity"] in ranks
         for text, lines, latin, chinese in (
             (item["name"], 1, 25, 8),
             (item["description"], 3, 36, 17),
         ):
-            assert set(text) == languages
+            assert set(text) == ITEM_LANGUAGES
             for language, value in text.items():
                 rows = value.split("\n")
                 assert len(rows) <= lines, value
                 limit = chinese if language[:2] == "ch" else latin
                 assert all(0 < len(row) <= limit for row in rows), value
+
+
+def test_voljang_quests_and_rewards_fit_the_game() -> None:
+    def table(name: str) -> Any:
+        return json.loads((CONTENT / name / "voljang.json").read_text(encoding="utf-8"))
+
+    items = {item["id"]: item for item in table("item")["items"]}
     quests = {quest["quest_id"]: quest for quest in table("quest")["quests"]}
     assert {number: quest["star"] for number, quest in quests.items()} == {
         11000001: 3,
@@ -207,7 +275,7 @@ def test_voljang_items_quests_and_rewards_fit_the_game() -> None:
         11020013: 14,
     }
     for texts in table("quest_text").values():
-        assert set(texts) == languages
+        assert set(texts) == ITEM_LANGUAGES
         for language, text in texts.items():
             rows = text["description"].split("\n")
             assert len(rows) <= MAX_QUEST_LINES and all(

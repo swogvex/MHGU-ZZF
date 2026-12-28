@@ -1,0 +1,368 @@
+{
+  "items": [
+    {
+      "id": 22954,
+      "rarity": 4,
+      "max_carry": 99,
+      "sell_price": 1600,
+      "icon_type": 50,
+      "icon_color": 10,
+      "name": {
+        "eng": "Dora Carapace",
+        "fre": "Carapace Dora",
+        "spa": "Caparazón de Dora",
+        "ger": "Dora-Panzer",
+        "ita": "Dora: corazza",
+        "chT": "冥雷龍的甲殼",
+        "chS": "冥雷龙的甲壳"
+      },
+      "description": {
+        "eng": "Black plate from a Doragyurosu.\nHold it to your ear and you can\nhear a far-off storm.",
+        "fre": "Plaque noire de Doragyurosu.\nCollez-y l'oreille: on y entend\nun orage lointain.",
+        "spa": "Placa negra de un Doragyurosu.\nAcércala al oído y oirás una\ntormenta lejana.",
+        "ger": "Schwarze Platte eines\nDoragyurosu. Am Ohr hört man\nein fernes Gewitter.",
+        "ita": "Placca nera di Doragyurosu.\nAccostala all'orecchio: si sente\nun temporale lontano.",
+        "chT": "冥雷龍的黑色甲殼。\n貼近耳邊，\n能聽見遠方的雷聲。",
+        "chS": "冥雷龙的黑色甲壳。\n贴近耳边，\n能听见远方的雷声。"
+      }
+    },
+    {
+      "id": 22955,
+      "rarity": 4,
+      "max_carry": 99,
+      "sell_price": 1400,
+      "icon_type": 9,
+      "icon_color": 10,
+      "name": {
+        "eng": "Dora Scale",
+        "fre": "Écaille Dora",
+        "spa": "Escama de Dora",
+        "ger": "Dora-Schuppe",
+        "ita": "Dora: scaglia",
+        "chT": "冥雷龍的鱗",
+        "chS": "冥雷龙的鳞"
+      },
+      "description": {
+        "eng": "Dark scale with a cold shine.\nCarry several and your hair\nwill stand on end.",
+        "fre": "Écaille sombre au reflet froid.\nPortez-en plusieurs et vos\ncheveux se dresseront.",
+        "spa": "Escama oscura de brillo frío.\nLleva varias y se te pondrá el\npelo de punta.",
+        "ger": "Dunkle Schuppe, kühler Glanz.\nMit mehreren davon stehen dir\ndie Haare zu Berge.",
+        "ita": "Scaglia scura dal lucore freddo.\nPortane parecchie e ti si\nrizzeranno i capelli.",
+        "chT": "泛著冷光的暗色鱗片。\n帶上幾片，\n頭髮便會根根豎起。",
+        "chS": "泛着冷光的暗色鳞片。\n带上几片，\n头发便会根根竖起。"
+      }
+    },
+    {
+      "id": 22956,
+      "rarity": 4,
+      "max_carry": 99,
+      "sell_price": 2400,
+      "icon_type": 13,
+      "icon_color": 10,
+      "name": {
+        "eng": "Dora Tail",
+        "fre": "Queue Dora",
+        "spa": "Cola de Dora",
+        "ger": "Dora-Schweif",
+        "ita": "Dora: coda",
+        "chT": "冥雷龍的尾巴",
+        "chS": "冥雷龙的尾巴"
+      },
+      "description": {
+        "eng": "It draws circles in the air\njust before the black lightning\nfalls. Even now it twitches.",
+        "fre": "Elle trace des cercles dans\nl'air avant la foudre noire.\nElle remue encore.",
+        "spa": "Dibuja círculos en el aire justo\nantes del rayo negro. Todavía se\nmueve un poco.",
+        "ger": "Er zieht Kreise, kurz bevor der\nschwarze Blitz fällt. Noch jetzt\nzuckt er.",
+        "ita": "Disegna cerchi nell'aria prima\ndel fulmine nero. Si muove\nancora un poco.",
+        "chT": "黑雷落下之前，\n它會在空中畫圈。\n至今仍微微抽動。",
+        "chS": "黑雷落下之前，\n它会在空中画圈。\n至今仍微微抽动。"
+      }
+    },
+    {
+      "id": 22957,
+      "rarity": 4,
+      "max_carry": 99,
+      "sell_price": 1500,
+      "icon_type": 10,
+      "icon_color": 10,
+      "name": {
+        "eng": "Dora Claw",
+        "fre": "Griffe Dora",
+        "spa": "Garra de Dora",
+        "ger": "Dora-Klaue",
+        "ita": "Dora: artiglio",
+        "chT": "冥雷龍的爪",
+        "chS": "冥雷龙的爪"
+      },
+      "description": {
+        "eng": "It can grip a cliff in a gale.\nThe tip is burnt from guiding\nso much lightning.",
+        "fre": "Elle tient la falaise en pleine\ntempête. La foudre en a brûlé\nla pointe.",
+        "spa": "Se agarra al risco en pleno\nvendaval. La punta está quemada\nde tanto guiar rayos.",
+        "ger": "Sie hält im Sturm am Fels. Die\nSpitze ist verbrannt von all den\nBlitzen.",
+        "ita": "Si aggrappa alla rupe in piena\nburrasca. La punta è bruciata\ndai fulmini.",
+        "chT": "狂風中也能抓牢崖壁。\n爪尖因引雷無數\n而焦黑。",
+        "chS": "狂风中也能抓牢崖壁。\n爪尖因引雷无数\n而焦黑。"
+      }
+    },
+    {
+      "id": 22958,
+      "rarity": 4,
+      "max_carry": 99,
+      "sell_price": 2800,
+      "icon_type": 10,
+      "icon_color": 1,
+      "name": {
+        "eng": "Dora Horn",
+        "fre": "Corne Dora",
+        "spa": "Cuerno de Dora",
+        "ger": "Dora-Horn",
+        "ita": "Dora: corno",
+        "chT": "冥雷龍的角",
+        "chS": "冥雷龙的角"
+      },
+      "description": {
+        "eng": "The horn that calls the storm.\nSmiths ask you to leave it\noutside the workshop.",
+        "fre": "La corne qui appelle l'orage.\nLes forgerons demandent de la\nlaisser dehors.",
+        "spa": "El cuerno que llama a la\ntormenta. En la herrería piden\nque lo dejes fuera.",
+        "ger": "Das Horn, das den Sturm ruft.\nSchmiede bitten darum, es vor\nder Tür zu lassen.",
+        "ita": "Il corno che chiama la tempesta.\nI fabbri chiedono di lasciarlo\nfuori dalla bottega.",
+        "chT": "呼喚暴風的角。\n鐵匠總會請你\n把它留在門外。",
+        "chS": "呼唤暴风的角。\n铁匠总会请你\n把它留在门外。"
+      }
+    },
+    {
+      "id": 22959,
+      "rarity": 4,
+      "max_carry": 99,
+      "sell_price": 2000,
+      "icon_type": 12,
+      "icon_color": 10,
+      "name": {
+        "eng": "Dora Wing",
+        "fre": "Aile Dora",
+        "spa": "Ala de Dora",
+        "ger": "Dora-Flügel",
+        "ita": "Dora: ala",
+        "chT": "冥雷龍的翼",
+        "chS": "冥雷龙的翼"
+      },
+      "description": {
+        "eng": "Tough membrane that blocks out\nthe sun. The veins glow at\nnight.",
+        "fre": "Membrane solide qui cache le\nsoleil. Ses veines luisent\nla nuit.",
+        "spa": "Membrana dura que tapa el sol.\nDe noche le brillan las venas.",
+        "ger": "Zähe Haut, die die Sonne\nverdeckt. Nachts leuchten\nihre Adern.",
+        "ita": "Membrana robusta che oscura il\nsole. Di notte le vene\nsplendono.",
+        "chT": "足以遮蔽太陽的堅韌翼膜。\n入夜後，\n血脈會發出微光。",
+        "chS": "足以遮蔽太阳的坚韧翼膜。\n入夜后，\n血脉会发出微光。"
+      }
+    },
+    {
+      "id": 22960,
+      "rarity": 6,
+      "max_carry": 99,
+      "sell_price": 4800,
+      "icon_type": 22,
+      "icon_color": 10,
+      "name": {
+        "eng": "Dora Marrow",
+        "fre": "Moelle Dora",
+        "spa": "Médula de Dora",
+        "ger": "Dora-Mark",
+        "ita": "Dora: midollo",
+        "chT": "冥雷龍的髓",
+        "chS": "冥雷龙的髓"
+      },
+      "description": {
+        "eng": "Thick and dark as ink. Stir it\nand small sparks rise to the\nsurface.",
+        "fre": "Épaisse et noire comme l'encre.\nRemuée, elle libère de petites\nétincelles.",
+        "spa": "Espesa y negra como la tinta. Si\nla remueves, suben pequeñas\nchispas.",
+        "ger": "Zäh und schwarz wie Tinte. Beim\nRühren steigen kleine Funken\nauf.",
+        "ita": "Denso e nero come inchiostro.\nMescolandolo salgono piccole\nscintille.",
+        "chT": "濃黑如墨。\n攪動時，\n細小火花便會浮起。",
+        "chS": "浓黑如墨。\n搅动时，\n细小火花便会浮起。"
+      }
+    },
+    {
+      "id": 22961,
+      "rarity": 6,
+      "max_carry": 99,
+      "sell_price": 5200,
+      "icon_type": 11,
+      "icon_color": 7,
+      "name": {
+        "eng": "Dora Mane",
+        "fre": "Crinière Dora",
+        "spa": "Melena de Dora",
+        "ger": "Dora-Mähne",
+        "ita": "Dora: criniera",
+        "chT": "冥雷龍的鬃毛",
+        "chS": "冥雷龙的鬃毛"
+      },
+      "description": {
+        "eng": "White hair around the neck. It\nstood on end all its life and\nsees no reason to stop.",
+        "fre": "Poils blancs du cou. Hérissés\ntoute une vie, ils ne comptent\npas changer.",
+        "spa": "Pelo blanco del cuello. Estuvo\nerizado toda la vida y no piensa\ncambiar.",
+        "ger": "Weißes Halshaar. Es stand ein\nLeben lang zu Berge und hört\nnicht damit auf.",
+        "ita": "Pelo bianco del collo. È stato\nritto tutta la vita e non\nintende smettere.",
+        "chT": "頸上的白毛。\n一輩子都豎著，\n如今也不打算躺下。",
+        "chS": "颈上的白毛。\n一辈子都竖着，\n如今也不打算躺下。"
+      }
+    },
+    {
+      "id": 22962,
+      "rarity": 6,
+      "max_carry": 99,
+      "sell_price": 14000,
+      "icon_type": 22,
+      "icon_color": 1,
+      "name": {
+        "eng": "Dora Jewel",
+        "fre": "Joyau Dora",
+        "spa": "Joya de Dora",
+        "ger": "Dora-Juwel",
+        "ita": "Dora: gemma",
+        "chT": "冥雷龍的寶玉",
+        "chS": "冥雷龙的宝玉"
+      },
+      "description": {
+        "eng": "A storm turned to stone. If you\nstare long enough, a tiny black\nbolt crosses it.",
+        "fre": "Un orage changé en pierre. À la\nfixer, on voit passer un petit\néclair noir.",
+        "spa": "Una tormenta hecha piedra. Si la\nmiras un rato, la cruza un rayo\nnegro diminuto.",
+        "ger": "Ein Sturm, zu Stein geworden.\nWer lange schaut, sieht einen\nwinzigen schwarzen Blitz.",
+        "ita": "Una tempesta fatta pietra. A\nfissarla, la attraversa un\nminuscolo fulmine nero.",
+        "chT": "凝成石頭的暴風。\n凝視片刻，\n便有細小黑雷掠過。",
+        "chS": "凝成石头的暴风。\n凝视片刻，\n便有细小黑雷掠过。"
+      }
+    },
+    {
+      "id": 32816,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 50,
+      "icon_color": 10,
+      "name": {
+        "eng": "Dora Immortal Shell",
+        "fre": "Carapace immort. Dora",
+        "spa": "Capar. inmortal Dora",
+        "ger": "Ewiger Dora-Panzer",
+        "ita": "Dora: guscio eterno",
+        "chT": "冥雷龍的不死殼",
+        "chS": "冥雷龙的不死壳"
+      },
+      "description": {
+        "eng": "Struck by its own lightning\nthousands of times, and never\nonce cracked.",
+        "fre": "Frappée mille fois par sa propre\nfoudre, elle ne s'est jamais\nfendue.",
+        "spa": "Su propio rayo la golpeó miles\nde veces y nunca se agrietó.",
+        "ger": "Tausendmal vom eigenen Blitz\ngetroffen und nie zersprungen.",
+        "ita": "Colpito mille volte dal proprio\nfulmine, non si è mai\nincrinato.",
+        "chT": "被自己的雷擊中千萬次，\n卻從未裂開。",
+        "chS": "被自己的雷击中千万次，\n却从未裂开。"
+      }
+    },
+    {
+      "id": 32820,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 8000,
+      "icon_type": 10,
+      "icon_color": 10,
+      "name": {
+        "eng": "Dora Perish Claw",
+        "fre": "Griffe fatale Dora",
+        "spa": "Garra mortal de Dora",
+        "ger": "Dora-Todesklaue",
+        "ita": "Dora: artiglio letale",
+        "chT": "冥雷龍的滅爪",
+        "chS": "冥雷龙的灭爪"
+      },
+      "description": {
+        "eng": "Whatever it touched did not get\nup again. Wear thick gloves.\nTwo pairs.",
+        "fre": "Ce qu'elle a touché ne s'est pas\nrelevé. Mettez des gants épais.\nDeux paires.",
+        "spa": "Lo que tocó no volvió a\nlevantarse. Usa guantes gruesos.\nMejor dos pares.",
+        "ger": "Was sie traf, stand nicht mehr\nauf. Dicke Handschuhe tragen.\nZwei Paar.",
+        "ita": "Ciò che ha toccato non si è più\nrialzato. Usa guanti spessi.\nDue paia.",
+        "chT": "被它碰過的，\n再也沒有站起來。\n請戴兩層厚手套。",
+        "chS": "被它碰过的，\n再也没有站起来。\n请戴两层厚手套。"
+      }
+    },
+    {
+      "id": 22963,
+      "rarity": 8,
+      "max_carry": 99,
+      "sell_price": 12000,
+      "icon_type": 22,
+      "icon_color": 1,
+      "name": {
+        "eng": "Dora Proof",
+        "fre": "Preuve Dora",
+        "spa": "Prueba de Dora",
+        "ger": "Dora-Beweis",
+        "ita": "Dora: prova",
+        "chT": "冥雷龍之證",
+        "chS": "冥雷龙之证"
+      },
+      "description": {
+        "eng": "Given only to those who watched\nthe black sky open and stayed\non their feet.",
+        "fre": "Pour ceux qui ont vu s'ouvrir le\nciel noir et sont restés\ndebout.",
+        "spa": "Solo para quien vio abrirse el\ncielo negro y siguió en pie.",
+        "ger": "Nur für jene, die den schwarzen\nHimmel aufreißen sahen und\nstehen blieben.",
+        "ita": "Solo per chi ha visto aprirsi il\ncielo nero ed è rimasto in\npiedi.",
+        "chT": "只授予親見黑天開裂\n而仍屹立不倒之人。",
+        "chS": "只授予亲见黑天开裂\n而仍屹立不倒之人。"
+      }
+    },
+    {
+      "id": 25423,
+      "rarity": 8,
+      "max_carry": 99,
+      "sell_price": 10000,
+      "icon_type": 9,
+      "icon_color": 10,
+      "name": {
+        "eng": "Dora Sup. Scale",
+        "fre": "Écaille sup. Dora",
+        "spa": "Escama sup. de Dora",
+        "ger": "Dora-Prachtschuppe",
+        "ita": "Dora: scaglia sup.",
+        "chT": "冥雷龍的焦鱗",
+        "chS": "冥雷龙的焦鳞"
+      },
+      "description": {
+        "eng": "Scorched black by its own power\nat its peak. It is still warm.",
+        "fre": "Noircie par sa propre puissance\nà son apogée. Elle est encore\ntiède.",
+        "spa": "Ennegrecida por su propio poder\nen su apogeo. Sigue tibia.",
+        "ger": "Von der eigenen Kraft schwarz\ngebrannt. Sie ist noch warm.",
+        "ita": "Annerita dalla propria forza al\nculmine. È ancora tiepida.",
+        "chT": "巔峰之時\n被自身之力燒焦。\n至今餘溫未散。",
+        "chS": "巅峰之时\n被自身之力烧焦。\n至今余温未散。"
+      }
+    },
+    {
+      "id": 26114,
+      "rarity": 8,
+      "max_carry": 99,
+      "sell_price": 10000,
+      "icon_type": 22,
+      "icon_color": 1,
+      "name": {
+        "eng": "Sup. Blood",
+        "fre": "Sang suprême",
+        "spa": "Sangre suprema",
+        "ger": "Erhabenes Blut",
+        "ita": "Sangue supremo",
+        "chT": "鮮烈的沸血",
+        "chS": "鲜烈的沸血"
+      },
+      "description": {
+        "eng": "Blood of a monster at the height\nof its strength. It boils\nwithout any fire.",
+        "fre": "Sang d'un monstre au sommet de\nsa force. Il bout sans feu.",
+        "spa": "Sangre de un monstruo en la\ncumbre de su fuerza. Hierve sin\nfuego.",
+        "ger": "Blut eines Monsters auf dem\nGipfel seiner Kraft. Es kocht\nohne Feuer.",
+        "ita": "Sangue di un mostro al culmine\ndella forza. Bolle senza\nfuoco.",
+        "chT": "魔物全盛時期的血。\n無火自沸。",
+        "chS": "魔物全盛时期的血。\n无火自沸。"
+      }
+    }
+  ]
+}

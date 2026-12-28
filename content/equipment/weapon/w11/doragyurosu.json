@@ -1,0 +1,182 @@
+{
+  "weapon": 11,
+  "archive": "arc\\frontier\\dora_db",
+  "equipments": [
+    {
+      "id": 14887,
+      "rarity": 5,
+      "name": {
+        "default": "Dark Thunder Sabers",
+        "fre": "Sabres du tonnerre noir",
+        "spa": "Sables trueno oscuro",
+        "ger": "Dunkeldonner-Säbel",
+        "ita": "Sciabole tuono oscuro",
+        "chT": "冥雷雙劍",
+        "chS": "冥雷双剑"
+      },
+      "details": {
+        "default": "One long, one curved like a claw.\nBoth of them hum before the rain.",
+        "fre": "L'un est long, l'autre tel une griffe.\nIls bourdonnent avant la pluie.",
+        "spa": "Uno largo y otro curvo como garra.\nLos dos zumban antes de la lluvia.",
+        "ger": "Einer lang, einer krumm wie Krallen.\nBeide summen vor dem Regen.",
+        "ita": "Una lunga, l'altra curva da artiglio.\nEntrambe ronzano prima del temporale.",
+        "chT": "一長一彎，彎者如爪。\n下雨之前，雙劍會低鳴。",
+        "chS": "一长一弯，弯者如爪。\n下雨之前，双剑会低鸣。"
+      },
+      "price": 9000,
+      "element": 4,
+      "sound_request": 160,
+      "sound_material": 0,
+      "model": "weapon\\dora\\wf574",
+      "offhand_model": "weapon\\dora\\wf574_off",
+      "forge_recipe": {
+        "materials": [
+          [22955, 3],
+          [22959, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 115,
+          "affinity": 10,
+          "element_value": 12,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [22955, 4],
+              [22959, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 130,
+          "affinity": 10,
+          "element_value": 15,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [22960, 2],
+              [22961, 1],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 170,
+          "affinity": 10,
+          "element_value": 17,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [22961, 3],
+              [22962, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 10,
+          "element_value": 20,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 14890,
+      "rarity": 7,
+      "name": {
+        "default": "Dark Garuda Sabers",
+        "fre": "Sabres de Garuda noir",
+        "spa": "Sables Garuda oscuro",
+        "ger": "Dunkle Garuda-Säbel",
+        "ita": "Sciabole Garuda oscuro",
+        "chT": "冥雷雙劍【金翅鳥】",
+        "chS": "冥雷双剑【金翅鸟】"
+      },
+      "details": {
+        "default": "Garuda hunts serpents. In your hands\nthese sabers are not so picky.",
+        "fre": "Garuda chasse les serpents. Entre vos\nmains, ils mordent toute proie.",
+        "spa": "Garuda caza serpientes. En tus manos,\nestos sables no son tan exigentes.",
+        "ger": "Garuda jagt Schlangen. In deiner\nHand sind sie nicht so wählerisch.",
+        "ita": "Garuda caccia serpenti. In mano tua\nnon fanno troppe distinzioni.",
+        "chT": "金翅鳥只獵蛇。\n在你手中，雙劍來者不拒。",
+        "chS": "金翅鸟只猎蛇。\n在你手中，双剑来者不拒。"
+      },
+      "price": 20000,
+      "element": 4,
+      "sound_request": 160,
+      "sound_material": 0,
+      "model": "weapon\\dora\\wf575",
+      "offhand_model": "weapon\\dora\\wf575_off",
+      "forge_recipe": {
+        "materials": [
+          [32816, 3],
+          [32820, 2],
+          [330, 4]
+        ]
+      },
+      "derived_from": {
+        "from": 14887,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [32816, 3],
+            [32820, 2],
+            [330, 4]
+          ]
+        }
+      },
+      "levels": [
+        {
+          "attack": 245,
+          "affinity": 25,
+          "element_value": 23,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [32816, 5],
+              [32820, 3],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 270,
+          "affinity": 25,
+          "element_value": 26,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [22963, 3],
+              [25423, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 295,
+          "affinity": 25,
+          "element_value": 28,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

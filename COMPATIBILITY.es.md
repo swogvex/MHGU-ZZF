@@ -40,12 +40,13 @@ ZZF se queda en estas versiones a propósito: solo pasa a una nueva después de 
 | Tonfa | tipo de arma 17, armas 4353 y 4354, y las propias de ZZF entre 50000 y 50299 |
 | Accel Axe | tipo de arma 18, armas 4609 a 4611 y 4865 a 4867 |
 | Equipo de Voljang | armas 13530, 24735, 24741, 24750 y 24756, y la Accel Axe propia de ZZF, 50400; armaduras 11877 y 11878 |
+| Equipo de Doragyurosu | armas 10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917, 14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300 y 24690 |
 | Equipo de Zinogre | Tonfa 50170 y la Accel Axe propia de ZZF, 50401 |
 | Mapas | 70 (Ruinas antiguas), 71 (Ruinas del fuerte) y 72 (arena volcánica) |
 | Misiones | 11000001 a 11000003, 11000011 y 11000012, y las propias de ZZF, 11020011 a 11020013 |
 | Estilos Extreme | estilos 10 a 15: gran espada, espadas dobles, espada larga, hacha espada, espada y escudo, lanza pistola |
 
-Salvo las armas, los mapas y las misiones propios de ZZF y el equipo de Voljang, son los números de mhgu-mods, así que en ellos sus partidas y las de ZZF coinciden. mhgu-mods solo no conoce el equipo propio de ZZF: no juegues sin ZZF una partida que lo tenga. Las armas y los objetos se guardan en la carpeta de partidas en `mhgu-sdk-<hueco>.json`, junto a la partida del juego; las armaduras van en la propia partida del juego, así que sigue [UNINSTALL.es.md](UNINSTALL.es.md) antes de quitar ZZF.
+Salvo las armas, los mapas y las misiones propios de ZZF y el equipo de Voljang y Doragyurosu, son los números de mhgu-mods, así que en ellos sus partidas y las de ZZF coinciden. mhgu-mods solo no conoce el equipo propio de ZZF: no juegues sin ZZF una partida que lo tenga. Las armas y los objetos se guardan en la carpeta de partidas en `mhgu-sdk-<hueco>.json`, junto a la partida del juego; las armaduras van en la propia partida del juego, así que sigue [UNINSTALL.es.md](UNINSTALL.es.md) antes de quitar ZZF.
 
 ## Sin probar
 

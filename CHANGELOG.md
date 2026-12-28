@@ -10,6 +10,7 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 
 - **Howling Zinogre alone**, in three hunts: "A Howl in the Ruins" (Hub 3★, ZZF's first Low Rank hunt), "The Storm That Walks" (Hub 7★) and "Where Thunder Is Born" (Pub G★4). Its health and attack follow the game's own quests of the same rank.
 - **The Ancient Ruins**, Frontier's third map in ZZF, with its whole camp. `MAKE-PLAYER-FILES.bat` makes it too.
+- **Doragyurosu's weapons:** twelve classes, 22 weapons of Frontier with the Dragon element. Ten classes start in Low Rank and turn into a stronger weapon in G Rank; the Long Sword and the Switch Axe keep one look for seven levels. They ask for his own materials, which are new too.
 - Low Rank materials of the game's Zinogre, from its breaks, its carves and its 3★ quest.
 - **A third Palico when you hunt alone**, offline or alone in an online room: the next free one of your Palico list joins your two. It follows you in the villages too, and earns the same experience and friendship as your first Palico. The reward screen shows what each of the three brought back, one colour each, with the money and the level-up of the third too. With other hunters the game's own rule stays: one Palico each for two hunters, none for three or four.
 - **Drink on the move:** hold the stick while you drink and the hunter keeps walking, or running at three quarters of the speed. It works with every item you drink.

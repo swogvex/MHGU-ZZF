@@ -1,0 +1,196 @@
+{
+  "weapon": 10,
+  "archive": "arc\\frontier\\dora_bow",
+  "equipments": [
+    {
+      "id": 10956,
+      "rarity": 5,
+      "name": {
+        "default": "Vipio Darkbolt Bow",
+        "fre": "Arc Vipio noir",
+        "spa": "Arco Vipio oscuro",
+        "ger": "Vipio-Schattenbogen",
+        "ita": "Arco Vipio oscuro",
+        "chT": "冥雷弓【白枕鶴】",
+        "chS": "冥雷弓【白枕鹤】"
+      },
+      "details": {
+        "default": "Strung with a crane's patience.\nThe string hums before it is drawn.",
+        "fre": "Tendu avec la patience d'une grue.\nLa corde vibre avant le tir.",
+        "spa": "Tiene la paciencia de una grulla.\nLa cuerda zumba antes de tensarla.",
+        "ger": "Mit Kranichgeduld gespannt. Die\nSehne summt vor dem Zug.",
+        "ita": "Teso con la pazienza di una gru.\nLa corda vibra prima del tiro.",
+        "chT": "帶著鶴的耐心上弦。\n弦未拉，聲已起。",
+        "chS": "带着鹤的耐心上弦。\n弦未拉，声已起。"
+      },
+      "price": 9000,
+      "element": 4,
+      "sound_request": 3,
+      "sound_material": 0,
+      "model": "weapon\\dora\\wf590",
+      "offhand_model": "weapon\\dora\\wf590_off",
+      "forge_recipe": {
+        "materials": [
+          [22957, 3],
+          [22956, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 10,
+          "slots": 0,
+          "element_value": 10,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [7, 2, 8, 13],
+          "coatings": [1, 1, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1],
+          "upgrade_recipe": {
+            "materials": [
+              [22957, 4],
+              [22956, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 10,
+          "slots": 0,
+          "element_value": 13,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [7, 2, 8, 13],
+          "coatings": [1, 1, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1],
+          "upgrade_recipe": {
+            "materials": [
+              [22960, 2],
+              [22961, 1],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 10,
+          "slots": 1,
+          "element_value": 17,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [7, 2, 8, 13],
+          "coatings": [1, 1, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1],
+          "upgrade_recipe": {
+            "materials": [
+              [22961, 3],
+              [22962, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "affinity": 10,
+          "slots": 1,
+          "element_value": 20,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [7, 2, 8, 13],
+          "coatings": [1, 1, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1]
+        }
+      ]
+    },
+    {
+      "id": 10959,
+      "rarity": 7,
+      "name": {
+        "default": "True Shokaku Darkbolt Bow",
+        "fre": "Vrai arc Shokaku",
+        "spa": "Arco Shokaku genuino",
+        "ger": "Wahrer Shokaku-Bogen",
+        "ita": "Vero arco Shokaku",
+        "chT": "真冥雷弓【翔鶴】",
+        "chS": "真冥雷弓【翔鹤】"
+      },
+      "details": {
+        "default": "A soaring crane that never lands.\nIts arrows do that in its place.",
+        "fre": "Une grue qui ne se pose jamais.\nSes flèches le font pour elle.",
+        "spa": "Una grulla que nunca se posa. Sus\nflechas lo hacen por ella.",
+        "ger": "Ein Kranich, der niemals landet.\nSeine Pfeile tun es für ihn.",
+        "ita": "Una gru che non si posa mai.\nLo fanno le frecce al suo posto.",
+        "chT": "永不落地的翔鶴。\n落地的是它的箭。",
+        "chS": "永不落地的翔鹤。\n落地的是它的箭。"
+      },
+      "price": 20000,
+      "element": 4,
+      "sound_request": 3,
+      "sound_material": 0,
+      "model": "weapon\\dora\\wf591",
+      "offhand_model": "weapon\\dora\\wf591_off",
+      "forge_recipe": {
+        "materials": [
+          [32816, 3],
+          [32820, 2],
+          [330, 4]
+        ]
+      },
+      "derived_from": {
+        "from": 10956,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [32816, 3],
+            [32820, 2],
+            [330, 4]
+          ]
+        }
+      },
+      "levels": [
+        {
+          "attack": 255,
+          "affinity": 25,
+          "slots": 1,
+          "element_value": 22,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [8, 3, 9, 13],
+          "coatings": [1, 1, 1, 0, 1, 1, 0, 0, 1, 0, 1, 1],
+          "upgrade_recipe": {
+            "materials": [
+              [32816, 5],
+              [32820, 3],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 280,
+          "affinity": 25,
+          "slots": 1,
+          "element_value": 24,
+          "arc_shot": 0,
+          "charge_levels": 4,
+          "charge_shots": [8, 3, 9, 13],
+          "coatings": [1, 1, 1, 0, 1, 1, 0, 0, 1, 0, 1, 1],
+          "upgrade_recipe": {
+            "materials": [
+              [22963, 3],
+              [25423, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "affinity": 25,
+          "slots": 2,
+          "element_value": 27,
+          "arc_shot": 0,
+          "charge_levels": 4,
+          "charge_shots": [8, 3, 9, 13],
+          "coatings": [1, 1, 1, 0, 1, 1, 0, 0, 1, 0, 1, 1]
+        }
+      ]
+    }
+  ]
+}

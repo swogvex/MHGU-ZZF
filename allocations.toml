@@ -275,7 +275,7 @@ source = "[DE] notes/items-append.md: rItemData holds 2991 records (2977..2990 D
 space = "sdk_item"
 by = "mhgu-mods"
 range = [20000, 39999]
-source = "mhgu-mods bb7437a, docs/content-ids.md: 20000 + Frontier's item ID; Voljang 31714 and 33346-33359 (content/item/voljang.json)"
+source = "mhgu-mods bb7437a, docs/content-ids.md: 20000 + Frontier's item ID; Voljang 31714 and 33346-33359 (content/item/voljang.json); Doragyurosu 22954-22963, 25423, 26114, 32816 and 32820 (content/item/doragyurosu.json)"
 
 [[taken]]
 space = "sdk_quest"
@@ -287,7 +287,7 @@ source = "mhgu-mods bb7437a, docs/content-ids.md: its Frontier quests; Howling Z
 space = "sdk_weapon"
 by = "mhgu-mods"
 range = [0, 49999]
-source = "mhgu-mods bb7437a, tools/weapon_ids.py: below 256 GU's own; 4097-4867 its prototypes; 10000-49999 its ranges, partly used. ZZF follows its rule 10000 + Frontier's number for Voljang's weapons: 13530, 24735, 24741, 24750, 24756 (content/equipment/weapon/)"
+source = "mhgu-mods bb7437a, tools/weapon_ids.py: below 256 GU's own; 4097-4867 its prototypes; 10000-49999 its ranges, partly used. ZZF follows its rule 10000 + Frontier's number for Voljang's weapons: 13530, 24735, 24741, 24750, 24756, and Doragyurosu's: 10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917, 14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300, 24690 (content/equipment/weapon/)"
 
 [[taken]]
 space = "sdk_armor"
