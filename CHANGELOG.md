@@ -11,7 +11,7 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 - **Howling Zinogre alone**, in three hunts: "A Howl in the Ruins" (Hub 3★, ZZF's first Low Rank hunt), "The Storm That Walks" (Hub 7★) and "Where Thunder Is Born" (Pub G★4). Its health and attack follow the game's own quests of the same rank.
 - **The Ancient Ruins**, Frontier's third map in ZZF, with its whole camp. `MAKE-PLAYER-FILES.bat` makes it too.
 - **Doragyurosu**, the pale wyvern of the black lightning, in three hunts: "Dark Lightning" (Hub 3★), "The Peak Fell Silent" (Hub 7★) and "Thunder From the Underworld" (Pub G★4), with Howling Zinogre's health and attack. Its breaks, carves and quests give his own materials, stronger ones in each rank.
-- **The Great Forest Peak**, Frontier's fourth map in ZZF, with its whole camp, made by `MAKE-PLAYER-FILES.bat` too.
+- **The Great Forest Peak**, Frontier's fourth map in ZZF, with a round forest tent for a camp, made by `MAKE-PLAYER-FILES.bat` too.
 - **Doragyurosu's weapons:** twelve classes, 22 weapons of Frontier with the Dragon element. Ten classes start in Low Rank and turn into a stronger weapon in G Rank; the Long Sword and the Switch Axe keep one look for seven levels. They ask for his own materials, which are new too.
 - **Doragyurosu's armour:** two sets of Frontier, each for Blademasters and Gunners and for both bodies. Veldora is High Rank (Focus and Dragon attack or resistance) and grows into G Rank; Doragyurosu Z is G Rank, for critical hits. Doragyurosu Z's long hair, tassets and shoulder wing swing as you move.
 - Low Rank materials of the game's Zinogre, from its breaks, its carves and its 3★ quest.

@@ -26,6 +26,7 @@ from prepare_voljang import (
     RUINS,
     SPOT,
     SUPPLIES,
+    TEXTURE,
     VOLCANO,
     VOLJANG,
     ZINOGRE,
@@ -246,6 +247,19 @@ def test_doragyurosu_stands_on_the_peak_and_keeps_its_breaks() -> None:
 def test_quests_away_from_the_heat_get_no_cool_drinks(number: int) -> None:
     box = struct.pack("<8x2H", 1716, 3) + bytes(156)
     assert change(f"quest\\supp\\supp_{number}", SUPPLIES, box) == box
+
+
+def test_doragyurosu_s_pale_tones_come_down_and_his_reds_stay() -> None:
+    head = b"TEX\0" + bytes(8) + bytes([1, 7, 1, 0]) + struct.pack("<II", 12, 0)
+    skin = head + bytes([255, 255, 255, 9, 240, 60, 0, 8, 200, 180, 100, 7])
+    name = "enemy\\em110\\em110_09\\tex\\em110_09_"
+    assert change(name + "04", TEXTURE, skin) == head + bytes(
+        [166, 166, 166, 9, 240, 60, 0, 8, 173, 155, 86, 7]
+    )
+    assert change(name + "06", TEXTURE, skin) == skin  # his flash
+    assert change("effect\\frontier_em110_09\\t0", TEXTURE, skin) == skin
+    with pytest.raises(ValueError, match="texture"):
+        change(name + "04", TEXTURE, skin[:14] + b"\2" + skin[15:])
 
 
 def test_a_quest_archive_must_be_whole_and_voljang_s() -> None:

@@ -9924,10 +9924,10 @@ index fbec93a..fd227eb 100644
 -| GU 材质 | `mrl::encode_stage` 写入受光 `MaterialStd`（`0x5fb0ebe4`）、无光照 `MaterialConstant`（`0x23823d1b`）及混合、深度与光栅化状态。`StageUvAnim` 写入 MRL v0x22 的 `CBMaterial`（`0x6c801214`，`target = 0x85008d01`）UV 动画 |
 +The formats are those of [mhfz-resource](../mhfz-resource/README.md) and [mhgu-resource](../../crates/mhgu-resource).
 diff --git a/tools/mhfz-stage-port/src/main.rs b/tools/mhfz-stage-port/src/main.rs
-index 6e35653..cd1becf 100644
+index 6e35653..5b1c6db 100644
 --- a/tools/mhfz-stage-port/src/main.rs
 +++ b/tools/mhfz-stage-port/src/main.rs
-@@ -1,8 +1,9 @@
+@@ -1,15 +1,16 @@
 -//! Convert MHF-Z Ancient Ruins (`st460` camp + `st461` boss arena) into an
 -//! independent MHGU 1.4 custom stage (`m70` by default) on top of typed
 -//! `mhfz-resource` and `mhgu-resource` codecs.
@@ -9941,7 +9941,15 @@ index 6e35653..cd1becf 100644
  use glam::{EulerRot, Mat3, Mat4, Vec2, Vec3};
  use mhfz_resource::{
      fmod::{
-@@ -39,14 +40,139 @@ use std::{
+         ADDRESS_WORD, BLEND_OP_WORD, COLOR_SOURCE_WORD, CULL_WORD, Component, DEST_BLEND_WORD,
+         FOG_WORD, FaceGroup, Faces, Fmod, Object, SRC_BLEND_WORD, UV_MATRIX_WORD,
+     },
+-    hits::Hits,
++    hits::{Hits, HitsTriangle},
+     image as mhf_image,
+     stage::{NsoArchive, NsoMeta, NsoPlacement, NsoSubObject, StagePac, read_map_txb_png},
+ };
+@@ -39,14 +40,264 @@ use std::{
  
  const LANGUAGES: [&str; 7] = ["eng", "fre", "ger", "ita", "spa", "chS", "chT"];
  
@@ -9950,12 +9958,39 @@ index 6e35653..cd1becf 100644
 -const A00_SHIFT: [f32; 3] = [-11250.0, 0.0, -11000.0];
 -/// Translation centering MHF-Z `st461` Arena (`X: 3273..12815, Z: 3811..13000`) around `(0, 0, 0)`.
 -const A01_SHIFT: [f32; 3] = [-8044.0, 0.0, -8600.0];
-+/// st460 lends its furniture to the camps that have none. NSO 0x634: tent frame, tent, bed with rugs and barrels,
-+/// camp fire, their shadows, both chests.
-+const FURNITURE: [usize; 6] = [50, 51, 52, 53, 58, 59];
-+/// Those objects also hold things of other corners of st460. A piece is what lies inside
-+/// (min x, max x, min z, max z), and it moves this much in x and z.
-+type Furniture = &'static [([f32; 4], [f32; 2])];
++/// What a stage lends to a camp that has no furniture.
++struct Furniture {
++    stage: &'static str,
++    nso: u32,
++    /// Sub-objects of the NSO to bring; they may also hold things of other corners of their stage.
++    objects: &'static [usize],
++    pieces: &'static [Piece],
++    /// Shapes the hunter walks round, in the camp's own x and z; with none, the stage lends its walls.
++    blocks: &'static [&'static [[f32; 2]]],
++}
++
++/// What has its middle inside `area` (min x, max x, min z, max z), all of it under `top`, takes this size and turn
++/// (radians), then moves this much. The first piece that fits wins. Lent walls only look at `area`.
++struct Piece {
++    area: [f32; 4],
++    top: f32,
++    scale: f32,
++    turn: f32,
++    offset: [f32; 3],
++}
++
++impl Piece {
++    /// `shift` is what `point` has been moved already.
++    fn place(&self, point: Vec3, shift: Vec3) -> Vec3 {
++        let turned = |p: Vec3| self.turned(p) * self.scale;
++        turned(point) + (Vec3::from_array(self.offset) + (shift - turned(shift)))
++    }
++
++    fn turned(&self, p: Vec3) -> Vec3 {
++        let (sin, cos) = self.turn.sin_cos();
++        Vec3::new(p.x * cos + p.z * sin, p.y, p.z * cos - p.x * sin)
++    }
++}
 +
 +/// Where things are in a pair of Frontier stages, camp and arena, in their own x and z.
 +struct Layout {
@@ -9974,7 +10009,7 @@ index 6e35653..cd1becf 100644
 +    minimap: usize,
 +    land: [fn(u32, u32, [u8; 3]) -> bool; 2],
 +    crop: [PixelBounds; 2],
-+    furniture: Furniture,
++    furniture: Option<&'static Furniture>,
 +}
 +
 +/// `st460` and `st461`.
@@ -10007,7 +10042,7 @@ index 6e35653..cd1becf 100644
 +            max_y: 128.0,
 +        },
 +    ],
-+    furniture: &[],
++    furniture: None,
 +};
 +
 +/// `st459` and `st458`.
@@ -10038,19 +10073,38 @@ index 6e35653..cd1becf 100644
 +            max_y: 176.0,
 +        },
 +    ],
-+    furniture: &[
-+        ([11500.0, 13200.0, 8600.0, 10400.0], [-2727.0, -984.0]),
-+        ([13400.0, 13800.0, 9800.0, 10200.0], [-5090.0, -290.0]),
-+    ],
++    // Tent frame, tent, bed with rugs and barrels, camp fire, their shadows, both chests.
++    furniture: Some(&Furniture {
++        stage: "st460",
++        nso: 0x634,
++        objects: &[50, 51, 52, 53, 58, 59],
++        pieces: &[
++            Piece {
++                area: [11500.0, 13200.0, 8600.0, 10400.0],
++                top: f32::MAX,
++                scale: 1.0,
++                turn: 0.0,
++                offset: [-2727.0, 0.0, -984.0],
++            },
++            Piece {
++                area: [13400.0, 13800.0, 9800.0, 10200.0],
++                top: f32::MAX,
++                scale: 1.0,
++                turn: 0.0,
++                offset: [-5090.0, 0.0, -290.0],
++            },
++        ],
++        blocks: &[],
++    }),
 +};
 +
 +/// `st245` and `st246`.
 +const GREAT_FOREST_PEAK: Layout = Layout {
 +    shift: [[-10700.0, 0.0, -10000.0], [-10300.0, -653.0, -11300.0]],
-+    spawn: [([11080.0, 10050.0], 0x8000), ([12500.0, 12700.0], 0xA000)],
-+    bed: ([10324.0, 10180.0], 0xC000),
-+    supply_box: [11289.0, 9906.0],
-+    delivery_box: [11524.0, 10561.0],
++    spawn: [([11120.0, 9900.0], 0x8000), ([12500.0, 12700.0], 0xA000)],
++    bed: ([11347.0, 10200.0], 0x4000),
++    supply_box: [10890.0, 10160.0],
++    delivery_box: [10530.0, 9632.0],
 +    exit: [[10445.0, 8488.0], [10787.0, 8488.0], [0.0, 1.0]],
 +    boss: [10000.0, 10800.0],
 +    minimap: 45,
@@ -10072,12 +10126,91 @@ index 6e35653..cd1becf 100644
 +            max_y: 118.0,
 +        },
 +    ],
-+    furniture: &[
-+        ([11500.0, 13200.0, 8600.0, 10070.0], [-2023.0, 1084.0]),
-+        ([12500.0, 13200.0, 10070.0, 10400.0], [-1671.0, -359.0]),
-+        ([11500.0, 12500.0, 10070.0, 10400.0], [-321.0, 161.0]),
-+        ([13400.0, 13800.0, 9800.0, 10200.0], [-2470.0, 460.0]),
-+    ],
++    // The small round tent of a forest camp, whole on the ledge over the old water channel. The
++    // game's camera goes through walls: the bed stands outside, by the roots, and crates close the tent.
++    furniture: Some(&Furniture {
++        stage: "st322",
++        nso: 0xaa,
++        objects: &[2, 3],
++        pieces: &[
++            // The mat, flat on the tent's floor and partly under the bed.
++            Piece {
++                area: [6600.0, 8120.0, 8560.0, 9960.0],
++                top: 134.0,
++                scale: 0.8,
++                turn: 0.0,
++                offset: [4498.0, -106.0, 2640.0],
++            },
++            // The bed.
++            Piece {
++                area: [6870.0, 7405.0, 9419.0, 9818.0],
++                top: 205.0,
++                scale: 0.8,
++                turn: 1.865_757,
++                offset: [5797.7, -106.0, 17899.8],
++            },
++            // Two crates, another one and a barrel, in the doorway.
++            Piece {
++                area: [7700.0, 7800.0, 9530.0, 9700.0],
++                top: f32::MAX,
++                scale: 0.8,
++                turn: 0.0,
++                offset: [4297.0, -106.0, 2180.0],
++            },
++            Piece {
++                area: [7740.0, 7865.0, 9380.0, 9505.0],
++                top: f32::MAX,
++                scale: 0.8,
++                turn: 0.0,
++                offset: [4320.0, -106.0, 2414.0],
++            },
++            Piece {
++                area: [7810.0, 7945.0, 9640.0, 9765.0],
++                top: f32::MAX,
++                scale: 0.8,
++                turn: 0.0,
++                offset: [4321.0, -106.0, 2302.0],
++            },
++            // The tent, both chests and the rest.
++            Piece {
++                area: [6600.0, 8120.0, 8560.0, 9960.0],
++                top: f32::MAX,
++                scale: 0.8,
++                turn: 0.0,
++                offset: [4498.0, -106.0, 2640.0],
++            },
++        ],
++        blocks: &[
++            &[
++                [10684.0, 10144.0],
++                [10557.0, 10449.0],
++                [10252.0, 10576.0],
++                [9947.0, 10449.0],
++                [9820.0, 10144.0],
++                [9947.0, 9839.0],
++                [10252.0, 9712.0],
++                [10557.0, 9839.0],
++            ],
++            &[
++                [11392.0, 10010.0],
++                [11608.0, 10010.0],
++                [11608.0, 10390.0],
++                [11392.0, 10390.0],
++            ],
++            &[
++                [10846.0, 10088.0],
++                [10962.0, 10088.0],
++                [10962.0, 10240.0],
++                [10846.0, 10240.0],
++            ],
++            &[
++                [10470.0, 9556.0],
++                [10588.0, 9556.0],
++                [10588.0, 9704.0],
++                [10470.0, 9704.0],
++            ],
++        ],
++    }),
 +};
 +
 +/// Translation centering the volcanic arena (`st396`).
@@ -10088,7 +10221,7 @@ index 6e35653..cd1becf 100644
  const MINIMAP_HALF_SPAN: i16 = 10000;
  const OVERVIEW_HALF_SPAN: f32 = 15000.0;
  
-@@ -67,23 +193,6 @@ const EMPTY_PEL: [u8; 20] = [
+@@ -67,23 +318,6 @@ const EMPTY_PEL: [u8; 20] = [
      b'P', b'E', b'L', 0, 0x0f, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
  ];
  
@@ -10112,7 +10245,7 @@ index 6e35653..cd1becf 100644
  #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
  struct MatKey {
      nso_id: u32,
-@@ -147,9 +256,21 @@ fn sub_object_transform(
+@@ -147,9 +381,21 @@ fn sub_object_transform(
      area_shift: [f32; 3],
  ) -> (Mat4, Mat3) {
      let scl = Vec3::new(
@@ -10137,7 +10270,7 @@ index 6e35653..cd1becf 100644
      );
      let rot = Mat4::from_euler(
          EulerRot::ZYX,
-@@ -161,9 +282,21 @@ fn sub_object_transform(
+@@ -161,9 +407,21 @@ fn sub_object_transform(
  
      let inst = if let Some(p) = placement {
          let iscl = Vec3::new(
@@ -10162,7 +10295,7 @@ index 6e35653..cd1becf 100644
          );
          Mat4::from_translation(Vec3::from_array(p.pos)) * Mat4::from_scale(iscl)
      } else {
-@@ -190,8 +323,7 @@ fn classify_blend_and_lighting(
+@@ -190,8 +448,7 @@ fn classify_blend_and_lighting(
          return (StageBlendMode::Opaque, true, true, false);
      }
      let is_additive = sub.is_additive_override()
@@ -10172,7 +10305,7 @@ index 6e35653..cd1becf 100644
      let blend = if is_additive {
          StageBlendMode::Additive
      } else if is_water_scroll
-@@ -353,8 +485,16 @@ fn extrude_hull_outward_walls(hull: &[[f32; 2]], y_bot: f32, y_top: f32) -> Vec<
+@@ -353,8 +610,16 @@ fn extrude_hull_outward_walls(hull: &[[f32; 2]], y_bot: f32, y_top: f32) -> Vec<
          } else {
              (p0, p1)
          };
@@ -10191,7 +10324,7 @@ index 6e35653..cd1becf 100644
      }
      walls
  }
-@@ -438,9 +578,7 @@ fn patch_koware_sdl_template(
+@@ -438,9 +703,7 @@ fn patch_koware_sdl_template(
      write_u32s(&mut data, 2592, &[u32::from(area_idx), u32::from(area_idx)]); // mSdlSeReqArea
  
      let short_name = format!("m{map_id:02}a{area_idx:02}d-k{k:02}m01");
@@ -10202,7 +10335,7 @@ index 6e35653..cd1becf 100644
      data = retarget_fixed_ascii(
          data,
          &[
-@@ -600,7 +738,10 @@ fn build_area_collisions(
+@@ -600,7 +863,10 @@ fn build_area_collisions(
          raw_walkable.push(v);
          raw_ground.push((v, stage_index));
      }
@@ -10214,7 +10347,7 @@ index 6e35653..cd1becf 100644
  
      let mut wall_tris = Vec::new();
      let mut barrier_wall_tris = Vec::new();
-@@ -632,7 +773,10 @@ fn build_area_collisions(
+@@ -632,7 +898,10 @@ fn build_area_collisions(
          });
      }
      let destructibles = extract_nso_destructible_obstacles(pac, shift)?;
@@ -10226,7 +10359,7 @@ index 6e35653..cd1becf 100644
  
      // Keep destructible obstacle interiors walkable in `playable_grid` and `ground_sbc` so
      // hunters and monsters can traverse the footprint once `uKowareObj` disables SBC group `k`.
-@@ -667,8 +811,10 @@ fn build_area_collisions(
+@@ -667,8 +936,10 @@ fn build_area_collisions(
      );
      cam_tris.extend(cam_wall_tris);
  
@@ -10239,7 +10372,7 @@ index 6e35653..cd1becf 100644
      for obs in &destructibles {
          let mut ow = Vec::new();
          let mut oc = Vec::new();
-@@ -967,11 +1113,7 @@ fn resolve_cloud_dome_scroll_strips<'a>(
+@@ -967,11 +1238,7 @@ fn resolve_cloud_dome_scroll_strips<'a>(
                  dphi += std::f32::consts::TAU;
              }
              let du = uv1[0] - uv0[0];
@@ -10252,15 +10385,15 @@ index 6e35653..cd1becf 100644
                  continue;
              }
              let slope = du / dphi;
-@@ -1073,6 +1215,7 @@ fn convert_stage_area_visuals(
+@@ -1073,6 +1340,7 @@ fn convert_stage_area_visuals(
      map_id: u8,
      area_idx: u8,
      shift: [f32; 3],
-+    furniture: Furniture,
++    furniture: Option<&Furniture>,
      mrl_templates: &[&[u8]],
  ) -> Result<Vec<Asset>> {
      let prefix = format!("stage\\m{map_id:02}d\\m{map_id:02}a{area_idx:02}d");
-@@ -1084,6 +1227,7 @@ fn convert_stage_area_visuals(
+@@ -1084,6 +1352,7 @@ fn convert_stage_area_visuals(
          &stem,
          &stem,
          shift,
@@ -10268,7 +10401,7 @@ index 6e35653..cd1becf 100644
          mrl_templates,
          |_, nso| !nso.has_chunk_type(13),
      )
-@@ -1108,7 +1252,11 @@ fn convert_stage_area_destructibles(
+@@ -1108,7 +1377,11 @@ fn convert_stage_area_destructibles(
          let tex_stem = format!("m{map_id:02}a{area_idx:02}d-k{k:02}");
          // Author the breakable prop MOD in local coordinates around its XZ center so `uKowareModel`
          // places it at `mPos[0] = [cx, 0, cz]` and drops it to `[cx, -2000, cz]` on break.
@@ -10281,19 +10414,19 @@ index 6e35653..cd1becf 100644
          let prop_assets = convert_nso_visual_subset(
              pac,
              area_idx,
-@@ -1116,6 +1264,7 @@ fn convert_stage_area_destructibles(
+@@ -1116,6 +1389,7 @@ fn convert_stage_area_destructibles(
              &model_stem,
              &tex_stem,
              local_shift,
-+            &[],
++            None,
              mrl_templates,
              |nso_id, _| nso_id == obs.nso_id,
          )?;
-@@ -1144,12 +1293,20 @@ fn convert_nso_visual_subset<F>(
+@@ -1144,12 +1418,20 @@ fn convert_nso_visual_subset<F>(
      model_stem: &str,
      tex_stem: &str,
      shift: [f32; 3],
-+    furniture: Furniture,
++    furniture: Option<&Furniture>,
      mrl_templates: &[&[u8]],
      include_nso: F,
  ) -> Result<Vec<Asset>>
@@ -10310,7 +10443,7 @@ index 6e35653..cd1becf 100644
      let bundle = pac
          .nso_bundle
          .as_ref()
-@@ -1203,10 +1360,9 @@ where
+@@ -1203,10 +1485,9 @@ where
              }
              // MHF-Z stores 6 weather/time-of-day sky systems in one NSO; evaluate Slot 1 (Daytime)
              // so sunset, night, storm, and grey fallback sky domes stay hidden (`alpha == 0`).
@@ -10324,7 +10457,7 @@ index 6e35653..cd1becf 100644
              if color_tint[3] == 0 {
                  continue;
              }
-@@ -1281,7 +1437,7 @@ where
+@@ -1281,7 +1562,7 @@ where
                          .map(|&c| [c[0] / 255.0, c[1] / 255.0, c[2] / 255.0, c[3] / 255.0])
                          .unwrap_or([1.0; 4])
                  };
@@ -10333,7 +10466,7 @@ index 6e35653..cd1becf 100644
                      raw_rgba[0] * tint_f[0],
                      raw_rgba[1] * tint_f[1],
                      raw_rgba[2] * tint_f[2],
-@@ -1291,6 +1447,9 @@ where
+@@ -1291,6 +1572,9 @@ where
                  if faded {
                      verts_have_alpha_fade = true;
                  } else {
@@ -10343,7 +10476,7 @@ index 6e35653..cd1becf 100644
                      opaque_verts += 1;
                  }
                  vert_faded.push(faded);
-@@ -1308,8 +1467,7 @@ where
+@@ -1308,8 +1592,7 @@ where
              if sub.is_uv_flipbook() && sub.has_transform_track() {
                  continue;
              }
@@ -10353,7 +10486,7 @@ index 6e35653..cd1becf 100644
              {
                  continue;
              }
-@@ -1329,9 +1487,7 @@ where
+@@ -1329,9 +1612,7 @@ where
                      bmax = bmax.max(wp);
                      let wn = normals
                          .and_then(|ns| ns.get(vi))
@@ -10364,7 +10497,7 @@ index 6e35653..cd1becf 100644
                          .unwrap_or(Vec3::Y);
                      let src = &vertices[vi];
                      vertices.push(StageVertex {
-@@ -1350,8 +1506,8 @@ where
+@@ -1350,8 +1631,8 @@ where
              } else {
                  0.0
              };
@@ -10375,7 +10508,7 @@ index 6e35653..cd1becf 100644
              let is_base_sky_dome = !is_near_ground_or_prop
                  && max_span_xz > 50000.0
                  && !verts_have_alpha_fade
-@@ -1424,6 +1580,8 @@ where
+@@ -1424,6 +1705,8 @@ where
              let mut opaque_unlit = false;
              let mut trans_strips: BTreeMap<u32, Vec<u16>> = BTreeMap::new();
              let mut trans_unlit = false;
@@ -10384,33 +10517,41 @@ index 6e35653..cd1becf 100644
              let mut ordinal = 0usize;
  
              for g in &faces.groups {
-@@ -1443,6 +1601,25 @@ where
+@@ -1443,6 +1726,33 @@ where
                      if strip.indices.len() < 3 {
                          continue;
                      }
-+                    if !furniture.is_empty() && nso_id == 0x634 {
++                    if let Some(lent) = furniture.filter(|f| f.nso == nso_id) {
 +                        let at = strip
 +                            .indices
 +                            .iter()
 +                            .fold(Vec3::ZERO, |s, &i| s + home[i as usize])
 +                            / strip.indices.len() as f32
 +                            - Vec3::from_array(shift);
-+                        let Some((_, [dx, dz])) = furniture
++                        let highest = strip
++                            .indices
 +                            .iter()
-+                            .find(|(area, _)| is_inside(area, at.to_array()))
++                            .fold(f32::MIN, |y, &i| y.max(home[i as usize].y));
++                        let Some(piece) = lent
++                            .pieces
++                            .iter()
++                            .find(|p| highest < p.top && is_inside(&p.area, at.to_array()))
 +                        else {
 +                            continue;
 +                        };
 +                        for &i in &strip.indices {
 +                            if moved.insert(i) {
-+                                vertices[i as usize].position += Vec3::new(*dx, 0.0, *dz);
++                                vertices[i as usize].position =
++                                    piece.place(home[i as usize], Vec3::from_array(shift));
++                                vertices[i as usize].normal =
++                                    piece.turned(vertices[i as usize].normal);
 +                            }
 +                        }
 +                    }
  
                      let (albedo_slot, has_cutout, has_soft, has_soft_foam) = match fmod_mats
                          .get(fmod_mat as usize)
-@@ -1577,7 +1754,10 @@ where
+@@ -1577,7 +1887,10 @@ where
          }
      }
  
@@ -10422,7 +10563,7 @@ index 6e35653..cd1becf 100644
      tiered_groups.sort_by_key(|(tier, _)| *tier);
      let groups: Vec<StageMeshGroup> = tiered_groups.into_iter().map(|(_, g)| g).collect();
  
-@@ -1611,35 +1791,25 @@ where
+@@ -1611,35 +1924,25 @@ where
      Ok(assets)
  }
  
@@ -10471,7 +10612,7 @@ index 6e35653..cd1becf 100644
              px + 150.0 * exit_nx,
              pz + 150.0 * exit_nz,
              "camp corridor exit",
-@@ -1648,15 +1818,16 @@ fn build_ancient_ruins_sis(
+@@ -1648,15 +1951,16 @@ fn build_ancient_ruins_sis(
              1,
              shift_pos(
                  [px + 200.0 * exit_nx, y_exit, pz + 200.0 * exit_nz],
@@ -10491,7 +10632,7 @@ index 6e35653..cd1becf 100644
  
      let sis_a00 = StageInfoSet {
          default_spawn: SiSpawn {
-@@ -1667,21 +1838,21 @@ fn build_ancient_ruins_sis(
+@@ -1667,21 +1971,21 @@ fn build_ancient_ruins_sis(
          acts: vec![
              SiActCylinder::new(
                  ActKind::Bed,
@@ -10517,7 +10658,7 @@ index 6e35653..cd1becf 100644
                  0x0000,
                  280.0,
                  300.0,
-@@ -1695,12 +1866,17 @@ fn build_ancient_ruins_sis(
+@@ -1695,12 +1999,17 @@ fn build_ancient_ruins_sis(
          sun_shades: Vec::new(),
      };
  
@@ -10540,7 +10681,7 @@ index 6e35653..cd1becf 100644
  
      let sis_a01 = StageInfoSet {
          default_spawn: SiSpawn {
-@@ -1720,6 +1896,67 @@ fn build_ancient_ruins_sis(
+@@ -1720,6 +2029,67 @@ fn build_ancient_ruins_sis(
      Ok((sis_a00, sis_a01))
  }
  
@@ -10608,7 +10749,7 @@ index 6e35653..cd1becf 100644
  const PLAYABLE_GRID_RES: usize = 512;
  const PLAYABLE_GRID_HALF_SPAN: f32 = 10000.0;
  
-@@ -1731,10 +1968,7 @@ impl PlayableGrid {
+@@ -1731,10 +2101,7 @@ impl PlayableGrid {
      fn contains_world(&self, wx: f32, wz: f32) -> bool {
          let gx = ((wx / PLAYABLE_GRID_HALF_SPAN) * 0.5 + 0.5) * (PLAYABLE_GRID_RES as f32);
          let gz = ((wz / PLAYABLE_GRID_HALF_SPAN) * 0.5 + 0.5) * (PLAYABLE_GRID_RES as f32);
@@ -10620,7 +10761,7 @@ index 6e35653..cd1becf 100644
          {
              return false;
          }
-@@ -1786,12 +2020,10 @@ impl PlayableGrid {
+@@ -1786,12 +2153,10 @@ impl PlayableGrid {
              ],
          ];
          samples.into_iter().any(|p| {
@@ -10637,7 +10778,7 @@ index 6e35653..cd1becf 100644
              for dz in -2isize..=2 {
                  for dx in -2isize..=2 {
                      let nx = gx + dx;
-@@ -1936,7 +2168,10 @@ fn build_playable_floor_grid(
+@@ -1936,7 +2301,10 @@ fn build_playable_floor_grid(
              break;
          }
      }
@@ -10649,7 +10790,7 @@ index 6e35653..cd1becf 100644
  
      while let Some((cx, cy)) = queue.pop_front() {
          for (dx, dy) in [(-1isize, 0isize), (1, 0), (0, -1), (0, 1)] {
-@@ -1977,7 +2212,7 @@ fn build_playable_floor_grid(
+@@ -1977,7 +2345,7 @@ fn build_playable_floor_grid(
      Ok(PlayableGrid { mask })
  }
  
@@ -10658,7 +10799,7 @@ index 6e35653..cd1becf 100644
  #[derive(Clone, Copy, Debug)]
  struct PixelBounds {
      min_x: f32,
-@@ -1994,16 +2229,20 @@ impl PixelBounds {
+@@ -1994,16 +2362,20 @@ impl PixelBounds {
          (self.max_y - self.min_y).max(1.0)
      }
      fn center(self) -> (f32, f32) {
@@ -10682,7 +10823,7 @@ index 6e35653..cd1becf 100644
          img.width,
          img.height
      );
-@@ -2019,19 +2258,22 @@ fn extract_ancient_ruins_map_regions(
+@@ -2019,19 +2391,22 @@ fn extract_ancient_ruins_map_regions(
      for y in 0..img.height {
          for x in 0..img.width {
              let i = ((y * img.width + x) * 4) as usize;
@@ -10710,7 +10851,7 @@ index 6e35653..cd1becf 100644
                  a0_min_x = a0_min_x.min(x);
                  a0_max_x = a0_max_x.max(x);
                  a0_min_y = a0_min_y.min(y);
-@@ -2041,7 +2283,7 @@ fn extract_ancient_ruins_map_regions(
+@@ -2041,7 +2416,7 @@ fn extract_ancient_ruins_map_regions(
      }
      ensure!(
          a1_min_x <= a1_max_x && a0_min_x <= a0_max_x,
@@ -10719,7 +10860,7 @@ index 6e35653..cd1becf 100644
      );
      Ok((
          PixelBounds {
-@@ -2184,7 +2426,10 @@ fn hide_sanctuary_gui_highlight(gui: &mut [u8], expected_size: [f32; 2]) -> Resu
+@@ -2184,7 +2559,10 @@ fn hide_sanctuary_gui_highlight(gui: &mut [u8], expected_size: [f32; 2]) -> Resu
      );
      let sbase = u32::from_le_bytes(gui[0x104..0x108].try_into()?) as usize;
      let p_vec = u32::from_le_bytes(gui[0x114..0x118].try_into()?) as usize;
@@ -10731,7 +10872,7 @@ index 6e35653..cd1becf 100644
  
      let mut pattern = [0u8; 32];
      for (i, f) in [
-@@ -2254,18 +2499,333 @@ fn write_arc(path: &Path, assets: &[Asset]) -> Result<()> {
+@@ -2254,18 +2632,359 @@ fn write_arc(path: &Path, assets: &[Asset]) -> Result<()> {
      Ok(())
  }
  
@@ -10741,7 +10882,7 @@ index 6e35653..cd1becf 100644
 +/// A map to write: its camp, area 0, and its arena, area 1.
 +struct Stage {
 +    /// What is converted from Frontier: area, stage and shift.
-+    pacs: Vec<(u8, StagePac, [f32; 3], Furniture)>,
++    pacs: Vec<(u8, StagePac, [f32; 3], Option<&'static Furniture>)>,
 +    /// Collision and interactions of each area; `None` keeps the game's own camp.
 +    areas: [Option<(AreaCollisions, StageInfoSet)>; 2],
 +    /// The game's own camp in `map_com`, for the area without them.
@@ -10764,35 +10905,59 @@ index 6e35653..cd1becf 100644
 +    (area[0]..area[1]).contains(&x) && (area[2]..area[3]).contains(&z)
 +}
 +
-+/// Bring the tent, chests and camp fire of st460, with the walls that go round them.
-+fn furnish(dat: &Path, camp: &mut StagePac, furniture: Furniture) -> Result<()> {
-+    let src = stage_pac(dat, "st460")?;
++/// Bring the furniture of another stage, with the walls that go round it.
++fn furnish(dat: &Path, camp: &mut StagePac, furniture: &Furniture) -> Result<()> {
++    let Furniture { stage, nso: id, .. } = *furniture;
++    let src = stage_pac(dat, stage)?;
 +    let mut nso = src
 +        .nso_bundle
-+        .context("st460 has no NSO bundle")?
++        .with_context(|| format!("{stage} has no NSO bundle"))?
 +        .nsos
-+        .remove(&0x634)
-+        .context("st460 has no NSO 0x634")?;
-+    let meta = nso.meta.as_mut().context("NSO 0x634 has no meta")?;
++        .remove(&id)
++        .with_context(|| format!("{stage} has no NSO {id:#x}"))?;
++    let meta = nso
++        .meta
++        .as_mut()
++        .with_context(|| format!("NSO {id:#x} has no meta"))?;
++    ensure!(
++        furniture
++            .objects
++            .iter()
++            .all(|&i| i < meta.sub_objects.len()),
++        "NSO {id:#x} has fewer objects"
++    );
 +    for (i, sub) in meta.sub_objects.iter_mut().enumerate() {
-+        if !FURNITURE.contains(&i) {
++        if !furniture.objects.contains(&i) {
 +            sub.flags |= 0x40000; // hidden
 +        }
 +    }
 +    let bundle = camp.nso_bundle.as_mut().context("camp has no NSO bundle")?;
-     ensure!(
--        (28..=99).contains(&map_id),
--        "custom map_id must be in 28..=99 (got {map_id})"
-+        bundle.nsos.insert(0x634, nso).is_none(),
-+        "NSO 0x634 already in the camp"
++    ensure!(
++        bundle.nsos.insert(id, nso).is_none(),
++        "NSO {id:#x} already in the camp"
 +    );
-+    for t in &src.wall_hits.triangles {
++    let walls = &src.wall_hits.triangles;
++    for block in furniture.blocks {
++        let wall = walls.first().context("the stage has no walls")?;
++        for vertices in extrude_hull_outward_walls(block, -200.0, 1200.0) {
++            camp.wall_hits
++                .triangles
++                .push(HitsTriangle { vertices, ..*wall });
++        }
++    }
++    if !furniture.blocks.is_empty() {
++        return Ok(());
++    }
++    for t in walls {
 +        let piece = furniture
++            .pieces
 +            .iter()
-+            .find(|(area, _)| t.vertices.iter().all(|&v| is_inside(area, v)));
-+        if let Some((_, [dx, dz])) = piece {
++            .find(|p| t.vertices.iter().all(|&v| is_inside(&p.area, v)));
++        if let Some(piece) = piece {
 +            let mut t = *t;
-+            t.vertices = t.vertices.map(|[x, y, z]| [x + dx, y, z + dz]);
++            t.vertices = t
++                .vertices
++                .map(|v| piece.place(Vec3::from_array(v), Vec3::ZERO).to_array());
 +            camp.wall_hits.triangles.push(t);
 +        }
 +    }
@@ -10803,8 +10968,8 @@ index 6e35653..cd1becf 100644
 +fn ruins(dat: &Path, camp: &str, arena: &str, layout: &Layout) -> Result<Stage> {
 +    let mut camp = stage_pac(dat, camp)?;
 +    let arena = stage_pac(dat, arena)?;
-+    if !layout.furniture.is_empty() {
-+        furnish(dat, &mut camp, layout.furniture)?;
++    if let Some(furniture) = layout.furniture {
++        furnish(dat, &mut camp, furniture)?;
 +    }
 +    let [camp_shift, arena_shift] = layout.shift;
 +    let (sis_a00, sis_a01) = build_ruins_sis(&camp, &arena, layout)?;
@@ -10817,7 +10982,9 @@ index 6e35653..cd1becf 100644
 +
 +    // Decode Frontier's own minimap and align its camp and arena
 +    // islands with `camp_grid` / `arena_grid` world bounds to compute exact `rAreaInfo` offsets.
-+    ensure!(
+     ensure!(
+-        (28..=99).contains(&map_id),
+-        "custom map_id must be in 28..=99 (got {map_id})"
 +        !camp_grid.contains_world(-9000.0, -9000.0) && !arena_grid.contains_world(-9000.0, -9000.0),
 +        "floor flood-fill leaked into outer 20040x20040 boundary"
 +    );
@@ -10935,9 +11102,7 @@ index 6e35653..cd1becf 100644
 +            A01_DETAIL_CENTER_PX.0 + a1_world_c.0 * A01_DETAIL_PX_PER_UNIT,
 +            A01_DETAIL_CENTER_PX.1 + a1_world_c.1 * A01_DETAIL_PX_PER_UNIT,
 +        ),
-     );
--    let native = args.romfs.join("nativeNX");
--    ensure!(native.is_dir(), "missing nativeNX under {}", args.romfs.display());
++    );
 +    let overview_rgba = resample_minimap_from_source(
 +        &map_src,
 +        None,
@@ -10948,7 +11113,7 @@ index 6e35653..cd1becf 100644
 +    Ok(Stage {
 +        pacs: vec![
 +            (0, camp, camp_shift, layout.furniture),
-+            (1, arena, arena_shift, &[]),
++            (1, arena, arena_shift, None),
 +        ],
 +        areas: [Some((col_a00, sis_a00)), Some((col_a01, sis_a01))],
 +        camp_map: Vec::new(),
@@ -10993,9 +11158,7 @@ index 6e35653..cd1becf 100644
 +            cart_flags: 0x0140,
 +        },
 +    ];
- 
--    // Load retail stage MRL templates providing both lit `MaterialStd` (`0x5fb0ebe4`, opaque + cutout)
--    // and unlit `MaterialConstant` (`0x23823d1b`) permutations for `IANonSkinBC`.
++
 +    let mut arena_rgba = vec![0u8; 256 * 256 * 4];
 +    draw_floor(
 +        &mut arena_rgba,
@@ -11015,7 +11178,9 @@ index 6e35653..cd1becf 100644
 +        &arena_grid,
 +        at(a01_overview_offset),
 +        OVERVIEW_PX_PER_UNIT,
-+    );
+     );
+-    let native = args.romfs.join("nativeNX");
+-    ensure!(native.is_dir(), "missing nativeNX under {}", args.romfs.display());
 +    draw_minimap_marker(
 +        &mut overview_rgba,
 +        at((2000, 9500)),
@@ -11030,7 +11195,7 @@ index 6e35653..cd1becf 100644
 +        .context("no camp picture")?
 +        .data;
 +    Ok(Stage {
-+        pacs: vec![(1, arena, VOLCANO_SHIFT, &[])],
++        pacs: vec![(1, arena, VOLCANO_SHIFT, None)],
 +        areas: [None, Some((collisions, sis))],
 +        camp_map,
 +        records,
@@ -11069,12 +11234,14 @@ index 6e35653..cd1becf 100644
 +        .clone())
 +    }
 +}
-+
+ 
+-    // Load retail stage MRL templates providing both lit `MaterialStd` (`0x5fb0ebe4`, opaque + cutout)
+-    // and unlit `MaterialConstant` (`0x23823d1b`) permutations for `IANonSkinBC`.
 +fn write_stage(stage: Stage, map_id: u8, native: &Path, output: &Path) -> Result<()> {
      let m16_a00_arc = read_arc(&native.join("arc/stage/m16d/a00.arc"))?;
      let m02_a00_arc = read_arc(&native.join("arc/stage/m02d/a00.arc"))?;
      let m16_mrl = m16_a00_arc
-@@ -2282,39 +2842,25 @@ fn main() -> Result<()> {
+@@ -2282,39 +3001,25 @@ fn main() -> Result<()> {
          .clone();
      let mrl_templates: [&[u8]; 2] = [&m16_mrl, &m02_mrl];
  
@@ -11109,7 +11276,7 @@ index 6e35653..cd1becf 100644
 -        let light_arc = native.join(format!("arc/stage/m02d/a{area_idx:02}.arc"));
 +    for (area_idx, pac, shift, furniture) in &stage.pacs {
 +        let mut out_assets =
-+            convert_stage_area_visuals(pac, map_id, *area_idx, *shift, furniture, &mrl_templates)?;
++            convert_stage_area_visuals(pac, map_id, *area_idx, *shift, *furniture, &mrl_templates)?;
 +        // Both areas take the light of the arena.
 +        let light_arc = native.join(format!("arc/stage/{}d/a01.arc", stage.light));
          for mut a in read_arc(&light_arc)? {
@@ -11126,7 +11293,7 @@ index 6e35653..cd1becf 100644
                  out_assets.push(a);
              }
          }
-@@ -2329,7 +2875,7 @@ fn main() -> Result<()> {
+@@ -2329,7 +3034,7 @@ fn main() -> Result<()> {
              }
          }
          write_arc(
@@ -11135,7 +11302,7 @@ index 6e35653..cd1becf 100644
              &out_assets,
          )?;
      }
-@@ -2357,13 +2903,13 @@ fn main() -> Result<()> {
+@@ -2357,13 +3062,13 @@ fn main() -> Result<()> {
              out_assets.push(a);
          }
  
@@ -11152,7 +11319,7 @@ index 6e35653..cd1becf 100644
                  &mrl_templates,
                  &koware_sdl_template,
                  sync_start,
-@@ -2373,101 +2919,42 @@ fn main() -> Result<()> {
+@@ -2373,101 +3078,42 @@ fn main() -> Result<()> {
          }
  
          write_arc(
@@ -11272,7 +11439,7 @@ index 6e35653..cd1becf 100644
          };
          let set_item_data = SetItemData::camp_and_arenas(2, false);
  
-@@ -2480,28 +2967,19 @@ fn main() -> Result<()> {
+@@ -2480,28 +3126,19 @@ fn main() -> Result<()> {
              }
              let new_path = rename_stage_path(&a.name, map_id);
              let is_a00 = new_path.contains(&format!("m{map_id:02}a00"));
@@ -11308,7 +11475,7 @@ index 6e35653..cd1becf 100644
                      };
                  }
                  AREA_INFO => {
-@@ -2539,93 +3017,20 @@ fn main() -> Result<()> {
+@@ -2539,93 +3176,20 @@ fn main() -> Result<()> {
              });
          }
          write_arc(
@@ -11406,7 +11573,7 @@ index 6e35653..cd1becf 100644
                  } else if a.kind == GUI_RESOURCE && a.name.contains("map16dn") {
                      let mut gui = retarget_fixed_ascii(
                          std::mem::take(&mut a.data),
-@@ -2641,17 +3046,18 @@ fn main() -> Result<()> {
+@@ -2641,17 +3205,18 @@ fn main() -> Result<()> {
                  a.name = rename_stage_path(&a.name, map_id);
              }
              write_arc(
@@ -11428,7 +11595,7 @@ index 6e35653..cd1becf 100644
                  let target_area_tag = format!("m{map_id:02}a{area_idx:02}dn");
                  let mut assets: Vec<Asset> = template_assets
                      .iter()
-@@ -2682,7 +3088,7 @@ fn main() -> Result<()> {
+@@ -2682,7 +3247,7 @@ fn main() -> Result<()> {
                      }
                  }
                  write_arc(
@@ -11437,7 +11604,7 @@ index 6e35653..cd1becf 100644
                          "{lang}/arc/stage/mapUI/m{map_id:02}d/a{area_idx:02}_ui_{lang}.arc"
                      )),
                      &assets,
-@@ -2691,9 +3097,39 @@ fn main() -> Result<()> {
+@@ -2691,9 +3256,39 @@ fn main() -> Result<()> {
          }
      }
  
@@ -11479,7 +11646,7 @@ index 6e35653..cd1becf 100644
      Ok(())
  }
  
-@@ -2705,8 +3141,16 @@ mod tests {
+@@ -2705,8 +3300,16 @@ mod tests {
      fn floor_flood_fill_stops_at_waist_walls_and_resamples_map_cleanly() {
          // Huge outer floor [-9000..9000]^2 enclosed by a waist-height box wall [-2000..2000]^2.
          let floor = [
@@ -11498,7 +11665,7 @@ index 6e35653..cd1becf 100644
          ];
          let wall_seg = |x0: f32, z0: f32, x1: f32, z1: f32| -> [[[f32; 3]; 3]; 2] {
              [
-@@ -2724,7 +3168,10 @@ mod tests {
+@@ -2724,7 +3327,10 @@ mod tests {
          assert!(grid.contains_world(0.0, 0.0));
          assert!(!grid.contains_world(-6000.0, -6000.0));
          let wb = grid.world_bounds();
@@ -11510,7 +11677,7 @@ index 6e35653..cd1becf 100644
          assert!(grid.overlaps_ground_triangle(&[
              [-100.0, 0.0, -100.0],
              [100.0, 0.0, -100.0],
-@@ -2746,15 +3193,15 @@ mod tests {
+@@ -2746,15 +3352,15 @@ mod tests {
              [0.0, -2000.0, 100.0],
          ]));
  
@@ -11531,7 +11698,7 @@ index 6e35653..cd1becf 100644
                  }
              }
          }
-@@ -2763,21 +3210,16 @@ mod tests {
+@@ -2763,21 +3369,16 @@ mod tests {
              height: 256,
              rgba,
          };
@@ -11561,7 +11728,7 @@ index 6e35653..cd1becf 100644
          assert_eq!(&resampled[0..4], &[0, 0, 0, 0]);
          assert!((OVERVIEW_PX_PER_UNIT - 128.0 / 15000.0).abs() < 1e-7);
  
-@@ -2825,9 +3267,13 @@ mod tests {
+@@ -2825,9 +3426,13 @@ mod tests {
              let e1 = Vec3::from_array(v[1]) - Vec3::from_array(v[0]);
              let e2 = Vec3::from_array(v[2]) - Vec3::from_array(v[0]);
              let n = e1.cross(e2);
@@ -11577,7 +11744,7 @@ index 6e35653..cd1becf 100644
          }
  
          let dummy_sub = |flags: u32, alpha_ref: u8| NsoSubObject {
-@@ -2855,24 +3301,64 @@ mod tests {
+@@ -2855,24 +3460,64 @@ mod tests {
  
          // Base vertex-colored sky dome stays opaque unlit with depth write enabled.
          assert_eq!(
@@ -11646,7 +11813,7 @@ index 6e35653..cd1becf 100644
              (StageBlendMode::Cutout, false, true, true)
          );
          // Additive render state (`src_blend == 1 && dest_blend == 1 && blend_op == 0`) encodes Additive.
-@@ -2880,7 +3366,17 @@ mod tests {
+@@ -2880,7 +3525,17 @@ mod tests {
          add_rw.src_blend = 1;
          add_rw.dest_blend = 1;
          assert_eq!(
@@ -11665,3 +11832,23 @@ index 6e35653..cd1becf 100644
              (StageBlendMode::Additive, true, true, true)
          );
      }
+@@ -3075,4 +3730,19 @@ mod tests {
+         };
+         assert_ne!(k0, k1);
+     }
++
++    #[test]
++    fn a_piece_lands_in_the_same_spot_before_and_after_the_shift() {
++        let piece = Piece {
++            area: [0.0; 4],
++            top: 0.0,
++            scale: 0.8,
++            turn: std::f32::consts::FRAC_PI_2,
++            offset: [10.0, 0.0, -5.0],
++        };
++        let (point, shift) = (Vec3::new(100.0, 20.0, 30.0), Vec3::new(-50.0, 0.0, 70.0));
++        let placed = piece.place(point, Vec3::ZERO);
++        assert!(placed.distance(Vec3::new(34.0, 16.0, -85.0)) < 0.01);
++        assert!((piece.place(point + shift, shift) - shift).distance(placed) < 0.01);
++    }
+ }
