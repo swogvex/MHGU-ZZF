@@ -14,6 +14,16 @@ $ZZF_FOLDER = 'MHGU-ZZF'
 $TAB_MARK = '# Written by the Mods tab'  # first line of a load_order.txt saved in Recomp's Mods tab
 
 function Say([string]$en, [string]$es) { Write-Host "$en`n  $es" }
+# Whole or not at all: Move-Item stops halfway at a file in use. An antivirus may still be reading the
+# files just copied, and Windows then refuses the move: try again for five seconds.
+function Move-Folder([string]$from, [string]$to) {
+    for ($try = 1; ; $try++) {
+        try { [IO.Directory]::Move($from, $to); return }
+        catch { if ($try -ge 10) { throw } }
+        Start-Sleep -Milliseconds 500
+    }
+}
+
 function Stop-Install([string]$en, [string]$es) {
     Write-Host ''
     Say "STOPPED: $en" "PARADO: $es"
@@ -176,11 +186,11 @@ try {
         $folder = Join-Path $mods $name
         if (-not (Test-Path -LiteralPath $folder)) { continue }
         $backup = Join-Path $backups $name
-        [IO.Directory]::Move($folder, $backup)  # whole or not at all: Move-Item stops halfway at a file in use
+        Move-Folder $folder $backup
         $moved += , @($folder, $backup)
         Say "Kept the old $name in $backup" "Guardado el $name anterior en $backup"
     }
-    [IO.Directory]::Move($new, $dest)
+    Move-Folder $new $dest
     $placed = $true
     Say "Installed $ZZF_FOLDER with $($files.Count) player files." "Instalado $ZZF_FOLDER con $($files.Count) archivos del jugador."
     # load_order.txt: the other mods keep their order, ZZF goes last; Recomp marks a mod turned off as "# off: <name>"
@@ -194,7 +204,7 @@ try {
     $why = $_.Exception.Message
     $left = @()  # each step on its own: one that fails must not stop the others
     try { if ($placed -and (Test-Path -LiteralPath $dest)) { Remove-Item -LiteralPath $dest -Recurse -Force } } catch { $left += $dest }
-    foreach ($pair in $moved) { try { [IO.Directory]::Move($pair[1], $pair[0]) } catch { $left += $pair[0] } }
+    foreach ($pair in $moved) { try { Move-Folder $pair[1] $pair[0] } catch { $left += $pair[0] } }
     try {
         if ($orderSaved) { Copy-Item -LiteralPath (Join-Path $backups 'load_order.txt') -Destination $order -Force }
         elseif (-not $hadOrder -and (Test-Path -LiteralPath $order)) { Remove-Item -LiteralPath $order }

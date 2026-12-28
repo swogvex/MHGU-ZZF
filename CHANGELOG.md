@@ -23,6 +23,10 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 - **The Accel Axe's blasts are no longer endless:** slashes give about half the fuel (12, 8 and 20 instead of 25, 15 and 40), and hits during Full Accel barely prolong it. The installer changes the tested `accel_axe.nro` by itself; one you built yourself with other contents stays as it is.
 - **ZZF's two Accel Axes are rebuilt**, so every piece is joined to the next, closed and open: the lid turns on an arm, the drum on two pins, and the nozzles sit on a plate.
 
+### Fixed
+
+- The installer and the updater no longer stop with "Access to the path is denied" when an antivirus is still reading the files just copied: they try again for a few seconds.
+
 ## [0.6.1] - 2026-12-27
 
 A small version. No new player files: close the game and open `UPDATE-ZZF.bat`.
