@@ -79,4 +79,4 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 
 ## Art and trademarks
 
-The title art in `assets/branding/` is a fan design made for ZZF; the title screen background (`title-background.png`) was made with an image generator (ChatGPT), and so were the monster icons in `assets/monsters/`. The three Accel Axes in `converter/axes/` were modelled and painted for ZZF and are under its licence. "Monster Hunter" and the game names are trademarks of Capcom. Game data and assets of any Capcom game are not covered by ZZF's licence and are never distributed here.
+The title art in `assets/branding/` is a fan design made for ZZF; the title screen background (`title-background.png`) was made with an image generator (ChatGPT), and so were the monster icons in `assets/monsters/`. The four Accel Axes in `converter/axes/` were modelled and painted for ZZF and are under its licence. "Monster Hunter" and the game names are trademarks of Capcom. Game data and assets of any Capcom game are not covered by ZZF's licence and are never distributed here.

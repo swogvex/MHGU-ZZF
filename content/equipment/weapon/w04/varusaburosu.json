@@ -4,7 +4,7 @@
   "equipments": [
     {
       "id": 12922,
-      "rarity": 5,
+      "rarity": 3,
       "name": {
         "default": "Flamehorn Gun",
         "fre": "Arbalète corne ardente",
@@ -23,7 +23,8 @@
         "chT": "千萬別把臉貼上砲管。\n不久之前，它還是座火山。",
         "chS": "千万别把脸贴上炮管。\n不久之前，它还是座火山。"
       },
-      "price": 7500,
+      "price": 3000,
+      "price_change_level": 3,
       "sound_request": 4,
       "sound_material": 1,
       "model": "weapon\\varu\\wi162",
@@ -114,7 +115,7 @@
           "upgrade_recipe": {
             "materials": [
               [31189, 3],
-              [31190, 2],
+              [31185, 3],
               [330, 4]
             ]
           }

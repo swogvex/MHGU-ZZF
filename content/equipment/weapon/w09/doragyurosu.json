@@ -4,7 +4,7 @@
   "equipments": [
     {
       "id": 15090,
-      "rarity": 5,
+      "rarity": 3,
       "name": {
         "default": "Dark Thunder Gunlance",
         "fre": "Lancecanon tonnerre noir",
@@ -23,7 +23,8 @@
         "chT": "把暴風裝進砲管。\n臉請離排氣口遠一點。",
         "chS": "把暴风装进炮管。\n脸请离排气口远一点。"
       },
-      "price": 9000,
+      "price": 3000,
+      "price_change_level": 3,
       "element": 4,
       "shoot_type": 2,
       "sound_request": 12,
@@ -65,7 +66,7 @@
           "upgrade_recipe": {
             "materials": [
               [22960, 2],
-              [22961, 1],
+              [22954, 3],
               [329, 4]
             ]
           }
@@ -99,7 +100,7 @@
     },
     {
       "id": 15093,
-      "rarity": 7,
+      "rarity": 8,
       "name": {
         "default": "Dark Suzaku Gunlance",
         "fre": "Lancecanon Suzaku noir",
@@ -138,7 +139,7 @@
         "recipe": {
           "materials": [
             [32816, 3],
-            [32820, 2],
+            [22961, 3],
             [330, 4]
           ]
         }

@@ -4,7 +4,7 @@
   "equipments": [
     {
       "id": 14887,
-      "rarity": 5,
+      "rarity": 3,
       "name": {
         "default": "Dark Thunder Sabers",
         "fre": "Sabres du tonnerre noir",
@@ -23,7 +23,8 @@
         "chT": "一長一彎，彎者如爪。\n下雨之前，雙劍會低鳴。",
         "chS": "一长一弯，弯者如爪。\n下雨之前，双剑会低鸣。"
       },
-      "price": 9000,
+      "price": 3000,
+      "price_change_level": 3,
       "element": 4,
       "sound_request": 160,
       "sound_material": 0,
@@ -62,7 +63,7 @@
           "upgrade_recipe": {
             "materials": [
               [22960, 2],
-              [22961, 1],
+              [22955, 3],
               [329, 4]
             ]
           }
@@ -94,7 +95,7 @@
     },
     {
       "id": 14890,
-      "rarity": 7,
+      "rarity": 8,
       "name": {
         "default": "Dark Garuda Sabers",
         "fre": "Sabres de Garuda noir",
@@ -132,7 +133,7 @@
         "recipe": {
           "materials": [
             [32816, 3],
-            [32820, 2],
+            [22961, 3],
             [330, 4]
           ]
         }

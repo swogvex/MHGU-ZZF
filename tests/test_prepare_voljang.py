@@ -18,6 +18,7 @@ from prepare_voljang import (
     LINK,
     MESSAGE,
     PARTS,
+    PAY,
     PEAK,
     PEAK_SPOT,
     QUEST,
@@ -194,6 +195,7 @@ def test_a_quest_with_both_monsters() -> None:
         b"\x24\x45"
     ] * 2
     assert data[179:189] == bytes(10)
+    assert struct.unpack_from("<9I", data, 49) == PAY[11020011]
     base = quest(11000012, (VOLJANG, 1, 1)), 11020012, quest(11000003, (ZINOGRE, 1, 1))
     data = pair_data(*base)  # both at once
     assert (data[16], data[20], data[29]) == (0, RUINS, 1)
@@ -222,7 +224,7 @@ def test_doragyurosu_gives_the_materials_of_each_rank() -> None:
     rarity = {item["id"]: item["rarity"] for item in items["items"]}
     low, high, g_rank = (
         {number for number, value in rarity.items() if value in rarities}
-        for rarities in ((4,), (6,), (7, 8))
+        for rarities in ((3,), (6,), (7, 8))
     )
     assert set(DORA_LOW.values()) == low
     assert high < set(DORA_HIGH.values()) <= high | low
@@ -241,7 +243,7 @@ def test_doragyurosu_gives_the_materials_of_each_rank() -> None:
 
 
 def test_varusaburosu_keeps_his_blood_and_gem_out_of_low_rank() -> None:
-    low_rank, fang = 4, 31184
+    low_rank, fang = 3, 31184
     items = json.loads((CONTENT / "item" / "varusaburosu.json").read_text(encoding="utf-8"))
     rarity = {item["id"]: item["rarity"] for item in items["items"]}
     assert {number for number, value in rarity.items() if value > low_rank} == set(VARU_LOW)

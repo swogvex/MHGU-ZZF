@@ -4,7 +4,7 @@
   "equipments": [
     {
       "id": 22818,
-      "rarity": 5,
+      "rarity": 3,
       "name": {
         "default": "Hellfire Buster",
         "fre": "Lame du feu infernal",
@@ -23,7 +23,8 @@
         "chT": "雙角合為一刃，\n飲盡每道傷口的熱氣。",
         "chS": "双角合为一刃，\n饮尽每道伤口的热气。"
       },
-      "price": 7500,
+      "price": 3000,
+      "price_change_level": 3,
       "element": 1,
       "sound_request": 13,
       "sound_material": 0,
@@ -91,7 +92,7 @@
           "upgrade_recipe": {
             "materials": [
               [31189, 3],
-              [31190, 2],
+              [31185, 3],
               [330, 4]
             ]
           }

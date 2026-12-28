@@ -4,7 +4,7 @@
   "equipments": [
     {
       "id": 24300,
-      "rarity": 7,
+      "rarity": 3,
       "name": {
         "default": "Darkbolt Long Sword",
         "fre": "Sabre long foudre noire",
@@ -23,7 +23,8 @@
         "chT": "每根棘刺都曾藏著黑色火花。\n如今盡歸刀鋒。",
         "chS": "每根棘刺都曾藏着黑色火花。\n如今尽归刀锋。"
       },
-      "price": 7500,
+      "price": 3000,
+      "price_change_level": 3,
       "element": 4,
       "sound_request": 10,
       "sound_material": 1,
@@ -62,7 +63,7 @@
           "upgrade_recipe": {
             "materials": [
               [22960, 2],
-              [22961, 1],
+              [22956, 3],
               [329, 4]
             ]
           }
@@ -88,15 +89,56 @@
           "element_value": 25,
           "sharpness": [55, 100, 175, 285, 365, 450, 450],
           "sharpness_level": 8,
-          "slots": 1,
-          "upgrade_recipe": {
-            "materials": [
-              [32816, 3],
-              [32820, 2],
-              [330, 4]
-            ]
-          }
-        },
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 50404,
+      "rarity": 8,
+      "name": {
+        "default": "True Darkbolt Long Sword",
+        "fre": "Vrai sabre foudre noire",
+        "spa": "Espada larga rayo genuina",
+        "ger": "Wahre Dunkelblitz-Klinge",
+        "ita": "Vera lama folgore nera",
+        "chT": "真冥雷太刀",
+        "chS": "真冥雷太刀"
+      },
+      "details": {
+        "default": "The sparks have become a storm.\nDraw it only under an open sky.",
+        "fre": "Les étincelles sont devenues orage.\nNe dégainez que sous le ciel.",
+        "spa": "Las chispas ya son una tormenta.\nDesenváinala solo a cielo abierto.",
+        "ger": "Aus Funken wurde ein Sturm.\nNur unter freiem Himmel ziehen.",
+        "ita": "Le scintille sono ormai tempesta.\nSguainala solo a cielo aperto.",
+        "chT": "火花已成雷嵐。\n只可在天空下拔刀。",
+        "chS": "火花已成雷岚。\n只可在天空下拔刀。"
+      },
+      "price": 20000,
+      "element": 4,
+      "sound_request": 10,
+      "sound_material": 1,
+      "model": "weapon\\dora\\wi164",
+      "offhand_model": "weapon\\dora\\wi164_off",
+      "forge_recipe": {
+        "materials": [
+          [32816, 3],
+          [32820, 2],
+          [330, 4]
+        ]
+      },
+      "derived_from": {
+        "from": 24300,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [32816, 3],
+            [22961, 3],
+            [330, 4]
+          ]
+        }
+      },
+      "levels": [
         {
           "attack": 250,
           "affinity": 25,

@@ -51,6 +51,7 @@ LINES = 7  # texts of a quest
 QUEST_ID, KIND, MAP = 12, 16, 20  # in a quest's data; kind 5 has waves
 BOTH = 29  # 1: both objectives are needed
 FIRST, SECOND = 31, 36  # objectives: kind, monster, how many
+MONEY = 49  # nine numbers: the fee, nothing, the reward and what follows from it
 BOSSES, BOSS = 100, 13  # rows: monster, ...
 HEALTH, ATTACK = 105, 106  # the first row's ranks: rows of the game's em_nando_tbl
 WAVES = 178  # how many monsters each wave brings: 0 is one at a time
@@ -168,6 +169,11 @@ PAIRS = {
     11020011: (11000011, 11000002, True, 36, 69),
     11020012: (11000012, 11000003, False, 62, 105),
 }
+# They pay as the game's own quests 10740 (two monsters in waves) and 11469 (two at once)
+PAY = {
+    11020011: (2200, 0, 21300, 2400, 2130, 0, 240, 1130, 110),
+    11020012: (3800, 0, 37800, 4500, 3030, 0, 450, 1740, 170),
+}
 ALONE = {11020013: (11000012, 80, 105)}  # the G-star 4 quest again, free of that x1.5
 SOURCES = {x for pair in PAIRS.values() for x in pair[:2]} | {x for x, *_ in ALONE.values()}
 HAVE_SLOTS = "em057_11", "em110_09", "em007_11"  # monsters whose breaks have reward slots already
@@ -269,6 +275,7 @@ def pair_data(data: bytes, quest: int, zinogre: bytes) -> bytes:
         raise ValueError("not the quest data ZZF knows")
     out = bytearray(data)
     struct.pack_into("<I", out, QUEST_ID, quest)
+    struct.pack_into("<9I", out, MONEY, *PAY[quest])
     out[MAP], out[BOTH] = RUINS, 1
     struct.pack_into("<BHB", out, FIRST, 1, VOLJANG, 1)
     struct.pack_into("<BHB", out, SECOND, 1, ZINOGRE, 1)

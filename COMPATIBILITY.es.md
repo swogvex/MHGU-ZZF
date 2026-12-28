@@ -14,7 +14,7 @@ ZZF añade al juego y nunca sustituye un archivo del juego base. Va por su cuent
 |---|---|:-:|
 | MHGU | 1.4.0, build `FB08F1D20FD1204FE7070672777F869B` | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | MHGU Recomp | 0.24.2 | ![probado](https://img.shields.io/badge/-test%20bench-f5b93a?style=flat-square) |
-| Archivos del jugador | los 352 archivos que ZZF no puede incluir ([INSTALL.es.md](INSTALL.es.md), apartado 2); SHA-256 en [`player-files.sha256`](installer/player-files.sha256) | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
+| Archivos del jugador | los 353 archivos que ZZF no puede incluir ([INSTALL.es.md](INSTALL.es.md), apartado 2); SHA-256 en [`player-files.sha256`](installer/player-files.sha256) | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | SDK de MHGU | mhgu-mods `bb7437a` con los cambios de ZZF (`sdk/zzf.patch`), en el zip de ZZF | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | Magnet Spike + Tonfa (403JT) | ninguna | ![no compatible](https://img.shields.io/badge/-not%20compatible-555?style=flat-square) |
 | MHGU Definitive Edition | ninguna | ![no compatible](https://img.shields.io/badge/-not%20compatible-555?style=flat-square) |
@@ -40,8 +40,8 @@ ZZF se queda en estas versiones a propósito: solo pasa a una nueva después de 
 | Tonfa | tipo de arma 17, armas 4353 y 4354, y las propias de ZZF entre 50000 y 50299 |
 | Accel Axe | tipo de arma 18, armas 4609 a 4611 y 4865 a 4867 |
 | Equipo de Voljang | armas 13530, 24735, 24741, 24750 y 24756, y la Accel Axe propia de ZZF, 50400; armaduras 11877 y 11878 |
-| Equipo de Doragyurosu | armas 10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917, 14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300 y 24690, y la Accel Axe propia de ZZF, 50402; armaduras 10634, 10635, 12117 y 12118 |
-| Equipo de Varusaburosu | armas 12922, 12927, 22813, 22818, 22823, 22828 y 25072; armaduras 11656 y 11657 |
+| Equipo de Doragyurosu | armas 10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917, 14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300, 24690, 50404 y 50405, y la Accel Axe propia de ZZF, 50402; armaduras 10634, 10635, 12117 y 12118 |
+| Equipo de Varusaburosu | armas 12922, 12927, 22813, 22818, 22823, 22828 y 25072, y la Accel Axe propia de ZZF, 50403; armaduras 11656 y 11657 |
 | Equipo de Zinogre | Tonfa 50170 y la Accel Axe propia de ZZF, 50401 |
 | Mapas | 70 (Ruinas antiguas), 71 (Ruinas del fuerte), 72 (arena volcánica) y 73 (Cima del bosque) |
 | Misiones | 11000001 a 11000003, 11000007 a 11000009 y 11000011 a 11000015, y las propias de ZZF, 11020011 a 11020013 |

@@ -10,5 +10,9 @@
   {
     "archive": "dora_accel",
     "parts": [{ "name": "weapon\\dora\\accel", "file": "dora_accel.glb", "kind": "accel-axe", "glow": [1] }]
+  },
+  {
+    "archive": "varu_accel",
+    "parts": [{ "name": "weapon\\varu\\accel", "file": "varu_accel.glb", "kind": "accel-axe", "glow": [1] }]
   }
 ]

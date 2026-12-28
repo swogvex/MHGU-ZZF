@@ -12,17 +12,21 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 - **The Ancient Ruins**, Frontier's third map in ZZF, with its whole camp. `MAKE-PLAYER-FILES.bat` makes it too.
 - **Doragyurosu**, the pale wyvern of the black lightning, in three hunts: "Dark Lightning" (Hub 3★), "The Peak Fell Silent" (Hub 7★) and "Thunder From the Underworld" (Pub G★4), with Howling Zinogre's health and attack. Its breaks, carves and quests give his own materials, stronger ones in each rank.
 - **The Great Forest Peak**, Frontier's fourth map in ZZF, with a round forest tent for a camp, made by `MAKE-PLAYER-FILES.bat` too.
-- **Doragyurosu's weapons:** twelve classes, 22 weapons of Frontier with the Dragon element. Ten classes start in Low Rank and turn into a stronger weapon in G Rank; the Long Sword and the Switch Axe keep one look for seven levels. They ask for his own materials, which are new too.
+- **Doragyurosu's weapons:** twelve classes, 24 weapons with the Dragon element. Each class starts in Low Rank and turns into a stronger weapon in G Rank; the Long Sword and the Switch Axe keep Frontier's one look. They ask for his own materials, which are new too.
 - **Dark Thunder Reaper**, Doragyurosu's Accel Axe, of ZZF's own design: its wing arm with one great claw, forged in High Rank and upgraded up to G Rank. `MAKE-PLAYER-FILES.bat` makes it too.
 - **Doragyurosu's armour:** two sets of Frontier, each for Blademasters and Gunners and for both bodies. Veldora is High Rank (Focus and Dragon attack or resistance) and grows into G Rank; Doragyurosu Z is G Rank, for critical hits. Doragyurosu Z's long hair, tassets and shoulder wing swing as you move.
 - **Varusaburosu**, the red wyvern of the burning horns, in three hunts in the volcanic arena: "A Taste for Cactus" (Hub 3★), "Horns From Below" (Hub 7★) and "Hellfire Comes Up for Air" (Pub G★4). It feeds its fire with the fruit of a red cactus: carry it away and it goes cold. It has twelve materials of its own.
 - **Varusaburosu's gear**, from Frontier: seven weapons with the Fire element that go from Low Rank up to G Rank, and the Varusa armour (affinity and Fire attack) for Blademasters and Gunners and for both bodies.
+- **Ember Shackles**, Varusaburosu's Accel Axe, of ZZF's own design, from High Rank to the end of G Rank. `MAKE-PLAYER-FILES.bat` makes it too.
 - Low Rank materials of the game's Zinogre, from its breaks, its carves and its 3★ quest.
 - **A third Palico when you hunt alone**, offline or alone in an online room: the next free one of your Palico list joins your two. It follows you in the villages too, and earns the same experience and friendship as your first Palico. The reward screen shows what each of the three brought back, one colour each, with the money and the level-up of the third too. With other hunters the game's own rule stays: one Palico each for two hunters, none for three or four.
 - **Drink on the move:** hold the stick while you drink and the hunter keeps walking, or running at three quarters of the speed, and skips the flex at the end. It works with every item you drink.
 
 ### Changed
 
+- **Hunts of the rank before keep their worth:** the first G Rank level of the weapons made from Voljang, Howling Zinogre, Doragyurosu and Varusaburosu also takes a High Rank part, and the first High Rank level a Low Rank one. As in the game, a weapon's rarity tells the rank it is born in: 1 to 3 Low, 4 to 7 High, 8 and up G; Carp Magnet Spike, Excited Melynx and Lightning Accel Axe go from 4 to 3 and cost less to forge.
+- **The two hunts with Voljang and Howling Zinogre pay for two monsters:** 21,300z and 37,800z, like the game's own.
+- Frost Magnet Spike takes High Rank and G Rank ice instead of Ice Crystals.
 - **The Accel Axe's blasts are no longer endless:** slashes give about half the fuel (12, 8 and 20 instead of 25, 15 and 40), and hits during Full Accel barely prolong it. The installer changes the tested `accel_axe.nro` by itself; one you built yourself with other contents stays as it is.
 - **ZZF's two Accel Axes are rebuilt**, so every piece is joined to the next, closed and open: the lid turns on an arm, the drum on two pins, and the nozzles sit on a plate.
 

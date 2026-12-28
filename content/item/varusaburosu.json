@@ -2,7 +2,7 @@
   "items": [
     {
       "id": 31183,
-      "rarity": 4,
+      "rarity": 3,
       "max_carry": 99,
       "sell_price": 1700,
       "icon_type": 12,
@@ -28,7 +28,7 @@
     },
     {
       "id": 31184,
-      "rarity": 4,
+      "rarity": 3,
       "max_carry": 99,
       "sell_price": 1500,
       "icon_type": 10,
@@ -106,7 +106,7 @@
     },
     {
       "id": 31187,
-      "rarity": 4,
+      "rarity": 3,
       "max_carry": 99,
       "sell_price": 2600,
       "icon_type": 13,
@@ -132,7 +132,7 @@
     },
     {
       "id": 31188,
-      "rarity": 4,
+      "rarity": 3,
       "max_carry": 99,
       "sell_price": 3000,
       "icon_type": 10,

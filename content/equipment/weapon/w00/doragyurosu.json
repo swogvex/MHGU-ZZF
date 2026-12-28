@@ -4,7 +4,7 @@
   "equipments": [
     {
       "id": 14914,
-      "rarity": 5,
+      "rarity": 3,
       "name": {
         "default": "Dark Thunder Blade",
         "fre": "Lame du tonnerre noir",
@@ -23,7 +23,8 @@
         "chT": "黑色雷電沉睡於刃中。\n嗅到龍的氣息便會甦醒。",
         "chS": "黑色雷电沉睡于刃中。\n嗅到龙的气息便会苏醒。"
       },
-      "price": 9000,
+      "price": 3000,
+      "price_change_level": 3,
       "element": 4,
       "sound_request": 16,
       "sound_material": 0,
@@ -61,7 +62,7 @@
           "upgrade_recipe": {
             "materials": [
               [22960, 2],
-              [22961, 1],
+              [22954, 3],
               [329, 4]
             ]
           }
@@ -93,7 +94,7 @@
     },
     {
       "id": 14917,
-      "rarity": 7,
+      "rarity": 8,
       "name": {
         "default": "Dark Golden Eagle Blade",
         "fre": "Lame de l'aigle d'or noir",
@@ -130,7 +131,7 @@
         "recipe": {
           "materials": [
             [32816, 3],
-            [32820, 2],
+            [22961, 3],
             [330, 4]
           ]
         }

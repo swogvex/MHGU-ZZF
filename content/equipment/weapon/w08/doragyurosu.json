@@ -4,7 +4,7 @@
   "equipments": [
     {
       "id": 24690,
-      "rarity": 7,
+      "rarity": 3,
       "name": {
         "default": "Darkbolt Switch Axe",
         "fre": "Morpho-hache foudre noire",
@@ -23,7 +23,8 @@
         "chT": "白鬃，黑嵐。\n斧低吼，劍回應。",
         "chS": "白鬃，黑岚。\n斧低吼，剑回应。"
       },
-      "price": 7500,
+      "price": 3000,
+      "price_change_level": 3,
       "element": 4,
       "bin_type": 1,
       "sound_request": 44,
@@ -65,7 +66,7 @@
           "upgrade_recipe": {
             "materials": [
               [22960, 2],
-              [22961, 1],
+              [22954, 3],
               [329, 4]
             ]
           }
@@ -91,15 +92,59 @@
           "element_value": 28,
           "sharpness": [55, 100, 175, 285, 365, 450, 450],
           "sharpness_level": 8,
-          "slots": 1,
-          "upgrade_recipe": {
-            "materials": [
-              [32816, 3],
-              [32820, 2],
-              [330, 4]
-            ]
-          }
-        },
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 50405,
+      "rarity": 8,
+      "name": {
+        "default": "True Darkbolt Switch Axe",
+        "fre": "Vraie hache foudre noire",
+        "spa": "Hacha espada rayo genuina",
+        "ger": "Wahre Dunkelblitz-Axt",
+        "ita": "Vera ascia folgore nera",
+        "chT": "真冥雷斬擊斧",
+        "chS": "真冥雷斩击斧"
+      },
+      "details": {
+        "default": "The growl has become a roar.\nEven the thunder waits its turn.",
+        "fre": "Le grondement est devenu fracas.\nMême le tonnerre attend son tour.",
+        "spa": "El gruñido ya es un rugido.\nHasta el trueno espera su turno.",
+        "ger": "Aus dem Knurren wurde ein Brüllen.\nSelbst der Donner wartet ab.",
+        "ita": "Il ringhio è ormai un ruggito.\nPersino il tuono aspetta il turno.",
+        "chT": "低吼已成咆哮。\n雷鳴也要靜候。",
+        "chS": "低吼已成咆哮。\n雷鸣也要静候。"
+      },
+      "price": 20000,
+      "element": 4,
+      "bin_type": 1,
+      "sound_request": 44,
+      "sound_material": 1,
+      "model": "weapon\\dora\\wi699",
+      "pwl": {
+        "gmk_mot_no": 20
+      },
+      "forge_recipe": {
+        "materials": [
+          [32816, 3],
+          [32820, 2],
+          [330, 4]
+        ]
+      },
+      "derived_from": {
+        "from": 24690,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [32816, 3],
+            [22961, 3],
+            [330, 4]
+          ]
+        }
+      },
+      "levels": [
         {
           "attack": 255,
           "affinity": 25,

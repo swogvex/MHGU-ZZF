@@ -503,9 +503,9 @@ mod tests {
 
     #[test]
     fn zzf_own_axes_have_every_moving_part() {
-        for file in ["volja_kaldera.glb", "zinogre_accel.glb", "dora_accel.glb"] {
+        for file in ["volja_kaldera", "zinogre_accel", "dora_accel", "varu_accel"] {
             let data =
-                std::fs::read(format!("{}/axes/{file}", env!("CARGO_MANIFEST_DIR"))).unwrap();
+                std::fs::read(format!("{}/axes/{file}.glb", env!("CARGO_MANIFEST_DIR"))).unwrap();
             let part = serde_json::json!({ "kind": "accel-axe" });
             let raw = build(&Glb::parse(&data).unwrap(), &part).unwrap();
             assert!(

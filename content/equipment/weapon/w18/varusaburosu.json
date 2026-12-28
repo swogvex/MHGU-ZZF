@@ -1,0 +1,109 @@
+{
+  "weapon": 18,
+  "archive": "arc\\frontier\\varu_accel",
+  "equipments": [
+    {
+      "id": 50403,
+      "rarity": 7,
+      "name": {
+        "default": "Ember Shackles",
+        "fre": "Fers de braise",
+        "spa": "Grilletes de Brasa",
+        "ger": "Glutfesseln",
+        "ita": "Ceppi di brace",
+        "chT": "炎角加速斧",
+        "chS": "炎角加速斧"
+      },
+      "details": {
+        "default": "The horns still pull at the chain.\nOnly the blade is let off the leash.",
+        "fre": "Les cornes tirent encore la chaîne.\nSeule la lame court en liberté.",
+        "spa": "Los cuernos aún tiran de la cadena.\nSolo la hoja anda suelta.",
+        "ger": "Die Hörner zerren noch an der Kette.\nNur die Klinge ist los.",
+        "ita": "Le corna tirano ancora la catena.\nSolo la lama corre libera.",
+        "chT": "雙角仍在拉扯鎖鏈。\n唯有利刃不受束縛。",
+        "chS": "双角仍在拉扯锁链。\n唯有利刃不受束缚。"
+      },
+      "price": 20000,
+      "element": 1,
+      "model": "weapon\\varu\\accel",
+      "forge_recipe": {
+        "materials": [
+          [31185, 4],
+          [461, 2],
+          [329, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 190,
+          "affinity": 5,
+          "element_value": 28,
+          "sharpness": [55, 100, 175, 285, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [31185, 3],
+              [461, 3],
+              [31186, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 205,
+          "affinity": 5,
+          "element_value": 31,
+          "sharpness": [55, 100, 175, 280, 340, 450, 450],
+          "sharpness_level": 7,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31189, 4],
+              [31185, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 10,
+          "element_value": 34,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31189, 5],
+              [31193, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 290,
+          "affinity": 10,
+          "element_value": 37,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31194, 2],
+              [31192, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 320,
+          "affinity": 15,
+          "element_value": 42,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

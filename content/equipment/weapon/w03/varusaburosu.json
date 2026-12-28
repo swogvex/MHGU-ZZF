@@ -4,7 +4,7 @@
   "equipments": [
     {
       "id": 22828,
-      "rarity": 5,
+      "rarity": 3,
       "name": {
         "default": "Hellfire Lance",
         "fre": "Lance du feu infernal",
@@ -23,7 +23,8 @@
         "chT": "岩石也好，龍也好，\n每次貫穿都更加熾熱。",
         "chS": "岩石也好，龙也好，\n每次贯穿都更加炽热。"
       },
-      "price": 7500,
+      "price": 3000,
+      "price_change_level": 3,
       "element": 1,
       "sound_request": 28,
       "sound_material": 0,
@@ -92,7 +93,7 @@
           "upgrade_recipe": {
             "materials": [
               [31189, 3],
-              [31190, 2],
+              [31185, 3],
               [330, 4]
             ]
           }

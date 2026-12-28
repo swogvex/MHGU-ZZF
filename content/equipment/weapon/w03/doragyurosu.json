@@ -4,7 +4,7 @@
   "equipments": [
     {
       "id": 15054,
-      "rarity": 5,
+      "rarity": 3,
       "name": {
         "default": "Dark Thunder Lance",
         "fre": "Lance du tonnerre noir",
@@ -23,7 +23,8 @@
         "chT": "被迫靜止的黑色閃電。\n它仍渴望落下。",
         "chS": "被迫静止的黑色闪电。\n它仍渴望落下。"
       },
-      "price": 9000,
+      "price": 3000,
+      "price_change_level": 3,
       "element": 4,
       "sound_request": 32,
       "sound_material": 0,
@@ -62,7 +63,7 @@
           "upgrade_recipe": {
             "materials": [
               [22960, 2],
-              [22961, 1],
+              [22958, 3],
               [329, 4]
             ]
           }
@@ -94,7 +95,7 @@
     },
     {
       "id": 15057,
-      "rarity": 7,
+      "rarity": 8,
       "name": {
         "default": "Dark Zhenniao Lance",
         "fre": "Lance du Zhenniao noir",
@@ -132,7 +133,7 @@
         "recipe": {
           "materials": [
             [32816, 3],
-            [32820, 2],
+            [22961, 3],
             [330, 4]
           ]
         }

@@ -4,7 +4,7 @@
   "equipments": [
     {
       "id": 10921,
-      "rarity": 5,
+      "rarity": 3,
       "name": {
         "default": "Hawk Darkbolt Gun",
         "fre": "Arbalète Épervier noir",
@@ -23,7 +23,8 @@
         "chT": "在高空俯視。\n只俯衝一次。",
         "chS": "在高空俯视。\n只俯冲一次。"
       },
-      "price": 9000,
+      "price": 3000,
+      "price_change_level": 3,
       "sound_request": 94,
       "sound_material": 1,
       "model": "weapon\\dora\\wf586",
@@ -72,7 +73,7 @@
           "upgrade_recipe": {
             "materials": [
               [22960, 2],
-              [22961, 1],
+              [22958, 3],
               [329, 4]
             ]
           }
@@ -116,7 +117,7 @@
     },
     {
       "id": 10922,
-      "rarity": 7,
+      "rarity": 8,
       "name": {
         "default": "True Falcon Darkbolt Gun",
         "fre": "Vraie arbalète Faucon",
@@ -152,7 +153,7 @@
         "recipe": {
           "materials": [
             [32816, 3],
-            [32820, 2],
+            [22961, 3],
             [330, 4]
           ]
         }

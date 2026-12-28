@@ -127,7 +127,7 @@
     },
     {
       "id": 50303,
-      "rarity": 4,
+      "rarity": 3,
       "name": {
         "default": "Carp Magnet Spike",
         "fre": "Magnet Spike carpe",
@@ -146,7 +146,8 @@
         "chT": "形似紅色鯉魚的磁斬錘。\n總是滴著水，十分奇特。",
         "chS": "形似红色鲤鱼的磁斩锤。\n总是滴着水，十分奇特。"
       },
-      "price": 8500,
+      "price": 4000,
+      "price_change_level": 3,
       "element": 2,
       "archive": "arc\\weapon\\w05\\003",
       "model": "weapon\\w05\\mbg003\\mbg003",
@@ -376,7 +377,7 @@
       "model": "weapon\\w05\\mbg005\\mbg005",
       "forge_recipe": {
         "materials": [
-          [322, 10],
+          [466, 3],
           [666, 3],
           [329, 5]
         ]
@@ -390,9 +391,9 @@
           "slots": 1,
           "upgrade_recipe": {
             "materials": [
-              [322, 12],
+              [504, 4],
               [666, 4],
-              [467, 1]
+              [466, 2]
             ]
           }
         },
@@ -418,7 +419,7 @@
           "slots": 2,
           "upgrade_recipe": {
             "materials": [
-              [322, 15],
+              [505, 5],
               [667, 4],
               [467, 3]
             ]

@@ -19,7 +19,7 @@ LANGUAGES = {"default", "fre", "spa", "ger", "ita", "chT", "chS"}
 COLOURS, FULL_BAR = 7, 450  # of a sharpness bar
 GREEN, WHITE = 3, 5  # red is 0
 LOW_RANK, HIGH_RANK, G_RANK = (
-    (4,),
+    (3,),
     (5, 6),
     (7, 8),
 )  # rarities of materials, from 0 as GU stores them
@@ -53,14 +53,14 @@ def test_every_weapon_has_its_own_id_and_text_in_every_language() -> None:
     magnet_spikes = [50300 + model for model in (2, 3, 5, 8, 19, 26, 37, 38, 39)]
     # game classes: 10000 + Frontier's number (Heavy Bowgun, Dual Blades, Long Sword, Horn, Axe)
     voljang = [13530, 24735, 24741, 24750, 24756]
-    accel_axes = [50400, 50401, 50402]  # ZZF's own designs, one per monster
+    own = [*range(50400, 50406)]  # ZZF's numbers: an Accel Axe per monster, two of Doragyurosu's
     doragyurosu = [
         *(10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917),
         *(14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300, 24690),
     ]
     varusaburosu = [12922, 12927, 22813, 22818, 22823, 22828, 25072]
     classes = sorted(voljang + doragyurosu + varusaburosu)
-    assert sorted(ids) == prototypes + classes + tonfas + magnet_spikes + accel_axes
+    assert sorted(ids) == prototypes + classes + tonfas + magnet_spikes + own
 
 
 def test_every_weapon_level_costs_materials_and_hits_harder() -> None:
@@ -128,7 +128,7 @@ def test_voljang_weapons_ask_for_the_parts_of_their_rank() -> None:
         weapon = json.loads(path.read_text(encoding="utf-8"))["equipments"][0]
         recipes = [weapon["forge_recipe"], *(x["upgrade_recipe"] for x in weapon["levels"][:-1])]
         assert used_ranks(recipes[:2]) <= set(HIGH_RANK), path
-        assert used_ranks(recipes[2:]) <= set(G_RANK), path
+        assert used_ranks(recipes[3:]) <= set(G_RANK), path
 
 
 def test_doragyurosu_weapons_climb_the_three_ranks() -> None:
@@ -138,9 +138,9 @@ def test_doragyurosu_weapons_climb_the_three_ranks() -> None:
     *files, accel_axe = files  # ZZF's own: forged in High Rank
     weapon = json.loads(accel_axe.read_text(encoding="utf-8"))["equipments"][0]
     steps = [weapon["forge_recipe"], *(x["upgrade_recipe"] for x in weapon["levels"][:-1])]
-    assert used_ranks(steps[:1], "doragyurosu") == {4, 6}  # wing and claw, and the marrow
+    assert used_ranks(steps[:1], "doragyurosu") == {6}
     assert used_ranks(steps[1:2], "doragyurosu") <= set(HIGH_RANK)
-    assert used_ranks(steps[2:], "doragyurosu") <= set(G_RANK)
+    assert used_ranks(steps[3:], "doragyurosu") <= set(G_RANK)
     for path in files:
         weapons = json.loads(path.read_text(encoding="utf-8"))["equipments"]
         recipes = [
@@ -151,31 +151,97 @@ def test_doragyurosu_weapons_climb_the_three_ranks() -> None:
                 *(level["upgrade_recipe"] for level in weapon["levels"][:-1]),
             )
         ]
-        ranks = (LOW_RANK, LOW_RANK, HIGH_RANK, HIGH_RANK, G_RANK, G_RANK, G_RANK)
+        step = LOW_RANK + HIGH_RANK  # the first level of High Rank still takes a Low Rank part
+        ranks = (LOW_RANK, LOW_RANK, step, HIGH_RANK, G_RANK, G_RANK, G_RANK)
         for recipe, rank in zip(recipes, ranks, strict=True):
             used = used_ranks([recipe], "doragyurosu")
             assert used and used <= set(rank), (path, recipe)
+            assert rank != step or len(used) > 1, path
         attack = [level["attack"] for weapon in weapons for level in weapon["levels"]]
         assert attack == sorted(set(attack)), path
-        if len(weapons) > 1:  # the first weapon, at its last level, becomes the second
-            first, second = weapons
-            assert second["derived_from"] == {
-                "from": first["id"],
-                "level": len(first["levels"]),
-                "recipe": second["forge_recipe"],
-            }
+        first, second = weapons  # the first one, at its last level, becomes the second
+        assert (first["rarity"], second["rarity"]) == (3, 8)
+        assert second["derived_from"] == {
+            "from": first["id"],
+            "level": len(first["levels"]),
+            "recipe": second["derived_from"]["recipe"],
+        }
+        evolves = used_ranks([second["derived_from"]["recipe"]], "doragyurosu")
+        assert evolves == {6, 7}, path  # forged from nothing it asks for G Rank parts alone
 
 
 def test_varusaburosu_weapons_climb_the_three_ranks() -> None:
     files = sorted((CONTENT / "equipment" / "weapon").rglob("varusaburosu.json"))
-    assert [path.parent.name for path in files] == ["w00", "w01", "w02", "w03", "w04", "w08", "w10"]
+    assert [path.parent.name for path in files] == [
+        f"w{number:02}" for number in (0, 1, 2, 3, 4, 8, 10, 18)
+    ]
+    *files, accel_axe = files  # ZZF's own: forged in High Rank
+    (weapon,) = json.loads(accel_axe.read_text(encoding="utf-8"))["equipments"]
+    steps = [weapon["forge_recipe"], *(x["upgrade_recipe"] for x in weapon["levels"][:-1])]
+    assert used_ranks(steps[:1], "varusaburosu") == {6}
+    assert all(used_ranks([x], "varusaburosu") <= set(G_RANK) for x in steps[3:])
     for path in files:
         (weapon,) = json.loads(path.read_text(encoding="utf-8"))["equipments"]
         recipes = [weapon["forge_recipe"], *(x["upgrade_recipe"] for x in weapon["levels"][:-1])]
         used = [used_ranks([recipe], "varusaburosu") for recipe in recipes]
         assert all(ranks == set(LOW_RANK) for ranks in used[:2]), path
         assert used[2:4] == [{*LOW_RANK, 6}, {6}], path
-        assert all(ranks and ranks <= set(G_RANK) for ranks in used[4:]), path
+        assert used[4] == {6, 7}, path
+        assert all(ranks and ranks <= set(G_RANK) for ranks in used[5:]), path
+
+
+def test_rarity_attack_and_price_go_together_as_in_the_game() -> None:
+    # rarity: first attack, price; from GU's own 1187 weapons
+    bands = {
+        1: ((80, 110), (680, 1200)),
+        2: ((80, 120), (1020, 2600)),
+        3: ((110, 140), (1900, 4444)),
+        4: ((110, 170), (4000, 13000)),
+        5: ((130, 190), (10000, 14000)),
+        6: ((150, 210), (14000, 20000)),
+        7: ((160, 250), (16000, 30000)),
+        8: ((220, 280), (14000, 35000)),
+        9: ((260, 300), (28000, 45000)),
+        10: ((250, 320), (52000, 70000)),
+    }
+    first_high, first_g = 4, 8  # GU's rarity says in which rank a weapon is born
+    monsters = ("voljang", "doragyurosu", "varusaburosu")
+    for path in sorted((CONTENT / "equipment" / "weapon").rglob("*.json")):
+        for weapon in json.loads(path.read_text(encoding="utf-8"))["equipments"]:
+            rarity = weapon["rarity"]
+            values = weapon["levels"][0]["attack"], weapon["price"]
+            for value, (low, high) in zip(values, bands[rarity], strict=True):
+                assert low <= value <= high, (weapon["id"], value)
+            forge = weapon["forge_recipe"]
+            upgrades = [x["upgrade_recipe"] for x in weapon["levels"][:-1]]
+            forged, all_used = (
+                {x for monster in monsters for x in used_ranks(recipes, monster)}
+                for recipes in ([forge], [forge, *upgrades])
+            )
+            if rarity < first_high:
+                assert forged <= set(LOW_RANK), weapon["id"]
+            elif rarity < first_g:
+                assert forged <= set(HIGH_RANK), weapon["id"]
+                assert not all_used & set(LOW_RANK), weapon["id"]
+            else:
+                assert forged <= set(G_RANK), weapon["id"]
+
+
+def test_the_step_to_a_new_rank_takes_parts_of_both() -> None:
+    def rank(recipe: dict[str, Any], monster: str) -> list[int]:
+        order = (LOW_RANK, HIGH_RANK, G_RANK)
+        return [i for i, x in enumerate(order) if used_ranks([recipe], monster) & set(x)]
+
+    for monster in ("voljang", "doragyurosu", "varusaburosu"):
+        for path in sorted((CONTENT / "equipment" / "weapon").rglob("*.json")):
+            for weapon in json.loads(path.read_text(encoding="utf-8"))["equipments"]:
+                upgrades = [x["upgrade_recipe"] for x in weapon["levels"][:-1]]
+                ranks = [rank(x, monster) for x in (weapon["forge_recipe"], *upgrades)]
+                if not any(ranks):
+                    continue  # another monster's
+                for before, after in pairwise(ranks):
+                    climbs = after[-1] > before[-1]
+                    assert after == ([before[-1], after[-1]] if climbs else before[-1:]), path
 
 
 def test_zinogre_weapons_ask_for_the_parts_of_their_rank() -> None:
@@ -186,7 +252,8 @@ def test_zinogre_weapons_ask_for_the_parts_of_their_rank() -> None:
         recipes = [weapon["forge_recipe"], *(x["upgrade_recipe"] for x in weapon["levels"][:-1])]
         parts = [{i for i, _ in x["materials"] if i in ZINOGRE_PARTS} for x in recipes]
         assert all(p and p <= high for p in parts[:2])
-        assert all(p and p <= g_rank for p in parts[2:])
+        assert parts[2] & high and parts[2] & g_rank  # the step up to G Rank
+        assert all(p and p <= g_rank for p in parts[3:])
 
 
 def test_voljang_armour_has_whole_sets_that_reach_g_rank() -> None:

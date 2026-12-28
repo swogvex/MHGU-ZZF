@@ -4,7 +4,7 @@
   "equipments": [
     {
       "id": 15035,
-      "rarity": 5,
+      "rarity": 3,
       "name": {
         "default": "Dark Thunder Bell",
         "fre": "Cloche du tonnerre noir",
@@ -23,7 +23,8 @@
         "chT": "低沉的聲響，\n宛如群山之後的雷鳴。",
         "chS": "低沉的声响，\n宛如群山之后的雷鸣。"
       },
-      "price": 9000,
+      "price": 3000,
+      "price_change_level": 3,
       "element": 4,
       "sound_request": 9,
       "sound_material": 0,
@@ -63,7 +64,7 @@
           "upgrade_recipe": {
             "materials": [
               [22960, 2],
-              [22961, 1],
+              [22954, 3],
               [329, 4]
             ]
           }
@@ -97,7 +98,7 @@
     },
     {
       "id": 15038,
-      "rarity": 7,
+      "rarity": 8,
       "name": {
         "default": "Dark Cuckoo Bell",
         "fre": "Cloche du coucou noir",
@@ -134,7 +135,7 @@
         "recipe": {
           "materials": [
             [32816, 3],
-            [32820, 2],
+            [22961, 3],
             [330, 4]
           ]
         }

@@ -70,7 +70,7 @@ You need these files only once: updates reuse the ones already installed, and th
 - **Voljang's texts, rewards, health and G Rank attack:** `python prepare_voljang.py <mhgu-mods' nativeNX folder> <player-files nativeNX folder>`.
 - **Tonfa and Magnet Spike models:** 403JT's [Magnet Spike + Tonfa](https://github.com/403JT/MHGURecomp-Magnet-Spike) v0.5.2. Run `python fix_weapon_models.py <403JT's folder> <player-files folder>` once for `arc\weapon\tf01` and once for `arc\weapon\w05`.
 - **Quests:** the same command also makes Howling Zinogre's, Doragyurosu's and Varusaburosu's own quests, the hunts with both monsters and the one in the volcanic arena.
-- **The four Frontier maps, Volja Kaldera, Howling Boltaxe and Dark Thunder Reaper:** extract the ZZF zip and double-click `MAKE-PLAYER-FILES.bat`. It asks for your MHGU Recomp folder and your Monster Hunter Frontier folder (the one with `dat`, or with `Client` inside), only reads them, and leaves the files, already checked, in `player-files`. The maps need your own Frontier client; the three Accel Axes do not: press Enter without a folder to make only them. Updating with `UPDATE-ZZF.bat`? Copy that `player-files` folder next to `mhgurecomp.exe` first.
+- **The four Frontier maps, Volja Kaldera, Howling Boltaxe, Dark Thunder Reaper and Ember Shackles:** extract the ZZF zip and double-click `MAKE-PLAYER-FILES.bat`. It asks for your MHGU Recomp folder and your Monster Hunter Frontier folder (the one with `dat`, or with `Client` inside), only reads them, and leaves the files, already checked, in `player-files`. The maps need your own Frontier client; the four Accel Axes do not: press Enter without a folder to make only them. Updating with `UPDATE-ZZF.bat`? Copy that `player-files` folder next to `mhgurecomp.exe` first.
 - **The monsters' gear:** your own models, turned into game archives with ZZF's [model converter](converter/README.md).
 
 ## 3. ZZF
@@ -105,7 +105,7 @@ Close the game and double-click `UPDATE-ZZF.bat`, which the installer leaves nex
 Read the release notes first: they say if the version needs another Recomp or new player files. New player files go in a `player-files` folder next to `mhgurecomp.exe`; if they are missing or old, the updater stops, lists them and changes nothing. If you make your own player files, keep your copies there for every update.
 
 > [!IMPORTANT]
-> - **From 0.6.1 or older: you need the new player files** (two more maps, Doragyurosu, Varusaburosu, new quests and two changed files, `em057_11.arc` and the Fortress Ruins' `m71d/a00.arc`). Put the new `player-files` folder in place first, then open `UPDATE-ZZF.bat`.
+> - **From 0.6.1 or older: you need the new player files** (two more maps, Doragyurosu, Varusaburosu, new quests, new Accel Axe models and some changed files). Put the new `player-files` folder in place first, then open `UPDATE-ZZF.bat`.
 > - **From 0.6.0 or older**, update MHGU Recomp to the version in [COMPATIBILITY.md](COMPATIBILITY.md) too: `mhgurecomp-updater.exe` does it and keeps your `mods` and `data` folders. If `mhgurecomp.ini` says `Updates = Off`, change it to `Ask` first: with `Off` it only starts the game.
 
 You can also update by hand: extract the new zip into a new folder and run its `INSTALL-ZZF.bat`.

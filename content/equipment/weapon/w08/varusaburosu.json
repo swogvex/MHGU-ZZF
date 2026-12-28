@@ -4,7 +4,7 @@
   "equipments": [
     {
       "id": 25072,
-      "rarity": 5,
+      "rarity": 3,
       "name": {
         "default": "Inferno Horn Axe",
         "fre": "Hache corne infernale",
@@ -23,7 +23,8 @@
         "chT": "斧在衝撞，劍在燃燒。\n兩者之間，無路可逃。",
         "chS": "斧在冲撞，剑在燃烧。\n两者之间，无路可逃。"
       },
-      "price": 7500,
+      "price": 3000,
+      "price_change_level": 3,
       "element": 1,
       "bin_type": 1,
       "sound_request": 6,
@@ -95,7 +96,7 @@
           "upgrade_recipe": {
             "materials": [
               [31189, 3],
-              [31190, 2],
+              [31185, 3],
               [330, 4]
             ]
           }

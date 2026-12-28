@@ -122,14 +122,14 @@ Puedes romperle el cuerno, el lomo, las alas, las garras de las alas y las patas
 | Lanza trueno oscuro | Lanza Zhenniao oscuro | Lanza |
 | Lanza pist. trueno osc. | Lanza pistola Suzaku | Lanza pistola |
 | Sables trueno oscuro | Sables Garuda oscuro | Espadas dobles |
-| Espada larga rayo oscuro | – | Espada larga |
-| Hacha espada rayo oscuro | – | Hacha espada |
+| Espada larga rayo oscuro | Espada larga rayo genuina | Espada larga |
+| Hacha espada rayo oscuro | Hacha espada rayo genuina | Hacha espada |
 | Campana trueno oscuro | Campana cuco oscuro | Cuerno de caza |
 | Arco Vipio oscuro | Arco Shokaku genuino | Arco |
 | Ballesta Albatros oscura | Ballesta Canario genuina | Ballesta ligera |
 | Ballesta Gavilán oscura | Ballesta Halcón genuina | Ballesta pesada |
 
-La espada larga y el hacha espada son una sola arma cada una, del rango bajo al rango G.
+Cada arma de rango bajo se convierte en la suya de rango G. Frontier da un solo aspecto a la espada larga y al hacha espada.
 
 **Segadora del Trueno Oscuro** es su Accel Axe: se forja en rango alto y se mejora hasta el rango G. Frontier no tiene ninguna Accel Axe; esta es un diseño propio de ZZF, inspirado en el brazo de su ala.
 
@@ -177,6 +177,8 @@ Puedes romperle los cuernos, y cortarle la cola cuando le queda un 30 % de vida 
 | Hacha Cuerno Infernal | Hacha espada |
 | Arco Cuerno Ígneo | Arco |
 | Ballesta Cuerno Ígneo | Ballesta pesada |
+
+**Grilletes de Brasa** es su Accel Axe: se forja en rango alto y se mejora hasta el rango G. Es un diseño propio de ZZF, porque Frontier no tiene ninguna.
 
 | Armadura, para los dos cuerpos | Rango | Pensada para |
 |---|---|---|

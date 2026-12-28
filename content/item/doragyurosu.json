@@ -2,7 +2,7 @@
   "items": [
     {
       "id": 22954,
-      "rarity": 4,
+      "rarity": 3,
       "max_carry": 99,
       "sell_price": 1600,
       "icon_type": 50,
@@ -28,7 +28,7 @@
     },
     {
       "id": 22955,
-      "rarity": 4,
+      "rarity": 3,
       "max_carry": 99,
       "sell_price": 1400,
       "icon_type": 9,
@@ -54,7 +54,7 @@
     },
     {
       "id": 22956,
-      "rarity": 4,
+      "rarity": 3,
       "max_carry": 99,
       "sell_price": 2400,
       "icon_type": 13,
@@ -80,7 +80,7 @@
     },
     {
       "id": 22957,
-      "rarity": 4,
+      "rarity": 3,
       "max_carry": 99,
       "sell_price": 1500,
       "icon_type": 10,
@@ -106,7 +106,7 @@
     },
     {
       "id": 22958,
-      "rarity": 4,
+      "rarity": 3,
       "max_carry": 99,
       "sell_price": 2800,
       "icon_type": 10,
@@ -132,7 +132,7 @@
     },
     {
       "id": 22959,
-      "rarity": 4,
+      "rarity": 3,
       "max_carry": 99,
       "sell_price": 2000,
       "icon_type": 12,

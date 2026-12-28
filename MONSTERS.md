@@ -122,14 +122,14 @@ You can break its horn, back, wings, wing claws and feet, and cut its tail.
 | Dark Thunder Lance | Dark Zhenniao Lance | Lance |
 | Dark Thunder Gunlance | Dark Suzaku Gunlance | Gunlance |
 | Dark Thunder Sabers | Dark Garuda Sabers | Dual Blades |
-| Darkbolt Long Sword | – | Long Sword |
-| Darkbolt Switch Axe | – | Switch Axe |
+| Darkbolt Long Sword | True Darkbolt Long Sword | Long Sword |
+| Darkbolt Switch Axe | True Darkbolt Switch Axe | Switch Axe |
 | Dark Thunder Bell | Dark Cuckoo Bell | Hunting Horn |
 | Vipio Darkbolt Bow | True Shokaku Darkbolt Bow | Bow |
 | Albatros Darkbolt Gun | True Canary Darkbolt Gun | Light Bowgun |
 | Hawk Darkbolt Gun | True Falcon Darkbolt Gun | Heavy Bowgun |
 
-The Long Sword and the Switch Axe are one weapon each, from Low Rank up to G Rank.
+Each Low Rank weapon turns into its G Rank one. Frontier gives the Long Sword and the Switch Axe a single look.
 
 **Dark Thunder Reaper** is its Accel Axe, forged in High Rank and upgraded up to G Rank. Frontier has no Accel Axe: this one is ZZF's own design, made after its wing arm.
 
@@ -177,6 +177,8 @@ You can break its horns, and cut its tail once it has 30% of its health or less.
 | Inferno Horn Axe | Switch Axe |
 | Flamehorn Bow | Bow |
 | Flamehorn Gun | Heavy Bowgun |
+
+**Ember Shackles** is its Accel Axe, forged in High Rank and upgraded up to G Rank, of ZZF's own design: Frontier has no Accel Axe.
 
 | Armour set, for both bodies | Rank | Made for |
 |---|---|---|

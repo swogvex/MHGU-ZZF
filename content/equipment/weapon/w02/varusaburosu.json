@@ -4,7 +4,7 @@
   "equipments": [
     {
       "id": 22823,
-      "rarity": 5,
+      "rarity": 3,
       "name": {
         "default": "Hellfire Hammer",
         "fre": "Marteau du feu infernal",
@@ -23,7 +23,8 @@
         "chT": "雙角之間夾著熾熱的鐵。\n對它而言，萬物皆是砧。",
         "chS": "双角之间夹着炽热的铁。\n对它而言，万物皆是砧。"
       },
-      "price": 7500,
+      "price": 3000,
+      "price_change_level": 3,
       "element": 1,
       "sound_request": 8,
       "sound_material": 0,
@@ -91,7 +92,7 @@
           "upgrade_recipe": {
             "materials": [
               [31189, 3],
-              [31190, 2],
+              [31185, 3],
               [330, 4]
             ]
           }
