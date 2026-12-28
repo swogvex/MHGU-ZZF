@@ -199,6 +199,56 @@ def test_voljang_armour_has_whole_sets_that_reach_g_rank() -> None:
         assert set(points.values()) == {activates}
 
 
+def test_doragyurosu_armour_has_whole_sets_of_two_ranks() -> None:
+    sets = (  # file, number, gunners, skill points, first level past the limit
+        ("veldora_blademaster", 10634, False, [10, 15], 7),
+        ("veldora_gunner", 10635, True, [10, 15], 7),
+        ("doragyurosu_z_blademaster", 12117, False, [10] * 4, 4),
+        ("doragyurosu_z_gunner", 12118, True, [10] * 4, 4),
+    )
+    for name, number, gunner, skills, limit in sets:
+        path = CONTENT / "equipment" / "armor" / f"{name}.json"
+        parts = json.loads(path.read_text(encoding="utf-8"))["equipments"]
+        assert [(part["id"], part["part"]) for part in parts] == [(number, i) for i in range(5)]
+        points: Counter[int] = Counter()
+        for part in parts:
+            assert (part["gunner_wearable"], part["blade_wearable"]) == (gunner, not gunner)
+            for text in (part["name"], part["details"]):
+                assert set(text) == LANGUAGES
+                for value in text.values():
+                    assert all(0 < len(x) <= MAX_LINE for x in value.split("\n")), value
+            points.update(dict(part["skills"]))
+            levels = part["levels"]
+            assert levels == parts[0]["levels"]  # the SDK refuses a set with two ladders
+            assert [bool(x.get("limit")) for x in levels] == [
+                i >= limit for i in range(len(levels))
+            ]
+            defense = [level["defense"] for level in levels]
+            assert defense == sorted(set(defense))
+            assert all("upgrade_recipe" in x for x in levels[:-1])
+            assert "upgrade_recipe" not in levels[-1]
+            used = used_ranks([part["forge_recipe"]], "doragyurosu")
+            assert used and used <= set(HIGH_RANK if "veldora" in name else G_RANK), name
+        assert sorted(points.values()) == skills
+
+
+def test_hanging_armour_has_the_same_pieces_in_the_converter_and_the_tables() -> None:
+    models = json.loads((CONTENT.parent / "converter" / "models.json").read_text("utf-8"))
+    hangs = {
+        part["name"]
+        for entry in models
+        for part in entry["parts"]
+        if part["kind"] == "armour" and ("cape" in part or "hang" in part)
+    }
+    chains = {
+        name
+        for path in (CONTENT / "equipment" / "armor").glob("*.json")
+        for part in json.loads(path.read_text(encoding="utf-8"))["equipments"]
+        for name in part.get("chain", {}).values()
+    }
+    assert hangs == chains
+
+
 def test_every_style_has_text_and_controls_in_every_language() -> None:
     file = json.loads((CONTENT / "style" / "text.json").read_text(encoding="utf-8"))
     styles = file["styles"]

@@ -293,7 +293,7 @@ source = "mhgu-mods bb7437a, tools/weapon_ids.py: below 256 GU's own; 4097-4867 
 space = "sdk_armor"
 by = "mhgu-mods"
 range = [0, 19999]
-source = "mhgu-mods bb7437a, docs/content-ids.md: below 1287 GU's own; 10000 + Frontier's armour number up to 19999; ZZF follows it for Voljang's sets: 11877, 11878 (content/equipment/armor/)"
+source = "mhgu-mods bb7437a, docs/content-ids.md: below 1287 GU's own; 10000 + Frontier's armour number up to 19999; ZZF follows it for Voljang's sets: 11877, 11878, and Doragyurosu's: 10634, 10635, 12117, 12118 (content/equipment/armor/)"
 
 [[taken]]
 space = "registry_index"

@@ -249,5 +249,85 @@
     "parts": [
       {"name": "weapon\\dora\\wi699", "file": "wi699.glb", "kind": "switch-axe"}
     ]
+  },
+  {
+    "archive": "dora_10634_m",
+    "parts": [
+      {"name": "armor\\head\\m_10634", "file": "veldora_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_10634", "file": "veldora_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_10634", "file": "veldora_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_10634", "file": "veldora_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_10634", "file": "veldora_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "dora_10634_f",
+    "parts": [
+      {"name": "armor\\head\\f_10634", "file": "veldora_f_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\f_10634", "file": "veldora_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_10634", "file": "veldora_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_10634", "file": "veldora_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_10634", "file": "veldora_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "dora_10635_m",
+    "parts": [
+      {"name": "armor\\head\\m_10635", "file": "veldora-g_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_10635", "file": "veldora-g_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_10635", "file": "veldora-g_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_10635", "file": "veldora-g_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_10635", "file": "veldora-g_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "dora_10635_f",
+    "parts": [
+      {"name": "armor\\head\\f_10635", "file": "veldora-g_f_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\f_10635", "file": "veldora-g_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_10635", "file": "veldora-g_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_10635", "file": "veldora-g_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_10635", "file": "veldora-g_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "dora_12117_m",
+    "parts": [
+      {"name": "armor\\head\\m_12117", "file": "doraz_m_head.glb", "kind": "armour", "hang": ["2117bone04"]},
+      {"name": "armor\\body\\m_12117", "file": "doraz_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_12117", "file": "doraz_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_12117", "file": "doraz_m_waist.glb", "kind": "armour", "hang": ["bone07", "bone10"]},
+      {"name": "armor\\leg\\m_12117", "file": "doraz_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "dora_12117_f",
+    "parts": [
+      {"name": "armor\\head\\f_12117", "file": "doraz_f_head.glb", "kind": "armour", "hang": ["2117bone04"]},
+      {"name": "armor\\body\\f_12117", "file": "doraz_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_12117", "file": "doraz_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_12117", "file": "doraz_f_waist.glb", "kind": "armour", "hang": ["bone07", "bone10"]},
+      {"name": "armor\\leg\\f_12117", "file": "doraz_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "dora_12118_m",
+    "parts": [
+      {"name": "armor\\head\\m_12118", "file": "doraz-g_m_head.glb", "kind": "armour", "hang": ["2118bone04"]},
+      {"name": "armor\\body\\m_12118", "file": "doraz-g_m_chest.glb", "kind": "armour", "hang": ["bone10"]},
+      {"name": "armor\\arm\\m_12118", "file": "doraz-g_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_12118", "file": "doraz-g_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_12118", "file": "doraz-g_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "dora_12118_f",
+    "parts": [
+      {"name": "armor\\head\\f_12118", "file": "doraz-g_f_head.glb", "kind": "armour", "hang": ["2118bone04"]},
+      {"name": "armor\\body\\f_12118", "file": "doraz-g_f_chest.glb", "kind": "armour", "hang": ["bone10"]},
+      {"name": "armor\\arm\\f_12118", "file": "doraz-g_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_12118", "file": "doraz-g_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_12118", "file": "doraz-g_f_legs.glb", "kind": "armour"}
+    ]
   }
 ]

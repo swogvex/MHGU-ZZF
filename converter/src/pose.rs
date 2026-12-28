@@ -1,6 +1,6 @@
 //! Moves a Frontier model to where GU expects it: centimetres, GU's joints and GU's rest pose.
 use crate::glb::{Glb, index};
-use crate::gu::{Mesh, Raw};
+use crate::gu::{Hanging, Mesh, Raw};
 use anyhow::{Context, Result, ensure};
 use glam::{DMat4, DQuat, DVec3, Vec3};
 use mhgu_resource::model::Vertex;
@@ -39,6 +39,28 @@ const ACCEL_AXE: [(u8, [f32; 3]); 7] = [
     (5, [0., -20., 126.]),
     (7, [0., 0., 0.]),
 ];
+
+/// Frontier's own bones from `first` down, as a piece that hangs from the hunter's joint above them.
+fn hanging(nodes: &Nodes, first: usize, scale: f64) -> Result<(Vec<usize>, Hanging)> {
+    let mut bones = vec![first];
+    while let Some(next) = nodes.nodes[bones[bones.len() - 1]]["children"].get(0) {
+        bones.push(index(next)?);
+    }
+    let mut at: Vec<Vec3> = bones
+        .iter()
+        .map(|&b| (nodes.rest(b).w_axis.truncate() * scale).as_vec3())
+        .collect();
+    let [.., above, last] = at[..] else {
+        anyhow::bail!("models.json: a hanging piece needs two bones");
+    };
+    at.push(last * 2. - above);
+    ensure!(
+        at.windows(2).all(|p| p[0].distance(p[1]) > 0.1),
+        "models.json: a hanging piece with two bones in one place"
+    );
+    let from = nodes.hunter(*nodes.parent.get(&first).context("a loose bone")?)?;
+    Ok((bones, Hanging { from, at }))
+}
 
 /// A list of mesh numbers in models.json; `None` when it is not there.
 pub fn numbers(v: &Value) -> Result<Option<Vec<usize>>> {
@@ -274,6 +296,25 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
     } else {
         (0..4).map(|id| (id, Vec3::ZERO)).collect()
     };
+    let (mut hanging_bones, mut hanging_pieces) = (Vec::new(), Vec::new());
+    ensure!(
+        part["hang"].is_null() || part["hang"].is_array(),
+        "models.json: \"hang\" is a list of bones"
+    );
+    for name in part["hang"].as_array().into_iter().flatten() {
+        let name = name.as_str().context("models.json: bad hang")?;
+        let first = (0..nodes.nodes.len())
+            .find(|&i| nodes.name(i).ends_with(name))
+            .with_context(|| format!("models.json: no bone {name}"))?;
+        let (bones, piece) = hanging(&nodes, first, scale)?;
+        // the tip has a joint too, but no vertices
+        hanging_bones.extend(bones.into_iter().map(Some).chain([None]));
+        hanging_pieces.push(piece);
+    }
+    ensure!(
+        hanging_bones.is_empty() || armour && part["cape"].is_null() && hanging_bones.len() < 64,
+        "models.json: \"hang\" is for armour, without \"cape\" and with less than 64 joints"
+    );
     let mut meshes = Vec::new();
     let images = glb.images()?;
     for (k, m) in json["meshes"]
@@ -347,7 +388,12 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
         let hunter = if armour {
             bones
                 .iter()
-                .map(|&b| nodes.hunter(b))
+                .map(
+                    |&b| match hanging_bones.iter().position(|&h| h == Some(b)) {
+                        Some(i) => Ok(20 + i as u8),
+                        None => nodes.hunter(b),
+                    },
+                )
                 .collect::<Result<Vec<_>>>()?
         } else {
             Vec::new()
@@ -382,7 +428,8 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
                 })
                 .collect();
             if cape(&mut vertices, &indices, &own) {
-                parts = (0..).zip(CAPE.map(Vec3::from)).collect();
+                let at = CAPE.map(Vec3::from).into();
+                hanging_pieces = vec![Hanging { from: 2, at }];
             }
         }
         let material = &json["materials"][index(&p["material"])?];
@@ -407,6 +454,7 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
     );
     Ok(Raw {
         parts,
+        hanging: hanging_pieces,
         // GU hangs a gunlance's bolt from its barrel
         hung: (kind == "gunlance").then_some((2, 1)),
         meshes,
