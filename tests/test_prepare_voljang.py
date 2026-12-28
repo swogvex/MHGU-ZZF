@@ -1,7 +1,9 @@
 """tools/prepare_voljang.py, on made-up files."""
 
+import json
 import struct
 import zlib
+from pathlib import Path
 
 import pytest
 from fix_weapon_models import ENTRY, SIZE, fix_archive
@@ -10,9 +12,14 @@ from prepare_voljang import (
     BOSS,
     BOSSES,
     CARVES,
+    DORA_G,
+    DORA_HIGH,
+    DORA_LOW,
     LINK,
     MESSAGE,
     PARTS,
+    PEAK,
+    PEAK_SPOT,
     QUEST,
     REWARDS,
     ROWS,
@@ -31,6 +38,8 @@ from prepare_voljang import (
     prepared,
 )
 from test_fix_weapon_models import archive
+
+CONTENT = Path(__file__).resolve().parent.parent / "content"
 
 
 def parts(*rows: tuple[int, int]) -> bytes:
@@ -84,6 +93,9 @@ def test_quest_ranks_change_and_nothing_else() -> None:
         (11000012, (16, 80, 122, 118), (19, 52, 105, 118)),
         (11000001, (70, 24, 26, 20), (70, 10, 20, 20)),
         (11020013, (72, 24, 26, 20), (72, 24, 26, 20)),
+        (11000008, (16, 24, 26, 20), (PEAK, 10, 20, 20)),
+        (11000009, (16, 47, 69, 62), (PEAK, 30, 69, 62)),
+        (11000007, (16, 80, 122, 118), (PEAK, 52, 105, 118)),
     ):
         after = change("questData_x", QUEST, ranks(number, *theirs))
         assert after == ranks(number, *ours)
@@ -200,9 +212,40 @@ def test_zinogre_gives_the_materials_of_each_rank() -> None:
         assert struct.unpack("<24xH2BH2B", after) == (1237 + int(number), 1, 30, plate, 1, 4)
 
 
-def test_zinogre_s_own_quests_get_no_cool_drinks() -> None:
+def test_doragyurosu_gives_the_materials_of_each_rank() -> None:
+    items = json.loads((CONTENT / "item" / "doragyurosu.json").read_text(encoding="utf-8"))
+    rarity = {item["id"]: item["rarity"] for item in items["items"]}
+    low, high, g_rank = (
+        {number for number, value in rarity.items() if value in rarities}
+        for rarities in ((4,), (6,), (7, 8))
+    )
+    assert set(DORA_LOW.values()) == low
+    assert high < set(DORA_HIGH.values()) <= high | low
+    assert set(DORA_G.values()) == g_rank
+    rows = struct.pack("<26x2BH", 22, 1, 24351)
+    pay = struct.pack("<24xH2B", 26114, 1, 22)
+    for rank, body, quest_, items_ in (
+        ("low", 1, 8, DORA_LOW),
+        ("high", 2, 9, DORA_HIGH),
+        ("g", 4, 7, DORA_G),
+    ):
+        carve = change(f"enemy\\hagi\\hagi_s{body}_em110_09", CARVES, rows)
+        assert struct.unpack("<26x2BH", carve) == (22, 1, items_[24351]), rank
+        paid = change(f"quest\\rem\\rem_70000{quest_}", REWARDS, pay)
+        assert struct.unpack("<24xH2B", paid) == (items_[26114], 1, 22), rank
+
+
+def test_doragyurosu_stands_on_the_peak_and_keeps_its_breaks() -> None:
+    place = change("quest\\boss\\setEmMain\\b_m16em110_09", SPOT, bytes(32))
+    assert struct.unpack_from("<3f", place, 0x14) == PEAK_SPOT
+    slots = parts((0, 2), (5, 2))
+    assert change("enemy\\dt_base\\em110_09_dtbparts", PARTS, slots) == slots
+
+
+@pytest.mark.parametrize("number", [11000001, 11000008])
+def test_quests_away_from_the_heat_get_no_cool_drinks(number: int) -> None:
     box = struct.pack("<8x2H", 1716, 3) + bytes(156)
-    assert change("quest\\supp\\supp_11000001", SUPPLIES, box) == box
+    assert change(f"quest\\supp\\supp_{number}", SUPPLIES, box) == box
 
 
 def test_a_quest_archive_must_be_whole_and_voljang_s() -> None:

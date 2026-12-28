@@ -14,7 +14,7 @@ ZZF adds to the game and never replaces a base-game file. It stands alone: it do
 |---|---|:-:|
 | MHGU | 1.4.0, build `FB08F1D20FD1204FE7070672777F869B` | ![required](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | MHGU Recomp | 0.24.2 | ![tested](https://img.shields.io/badge/-test%20bench-f5b93a?style=flat-square) |
-| Player files | the 227 files that ZZF cannot include ([INSTALL.md](INSTALL.md), section 2); SHA-256 in [`player-files.sha256`](installer/player-files.sha256) | ![required](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
+| Player files | the 307 files that ZZF cannot include ([INSTALL.md](INSTALL.md), section 2); SHA-256 in [`player-files.sha256`](installer/player-files.sha256) | ![required](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | MHGU SDK | mhgu-mods `bb7437a` with ZZF's changes (`sdk/zzf.patch`), in the ZZF zip | ![required](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | Magnet Spike + Tonfa (403JT) | any | ![not compatible](https://img.shields.io/badge/-not%20compatible-555?style=flat-square) |
 | MHGU Definitive Edition | any | ![not compatible](https://img.shields.io/badge/-not%20compatible-555?style=flat-square) |
@@ -28,7 +28,7 @@ ZZF stays on these versions on purpose: it moves to a newer one only after testi
 
 **Online.** Everyone in a lobby needs the same Recomp and ZZF versions and the same player files. The maps and hunts new since 0.6.0 have not been played online yet: reports are welcome.
 
-**Health of Voljang and Howling Zinogre.** It is set for MHGU Recomp's default `HubHP = 1.5` (`[Village Quests]` in `mhgurecomp.ini`), which also applies to Fists of Fire, The Lion That Swallowed the Sun and Howling Zinogre's three quests alone. The quests new in 0.6.0 do not depend on it. With another value, the monster has more or less health than intended; in a lobby, the host's value counts.
+**Health of the monsters.** It is set for MHGU Recomp's default `HubHP = 1.5` (`[Village Quests]` in `mhgurecomp.ini`), which also applies to Fists of Fire, The Lion That Swallowed the Sun, Howling Zinogre's three quests alone and Doragyurosu's three. The quests new in 0.6.0 do not depend on it. With another value, the monster has more or less health than intended; in a lobby, the host's value counts.
 
 **Language.** The names, descriptions, control lists and hunt prompts of ZZF's weapons and styles are in every language MHGU has, and always follow the language of the save ([INSTALL.md](INSTALL.md)). French, German, Italian and Chinese have not been checked by native speakers yet. ZZF's `log.txt` lines are always English.
 
@@ -42,8 +42,8 @@ ZZF stays on these versions on purpose: it moves to a newer one only after testi
 | Voljang's gear | weapons 13530, 24735, 24741, 24750 and 24756, and ZZF's own Accel Axe 50400, armour sets 11877 and 11878 |
 | Doragyurosu's gear | weapons 10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917, 14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300 and 24690, armour sets 10634, 10635, 12117 and 12118 |
 | Zinogre's gear | Tonfa 50170 and ZZF's own Accel Axe 50401 |
-| Maps | 70 (Ancient Ruins), 71 (Fortress Ruins) and 72 (volcanic arena) |
-| Quests | 11000001 to 11000003, 11000011 and 11000012, and ZZF's own 11020011 to 11020013 |
+| Maps | 70 (Ancient Ruins), 71 (Fortress Ruins), 72 (volcanic arena) and 73 (Great Forest Peak) |
+| Quests | 11000001 to 11000003, 11000007 to 11000009, 11000011 and 11000012, and ZZF's own 11020011 to 11020013 |
 | Extreme styles | styles 10 to 15: Great Sword, Dual Blades, Long Sword, Switch Axe, Sword & Shield, Gunlance |
 
 Except for ZZF's own weapons, maps and quests and the gear of Voljang and Doragyurosu, these are mhgu-mods' numbers, so its saves and ZZF's agree on them. mhgu-mods alone does not know ZZF's own gear: do not play a save that has it without ZZF. Weapons and items are kept in the save folder in `mhgu-sdk-<slot>.json`, beside the game's save; the armour is in the game's own save, so follow [UNINSTALL.md](UNINSTALL.md) before you remove ZZF.

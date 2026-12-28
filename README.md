@@ -27,7 +27,7 @@ Version 0.1.0 was a first step inside another mod. ZZF is now a mod of its own:
 |---|---|---|
 | **Needs** | Definitive Edition and 403JT's Magnet Spike + Tonfa | Neither: ZZF runs without them, never beside them |
 | **Built on** | Definitive Edition | [mhgu-mods](https://github.com/super-wzk/mhgu-mods), with ZZF's own changes |
-| **Adds** | Nothing yet, only a line in `log.txt` | Two monsters, three maps, three weapon types, six styles, gear and quests |
+| **Adds** | Nothing yet, only a line in `log.txt` | Three monsters, four maps, three weapon types, six styles, gear and quests |
 | **Installed** | By hand, third in the load order | `INSTALL-ZZF.bat`, everything in one folder |
 | **Updated** | By hand | `UPDATE-ZZF.bat` |
 
@@ -40,6 +40,7 @@ Moving from 0.1.0: [Coming from Definitive Edition](INSTALL.md#coming-from-defin
 <tr>
 <td align="center" valign="top" width="110"><a href="MONSTERS.md#voljang"><img src="assets/monsters/voljang.png" width="72" alt=""><br>Voljang</a></td>
 <td align="center" valign="top" width="110"><a href="MONSTERS.md#howling-zinogre"><img src="assets/monsters/howling_zinogre.png" width="72" alt=""><br>Howling Zinogre</a></td>
+<td align="center" valign="top" width="110"><a href="MONSTERS.md#doragyurosu"><img src="assets/monsters/doragyurosu.png" width="72" alt=""><br>Doragyurosu</a></td>
 </tr>
 </table>
 
@@ -56,7 +57,7 @@ Frontier opens beside the base game and grows with it:
 
 - **Three weapon types:** Magnet Spike, Tonfa and Accel Axe, each with weapons to forge and upgrade up to G Rank.
 - **Six Extreme styles:** Great Sword, Dual Blades, Long Sword, Switch Axe, Sword & Shield and Gunlance.
-- **Three Frontier maps:** the Ancient Ruins and the Fortress Ruins, with their whole camps, and the volcanic arena.
+- **Four Frontier maps:** the Ancient Ruins, the Fortress Ruins and the Great Forest Peak, with their whole camps, and the volcanic arena.
 - **Three Palicos when you hunt alone,** and in the villages: the next one of your list joins your two and earns experience like them. With two hunters each brings one, and with three or four none come, as in the game.
 - **Drink on the move:** every potion, juice and drug lets you keep walking or running.
 - **Every language MHGU has**, always the one the game is set to.

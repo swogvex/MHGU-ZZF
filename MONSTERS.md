@@ -85,3 +85,53 @@ It also hunts beside Voljang in When Thunder Answers Fire (Hub 7★) and A Storm
 | Howling Boltaxe (new in 0.6.0) | Accel Axe |
 
 Frontier's other Zinogre weapons are the ones the game already has. Frontier has no Zinogre Magnet Spike and no Accel Axe at all: Howling Boltaxe is ZZF's own design.
+
+## Doragyurosu
+
+<img src="assets/monsters/doragyurosu.png" width="96" align="right" alt="">
+
+A pale wyvern that brings down black lightning from the sky. In Frontier it is his Supremacy form, the fiercest. **In ZZF since 0.7.0.**
+
+**Quests**
+
+| Quest | Where | Goal | Opens |
+|---|---|---|---|
+| **Dark Lightning** | Hunters Hub 3★ | Slay a Doragyurosu | With the 3★ Hub quests |
+| **The Peak Fell Silent** | Hunters Hub 7★ | Slay a Doragyurosu | At HR 7 |
+| **Thunder From the Underworld** | Hunters' Pub G★4 | Slay a Doragyurosu | At HR 12 |
+
+It cannot be captured.
+
+**Where it lives:** on Frontier's Great Forest Peak, with its own camp.
+
+**Materials**
+
+| Low Rank | High Rank | G Rank |
+|---|---|---|
+| Dora Carapace, Scale, Tail, Claw, Horn and Wing | Dora Marrow, Mane and Jewel, and some of the Low Rank ones | Dora Immortal Shell, Perish Claw, Proof and Sup. Scale, and Sup. Blood |
+
+You can break its horn, back, wings, wing claws and feet, and cut its tail.
+
+**Gear:** Frontier's own, twelve weapon classes with the Dragon element
+
+| Low Rank | G Rank | Type |
+|---|---|---|
+| Dark Thunder Blade | Dark Golden Eagle Blade | Great Sword |
+| Dark Thunder Sword | Dark Firebird Sword | Sword and Shield |
+| Dark Thunder Hammer | Dark Yatagarasu Hammer | Hammer |
+| Dark Thunder Lance | Dark Zhenniao Lance | Lance |
+| Dark Thunder Gunlance | Dark Suzaku Gunlance | Gunlance |
+| Dark Thunder Sabers | Dark Garuda Sabers | Dual Blades |
+| Darkbolt Long Sword | – | Long Sword |
+| Darkbolt Switch Axe | – | Switch Axe |
+| Dark Thunder Bell | Dark Cuckoo Bell | Hunting Horn |
+| Vipio Darkbolt Bow | True Shokaku Darkbolt Bow | Bow |
+| Albatros Darkbolt Gun | True Canary Darkbolt Gun | Light Bowgun |
+| Hawk Darkbolt Gun | True Falcon Darkbolt Gun | Heavy Bowgun |
+
+The Long Sword and the Switch Axe are one weapon each, from Low Rank up to G Rank.
+
+| Armour set, for both bodies | Rank | Made for |
+|---|---|---|
+| Veldora (Blademaster and Gunner) | High, and up to G | Focus, and Dragon attack or resistance |
+| Doragyurosu Z (Blademaster and Gunner) | G | Critical hits |

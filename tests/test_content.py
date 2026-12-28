@@ -249,6 +249,21 @@ def test_hanging_armour_has_the_same_pieces_in_the_converter_and_the_tables() ->
     assert hangs == chains
 
 
+def test_doragyurosu_s_breaks_pay_the_materials_of_each_rank() -> None:
+    def table(name: str) -> Any:
+        return json.loads((CONTENT / name / "doragyurosu.json").read_text(encoding="utf-8"))
+
+    rarity = {item["id"]: item["rarity"] for item in table("item")["items"]}
+    rewards = table("monster_reward")["rewards"]
+    assert [row["rank"] for row in rewards] == [1, 2, G4]
+    for row, ranks in zip(rewards, (LOW_RANK, LOW_RANK + HIGH_RANK, G_RANK), strict=True):
+        assert [group["condition"][-1] for group in row["groups"]] == list("12345")
+        for group in row["groups"]:
+            assert sum(entry["weight"] for entry in group["entries"]) == FULL
+            paid = {rarity[entry["item"]] for entry in group["entries"]}
+            assert paid <= set(ranks) and paid & set(ranks[-len(HIGH_RANK) :])
+
+
 def test_every_style_has_text_and_controls_in_every_language() -> None:
     file = json.loads((CONTENT / "style" / "text.json").read_text(encoding="utf-8"))
     styles = file["styles"]
@@ -318,6 +333,9 @@ def test_voljang_quests_and_rewards_fit_the_game() -> None:
         11000001: 3,
         11000002: 7,
         11000003: 14,
+        11000007: 14,
+        11000008: 3,
+        11000009: 7,
         11000011: 7,
         11000012: 14,
         11020011: 7,

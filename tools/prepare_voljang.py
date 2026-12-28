@@ -1,4 +1,4 @@
-"""Make ZZF's Voljang files and quests from the player's own files (mhgu-mods).
+"""Make ZZF's monster files and quests from the player's own files (mhgu-mods).
 
 usage: python prepare_voljang.py <player nativeNX folder> <output folder>
 
@@ -11,6 +11,8 @@ Zinogre in the Fortress Ruins (map 71), built like the game's own quests with tw
 one is Voljang alone in Frontier's volcanic arena (map 72).
 Howling Zinogre's three quests, in the Ancient Ruins (map 70), come down to the game's level too.
 mhgu-mods gives his G Rank materials in every rank: each rank gets its own ones.
+Doragyurosu's three quests move to the Great Forest Peak (map 73) with the same health and attack,
+and pay the materials of content/item/doragyurosu.json by rank, High Rank also some Low Rank ones.
 The files are the player's own: neither folder belongs in this repository.
 """
 
@@ -43,6 +45,7 @@ WAVES = 178  # how many monsters each wave brings: 0 is one at a time
 ARRIVALS = 179  # rows of 5: when a monster comes (0: from the start or with its wave)
 VOLJANG, ZINOGRE = 0x6F, 0xB39
 VOLJANG_SPOT, ZINOGRE_SPOT = "em111_00", "b_m70em057_11"  # how their places end
+DORA_SPOT = "em110_09"
 POSITION = 0x14  # in a place
 FIRST_CARVE = 26  # rows of 4: chance, how many, item
 HIGH_ITEM = {  # Zinogre's G Rank material: its High Rank one
@@ -64,6 +67,28 @@ LOW_ITEM = {  # and its Low Rank one; there is no jewel: he gives his plate
     1256: 1255,
     1257: 1255,
 }
+# What mhgu-mods gives for Doragyurosu in every rank, and what each rank of ZZF gives instead
+DORA_ITEMS = {  # Low Rank, High Rank, G Rank
+    21313: (22954, 22954, 32820),
+    21314: (22959, 22957, 32820),
+    21315: (22958, 22959, 25423),
+    21316: (22955, 22961, 32816),
+    21317: (22954, 22960, 32820),
+    21318: (22957, 22955, 25423),
+    21319: (22956, 22956, 32816),
+    21320: (22956, 22961, 32820),
+    21321: (22956, 22960, 22963),
+    21337: (22954, 22961, 32816),
+    21338: (22955, 22960, 32816),
+    21339: (22957, 22961, 22963),
+    21444: (22958, 22962, 26114),
+    24351: (22955, 22962, 22963),
+    25423: (22956, 22960, 32820),
+    26114: (22954, 22961, 32816),
+}
+DORA_LOW, DORA_HIGH, DORA_G = (
+    {theirs: ours[rank] for theirs, ours in DORA_ITEMS.items()} for rank in range(3)
+)
 FIRST_REWARD = 24  # rows of 4: item, how many, chance
 # GU pays the first monster in one row, the second in the other, and in a third what is always given
 MAIN, SECOND_LANE, FIXED_LANE = "rem_7", "rem_8", "rem_9"
@@ -72,12 +97,22 @@ SUPPLY_ROWS, SUPPLY_COUNT = 8, 40  # item and quantity
 COOL_DRINK = struct.pack("<2H", 23, 1)
 VOLCANO, VOLCANO_SPOT = 19, (226.0, -23.0, 2647.0)  # where the game's own quests put theirs
 RUINS, ARENA = 71, 72
-HIS_TABLES = {  # what his body and his quests give in Low and in High Rank: how the name ends
+PEAK, PEAK_SPOT = 73, (-300.0, 0.0, -500.0)
+SPOTS = {VOLJANG_SPOT: VOLCANO_SPOT, DORA_SPOT: PEAK_SPOT}
+RANK_TABLES = {  # what their bodies and quests give in each rank: how the name ends
     "_s0_em057_11": LOW_ITEM,
     "_s1_em057_11": LOW_ITEM,
     "_s2_em057_11": HIGH_ITEM,
     "rem_700001": LOW_ITEM,
     "rem_700002": HIGH_ITEM,
+    "_s0_em110_09": DORA_LOW,
+    "_s1_em110_09": DORA_LOW,
+    "_s2_em110_09": DORA_HIGH,
+    "_s3_em110_09": DORA_G,
+    "_s4_em110_09": DORA_G,
+    "rem_700008": DORA_LOW,
+    "rem_700009": DORA_HIGH,
+    "rem_700007": DORA_G,
 }
 # Rank 122 is x12.8. The game's G-star 4 quests go from 97 (x6.2) to 120, and Voljang's own hits
 # are about 40 % stronger than its monsters': 105 (x7.0) leaves it a little above their Rajang.
@@ -85,14 +120,19 @@ HIS_TABLES = {  # what his body and his quests give in Low and in High Rank: how
 # 1.5 in the Hub ([Village Quests] HubHP): 30 (x1.0) and 52 (x1.66) give back mhgu-mods' x1.5 and
 # x2.5, in line with the game's own 7-star and G-star 4 quests. Howling Zinogre has Voljang's health
 # (7200) and hits a little harder than the game's Zinogre, whose 3-star quest is x0.76 and x1.26.
+# Doragyurosu has that health too, and the same ranks as him.
 RANKS = {  # quest: rank: mhgu-mods' value, ZZF's
     11000011: {HEALTH: (47, 30)},
     11000012: {HEALTH: (80, 52), ATTACK: (122, 105)},
     11000001: {HEALTH: (24, 10), ATTACK: (26, 20)},
     11000002: {HEALTH: (47, 30)},
     11000003: {HEALTH: (80, 52), ATTACK: (122, 105)},
+    11000008: {HEALTH: (24, 10), ATTACK: (26, 20)},
+    11000009: {HEALTH: (47, 30)},
+    11000007: {HEALTH: (80, 52), ATTACK: (122, 105)},
 }
-HIS_QUESTS = (11000001, 11000002, 11000003)
+MAPS = {11000011: VOLCANO, 11000012: VOLCANO, 11000007: PEAK, 11000008: PEAK, 11000009: PEAK}
+NOT_HOT = tuple(str(quest) for quest in RANKS if MAPS.get(quest) != VOLCANO)
 # New quest: Voljang's quest and Zinogre's it is made from, whether Zinogre is a second wave,
 # health and attack. Recomp leaves these numbers alone; the ranks are the middle of the
 # game's own quests with two monsters: 7-star (36 health) and G-star 4 (62 health, 105 attack).
@@ -164,8 +204,7 @@ def quest_data(data: bytes) -> bytes:
         if data[at] not in (theirs, ours):
             raise ValueError("not the quest data ZZF knows")
         out[at] = ours
-    if quest in RANKS and quest not in HIS_QUESTS:
-        out[MAP] = VOLCANO
+    out[MAP] = MAPS.get(quest, out[MAP])
     return bytes(out)
 
 
@@ -284,20 +323,20 @@ def pair_archive(voljang: bytes, zinogre: bytes, quest: int) -> dict[str, tuple[
 
 
 def change(name: str, kind: int, data: bytes) -> bytes:
-    if kind == PARTS and "em057_11" not in name:  # Zinogre's breaks have their slots already
+    if kind == PARTS and not any(x in name for x in ("em057_11", "em110_09")):  # these have slots
         return reward_breaks(data)
     if kind == QUEST:
         return quest_data(data)
     if kind == MESSAGE:  # its name ends in questData_<quest>_<language>
         _, quest, language = name.rsplit("_", 2)
         return quest_text(data, json.loads(TEXTS.read_text(encoding="utf-8"))[quest][language])
-    if kind == SPOT and name.endswith(VOLJANG_SPOT):
-        return moved(data, VOLCANO_SPOT)
+    if kind == SPOT:
+        data = next((moved(data, at) for end, at in SPOTS.items() if name.endswith(end)), data)
     if kind in (CARVES, REWARDS):
         first = FIRST_CARVE + 2 if kind == CARVES else FIRST_REWARD
-        items = next((x for end, x in HIS_TABLES.items() if name.endswith(end)), {})
+        items = next((x for end, x in RANK_TABLES.items() if name.endswith(end)), {})
         data = of_rank(data, first, items)
-    if kind == SUPPLIES and not name.endswith(tuple(map(str, HIS_QUESTS))):
+    if kind == SUPPLIES and not name.endswith(NOT_HOT):
         return cool_drinks(data)
     return data
 
@@ -321,7 +360,7 @@ def main() -> int:
         print("the output folder must be another one")
         return 2
     quests = json.loads(TEXTS.read_text(encoding="utf-8"))
-    files = [source / "arc/enemy/em111_00.arc", source / "arc/enemy/em057_11.arc"]
+    files = [source / f"arc/enemy/{x}.arc" for x in ("em111_00", "em057_11", "em110_09")]
     files += [source / f"loc/quest/questData/questData_{quest}.ext" for quest in RANKS]
     for quest in map(str, RANKS):
         texts = quests[quest]

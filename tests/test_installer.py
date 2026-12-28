@@ -58,7 +58,9 @@ def shell(script: Path, *more: str) -> tuple[int, str]:
     done = subprocess.run(
         args, stdin=subprocess.DEVNULL, capture_output=True, check=False, timeout=120
     )
-    return done.returncode, done.stdout.decode(errors="replace")
+    out = done.stdout.decode(errors="replace")
+    print(out)  # pytest shows it when a test fails
+    return done.returncode, out
 
 
 def snapshot(folder: Path) -> dict[str, bytes]:

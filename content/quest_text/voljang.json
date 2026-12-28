@@ -131,6 +131,138 @@
       "description": "我的族人立起石柱来祈雨，\n没想到祈来了雷。\n如今盘踞在那里的极吼雷狼龙，\n是它们之中最年长的一头。\n它一长嚎，每块石头都随之共鸣。\n我已经老得无法面对它了。\n猎人，请让古代遗迹再次沉睡。"
     }
   },
+  "11000007": {
+    "eng": {
+      "title": "Thunder From the Underworld",
+      "client": "Blind Bell Ringer",
+      "objective": "Slay a Doragyurosu",
+      "description": "I cannot see the storm, but I hear it.\nThis thunder does not come from the\nsky. It comes from under the world, and\nit has a name: Doragyurosu. It killed\nthe last three who climbed the Peak. Go\nup, hunter. If you live, I will ring\nthe bell for you."
+    },
+    "fre": {
+      "title": "Le tonnerre d'en bas",
+      "client": "Sonneur de cloches aveugle",
+      "objective": "Tuer 1 Doragyurosu",
+      "description": "Je ne vois pas l'orage, mais je\nl'entends. Ce tonnerre ne vient pas du\nciel : il vient des enfers, et il se\nnomme Doragyurosu. Les trois derniers à\ngravir la cime y sont morts. Montez. Si\nvous survivez, je sonnerai la cloche\npour vous."
+    },
+    "spa": {
+      "title": "Trueno del inframundo",
+      "client": "Campanero ciego",
+      "objective": "Abate un Doragyurosu",
+      "description": "No puedo ver la tormenta, pero la oigo.\nEse trueno no viene del cielo: viene\ndel inframundo y tiene nombre,\nDoragyurosu. Mató a los tres últimos\nque subieron a la cima. Sube, cazador.\nSi vives, tocaré la campana por ti."
+    },
+    "ger": {
+      "title": "Donner der Unterwelt",
+      "client": "Blinder Glöckner",
+      "objective": "Erlege einen Doragyurosu.",
+      "description": "Ich sehe den Sturm nicht, aber ich höre\nihn. Dieser Donner kommt nicht vom\nHimmel, er kommt aus der Unterwelt:\nDoragyurosu. Die letzten drei auf dem\nGipfel hat er getötet. Geh hinauf,\nJäger. Lebst du, so läute ich die\nGlocke für dich."
+    },
+    "ita": {
+      "title": "Tuono dagli inferi",
+      "client": "Campanaro cieco",
+      "objective": "Uccidi un Doragyurosu",
+      "description": "Non vedo la tempesta, ma la sento. Quel\ntuono non viene dal cielo: viene dagli\ninferi e ha un nome, Doragyurosu. Ha\nucciso gli ultimi tre saliti in cima.\nSali, cacciatore. Se vivrai, suonerò la\ncampana per te."
+    },
+    "chT": {
+      "title": "來自冥界的雷鳴",
+      "client": "失明的敲鐘人",
+      "objective": "討伐1頭冥雷龍",
+      "description": "我看不見風暴，卻聽得見。\n那雷聲不是來自天空，\n而是來自冥界，名叫冥雷龍。\n最後登上山頂的三個人，\n都死在牠的手下。\n去吧，獵人。如果你活著回來，\n我會為你敲響大鐘。"
+    },
+    "chS": {
+      "title": "来自冥界的雷鸣",
+      "client": "失明的敲钟人",
+      "objective": "讨伐1头冥雷龙",
+      "description": "我看不见风暴，却听得见。\n那雷声不是来自天空，\n而是来自冥界，名叫冥雷龙。\n最后登上山顶的三个人，\n都死在它的手下。\n去吧，猎人。如果你活着回来，\n我会为你敲响大钟。"
+    }
+  },
+  "11000008": {
+    "eng": {
+      "title": "Dark Lightning",
+      "client": "Shivering Woodcutter",
+      "objective": "Slay a Doragyurosu",
+      "description": "I went up the Great Forest Peak for one\ngood log. Then lightning fell. Black\nlightning! A pale green wyvern came\ndown with it: a Doragyurosu. I left my\naxe, my log and one boot up there.\nBring me peace, hunter. And the boot."
+    },
+    "fre": {
+      "title": "La foudre noire",
+      "client": "Bûcheron grelottant",
+      "objective": "Tuer 1 Doragyurosu",
+      "description": "J'étais monté à la Cime de la Grande\nForêt pour un bon tronc. Et la foudre\nest tombée, noire ! Une wyverne vert\npâle l'a suivie : un Doragyurosu. J'ai\nlaissé là-haut ma hache, mon tronc et\nune botte. Ramenez la paix. Et la\nbotte."
+    },
+    "spa": {
+      "title": "Relámpago oscuro",
+      "client": "Leñador tembloroso",
+      "objective": "Abate un Doragyurosu",
+      "description": "Subí a la Cima del Gran Bosque a por un\nbuen tronco. Entonces cayó un rayo. ¡Un\nrayo negro! Con él bajó un wyvern de\ncolor verde pálido: un Doragyurosu.\nAllí dejé el hacha, el tronco y una\nbota. Tráeme la paz, cazador. Y la\nbota."
+    },
+    "ger": {
+      "title": "Dunkler Blitz",
+      "client": "Zitternder Holzfäller",
+      "objective": "Erlege einen Doragyurosu.",
+      "description": "Ich wollte nur einen guten Stamm vom\nGipfel des Großen Waldes. Da schlug ein\nBlitz ein. Ein schwarzer! Mit ihm kam\nein blassgrüner Wyvern: ein\nDoragyurosu. Axt, Stamm und ein Stiefel\nliegen noch dort. Bring mir Frieden,\nJäger. Und den Stiefel."
+    },
+    "ita": {
+      "title": "Fulmine oscuro",
+      "client": "Taglialegna tremante",
+      "objective": "Uccidi un Doragyurosu",
+      "description": "Ero salito sulla Cima della Grande\nForesta per un buon tronco. Poi è\ncaduto un fulmine. Un fulmine nero! Con\nesso è sceso un wyvern verde pallido:\nun Doragyurosu. Lassù ho lasciato\nl'ascia, il tronco e uno stivale.\nPortami la pace. E lo stivale."
+    },
+    "chT": {
+      "title": "漆黑的閃電",
+      "client": "發抖的樵夫",
+      "objective": "討伐1頭冥雷龍",
+      "description": "我到大森林頂峰找一根好木頭，\n結果天上打下了雷，黑色的雷！\n一頭淡綠色的飛龍也跟著下來，\n那就是冥雷龍。\n我的斧頭、木頭和一隻靴子\n都留在那裡了。\n獵人，請幫我討伐牠，找回靴子！"
+    },
+    "chS": {
+      "title": "漆黑的闪电",
+      "client": "发抖的樵夫",
+      "objective": "讨伐1头冥雷龙",
+      "description": "我到大森林顶峰找一根好木头，\n结果天上打下了雷，黑色的雷！\n一头淡绿色的飞龙也跟着下来，\n那就是冥雷龙。\n我的斧头、木头和一只靴子\n都留在那里了。\n猎人，请帮我讨伐它，找回靴子！"
+    }
+  },
+  "11000009": {
+    "eng": {
+      "title": "The Peak Fell Silent",
+      "client": "Guild Birdwatcher",
+      "objective": "Slay a Doragyurosu",
+      "description": "For ten years I counted the birds of\nthe Great Forest Peak. This morning I\ncounted none. A Doragyurosu has made\nits nest there, and at night its wings\nglow with dark thunder. Drive that\nstorm out of the sky, so I can count\nagain."
+    },
+    "fre": {
+      "title": "Le silence de la cime",
+      "client": "Ornithologue de la Guilde",
+      "objective": "Tuer 1 Doragyurosu",
+      "description": "Dix ans que je compte les oiseaux de la\nCime de la Grande Forêt. Ce matin,\naucun. Un Doragyurosu y a fait son nid,\net la nuit ses ailes brillent d'un\ntonnerre sombre. Chassez cet orage du\nciel, que je puisse compter à nouveau."
+    },
+    "spa": {
+      "title": "La cima se quedó muda",
+      "client": "Observador de aves",
+      "objective": "Abate un Doragyurosu",
+      "description": "Llevo diez años contando las aves de la\nCima del Gran Bosque. Esta mañana no he\nvisto ni una. Un Doragyurosu ha hecho\nallí su nido, y de noche sus alas\nbrillan con un trueno oscuro. Limpia el\ncielo de esa tormenta y podré volver a\ncontar."
+    },
+    "ger": {
+      "title": "Der stumme Gipfel",
+      "client": "Vogelkundler der Gilde",
+      "objective": "Erlege einen Doragyurosu.",
+      "description": "Zehn Jahre lang zählte ich die Vögel\nauf dem Gipfel des Großen Waldes. Heute\nfrüh war es keiner. Ein Doragyurosu\nnistet dort, und nachts glühen seine\nFlügel vor dunklem Donner. Vertreibe\ndiesen Sturm, damit ich wieder zählen\nkann."
+    },
+    "ita": {
+      "title": "La cima è muta",
+      "client": "Ornitologo della Gilda",
+      "objective": "Uccidi un Doragyurosu",
+      "description": "Da dieci anni conto gli uccelli della\nCima della Grande Foresta. Stamattina,\nnessuno. Un Doragyurosu ha fatto lì il\nnido, e di notte le sue ali brillano di\nun tuono oscuro. Scaccia quella\ntempesta dal cielo, così potrò contare\ndi nuovo."
+    },
+    "chT": {
+      "title": "寂靜的山頂",
+      "client": "公會的賞鳥人",
+      "objective": "討伐1頭冥雷龍",
+      "description": "我在大森林頂峰數鳥，\n已經數了十年。\n今天早上卻一隻也沒有。\n冥雷龍在那裡築了巢，\n到了夜晚，牠的翅膀會發出黑雷。\n請趕走那場風暴，讓我再次數鳥。"
+    },
+    "chS": {
+      "title": "寂静的山顶",
+      "client": "公会的赏鸟人",
+      "objective": "讨伐1头冥雷龙",
+      "description": "我在大森林顶峰数鸟，\n已经数了十年。\n今天早上却一只也没有。\n冥雷龙在那里筑了巢，\n到了夜晚，它的翅膀会发出黑雷。\n请赶走那场风暴，让我再次数鸟。"
+    }
+  },
   "11000011": {
     "eng": {
       "title": "Fists of Fire",

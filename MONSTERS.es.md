@@ -85,3 +85,53 @@ También sale junto a Voljang en Cuando el trueno responde (Campamento 7★) y T
 | Rayo aullante (nueva en la 0.6.0) | Accel Axe |
 
 Las demás armas de Zinogre de Frontier son las que el juego ya tiene. Frontier no tiene Magnet Spike de Zinogre ni ninguna Accel Axe: Rayo aullante es un diseño propio de ZZF.
+
+## Doragyurosu
+
+<img src="assets/monsters/doragyurosu.png" width="96" align="right" alt="">
+
+Un wyvern pálido que hace caer rayos negros del cielo. En Frontier es su forma Supremacía, la más fiera. **En ZZF desde la 0.7.0.**
+
+**Misiones**
+
+| Misión | Dónde | Objetivo | Se abre |
+|---|---|---|---|
+| **Relámpago oscuro** | Campamento de cazadores 3★ | Abate un Doragyurosu | Junto a las misiones de campamento de 3★ |
+| **La cima se quedó muda** | Campamento de cazadores 7★ | Abate un Doragyurosu | Con RC 7 |
+| **Trueno del inframundo** | Taberna de cazadores G★4 | Abate un Doragyurosu | Con RC 12 |
+
+No se puede capturar.
+
+**Dónde vive:** en la Cima del Gran Bosque de Frontier, con su propio campamento.
+
+**Materiales**
+
+| Rango bajo | Rango alto | Rango G |
+|---|---|---|
+| Caparazón, escama, cola, garra, cuerno y ala de Dora | Médula, melena y joya de Dora, y algunos de rango bajo | Caparazón inmortal, garra mortal, prueba y escama suprema de Dora, y sangre suprema |
+
+Puedes romperle el cuerno, el lomo, las alas, las garras de las alas y las patas, y cortarle la cola.
+
+**Equipo:** el propio de Frontier, doce tipos de arma con elemento Dragón
+
+| Rango bajo | Rango G | Tipo |
+|---|---|---|
+| Hoja trueno oscuro | Hoja águila áurea oscura | Gran espada |
+| Espada trueno oscuro | Espada pájaro de fuego | Espada y escudo |
+| Martillo trueno oscuro | Martillo Yatagarasu | Martillo |
+| Lanza trueno oscuro | Lanza Zhenniao oscuro | Lanza |
+| Lanza pist. trueno osc. | Lanza pistola Suzaku | Lanza pistola |
+| Sables trueno oscuro | Sables Garuda oscuro | Espadas dobles |
+| Espada larga rayo oscuro | – | Espada larga |
+| Hacha espada rayo oscuro | – | Hacha espada |
+| Campana trueno oscuro | Campana cuco oscuro | Cuerno de caza |
+| Arco Vipio oscuro | Arco Shokaku genuino | Arco |
+| Ballesta Albatros oscura | Ballesta Canario genuina | Ballesta ligera |
+| Ballesta Gavilán oscura | Ballesta Halcón genuina | Ballesta pesada |
+
+La espada larga y el hacha espada son una sola arma cada una, del rango bajo al rango G.
+
+| Armadura, para los dos cuerpos | Rango | Pensada para |
+|---|---|---|
+| Veldora (filos y proyectiles) | Alto, y hasta G | Concentración, y ataque o resistencia Dragón |
+| Doragyurosu Z (filos y proyectiles) | G | Golpes críticos |
