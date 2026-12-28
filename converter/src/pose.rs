@@ -247,6 +247,12 @@ fn pieces(vertices: &[Vertex], indices: &[u16]) -> Vec<usize> {
     (0..vertices.len()).map(|i| root(&mut up, i)).collect()
 }
 
+/// A colour with its light tones lowered: white loses `amount` of itself, black nothing.
+fn dim(c: u8, amount: f64) -> u8 {
+    let c = f64::from(c);
+    (c * (1. - amount * c / 255.)).round() as u8
+}
+
 /// Hangs the loose piece that Frontier ties to `bone` from GU's chain: rigid above it, then two joints a height.
 fn cape(vertices: &mut [Vertex], indices: &[u16], own: &[bool]) -> bool {
     let piece = pieces(vertices, indices);
@@ -316,7 +322,21 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
         "models.json: \"hang\" is for armour, without \"cape\" and with less than 64 joints"
     );
     let mut meshes = Vec::new();
-    let images = glb.images()?;
+    let mut images = glb.images()?;
+    if !part["dim"].is_null() {
+        let amount = part["dim"]
+            .as_f64()
+            .filter(|d| (0. ..=0.5).contains(d))
+            .context("models.json: \"dim\" goes from 0 to 0.5")?;
+        for pixel in images
+            .iter_mut()
+            .flat_map(|i| i.rgba.as_chunks_mut::<4>().0)
+        {
+            for c in &mut pixel[..3] {
+                *c = dim(*c, amount);
+            }
+        }
+    }
     for (k, m) in json["meshes"]
         .as_array()
         .context("no meshes")?
@@ -465,6 +485,12 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn dim_lowers_only_the_light_tones() {
+        assert_eq!([0, 40, 255].map(|c| dim(c, 0.3)), [0, 38, 179]);
+        assert!((0..255).all(|c| dim(c, 0.5) <= dim(c + 1, 0.5)));
+    }
 
     #[test]
     fn curve_is_flat_past_its_ends() {
