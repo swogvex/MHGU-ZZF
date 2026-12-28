@@ -285,6 +285,12 @@ def test_doragyurosu_s_pale_tones_come_down_and_his_reds_stay() -> None:
         change(name + "04", TEXTURE, skin[:14] + b"\2" + skin[15:])
 
 
+def test_the_rock_doragyurosu_shatters_is_stone() -> None:
+    head = b"TEX\0" + bytes(8) + bytes([1, 7, 1, 0]) + struct.pack("<II", 8, 0)
+    rock = change("effect\\frontier_em110_09\\t2", TEXTURE, head + bytes([255] * 4 + [180] * 4))
+    assert rock == head + bytes([104, 96, 84, 255, 26, 24, 21, 180])
+
+
 def test_a_quest_archive_must_be_whole_and_voljang_s() -> None:
     archive = bytearray(pack({"q": (QUEST, quest(11000012, (5, 1, 1)))}))
     with pytest.raises(ValueError, match="quest data"):

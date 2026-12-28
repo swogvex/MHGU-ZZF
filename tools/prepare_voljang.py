@@ -13,7 +13,8 @@ Howling Zinogre's three quests, in the Ancient Ruins (map 70), come down to the 
 mhgu-mods gives his G Rank materials in every rank: each rank gets its own ones.
 Doragyurosu's three quests move to the Great Forest Peak (map 73) with the same health and attack,
 and pay the materials of content/item/doragyurosu.json by rank, High Rank also some Low Rank ones.
-The whites of his skin come down, as in his armour; the reds of his rage stay.
+The whites of his skin come down, as in his armour; the reds of his rage stay. The rock his breath
+shatters gets the colour of stone: Frontier's texture is white and its arena's light tints it.
 Varusaburosu's three quests, in Voljang's volcanic arena, get the same health and attack too. His
 blood and gem stay out of Low Rank.
 The files are the player's own: neither folder belongs in this repository.
@@ -38,6 +39,9 @@ REWARDS = 0x5B3C302D  # and what completing a quest gives
 TEXTURE = 0x241F5DEB
 SKIN = "em110_09\\tex\\em110_09_"  # Doragyurosu's textures; number 06 is a flash of light
 FLASH = SKIN + "06"
+ROCK = "effect\\frontier_em110_09\\t2"
+STONE = (104, 96, 84)  # the colour that white becomes; the texture's greys go down to a quarter
+GREY = 180  # and the grey that gets that quarter
 RGBA = bytes([1, 7, 1, 0])  # one picture and its smaller copies, in plain RGBA bytes
 DIM = 0.35  # how much pure white loses
 ROWS = 77  # where the break rows of a .dtp start: part, hits, hits, reward slot
@@ -347,17 +351,31 @@ def pair_archive(voljang: bytes, zinogre: bytes, quest: int) -> dict[str, tuple[
     return out
 
 
+def pixels(texture: bytes) -> tuple[bytearray, range]:
+    """A copy of the texture and where each of its pixels starts, up to the end of the file."""
+    size = int.from_bytes(texture[16:20], "little")
+    if texture[:4] != b"TEX\0" or texture[12:16] != RGBA or not 0 < size <= len(texture) - 24:
+        raise ValueError("not the texture ZZF knows")
+    return bytearray(texture), range(len(texture) - size, len(texture), 4)
+
+
 def dimmed(texture: bytes) -> bytes:
     """The more white in a colour, the darker it gets: pale tones come down, pure ones stay."""
     # Only for the game's own file: a second pass would darken it again.
-    size = int.from_bytes(texture[16:20], "little")  # of every pixel, at the end of the file
-    if texture[:4] != b"TEX\0" or texture[12:16] != RGBA or not 0 < size <= len(texture) - 24:
-        raise ValueError("not the texture ZZF knows")
-    out = bytearray(texture)
-    for i in range(len(out) - size, len(out), 4):
+    out, starts = pixels(texture)
+    for i in starts:
         r, g, b = out[i : i + 3]
         keep = 1 - DIM * min(r, g, b) / 255
         out[i : i + 3] = bytes((round(r * keep), round(g * keep), round(b * keep)))
+    return bytes(out)
+
+
+def stony(texture: bytes) -> bytes:
+    """A pale grey rock in the colour of stone, with more contrast."""
+    out, starts = pixels(texture)
+    for i in starts:
+        light = 0.25 + 0.75 * max(out[i] - GREY, 0) / (255 - GREY)
+        out[i : i + 3] = bytes(round(c * light) for c in STONE)
     return bytes(out)
 
 
@@ -365,7 +383,11 @@ def change(name: str, kind: int, data: bytes) -> bytes:
     if kind == PARTS and not any(x in name for x in HAVE_SLOTS):
         return reward_breaks(data)
     if kind == TEXTURE:
-        return dimmed(data) if SKIN in name and not name.endswith(FLASH) else data
+        if name == ROCK:
+            data = stony(data)
+        elif SKIN in name and not name.endswith(FLASH):
+            data = dimmed(data)
+        return data
     if kind == QUEST:
         return quest_data(data)
     if kind == MESSAGE:  # its name ends in questData_<quest>_<language>

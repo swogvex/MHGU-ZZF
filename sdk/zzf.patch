@@ -111,13 +111,14 @@ index f689dc9..3e36bca 100644
      // Only intercept normal quest scenes where bank 4 (+6800) is otherwise unused.
 diff --git a/plugins/mhgu-sdk-runtime/src/drink.rs b/plugins/mhgu-sdk-runtime/src/drink.rs
 new file mode 100644
-index 0000000..a78cbf1
+index 0000000..01709e5
 --- /dev/null
 +++ b/plugins/mhgu-sdk-runtime/src/drink.rs
-@@ -0,0 +1,152 @@
+@@ -0,0 +1,162 @@
 +//! Drink on the move. GU's own item action keeps running (effect, bottle, sound, item count and
 +//! cancels are untouched); the hunter's second motion layer, free in that action, plays GU's walk
 +//! or run on the hip and the legs only. That clip also moves the hunter, as in GU's own running.
++//! On the move the hunter skips the flex GU plays after every drink.
 +use mhgu_sdk::{
 +    hunter::{Hunter, party},
 +    sync::Shared,
@@ -126,8 +127,13 @@ index 0000000..a78cbf1
 +
 +use crate::weapon::{gu, read, set};
 +
-+/// Group 1: 85 drinks (every potion, juice, drug and powder), 87 puts the bottle away.
-+const DRINK: [(u16, u16); 2] = [(1, 85), (1, 87)];
++/// Group 1: 85 drinks (every potion, juice, drug and powder), 87 is the flex that follows. The
++/// item has already worked when the flex starts.
++const FLEX: (u16, u16) = (1, 87);
++const DRINK: [(u16, u16); 2] = [(1, 85), FLEX];
++/// Bit 2 of layer 0's flags: its clip has ended. GU 950BCC reads it to leave the action.
++const FLAGS: u32 = 1206;
++const ENDED: u8 = 4;
 +const LAYER: u32 = 1;
 +const LAYERS: u32 = 1188;
 +const JOINTS: u32 = 1168;
@@ -211,7 +217,11 @@ index 0000000..a78cbf1
 +            return;
 +        }
 +        let motion = if party::member(actor).is_some_and(|m| m.role.controlled()) {
-+            steer(actor, frames)
++            let motion = steer(actor, frames);
++            if motion != NONE && action::current(actor) == FLEX && action::phase(actor) != 0 {
++                set(actor, FLAGS, read::<u8>(actor, FLAGS) | ENDED);
++            }
++            motion
 +        } else {
 +            // Another player's hunter: its legs follow the pace of its position, which comes in
 +            // uneven steps, so a run only ends when it stops.

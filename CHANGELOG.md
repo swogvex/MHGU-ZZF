@@ -19,7 +19,7 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 - **Varusaburosu's gear**, from Frontier: seven weapons with the Fire element that go from Low Rank up to G Rank, and the Varusa armour (affinity and Fire attack) for Blademasters and Gunners and for both bodies.
 - Low Rank materials of the game's Zinogre, from its breaks, its carves and its 3★ quest.
 - **A third Palico when you hunt alone**, offline or alone in an online room: the next free one of your Palico list joins your two. It follows you in the villages too, and earns the same experience and friendship as your first Palico. The reward screen shows what each of the three brought back, one colour each, with the money and the level-up of the third too. With other hunters the game's own rule stays: one Palico each for two hunters, none for three or four.
-- **Drink on the move:** hold the stick while you drink and the hunter keeps walking, or running at three quarters of the speed. It works with every item you drink.
+- **Drink on the move:** hold the stick while you drink and the hunter keeps walking, or running at three quarters of the speed, and skips the flex at the end. It works with every item you drink.
 
 ### Changed
 
