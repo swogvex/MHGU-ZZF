@@ -4611,17 +4611,20 @@ index edbc9e1..9666d3e 100644
                      return 2;
 diff --git a/plugins/mhgu-sdk-runtime/src/palicos.rs b/plugins/mhgu-sdk-runtime/src/palicos.rs
 new file mode 100644
-index 0000000..ff84669
+index 0000000..a121422
 --- /dev/null
 +++ b/plugins/mhgu-sdk-runtime/src/palicos.rs
-@@ -0,0 +1,332 @@
+@@ -0,0 +1,338 @@
 +//! A third Palico on quests played alone. GU keeps room for four Palicos (one per hunter online)
 +//! but fills two. After it brings out the pair, the next Palico of the player's list takes the
 +//! third place, in quests and in town. It lives on a copy of its record; what reaches its own record
-+//! is the experience and friendship GU pays the first Palico when a quest ends.
++//! is the experience and friendship GU pays the first Palico when a quest ends. What it brings back
++//! is in `loot`.
 +use mhgu_sdk::sync::Shared;
 +
 +use crate::weapon::{gu, read, set};
++
++mod loot;
 +
 +/// GU's pointer to its Palico manager, then that manager's fields: the list (record numbers in the
 +/// player's order), the records and the live Palicos.
@@ -4733,6 +4736,7 @@ index 0000000..ff84669
 +#[forge::hook(offset = 0x2596d0)]
 +unsafe fn bring_pair(manager: u32, town: u32) {
 +    OWN.with(|own| *own = 0);
++    loot::forget();
 +    unsafe {
 +        let online = crate::quest::intro::online();
 +        let alone =
@@ -4886,7 +4890,7 @@ index 0000000..ff84669
 +        if PAYING.with(|on| *on)
 +            && let Some(own) = paid_too(palico - 4)
 +        {
-+            original!(own + 4, points, training);
++            loot::levelled(original!(own + 4, points, training) == 1);
 +        }
 +        original!(palico, points, training)
 +    }
@@ -4918,6 +4922,7 @@ index 0000000..ff84669
 +/// would pay the second again.
 +#[forge::hook(offset = 0x3c6294)]
 +unsafe fn list_for_pay(result: u32) {
++    loot::forget();
 +    unsafe {
 +        let place = read::<u32>(forge::mem::text_addr(), MANAGER) + SLOTS + 4 * THIRD;
 +        let palico = read::<u32>(place, 0);
@@ -4946,6 +4951,482 @@ index 0000000..ff84669
 +    forge::install_hook!(base, experience);
 +    forge::install_hook!(base, friendship);
 +    forge::install_hook!(base, quest_together);
++    loot::install(base);
++}
+diff --git a/plugins/mhgu-sdk-runtime/src/palicos/loot.rs b/plugins/mhgu-sdk-runtime/src/palicos/loot.rs
+new file mode 100644
+index 0000000..23b86c0
+--- /dev/null
++++ b/plugins/mhgu-sdk-runtime/src/palicos/loot.rs
+@@ -0,0 +1,469 @@
++//! What the third Palico brings back. GU reserves two bags for the hunter's own Palicos when a
++//! quest ends: filled for a third they run over their neighbours. The third's are kept here, and
++//! GU's own code fills and shows them believing it is dealing with the first of a pair.
++use mhgu_sdk::sync::Shared;
++
++use super::{MANAGER, OWN, SLOTS, THIRD, is_third};
++use crate::weapon::{gu, read, set};
++
++/// GU's result: the lists of items for sale and of ordinary items of each of the pair, a copy of
++/// its first Palico's deeds, and the number of items in each list for sale and ordinary.
++const FOR_SALE: u32 = 0xae8;
++const ORDINARY: u32 = 0xaf0;
++const DEEDS: u32 = 0xaf8;
++const FOR_SALE_COUNT: u32 = 0xb12;
++const ORDINARY_COUNT: u32 = 0xb14;
++/// GU's pointer to that result, and to its table of items.
++const RESULT: u32 = 0x188b458;
++const ITEM_TABLE: u32 = 0x18583a8;
++const HUNTER_FOR_SALE_COUNT: u32 = 0xb10;
++/// GU's reward box: the items its Palicos offer, two rows of eight for each, the rows, whether
++/// there is any, and what the sale of the second's makes.
++const BOX_ITEMS: u32 = 0x74;
++const BOX_LEN: u32 = 0x78;
++const BOX_ANY: u32 = 0x8e;
++const BOX_ROWS: u32 = 0x158;
++const BOX_MONEY: u32 = 0x184;
++const BAG: usize = 8;
++const PAIR: usize = 4 * BAG;
++const ALL: usize = 6 * BAG;
++/// A Palico's record: its name and, from its fourth byte on, its level.
++const NAME: u32 = 0x514;
++
++#[repr(C, align(4))]
++struct Bag {
++    for_sale: [u32; BAG],
++    ordinary: [u32; BAG],
++    deeds: [u32; 10],
++    for_sale_count: u8,
++    ordinary_count: u8,
++}
++
++impl Bag {
++    const EMPTY: Self = Self {
++        for_sale: [0; BAG],
++        ordinary: [0; BAG],
++        deeds: [0; 10],
++        for_sale_count: 0,
++        ordinary_count: 0,
++    };
++}
++
++static BAG_OF_THIRD: Shared<Bag> = Shared::new(Bag::EMPTY);
++/// The third came back from this quest.
++static BACK: Shared<bool> = Shared::new(false);
++/// GU is dealing with the third as if it were the first of the pair.
++static AS_FIRST: Shared<bool> = Shared::new(false);
++static ITEMS: Shared<[u32; ALL]> = Shared::new([0; ALL]);
++/// The box whose items are in ITEMS, and GU's own list to give back.
++static BOX: Shared<(u32, u32)> = Shared::new((0, 0));
++static HEADING: Shared<[u8; 256]> = Shared::new([0; 256]);
++/// Its level went up.
++static LEVELLED: Shared<bool> = Shared::new(false);
++
++fn back() -> bool {
++    BACK.with(|back| *back)
++}
++
++unsafe fn result() -> u32 {
++    unsafe { read(forge::mem::text_addr(), RESULT) }
++}
++
++/// The record of the hunter's own Palico `n`, from 1.
++unsafe fn record(n: u32) -> u32 {
++    unsafe { gu!(0x3c6d44, result(), n) }
++}
++
++/// Runs GU's code on the third's bags in the place of the first's.
++unsafe fn as_first(result: u32, work: impl FnOnce()) {
++    unsafe {
++        let (for_sale, ordinary, deeds, counts) = BAG_OF_THIRD.with(|bag| {
++            (
++                bag.for_sale.as_mut_ptr() as u32,
++                bag.ordinary.as_mut_ptr() as u32,
++                bag.deeds.as_mut_ptr() as u32,
++                [bag.for_sale_count, bag.ordinary_count],
++            )
++        });
++        let lists = [[for_sale, BAG as u32], [ordinary, BAG as u32]];
++        let theirs = [FOR_SALE, ORDINARY, DEEDS].map(|at| read::<u32>(result, at));
++        let their_counts = [FOR_SALE_COUNT, ORDINARY_COUNT].map(|at| read::<u8>(result, at));
++        set(result, FOR_SALE, lists[0].as_ptr() as u32);
++        set(result, ORDINARY, lists[1].as_ptr() as u32);
++        set(result, DEEDS, deeds);
++        set(result, FOR_SALE_COUNT, counts[0]);
++        set(result, ORDINARY_COUNT, counts[1]);
++        AS_FIRST.with(|on| *on = true);
++        work();
++        AS_FIRST.with(|on| *on = false);
++        let counts = [FOR_SALE_COUNT, ORDINARY_COUNT].map(|at| read::<u8>(result, at));
++        BAG_OF_THIRD.with(|bag| [bag.for_sale_count, bag.ordinary_count] = counts);
++        for (at, value) in [FOR_SALE, ORDINARY, DEEDS].into_iter().zip(theirs) {
++            set(result, at, value);
++        }
++        set(result, FOR_SALE_COUNT, their_counts[0]);
++        set(result, ORDINARY_COUNT, their_counts[1]);
++    }
++}
++
++/// A quest ended, or the next place begins.
++pub(super) fn forget() {
++    BACK.with(|back| *back = false);
++    BAG_OF_THIRD.with(|bag| *bag = Bag::EMPTY);
++}
++
++/// GU's record of a Palico of the pair by its number.
++#[forge::hook(offset = 0x25f840)]
++unsafe fn record_by_number(manager: u32, number: u32) -> u32 {
++    if AS_FIRST.with(|on| *on) {
++        return OWN.with(|own| *own);
++    }
++    original!(manager, number)
++}
++
++/// GU empties the bags of the hunter and of their living Palicos into the result.
++#[forge::hook(offset = 0x3c6420)]
++unsafe fn collect(result: u32) {
++    unsafe {
++        let places = read::<u32>(forge::mem::text_addr(), MANAGER) + SLOTS;
++        let third = read::<u32>(places, 4 * THIRD);
++        if third == 0 || !is_third(third) {
++            return original!(result);
++        }
++        set(places, 4 * THIRD, 0u32);
++        original!(result);
++        set(places, 4 * THIRD, third);
++        let pair = [0, 4].map(|at| read::<u32>(places, at));
++        set(places, 0, 0u32);
++        set(places, 4, 0u32);
++        as_first(result, || original!(result));
++        set(places, 0, pair[0]);
++        set(places, 4, pair[1]);
++        BACK.with(|back| *back = true);
++    }
++}
++
++/// GU fills its reward box. Only a quest that pays its Palicos sets the rows.
++#[forge::hook(offset = 0x3874e0)]
++unsafe fn fill(rewards: u32) {
++    unsafe {
++        give_back(rewards);
++        let rows = read::<u32>(rewards, BOX_ROWS);
++        set(rewards, BOX_ROWS, 0u32);
++        original!(rewards);
++        match read::<u32>(rewards, BOX_ROWS) {
++            0 => set(rewards, BOX_ROWS, rows),
++            4 if back() => add_rows(rewards),
++            _ => {}
++        }
++    }
++}
++
++unsafe fn add_rows(rewards: u32) {
++    unsafe {
++        let items = ITEMS.with(|items| items.as_mut_ptr());
++        let theirs = read::<u32>(rewards, BOX_ITEMS);
++        if theirs == 0 || (read::<u32>(rewards, BOX_LEN) as usize) < PAIR {
++            return;
++        }
++        core::ptr::copy_nonoverlapping(theirs as *const u32, items, PAIR);
++        BOX.with(|kept| *kept = (rewards, theirs));
++        BAG_OF_THIRD.with(|bag| {
++            core::ptr::copy_nonoverlapping(bag.ordinary.as_ptr(), items.add(PAIR), BAG);
++        });
++        // What it finds on its own, by its skills and deeds.
++        items.add(PAIR + BAG).write_bytes(0, BAG);
++        let found = [items.add(PAIR + BAG) as u32, BAG as u32];
++        as_first(result(), || {
++            gu!(
++                0x382ffc,
++                rewards + 136,
++                found.as_ptr() as u32,
++                BAG as u32,
++                0
++            );
++        });
++        set(rewards, BOX_ITEMS, items as u32);
++        set(rewards, BOX_LEN, ALL as u32);
++        set(rewards, BOX_ROWS, 6u32);
++        if (PAIR..ALL).any(|i| *items.add(i) as u16 != 0) {
++            set(rewards, BOX_ANY, 1u8);
++        }
++        // GU's note of what the box holds.
++        gu!(0x388798, rewards);
++    }
++}
++
++unsafe fn give_back(rewards: u32) {
++    BOX.with(|kept| {
++        if kept.0 == rewards {
++            unsafe {
++                set(rewards, BOX_ITEMS, kept.1);
++                set(rewards, BOX_LEN, PAIR as u32);
++            }
++            *kept = (0, 0);
++        }
++    });
++}
++
++/// GU throws the box away, and its list with it.
++#[forge::hook(offset = 0x384408)]
++unsafe fn throw_away(rewards: u32) -> u32 {
++    unsafe { give_back(rewards) };
++    original!(rewards)
++}
++
++fn in_box() -> bool {
++    BOX.with(|kept| kept.0 != 0)
++}
++
++/// GU's page of the pair has four rows under two names. The hunter's page has six.
++const HUNTERS_PAGE: u32 = 1;
++const PAIRS_PAGE: u32 = 2;
++/// The screen's layout with its panes, and each pane's parts.
++const LAYOUT: u32 = 0x24;
++const PAGE: u32 = 0x4c;
++const PANES: u32 = 0xf8;
++const PARTS: u32 = 0xd8;
++const CELLS: u32 = 12;
++const NAMES: u32 = 24;
++/// Red, green, blue, of the cells of the first, the second and the third.
++const TINTS: [[u8; 3]; 3] = [[0xdc, 0x37, 0x23], [0x32, 0x55, 0xd2], [0x32, 0x9b, 0x3c]];
++const CELL_ALPHA: u8 = 0xa0;
++
++#[forge::hook(offset = 0x623a04)]
++unsafe fn open_page(screen: u32, page: u32) {
++    let page = if page == PAIRS_PAGE && in_box() {
++        HUNTERS_PAGE
++    } else {
++        page
++    };
++    original!(screen, page);
++}
++
++/// GU writes the names over the rows, each time it opens a page (3: the Palicos') or changes it.
++#[forge::hook(offset = 0x624e5c)]
++unsafe fn name_rows(screen: u32, page: u32) {
++    unsafe {
++        original!(screen, page);
++        if page != 3 || !in_box() || read::<u32>(screen, PAGE) != HUNTERS_PAGE {
++            return;
++        }
++        let layout = read::<u32>(screen, LAYOUT);
++        let cells = read::<u32>(read(read(layout, PANES), 4 * CELLS), PARTS);
++        for row in 0..6 {
++            let [r, g, b] = TINTS[row / 2];
++            let colour = [r, g, b, CELL_ALPHA];
++            for cell in 0..8 {
++                let part = read::<u32>(cells, 4 * (4 + 9 * row as u32 + cell));
++                gu!(0xa4e074, part, colour.as_ptr() as u32);
++            }
++        }
++        let third = OWN.with(|own| *own);
++        let text = HEADING.with(|text| {
++            let mut line = Line(text, 0);
++            for (record, [r, g, b]) in [record(1), record(2), third].into_iter().zip(TINTS) {
++                if record != 0 {
++                    // Lighter than the cells, to read on the dark box.
++                    let [r, g, b] = [r, g, b].map(|c| c.saturating_add(35));
++                    let name = core::ffi::CStr::from_ptr((record + NAME) as *const _);
++                    line.name([r, g, b], name.to_bytes());
++                }
++            }
++            text.as_ptr() as u32
++        });
++        gu!(0x54533c, layout, NAMES, 1);
++        gu!(0x56e808, screen, NAMES, 1, text);
++    }
++}
++
++/// A line of text that ends where its room does, never inside a name.
++struct Line<'a>(&'a mut [u8; 256], usize);
++
++impl Line<'_> {
++    fn name(&mut self, colour: [u8; 3], name: &[u8]) {
++        const HEX: &[u8; 16] = b"0123456789ABCDEF";
++        let mut open = *b"<COL 000000FF>";
++        for (i, c) in colour.into_iter().enumerate() {
++            open[5 + 2 * i] = HEX[usize::from(c >> 4)];
++            open[6 + 2 * i] = HEX[usize::from(c & 15)];
++        }
++        let parts: [&[u8]; 3] = [&open, name, b"</COL> "];
++        let len = parts.iter().map(|part| part.len()).sum::<usize>();
++        if self.1 + len < self.0.len() {
++            for part in parts {
++                self.0[self.1..self.1 + part.len()].copy_from_slice(part);
++                self.1 += part.len();
++            }
++        }
++        self.0[self.1] = 0;
++    }
++}
++
++/// What the sale of the third's items makes.
++unsafe fn money() -> u32 {
++    BAG_OF_THIRD.with(|bag| {
++        bag.for_sale[..usize::from(bag.for_sale_count).min(BAG)]
++            .iter()
++            .map(|slot| unsafe {
++                let table = read::<u32>(forge::mem::text_addr(), ITEM_TABLE);
++                let item = gu!(0x194228, table, slot & 0xffff);
++                if item == 0 {
++                    0
++                } else {
++                    read::<u32>(item, 0x1c) * (slot >> 16)
++                }
++            })
++            .sum()
++    })
++}
++
++/// GU adds up what the sales make, the hunter's and each of the pair's. The third's goes with the
++/// second's, which GU pays and shows; `list_money` gives it its own line.
++#[forge::hook(offset = 0x38b34c)]
++unsafe fn add_up(rewards: u32) {
++    unsafe {
++        original!(rewards);
++        let money = if back() { money() } else { 0 };
++        if money == 0 {
++            return;
++        }
++        set(rewards, BOX_MONEY, read::<u32>(rewards, BOX_MONEY) + money);
++        let screen = gu!(0x65cb3c, rewards, 4);
++        let total = [0u32, 4, 8].map(|n| read::<u32>(rewards, BOX_MONEY - n));
++        set(screen, 0x68, total.iter().sum::<u32>());
++    }
++}
++
++/// A line of GU's list of what the quest made: whose, how much, and whether it shows at nothing.
++const LINE: usize = 32;
++const LINE_NAME: u32 = 0x10;
++const LINE_MONEY: u32 = 0x14;
++const LINE_SHOWS: u32 = 0x1c;
++const LINES_ON_SCREEN: usize = 7;
++
++#[forge::hook(offset = 0x6a5420)]
++unsafe fn list_money(screen: u32, list: u32, kind: u32) {
++    unsafe {
++        let money = if back() { money() } else { 0 };
++        let (lines, len) = (read::<u32>(list, 0), read::<u32>(list, 4));
++        let second = record(2);
++        let line = |n: u32| lines + n * LINE as u32;
++        let shows = |n: &u32| {
++            read::<u32>(line(*n), LINE_MONEY) != 0 || read::<u8>(line(*n), LINE_SHOWS) != 0
++        };
++        let at = (0..len).find(|&n| read::<u32>(line(n), LINE_NAME) == second + NAME);
++        let Some(at) = at.filter(|_| {
++            money != 0
++                && second != 0
++                && len as usize <= LINES_ON_SCREEN
++                && (0..len).filter(shows).count() < LINES_ON_SCREEN
++        }) else {
++            return original!(screen, list, kind);
++        };
++        let mut longer = [[0u32; LINE / 4]; LINES_ON_SCREEN + 1];
++        let from = lines as *const [u32; LINE / 4];
++        for n in 0..=len as usize {
++            longer[n] = *from.add(if n > at as usize { n - 1 } else { n });
++        }
++        longer[at as usize][LINE_MONEY as usize / 4] -= money;
++        longer[at as usize + 1][LINE_MONEY as usize / 4] = money;
++        longer[at as usize + 1][LINE_NAME as usize / 4] = OWN.with(|own| *own) + NAME;
++        let list = [longer.as_ptr() as u32, len + 1];
++        original!(screen, list.as_ptr() as u32, kind);
++    }
++}
++
++/// The pages of eight items sold by the hunter (0), the first (1), the second (2) and all (3).
++/// Its prologue does not survive a trampoline, so this is the whole of it.
++#[forge::hook(offset = 0x3c6f80)]
++unsafe fn pages(_result: u32, whose: u32) -> u32 {
++    unsafe {
++        let result = result();
++        let pages = |at| u32::from(read::<u8>(result, at)).div_ceil(BAG as u32);
++        let own = [HUNTER_FOR_SALE_COUNT, FOR_SALE_COUNT, FOR_SALE_COUNT + 1].map(pages);
++        match whose {
++            0..=2 => own[whose as usize],
++            3 => own.iter().sum::<u32>() + pages_of_third(),
++            _ => 0,
++        }
++    }
++}
++
++fn pages_of_third() -> u32 {
++    let some = back() && BAG_OF_THIRD.with(|bag| bag.for_sale_count != 0);
++    u32::from(some)
++}
++
++/// GU shows one of those pages, counted from that Palico's first. Past the second's come the third's.
++#[forge::hook(offset = 0x6a568c)]
++unsafe fn show_page(screen: u32, page: u32, whose: u32, sold: u32) {
++    unsafe {
++        let theirs = gu!(0x3c6f80, result(), 2);
++        if whose == 2 && page >= theirs && pages_of_third() != 0 {
++            as_first(result(), || original!(screen, page - theirs, 1, sold));
++        } else {
++            original!(screen, page, whose, sold);
++        }
++    }
++}
++
++pub(super) fn levelled(up: bool) {
++    LEVELLED.with(|on| *on = up);
++}
++
++/// GU pays the Palicos and notes on the screen which went up a level: a name and a level for the
++/// Prowler and each of the pair. The third takes the first place left free, from the last.
++#[forge::hook(offset = 0x38b230)]
++unsafe fn note_levels(rewards: u32) {
++    unsafe {
++        levelled(false);
++        original!(rewards);
++        if !LEVELLED.with(|on| *on) {
++            return;
++        }
++        let screen = gu!(0x65cb3c, rewards, 4);
++        let third = OWN.with(|own| *own);
++        if let Some(place) = [0x17c, 0x174, 0x16c]
++            .into_iter()
++            .find(|&place| read::<u32>(screen, place) == 0)
++        {
++            set(screen, place, third + NAME);
++            set(screen, place + 4, gu!(0xe715c, third + 4) as u8 + 1);
++            set(screen, 0x168, read::<u32>(screen, 0x168) + 1);
++        }
++    }
++}
++
++pub(super) fn install(base: u32) {
++    forge::install_hook!(base, record_by_number);
++    forge::install_hook!(base, collect);
++    forge::install_hook!(base, fill);
++    forge::install_hook!(base, throw_away);
++    forge::install_hook!(base, open_page);
++    forge::install_hook!(base, name_rows);
++    forge::install_hook!(base, add_up);
++    forge::install_hook!(base, list_money);
++    forge::install_hook!(base, pages);
++    forge::install_hook!(base, show_page);
++    forge::install_hook!(base, note_levels);
++}
++
++#[cfg(test)]
++mod tests {
++    use super::*;
++
++    #[test]
++    fn a_name_without_room_is_left_out_whole() {
++        let mut text = [0xff; 256];
++        let mut line = Line(&mut text, 0);
++        line.name([0xff, 0x5a, 0x46], b"Agito");
++        line.name([0; 3], &[b'x'; 250]);
++        line.name([0x55, 0xbe, 0x5f], "Félix".as_bytes());
++        let text = core::ffi::CStr::from_bytes_until_nul(&text).unwrap();
++        assert_eq!(
++            text.to_str().unwrap(),
++            "<COL FF5A46FF>Agito</COL> <COL 55BE5FFF>Félix</COL> "
++        );
++    }
 +}
 diff --git a/plugins/mhgu-sdk-runtime/src/quest/capacity.rs b/plugins/mhgu-sdk-runtime/src/quest/capacity.rs
 index 842243d..fbe9b9a 100644
