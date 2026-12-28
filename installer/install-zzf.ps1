@@ -214,7 +214,7 @@ try {
             "ERROR: $why. SIN devolver a su sitio: $($left -join ', '). Tus archivos estan en $backups"
         exit 1
     }
-    if (Test-Path -LiteralPath $backups) { Remove-Item -LiteralPath $backups -Recurse -Force }  # only copies are left in it
+    if (Test-Path -LiteralPath $backups) { Remove-Item -LiteralPath $backups -Recurse -Force -ErrorAction SilentlyContinue }  # only copies are left in it
     Stop-Install "$why (what was there before is back in place)" "$why (lo que habia antes vuelve a estar en su sitio)"
 }
 
