@@ -3,7 +3,8 @@
 # `--de` still reads DE's allocations.toml for bench work beside DE.
 #
 # ZZF is built on mhgu-mods now, whose SDK gives weapons, styles, monsters and quests numbers of their own
-# (COMPATIBILITY.md). The [[zzf]] entries below were for ZZF's own tables, none released: nothing uses them today.
+# (COMPATIBILITY.md). The [[zzf]] entries below were for ZZF's own tables, none released: nothing uses them today,
+# except the three weapon ranges marked released: players' saves hold those numbers.
 #
 # Rules (CONTRIBUTING.md, "IDs"):
 #   - A number is written here only with its source. Nothing is guessed: a space whose limit or game range is not
@@ -850,18 +851,18 @@ space = "sdk_weapon"
 name = "ZZF Tonfas"
 range = [50000, 50299]
 source = "owner 2026-12-23: 50000 + the number of 403JT's model"
-released = false
+released = true
 
 [[zzf]]
 space = "sdk_weapon"
 name = "ZZF Magnet Spikes"
 range = [50300, 50399]
 source = "owner 2026-12-23: 50300 + the number of 403JT's model"
-released = false
+released = true
 
 [[zzf]]
 space = "sdk_weapon"
 name = "ZZF Accel Axes"
 range = [50400, 50499]
 source = "owner 2026-12-26: ZZF's own designs, one per monster; Voljang 50400, Howling Zinogre 50401, Doragyurosu 50402, Varusaburosu 50403; 50404 and 50405: Doragyurosu's G Rank Long Sword and Switch Axe (owner 2026-12-28), whose Frontier model gives one number for both ranks"
-released = false
+released = true

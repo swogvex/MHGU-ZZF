@@ -127,7 +127,7 @@ Puedes romperle el cuerno, el lomo, las alas, las garras de las alas y las patas
 | Sables trueno oscuro | Sables Garuda oscuro | Espadas dobles |
 | Espada larga rayo oscuro | Espada larga rayo genuina | Espada larga |
 | Hacha espada rayo oscuro | Hacha espada rayo genuina | Hacha espada |
-| Campana trueno oscuro | Campana cuco oscuro | Cuerno de caza |
+| Campana trueno oscuro | Campana cuco oscuro | Cornamusa |
 | Arco Vipio oscuro | Arco Shokaku genuino | Arco |
 | Ballesta Albatros oscura | Ballesta Canario genuina | Ballesta ligera |
 | Ballesta Gavilán oscura | Ballesta Halcón genuina | Ballesta pesada |
