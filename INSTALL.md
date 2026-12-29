@@ -18,6 +18,8 @@ flowchart LR
 
 ## Before you start
 
+These are the steps for Windows. On a phone or tablet, go to [Android](#android).
+
 - [ ] Windows 10 or 11, 64-bit, with a GPU that supports Vulkan 1.2.
 - [ ] Your **own** copy of Monster Hunter Generations Ultimate with the **1.4.0** update.
 - [ ] A backup of your whole `save_0` folder ([where it is](#use-another-save)). Keep it outside the game folders.
@@ -113,6 +115,68 @@ Read the release notes first: they say if the version needs another Recomp or ne
 **Was an update cut off halfway** (a power cut, a closed window)? Do not start the game yet: update by hand first, as below.
 
 You can also update by hand: extract the new zip into a new folder and run its `INSTALL-ZZF.bat`.
+
+## Android
+
+ZZF is made and tested on Windows, but players also run it on Android, on an MHGU Recomp app. The `.bat` files do not work there: you put ZZF's folder in place by hand.
+
+**Before you start:** the game must already open on your phone or tablet without ZZF. Follow the guide of the app you use, such as [MHGU Recomp's](https://github.com/morerokk/MHGURecomp#android).
+
+### 1. Get the whole `MHGU-ZZF` folder
+
+It holds ZZF **and** the player files: 423 files in 0.7.0, about 190 MB. There are two ways:
+
+- **Make it on a Windows PC:** install or update ZZF there, as above. The installer checks every file and leaves the folder ready in `mods\MHGU-ZZF`, inside your MHGU Recomp folder.
+- **Take it ready-made:** the full download of the [files page](#2-your-player-files) already has it, in `Game/mods/MHGU-ZZF`.
+
+Do not put the folder together by hand from ZZF's zip and `player-files`: the installer also adjusts the Accel Axe, and without that step yours would work differently from everyone else's.
+
+### 2. Find the `mods` folder
+
+It depends on where your app keeps the game. These are examples; yours may have another name:
+
+| Where the game is | Where ZZF goes |
+|---|---|
+| A folder of your own | `Internal storage/MHGU/mods/MHGU-ZZF` |
+| A folder on the SD card | `SD card/MHGU/mods/MHGU-ZZF` |
+| The app's own folder | `Internal storage/Android/data/<app name>/files/mods/MHGU-ZZF` |
+
+In a folder of your own, `mods` sits beside `exefs` and `romfs`. If it is not there, create it, in lower case. Done right, it looks like this:
+
+```text
+MHGU/
+├─ exefs/
+├─ romfs/                  the game: never copy ZZF here
+└─ mods/
+   └─ MHGU-ZZF/
+      ├─ version.txt
+      └─ romfs/
+         └─ nativeNX/
+```
+
+On recent Android versions, the phone's file manager cannot open `Android/data`. Connect the phone to a PC with a USB cable and choose *File transfer*, or use the app's own button to import a mod, if it has one.
+
+### 3. Install
+
+1. Close the game completely and copy your save folder somewhere safe, whole. It is the one called `save_0`, or the one that holds the `system` file; the app's guide says where it is.
+2. Do you have Definitive Edition or 403JT's Magnet Spike + Tonfa? They never run together with ZZF. With them still in place, equip a weapon and armour of the base game, delete the equipment sets that use their gear, sell their weapons and save. Then take them out of `mods`.
+3. Copy `MHGU-ZZF` into `mods` and wait until the copy ends.
+4. If `mods` has a `load_order.txt`, it needs a line that says `MHGU-ZZF`. If your app has a page for mods, check that ZZF is on there.
+5. Open the game. If the title screen shows ZZF's logo, it works.
+
+### Update on Android
+
+1. Read the release notes and get the whole new `MHGU-ZZF` folder, as in step 1.
+2. Close the game completely and copy your save folder somewhere safe, whole.
+3. Delete the old `MHGU-ZZF` from `mods` and copy the new one in its place. Replacing the files works too, but it leaves behind what the new version removed.
+4. Open the game.
+
+> [!WARNING]
+> - **Do not open the game between deleting the old folder and copying the new one:** without ZZF, a hunter who wears its gear makes the game crash or does not load.
+> - **Do not keep the old copy inside `mods`,** not even with another name: the game could load both.
+> - **ZZF's gear is in the `mhgu-sdk-*` files of the save folder,** beside `system` and `system_backup`. An app's button to export or import a save may leave them out: copy the whole folder.
+
+Some Android apps do not bring the game's free DLC; their guide says how to add it. If something fails, ask for help with the app's `log.txt`, and say which app and phone you use.
 
 ## Use another save
 

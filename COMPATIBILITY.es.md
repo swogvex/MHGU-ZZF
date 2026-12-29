@@ -51,4 +51,6 @@ Salvo las armas, los mapas y las misiones propios de ZZF y el equipo de Voljang,
 
 ## Sin probar
 
+**Android:** hay jugadores que usan ZZF ahí, pero no entra en las pruebas de cada versión. Los pasos están en [INSTALL.es.md](INSTALL.es.md#android).
+
 Emuladores, una Switch real y mods distintos de los de arriba. Los informes son bienvenidos: [abre una incidencia](https://github.com/swogvex/MHGU-ZZF/issues/new?template=bug_report.yml) con tu lista completa de mods y tu `log.txt`.

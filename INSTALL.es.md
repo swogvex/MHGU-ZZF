@@ -18,6 +18,8 @@ flowchart LR
 
 ## Antes de empezar
 
+Estos son los pasos para Windows. En un móvil o una tableta, ve a [Android](#android).
+
 - [ ] Windows 10 u 11 de 64 bits, con una tarjeta gráfica compatible con Vulkan 1.2.
 - [ ] Tu **propia** copia de Monster Hunter Generations Ultimate con la actualización **1.4.0**.
 - [ ] Una copia de toda tu carpeta `save_0` ([dónde está](#usar-otra-partida)), fuera de las carpetas del juego.
@@ -113,6 +115,68 @@ Lee antes las notas de la versión: dicen si necesita otro Recomp o archivos del
 **¿Se cortó una actualización a medias?** (un apagón, la ventana cerrada) No abras el juego todavía: actualiza antes a mano, como se explica abajo.
 
 También puedes actualizar a mano: extrae el zip nuevo en una carpeta nueva y abre su `INSTALL-ZZF.bat`.
+
+## Android
+
+ZZF se hace y se prueba en Windows, pero también hay jugadores que lo usan en Android, con una aplicación de MHGU Recomp. Ahí los `.bat` no funcionan: la carpeta de ZZF se pone a mano.
+
+**Antes de empezar:** el juego ya tiene que abrirse en tu móvil o tableta sin ZZF. Sigue la guía de la aplicación que uses, como [la de MHGU Recomp](https://github.com/morerokk/MHGURecomp#android) (en inglés).
+
+### 1. Consigue la carpeta `MHGU-ZZF` completa
+
+Lleva ZZF **y** los archivos del jugador: 423 archivos en la 0.7.0, unos 190 MB. Hay dos formas:
+
+- **Hacerla en un PC con Windows:** instala o actualiza ZZF ahí, como arriba. El instalador comprueba todos los archivos y deja la carpeta lista en `mods\MHGU-ZZF`, dentro de tu carpeta de MHGU Recomp.
+- **Descargarla ya hecha:** la descarga completa de la [página de archivos](#2-tus-archivos-del-jugador) ya la trae, en `Game/mods/MHGU-ZZF`.
+
+No montes la carpeta a mano con el zip de ZZF y `player-files`: el instalador también ajusta la Accel Axe, y sin ese paso la tuya funcionaría distinta a la de los demás.
+
+### 2. Busca la carpeta `mods`
+
+Depende de dónde guarde el juego tu aplicación. Son ejemplos; las tuyas pueden llamarse de otra forma:
+
+| Dónde está el juego | Dónde va ZZF |
+|---|---|
+| En una carpeta tuya | `Almacenamiento interno/MHGU/mods/MHGU-ZZF` |
+| En una carpeta de la tarjeta SD | `Tarjeta SD/MHGU/mods/MHGU-ZZF` |
+| En la carpeta de la aplicación | `Almacenamiento interno/Android/data/<nombre de la aplicación>/files/mods/MHGU-ZZF` |
+
+En una carpeta tuya, `mods` está junto a `exefs` y `romfs`. Si no existe, créala, en minúsculas. Bien puesta, queda así:
+
+```text
+MHGU/
+├─ exefs/
+├─ romfs/                  el juego: nunca copies ZZF aquí
+└─ mods/
+   └─ MHGU-ZZF/
+      ├─ version.txt
+      └─ romfs/
+         └─ nativeNX/
+```
+
+En las versiones recientes de Android, el gestor de archivos del móvil no puede abrir `Android/data`. Conecta el móvil a un PC con un cable USB y elige *Transferencia de archivos*, o usa el botón de la propia aplicación para importar un mod, si lo tiene.
+
+### 3. Instala
+
+1. Cierra el juego del todo y copia tu carpeta de partida entera en un sitio seguro. Es la que se llama `save_0`, o la que tiene el archivo `system`; la guía de la aplicación dice dónde está.
+2. ¿Tienes Definitive Edition o el Magnet Spike + Tonfa de 403JT? Nunca funcionan junto a ZZF. Con ellos todavía puestos, equípate un arma y una armadura del juego base, borra los sets que usen su equipo, vende sus armas y guarda. Después, sácalos de `mods`.
+3. Copia `MHGU-ZZF` dentro de `mods` y espera a que termine la copia.
+4. Si en `mods` hay un `load_order.txt`, tiene que llevar una línea que diga `MHGU-ZZF`. Si tu aplicación tiene una página de mods, comprueba que ZZF esté activado.
+5. Abre el juego. Si la pantalla de título muestra el logo de ZZF, funciona.
+
+### Actualizar en Android
+
+1. Lee las notas de la versión y consigue la carpeta `MHGU-ZZF` nueva y completa, como en el paso 1.
+2. Cierra el juego del todo y copia tu carpeta de partida entera en un sitio seguro.
+3. Borra la `MHGU-ZZF` antigua de `mods` y copia la nueva en su lugar. Reemplazar los archivos también sirve, pero deja dentro lo que la versión nueva haya retirado.
+4. Abre el juego.
+
+> [!WARNING]
+> - **No abras el juego entre borrar la carpeta antigua y copiar la nueva:** sin ZZF, un cazador que lleve su equipo hace que el juego se cierre, o no carga.
+> - **No dejes la copia antigua dentro de `mods`,** ni con otro nombre: el juego podría cargar las dos.
+> - **El equipo de ZZF está en los archivos `mhgu-sdk-*` de la carpeta de partida,** junto a `system` y `system_backup`. El botón de una aplicación para exportar o importar la partida puede dejarlos fuera: copia la carpeta entera.
+
+Algunas aplicaciones de Android no traen el DLC gratuito del juego; su guía dice cómo añadirlo. Si algo falla, pide ayuda con el `log.txt` de la aplicación y di qué aplicación y qué móvil usas.
 
 ## Usar otra partida
 

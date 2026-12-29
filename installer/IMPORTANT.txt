@@ -19,6 +19,11 @@ UPDATE
   From 0.6.0 or older, also update MHGU Recomp with mhgurecomp-updater.exe: this version is tested on 0.24.2.
   If mhgurecomp.ini says "Updates = Off", change it to "Ask" first.
 
+ANDROID
+  The .bat files do not work on a phone. Install ZZF on a PC and copy the finished folder, mods\MHGU-ZZF,
+  into the app's "mods" folder. To update, close the game, delete the old MHGU-ZZF and copy the new one.
+  Steps and example folders: https://github.com/swogvex/MHGU-ZZF/blob/main/INSTALL.md#android
+
 REMOVE IT
   Never just delete the mod folder: follow https://github.com/swogvex/MHGU-ZZF/blob/main/UNINSTALL.md
 

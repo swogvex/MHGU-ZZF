@@ -20,6 +20,12 @@ ACTUALIZAR
   probada en la 0.24.2.
   Si en mhgurecomp.ini pone "Updates = Off", cámbialo antes a "Ask".
 
+ANDROID
+  Los .bat no funcionan en un móvil. Instala ZZF en un PC y copia la carpeta ya terminada,
+  mods\MHGU-ZZF, en la carpeta "mods" de la aplicación. Para actualizar, cierra el juego,
+  borra la MHGU-ZZF antigua y copia la nueva.
+  Pasos y carpetas de ejemplo: https://github.com/swogvex/MHGU-ZZF/blob/main/INSTALL.es.md#android
+
 QUITARLO
   No borres la carpeta del mod sin más: sigue https://github.com/swogvex/MHGU-ZZF/blob/main/UNINSTALL.es.md
 

@@ -51,4 +51,6 @@ Except for ZZF's own weapons, maps and quests and the gear of Voljang, Doragyuro
 
 ## Not tested
 
+**Android:** players run ZZF on it, but it is not part of the tests before each version. The steps are in [INSTALL.md](INSTALL.md#android).
+
 Emulators, a real Switch, and mods other than the ones above. Reports are welcome: [open an issue](https://github.com/swogvex/MHGU-ZZF/issues/new?template=bug_report.yml) with your full mod list and `log.txt`.

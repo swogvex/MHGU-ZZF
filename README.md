@@ -73,6 +73,8 @@ Frontier opens beside the base game and grows with it:
 
 Every step is in **[INSTALL.md](INSTALL.md)**, and the tested versions in [COMPATIBILITY.md](COMPATIBILITY.md).
 
+**On Android** the `.bat` files do not work: you copy ZZF's folder into the app's `mods` by hand, to install and to update. The steps, with example folders, are in [INSTALL.md](INSTALL.md#android).
+
 ### Player files: two ways
 
 ZZF's releases hold no Capcom files, so the player files come separately:
