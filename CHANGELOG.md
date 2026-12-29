@@ -31,6 +31,7 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 - **"When Thunder Answers Fire" pays for two monsters:** 21,300z, like the game's own.
 - Frost Magnet Spike takes High Rank and G Rank ice instead of Ice Crystals.
 - **The Accel Axe's blasts are no longer endless:** slashes give about half the fuel (12, 8 and 20 instead of 25, 15 and 40), and hits during Full Accel barely prolong it. The installer changes the tested `accel_axe.nro` by itself; one you built yourself with other contents stays as it is.
+- **The Accel Axe's back blast (R + A) flies where you point the stick**, so it takes you out of danger. It used to fly the opposite way. Without the stick it still goes straight back.
 - **ZZF's two Accel Axes are rebuilt**, so every piece is joined to the next, closed and open: the lid turns on an arm, the drum on two pins, and the nozzles sit on a plate.
 
 ### Removed

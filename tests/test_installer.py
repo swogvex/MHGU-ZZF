@@ -333,9 +333,15 @@ def test_list_names_only_files_inside_the_mod() -> None:
         assert ".." not in name
 
 
+BACK_BLAST = (
+    "e584103c e59d005c ebffeca2 e3100001 0aff85e4 e59d205c"
+    " e3000fec e19200b0 e0400001 e2800902 e6ff0070 eaff825a"
+)
+
+
 def test_changes_the_accel_axe_once(tmp_path: Path) -> None:
     rel, recomp = setup(tmp_path)
-    before = bytes(0x20000)
+    before = bytes(0x28000)
     after = bytearray(before)
     for offset, word in {
         0x2DD0: 0xEEB21A08,  # vmov s2, #12
@@ -344,11 +350,15 @@ def test_changes_the_accel_axe_once(tmp_path: Path) -> None:
         0x2D70: 0xEEB21A0E,  # 15
         0x3FE0: 0xEEB31A06,  # 22
         0x167A4: 0xEEB42A00,  # vmov s4, #0.125
+        0x41F4: 0xEA007DA1,  # b 0x23880
+        **{0x23880 + 4 * i: int(word, 16) for i, word in enumerate(BACK_BLAST.split())},
     }.items():
         after[offset : offset + 4] = word.to_bytes(4, "little")
     old, new = (hashlib.sha256(b).hexdigest() for b in (before, after))
     script = rel / "zzf-files" / "install-zzf.ps1"
+    beta = after[:0x41F4] + bytes(4) + after[0x41F8:0x23880] + bytes(len(after) - 0x23880)
     text = re.sub(r"(AXE_FROM = ')\w+", rf"\g<1>{old}", script.read_text(encoding="utf-8"))
+    text = re.sub(r"(AXE_BETA = ')\w+", rf"\g<1>{hashlib.sha256(beta).hexdigest()}", text)
     script.write_text(re.sub(r"(AXE_TO = ')\w+", rf"\g<1>{new}", text), encoding="utf-8")
     axe = f"{PLUGINS}/accel_axe.nro"
     (rel / "player-files" / axe).write_bytes(before)
@@ -360,6 +370,11 @@ def test_changes_the_accel_axe_once(tmp_path: Path) -> None:
     assert (rel / "player-files" / axe).read_bytes() == before
     (rel / "player-files" / axe).chmod(0o644)
     shutil.rmtree(rel / "player-files")  # an update takes the changed one from the installed ZZF
+    code, out = run(rel, recomp, "-Yes")
+    assert (code, "NOTE" in out) == (0, False)
+    assert (recomp / "mods" / "MHGU-ZZF" / axe).read_bytes() == after
+    shutil.rmtree(recomp / "zzf-backups")  # a test copy of 0.7.0, with no other axe to take
+    (recomp / "mods" / "MHGU-ZZF" / axe).write_bytes(beta)
     code, out = run(rel, recomp, "-Yes")
     assert (code, "NOTE" in out) == (0, False)
     assert (recomp / "mods" / "MHGU-ZZF" / axe).read_bytes() == after

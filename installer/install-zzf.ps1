@@ -31,11 +31,12 @@ function Stop-Install([string]$en, [string]$es) {
     exit 1
 }
 function Get-Sha([string]$path) { (Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash.ToLowerInvariant() }
-# ZZF's balance of the Accel Axe (MIT, knivesphere): its plugin cannot be built without Monster Hunter Explore's files, so
-# these instructions, each one a number, change in the installed copy. Offset = new ARM instruction.
+# ZZF's changes to the Accel Axe (MIT, knivesphere): its plugin cannot be built without Monster Hunter Explore's files, so
+# these ARM instructions change in the installed copy: numbers, and the way the back blast flies. Offset = new bytes.
 $AXE = 'romfs/nativeNX/plugins/accel_axe.nro'
 $AXE_FROM = 'bf7f5580549f8d6cd953486c65e8e771ed581f614a59cad64b42b59aed9c6e35'
-$AXE_TO = '14cad8f35b1dfadf0237f3b703fca8e6bfb6713c6c2b96522c27b280e12f30ff'
+$AXE_BETA = '14cad8f35b1dfadf0237f3b703fca8e6bfb6713c6c2b96522c27b280e12f30ff'  # test copies of 0.7.0: the numbers only
+$AXE_TO = '25fe960acff1fedf3efee789c87a89628df926b29dbb3bf11f908902cabcefd7'
 $AXE_WORDS = [ordered]@{
     0x2dd0 = [byte[]](0x08, 0x1a, 0xb2, 0xee)   # fuel of a hit, first slash: 25 -> 12
     0x2d34 = [byte[]](0x00, 0x1a, 0xb2, 0xee)   # second slash: 15 -> 8
@@ -43,6 +44,20 @@ $AXE_WORDS = [ordered]@{
     0x2d70 = [byte[]](0x0e, 0x1a, 0xb2, 0xee)   # dash slash: 30 -> 15
     0x3fe0 = [byte[]](0x06, 0x1a, 0xb3, 0xee)   # falling slash: 45 -> 22
     0x167a4 = [byte[]](0x00, 0x2a, 0xb4, 0xee)  # what a hit gives back during Full Accel: x1.5 -> x0.125
+    0x41f4 = [byte[]](0xa1, 0x7d, 0x00, 0xea)   # R + A, back blast: b 0x23880, unused space at the end of the code
+    # there: the instruction replaced, then face away from the stick, for the hunter flies backwards; no stick, no turn
+    0x23880 = [byte[]](0x3c, 0x10, 0x84, 0xe5,  # str r1, [r4, #0x3c]
+        0x5c, 0x00, 0x9d, 0xe5,                 # ldr r0, [sp, #0x5c]   the hunter
+        0xa2, 0xec, 0xff, 0xeb,                 # bl 0x1eb18            the stick's angle from the hunter's
+        0x01, 0x00, 0x10, 0xe3,                 # tst r0, #1
+        0xe4, 0x85, 0xff, 0x0a,                 # beq 0x5028            no stick
+        0x5c, 0x20, 0x9d, 0xe5,                 # ldr r2, [sp, #0x5c]
+        0xec, 0x0f, 0x00, 0xe3,                 # movw r0, #0xfec
+        0xb0, 0x00, 0x92, 0xe1,                 # ldrh r0, [r2, r0]     where the hunter faces
+        0x01, 0x00, 0x40, 0xe0,                 # sub r0, r0, r1
+        0x02, 0x09, 0x80, 0xe2,                 # add r0, r0, #0x8000   half a turn: the only new step
+        0x70, 0x00, 0xff, 0xe6,                 # uxth r0, r0
+        0x5a, 0x82, 0xff, 0xea)                 # b 0x421c              set it, as before
 }
 function Set-AxeBalance([string]$path) {
     (Get-Item -LiteralPath $path).IsReadOnly = $false  # Copy-Item keeps the player's flag
@@ -123,7 +138,7 @@ $files = @(foreach ($line in $list) {
         $found = @($sources | ForEach-Object { Join-Path $_ $line[1] } |
             Where-Object { Test-Path -LiteralPath $_ -PathType Leaf })
         $good = @($line[0])
-        if ($line[0] -eq $AXE_FROM) { $good += $AXE_TO }  # the one an earlier install changed
+        if ($line[0] -eq $AXE_FROM) { $good += $AXE_TO, $AXE_BETA }  # the one an earlier install changed
         $right = @($found | Where-Object { $good -contains (Get-Sha $_) })  # an old player-files folder never wins
         [pscustomobject]@{ Name = $line[1]; Right = $right.Count -gt 0; From = @($right + $found)[0] }
     })
@@ -174,7 +189,7 @@ try {
         $to = Join-Path $new $file.Name
         New-Item -ItemType Directory -Path (Split-Path $to) -Force | Out-Null
         Copy-Item -LiteralPath $file.From -Destination $to
-        if ($file.Name -eq $AXE -and (Get-Sha $to) -eq $AXE_FROM) { Set-AxeBalance $to }
+        if ($file.Name -eq $AXE -and @($AXE_FROM, $AXE_BETA) -contains (Get-Sha $to)) { Set-AxeBalance $to }
     }
     # with no load_order.txt Recomp loads every folder: list them, so the new file turns none off
     if (-not $hadOrder) { $lines = $there }
