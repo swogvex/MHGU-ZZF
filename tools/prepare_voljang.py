@@ -48,6 +48,9 @@ ROWS = 77  # where the break rows of a .dtp start: part, hits, hits, reward slot
 BREAKS = {(0, 2): 1, (2, 1): 2, (1, 1): 2, (6, 2): 3}  # head, one arm, other arm, tail
 LABEL = 40  # where the label of a .gmd starts; the texts follow it
 LINES = 7  # texts of a quest
+LINKS = 12  # in a quest's links: the first place's name
+NOBODY = "em000_00"  # how an empty place ends
+FULL = 100  # what the chances of a row of rewards add up to
 QUEST_ID, KIND, MAP = 12, 16, 20  # in a quest's data; kind 5 has waves
 BOTH = 29  # 1: both objectives are needed
 FIRST, SECOND = 31, 36  # objectives: kind, monster, how many
@@ -174,8 +177,20 @@ PAY = {
     11020011: (2200, 0, 21300, 2400, 2130, 0, 240, 1130, 110),
     11020012: (3800, 0, 37800, 4500, 3030, 0, 450, 1740, 170),
 }
+# The Hunter's Road of Frontier: in the Fortress Ruins, one monster after another. The quests it is
+# made from, in order, and where each monster stands.
+ROADS = {
+    11020016: (
+        (11000002, (0, 16, 900)),
+        (11000011, (-600, 16, -1100)),
+        (11000009, (600, 16, -1100)),
+    ),
+}
+ROAD_RANKS = {11020016: (36, 69)}  # health and attack: the game's 7-star hunts of three have 37
+PAY[11020016] = (2800, 0, 27300, 2400, 2730, 0, 240, 1490, 150)  # as its quest 10743
 ALONE = {11020013: (11000012, 80, 105)}  # the G-star 4 quest again, free of that x1.5
 SOURCES = {x for pair in PAIRS.values() for x in pair[:2]} | {x for x, *_ in ALONE.values()}
+SOURCES |= {x for road in ROADS.values() for x, _ in road}
 HAVE_SLOTS = "em057_11", "em110_09", "em007_11"  # monsters whose breaks have reward slots already
 LOOSE = {QUEST: ".ext", LINK: ".qdl", MESSAGE: ".gmd"}  # files that also go outside the archive
 
@@ -358,6 +373,94 @@ def pair_archive(voljang: bytes, zinogre: bytes, quest: int) -> dict[str, tuple[
     return out
 
 
+def even_rewards(tables: list[bytes]) -> tuple[bytes, bytes]:
+    """Rewards of several monsters alike: a row rolled among all, and one item of each always."""
+    rolled, always, heads = b"", b"", b""
+    end = b"\0\0\0\xff"
+    for i, table in enumerate(tables):
+        count = table[ROLLS + 1]
+        rows = [struct.unpack_from("<H2B", table, FIRST_REWARD + 4 * j) for j in range(count)]
+        if not rows or sum(row[2] for row in rows) != FULL:
+            raise ValueError("not the rewards ZZF knows")
+        always += b"".join(struct.pack("<H2B", *row) for row in rows) + end
+        heads += bytes((ALWAYS, count))
+        share = FULL // len(tables) + (i < FULL % len(tables))
+        chances = [max(row[2] * share // FULL, 1) for row in rows]
+        rest = share - sum(chances)
+        if rest < 0:
+            raise ValueError("too many rewards for one table")
+        for j, (item, many, _) in enumerate(rows):
+            rolled += struct.pack("<H2B", item, many, chances[j] + (j < rest))
+    first = bytes((1, len(rolled) // 4)).ljust(FIRST_REWARD - ROLLS, b"\0") + rolled + end
+    second = heads.ljust(FIRST_REWARD - ROLLS, b"\0") + always
+    size = len(tables[0])
+    if ROLLS + max(len(first), len(second)) > size:
+        raise ValueError("not the rewards ZZF knows")
+    head = tables[0][:ROLLS]
+    return (head + first).ljust(size, b"\0"), (head + second).ljust(size, b"\0")
+
+
+def road_data(data: bytes, quest: int, bosses: list[bytes]) -> bytes:
+    """As the game's arena quests: hunt all, and each comes once the body before is gone."""
+    out = bytearray(data)
+    struct.pack_into("<I", out, QUEST_ID, quest)
+    struct.pack_into("<9I", out, MONEY, *PAY[quest])
+    out[KIND], out[MAP], out[BOTH], out[WAVES] = 5, RUINS, 0, 0
+    out[FIRST : FIRST + 9] = bytes((3,)).ljust(9, b"\0")
+    out[ARRIVALS : ARRIVALS + 5 * len(bosses)] = bytes(5 * len(bosses))
+    for i, row in enumerate(bosses):
+        out[BOSSES + BOSS * i : BOSSES + BOSS * (i + 1)] = row
+        out[HEALTH + BOSS * i : HEALTH + BOSS * i + 2] = bytes(ROAD_RANKS[quest])
+    return bytes(out)
+
+
+def road_archive(archives: dict[int, bytes], quest: int) -> dict[str, tuple[int, bytes]]:
+    """What the archive of a quest with several monsters, one after another, holds, by name."""
+    bosses, pays, places = [], [], {}
+    for source, spot in ROADS[quest]:
+        for name, kind, data in entries(archives[source]):
+            if kind == QUEST:
+                bosses.append(data[BOSSES : BOSSES + BOSS])
+            elif kind == REWARDS and MAIN in name:
+                pays.append(change(name, REWARDS, data))
+            elif kind == SPOT and not name.endswith(NOBODY):
+                places[name] = SPOT, moved(data, spot)
+    rolled, always = even_rewards(pays)
+    source = ROADS[quest][0][0]
+    lanes = {
+        f"{lane}{source % 10**5:05}": (f"{lane}{quest % 10**5:05}", pay)
+        for lane, pay in ((MAIN, rolled), (SECOND_LANE, rolled), (FIXED_LANE, always))
+    }
+
+    def renamed(links: bytes) -> bytes:
+        out = bytearray(links)
+        for i, place in enumerate(places):  # rows of 20: type and name
+            name = place.rpartition("\\")[2].encode()
+            out[LINKS + 20 * i : LINKS + 20 * i + 16] = name.ljust(16, b"\0")
+        links = bytes(out)
+        for lane, (ours, _) in lanes.items():
+            if lane.encode() not in links:
+                raise ValueError("not the quest links ZZF knows")
+            links = links.replace(lane.encode(), ours.encode())
+        return links
+
+    out = dict(places)
+    for theirs, kind, original in entries(archives[source]):
+        name, content = theirs.replace(str(source), str(quest)), original
+        if kind in LOOSE:
+            content = content.replace(str(source).encode(), str(quest).encode())
+        if kind == QUEST:
+            content = road_data(content, quest, bosses)
+        elif kind == LINK:
+            content = renamed(content)
+        elif kind == MESSAGE:
+            content = change(name, kind, content)
+        elif (lane := name.rpartition("\\")[2]) in lanes:
+            name, content = name.replace(lane, lanes[lane][0]), lanes[lane][1]
+        out.setdefault(name, (kind, content))
+    return out
+
+
 def pixels(texture: bytes) -> tuple[bytearray, range]:
     """A copy of the texture and where each of its pixels starts, up to the end of the file."""
     size = int.from_bytes(texture[16:20], "little")
@@ -440,6 +543,7 @@ def main() -> int:
     archives = {x: (source / f"loc/arc/quest/q{x}.arc").read_bytes() for x in SOURCES}
     made = {q: pair_archive(archives[a], archives[b], q) for q, (a, b, *_) in PAIRS.items()}
     made |= {q: alone_archive(archives[a], q) for q, (a, *_) in ALONE.items()}
+    made |= {q: road_archive(archives, q) for q in ROADS}
     for number, inside in made.items():
         done[Path(f"loc/arc/quest/q{number}.arc")] = pack(inside)
         for entry, (kind, data) in inside.items():

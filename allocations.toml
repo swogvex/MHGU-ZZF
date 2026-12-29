@@ -281,7 +281,7 @@ source = "mhgu-mods bb7437a, docs/content-ids.md: 20000 + Frontier's item ID; Vo
 space = "sdk_quest"
 by = "mhgu-mods"
 range = [11000000, 11999999]
-source = "mhgu-mods bb7437a, docs/content-ids.md: its Frontier quests; Howling Zinogre 11000001-11000003, Doragyurosu 11000007-11000009, Voljang 11000010-11000012 and Varusaburosu 11000013-11000015, ZZF uses all but 11000010; ZZF's own 11020011-11020013, outside the numbers MHGU Recomp counts as village quests (content/quest/voljang.json)"
+source = "mhgu-mods bb7437a, docs/content-ids.md: its Frontier quests; Howling Zinogre 11000001-11000003, Doragyurosu 11000007-11000009, Voljang 11000010-11000012 and Varusaburosu 11000013-11000015, ZZF uses all but 11000010; ZZF's own 11020011-11020013 and 11020016, outside the numbers MHGU Recomp counts as village quests (content/quest/voljang.json)"
 
 [[taken]]
 space = "sdk_weapon"

@@ -23,8 +23,9 @@ A horned black lion with fire in its blood. **In ZZF since 0.5.0.**
 | **The Forge Beneath the Clouds** | Hunters' Pub G★4 | Slay a Voljang | With the quest above (new in 0.6.0) |
 | **When Thunder Answers Fire** | Hunters Hub 7★ | Slay Voljang and Howling Zinogre, one after the other, with a minute to carve in between | At HR 7 (new in 0.6.0) |
 | **A Storm of Fire and Thunder** | Hunters' Pub G★4 | Slay Voljang and Howling Zinogre, both at once | At HR 12 (new in 0.6.0) |
+| **The Road Through the Ruins** | Hunters Hub 7★ | Slay Howling Zinogre, Voljang and Doragyurosu, one after another, with a minute between them | At HR 7 (new in 0.7.0) |
 
-**Where he lives:** the first two quests are in the game's volcano, Ingle Isle; The Forge Beneath the Clouds, in Frontier's volcanic arena; the hunts with two monsters, in Frontier's Fortress Ruins. Like the game's own quests in a single arena, they leave no map in the blue box.
+**Where he lives:** the first two quests are in the game's volcano, Ingle Isle; The Forge Beneath the Clouds, in Frontier's volcanic arena; the hunts with two or three monsters, in Frontier's Fortress Ruins. Like the game's own quests in a single arena, they leave no map in the blue box.
 
 The stars are the **Hub's**, not the Village's: a hunter who finished every Village quest may still have to climb in the Hub.
 
@@ -71,7 +72,7 @@ The thunder wolf of Frontier, whose howl calls the lightning. **In ZZF since 0.6
 | **The Storm That Walks** | Hunters Hub 7★ | Slay a Howling Zinogre | At HR 7 (new in 0.7.0) |
 | **Where Thunder Is Born** | Hunters' Pub G★4 | Slay a Howling Zinogre | At HR 12 (new in 0.7.0) |
 
-It also hunts beside Voljang in When Thunder Answers Fire (Hub 7★) and A Storm of Fire and Thunder (Pub G★4), in the tables of [Voljang](#voljang).
+It also hunts beside Voljang in When Thunder Answers Fire (Hub 7★) and A Storm of Fire and Thunder (Pub G★4), and opens The Road Through the Ruins (Hub 7★), in the tables of [Voljang](#voljang).
 
 **Where it lives:** its three quests are in Frontier's Ancient Ruins, with their own camp.
 
@@ -99,6 +100,8 @@ A pale wyvern that brings down black lightning from the sky. In Frontier it is h
 | **Dark Lightning** | Hunters Hub 3★ | Slay a Doragyurosu | With the 3★ Hub quests |
 | **The Peak Fell Silent** | Hunters Hub 7★ | Slay a Doragyurosu | At HR 7 |
 | **Thunder From the Underworld** | Hunters' Pub G★4 | Slay a Doragyurosu | At HR 12 |
+
+He is also the last of the three in The Road Through the Ruins (Hub 7★), in the table of [Voljang](#voljang).
 
 It cannot be captured.
 

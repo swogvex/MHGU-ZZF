@@ -39,6 +39,7 @@ from prepare_voljang import (
     pair_archive,
     pair_data,
     prepared,
+    road_archive,
 )
 from test_fix_weapon_models import archive
 
@@ -204,6 +205,44 @@ def test_a_quest_with_both_monsters() -> None:
     assert [(n, k, d) for n, (k, d) in files.items()] == entries(pack(files))
     with pytest.raises(ValueError, match="quest data"):
         pair_archive(pack({"q": (QUEST, quest(1, (5, 1, 1)))}), zinogre, 11020011)
+
+
+def test_a_road_of_three_monsters_one_after_another() -> None:
+    number = 11020016
+    kinds = {11000002: (ZINOGRE, "b_m70em057_11"), 11000011: (VOLJANG, "b_m16em111_00")}
+    kinds[11000009] = (0x96E, "b_m16em110_09")
+    archives = {}
+    for source, (monster, place) in kinds.items():
+        lanes = [f"rem_{lane}{source % 10**5:05}" for lane in (7, 8, 9)]
+        links = bytes(192) + "".join(lanes).encode()
+        pay = struct.pack("<8x2B14x", 1, 2) + struct.pack("<H2BH2B", source % 1000, 1, 90, 7, 1, 10)
+        archives[source] = pack(
+            {
+                f"quest\\boss\\setEmMain\\{place}": (SPOT, bytes(32)),
+                "quest\\boss\\setEmMain\\b_m00em000_00": (SPOT, bytes(32)),
+                f"loc\\quest\\questData\\questData_{source}": (
+                    QUEST,
+                    quest(source, (monster, 47, 69)),
+                ),
+                f"loc\\quest\\questLink\\questLink_{source}": (LINK, links),
+                **{f"quest\\rem\\{x}": (REWARDS, pay.ljust(184, b"\0")) for x in lanes},
+            }
+        )
+    files = road_archive(archives, number)
+    assert not any(str(source) in name for source in kinds for name in files)
+    data = files[f"loc\\quest\\questData\\questData_{number}"][1]
+    assert (data[16], data[20], data[29], data[178]) == (5, RUINS, 0, 0)
+    assert data[31:40] == b"\3" + bytes(8)
+    found = [struct.unpack_from("<HB2x2B", data, BOSSES + BOSS * i) for i in range(4)]
+    assert found == [(monster, 0, 36, 69) for monster, _ in kinds.values()] + [(0, 0, 0, 0)]
+    links = files[f"loc\\quest\\questLink\\questLink_{number}"][1]
+    assert [links[12 + 20 * i :][:13].decode() for i in range(3)] == [x for _, x in kinds.values()]
+    assert links.endswith(b"rem_720016rem_820016rem_920016")
+    # the same chance of each monster's things, and one of each always
+    rolled, always = (files[f"quest\\rem\\rem_{x}20016"][1] for x in (7, 9))
+    rows = [struct.unpack_from("<H2B", rolled, 24 + 4 * i) for i in range(6)]
+    assert [rows[i][2] + rows[i + 1][2] for i in (0, 2, 4)] == [34, 33, 33]
+    assert always[8:24] == bytes([3, 2] * 3 + [0] * 10)
 
 
 def test_zinogre_gives_the_materials_of_each_rank() -> None:

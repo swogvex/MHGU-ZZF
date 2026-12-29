@@ -4230,7 +4230,7 @@ index 0000000..74f02c3
 +    CODES[language()]
 +}
 diff --git a/plugins/mhgu-sdk-runtime/src/monster.rs b/plugins/mhgu-sdk-runtime/src/monster.rs
-index e7c040e..57c1ffc 100644
+index e7c040e..c8fc399 100644
 --- a/plugins/mhgu-sdk-runtime/src/monster.rs
 +++ b/plugins/mhgu-sdk-runtime/src/monster.rs
 @@ -8,6 +8,7 @@ use core::{
@@ -4267,7 +4267,7 @@ index e7c040e..57c1ffc 100644
              rng_state: 0x1357_9bdf,
          }
      }
-@@ -661,6 +666,117 @@ unsafe fn action_dispatch(actor: u32, group: u32, slot: i32, mode: i32, extra: i
+@@ -661,6 +666,121 @@ unsafe fn action_dispatch(actor: u32, group: u32, slot: i32, mode: i32, extra: i
      }
  }
  
@@ -4276,9 +4276,11 @@ index e7c040e..57c1ffc 100644
 +// GU starts a monster that arrives beside the hunters with its own action 0:0 (not the plugin's
 +// idle, which the notes also call 0:0). Howling Zinogre's plugin
 +// does not play it, so he would stand still until something hit him. Start his script instead,
-+// from where his opening pounce (hunters within 1500) reaches the hunter.
++// from where his opening pounce (hunters within 1500) reaches the hunter. Those with an entrance
++// only look at the hunter, so they discover them at once: `entrance` does the rest.
 +fn enter_mid_hunt(ctx: &mut MonsterContext<'_>) {
-+    if ctx.kind().get() != HOWLING_ZINOGRE
++    let pounces = ctx.kind().get() == HOWLING_ZINOGRE;
++    if !(pounces || entrance::of(ctx.kind()).is_some() && !ctx.in_battle())
 +        || ctx.current_action() != ActionId::new(0, 0)
 +        || !ctx.locally_owned()
 +    {
@@ -4287,7 +4289,7 @@ index e7c040e..57c1ffc 100644
 +    if let Some(hunter) = ctx.hunters_in_area().into_iter().flatten().next() {
 +        let spot = ctx.simulation_position();
 +        let bearing = Bearing::between_xz((spot[0], spot[2]), (hunter[0], hunter[2]));
-+        if bearing.distance > 1400. {
++        if pounces && bearing.distance > 1400. {
 +            let part = 1400. / bearing.distance;
 +            let mut near = core::array::from_fn(|i| hunter[i] + (spot[i] - hunter[i]) * part);
 +            near[1] = spot[1];
@@ -4295,7 +4297,9 @@ index e7c040e..57c1ffc 100644
 +        }
 +        ctx.set_yaw(bearing.yaw);
 +    }
-+    ctx.schedule_emc();
++    if pounces {
++        ctx.schedule_emc();
++    }
 +}
 +
 +// GU's A134C keeps a slain monster one minute, or three (68E68), then closes its carves, fades it out
@@ -4385,7 +4389,7 @@ index e7c040e..57c1ffc 100644
  // AD7B4 calls this once per enabled simulation frame after the actor is initialized.
  #[forge::hook(offset = 0xadb3c)]
  unsafe fn enemy_update(actor: u32) {
-@@ -690,6 +806,8 @@ unsafe fn enemy_update(actor: u32) {
+@@ -690,6 +810,8 @@ unsafe fn enemy_update(actor: u32) {
          is_new_actor = true;
      }
  
@@ -4394,7 +4398,7 @@ index e7c040e..57c1ffc 100644
      if let Some(hooks) = state.match_hooks(&ctx) {
          if let Some(from) = area_changed_from {
              if let Some(on_event) = hooks.on_event {
-@@ -713,7 +831,16 @@ unsafe fn enemy_update(actor: u32) {
+@@ -713,7 +835,16 @@ unsafe fn enemy_update(actor: u32) {
  
          if let Some(on_tick) = hooks.on_action_tick {
              let current = ctx.current_action();
@@ -4411,7 +4415,7 @@ index e7c040e..57c1ffc 100644
          }
      }
  
-@@ -854,14 +981,16 @@ unsafe fn enemy_cmd_tables(actor: u32) -> u32 {
+@@ -854,14 +985,16 @@ unsafe fn enemy_cmd_tables(actor: u32) -> u32 {
      }
      let stem = if registered {
          format!("em{:03}_{:02}", ctx.kind().base_id(), ctx.kind().sub_id())
@@ -4432,7 +4436,7 @@ index e7c040e..57c1ffc 100644
          return original;
      };
      let ptr = tables.as_ptr();
-@@ -1027,6 +1156,7 @@ unsafe fn enemy_dtor(actor: u32) -> i32 {
+@@ -1027,6 +1160,7 @@ unsafe fn enemy_dtor(actor: u32) -> i32 {
      if on_game_thread() {
          let state = unsafe { state_mut() };
          state.seen_actors.retain(|(seen, _)| *seen != actor);
@@ -4440,7 +4444,7 @@ index e7c040e..57c1ffc 100644
          state.actor_emc_bindings.retain(|b| b.actor != actor);
          state.native_actors.remove(&actor);
      }
-@@ -1061,7 +1191,14 @@ unsafe fn reset_part(actor: u32, part: u32, reset: u32) -> u32 {
+@@ -1061,7 +1195,14 @@ unsafe fn reset_part(actor: u32, part: u32, reset: u32) -> u32 {
  
  // GU 178B00 writes a per-hunter pending record after collision/guard checks.
  #[forge::hook(offset = 0x178b00)]
@@ -4456,7 +4460,7 @@ index e7c040e..57c1ffc 100644
      // GU reaction 65 returns before initializing the pending record.
      let owner = unsafe {
          let monster_contact = *((hit_raw + 58) as *const u8) != 65
-@@ -1130,7 +1267,8 @@ static HIT_SERVICE: hit::Service = hit::Service {
+@@ -1130,7 +1271,8 @@ static HIT_SERVICE: hit::Service = hit::Service {
      register: register_hunter_hit,
  };
  
@@ -4466,7 +4470,7 @@ index e7c040e..57c1ffc 100644
  static DAMAGE_INSTALLED: AtomicBool = AtomicBool::new(false);
  static ATTACK_BONUSES: Shared<BTreeMap<MonsterKind, AttackRateBonusFn>> =
      Shared::new(BTreeMap::new());
-@@ -1148,7 +1286,14 @@ unsafe fn credit_damage(actor: u32, kind: u32, slot: u32, amount: i32, mode: i32
+@@ -1148,7 +1290,14 @@ unsafe fn credit_damage(actor: u32, kind: u32, slot: u32, amount: i32, mode: i32
          && ctx.locally_owned()
          && let Some(callback) = DAMAGE_CREDITS.with(|handlers| handlers.get(&ctx.kind()).copied())
      {
@@ -4482,7 +4486,7 @@ index e7c040e..57c1ffc 100644
      }
      result
  }
-@@ -1293,7 +1438,10 @@ unsafe extern "C" fn register_destroy_observer(callback: MonsterDestroyFn) -> bo
+@@ -1293,7 +1442,10 @@ unsafe extern "C" fn register_destroy_observer(callback: MonsterDestroyFn) -> bo
          return false;
      }
      DESTROY_OBSERVERS.with(|list| {
@@ -4494,7 +4498,7 @@ index e7c040e..57c1ffc 100644
              list.push(callback);
          }
      });
-@@ -1334,6 +1482,7 @@ pub(super) fn install(base: u32) {
+@@ -1334,6 +1486,7 @@ pub(super) fn install(base: u32) {
      }
      forge::install_hook!(base, action_dispatch);
      forge::install_hook!(base, enemy_update);
@@ -4982,10 +4986,10 @@ index 0000000..0a60017
 +}
 diff --git a/plugins/mhgu-sdk-runtime/src/monster/entrance.rs b/plugins/mhgu-sdk-runtime/src/monster/entrance.rs
 new file mode 100644
-index 0000000..f04bbad
+index 0000000..261047d
 --- /dev/null
 +++ b/plugins/mhgu-sdk-runtime/src/monster/entrance.rs
-@@ -0,0 +1,245 @@
+@@ -0,0 +1,250 @@
 +//! What Voljang and Doragyurosu do in Frontier when they discover a hunter: turn to them and play
 +//! one animation, before the first attack. Their plugins choose that attack in the same frame in
 +//! which they see the hunter, so it is swapped here for the turn, and what follows it for the
@@ -5000,6 +5004,9 @@ index 0000000..f04bbad
 +};
 +
 +const IDLE: ActionId = ActionId::new(3, 128); // of both plugins
++// GU's own action for a monster that arrives in the middle of a hunt: the plugins do not know it
++// and he would stand still until hit.
++const ARRIVAL: ActionId = ActionId::new(0, 0);
 +const REACTIONS: u8 = 10; // GU's groups from here on: hurt, caught, dead
 +
 +pub struct Way {
@@ -5098,9 +5105,11 @@ index 0000000..f04bbad
 +        }
 +        self.fighting = fighting;
 +        let action = ctx.current_action();
-+        if !fighting && ctx.health().0 > 0 && action == before && (gesture || action == IDLE) {
++        // The plugins would never leave these by themselves.
++        let stays = action == before && (gesture || before == ARRIVAL);
++        if !fighting && ctx.health().0 > 0 && (stays || action == before && action == IDLE) {
 +            // A noise cuts what he was doing; a hunter in sight does too, below.
-+            if self.calm.listen(ctx, way.calm) || over || action == IDLE {
++            if self.calm.listen(ctx, way.calm) || over || action == IDLE || action == ARRIVAL {
 +                let alone = ctx.hunters_in_area().iter().all(Option::is_none);
 +                if !alone {
 +                    let next = self.calm.next(ctx, way.calm);
@@ -5123,7 +5132,7 @@ index 0000000..f04bbad
 +                    request(ctx, self.next_turn(ctx, way));
 +                }
 +            }
-+            Stage::Discovered if gesture && action == before => {
++            Stage::Discovered if stays => {
 +                self.stage = Stage::Turning;
 +                face(ctx);
 +                request(ctx, self.next_turn(ctx, way));
@@ -5148,8 +5157,8 @@ index 0000000..f04bbad
 +            }
 +            _ => {}
 +        }
-+        // The plugins do not know the gestures: he would stay in one for the whole fight.
-+        if gesture && action == before && self.stage == Stage::None && ctx.health().0 > 0 {
++        // A gesture left alone in a fight would last for all of it.
++        if stays && self.stage == Stage::None && ctx.health().0 > 0 {
 +            request(ctx, IDLE);
 +        }
 +    }

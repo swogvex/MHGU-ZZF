@@ -614,5 +614,49 @@
       "objective": "讨伐1头红莲狮子",
       "description": "我的炉子从没这么热过。\n夜里，古老的熔岩地上\n火花四溅，还传来锤声。\n那不是铁匠，\n而是用双拳捶地的红莲狮子！\n猎人，把它的素材带回来，\n我想看看能打造出什么。"
     }
+  },
+  "11020016": {
+    "eng": {
+      "title": "The Road Through the Ruins",
+      "client": "Felyne Road Guide",
+      "objective": "Slay all large monsters",
+      "description": "My road runs through the old fortress,\nmeow. Beat one monster and the next one\narrives! Today a Howling Zinogre waits,\nthen a Voljang and, at the end, a\nDoragyurosu. Rest between fights and\nmind your tail. Few walk it to the end!"
+    },
+    "fre": {
+      "title": "La route des ruines",
+      "client": "Guide Felyne de la route",
+      "objective": "Tuer tous les grands monstres",
+      "description": "Ma route traverse le vieux fort, miaou.\nBattez un monstre et le suivant arrive !\nAujourd'hui, un Howling Zinogre attend,\npuis un Voljang et, tout au bout, un\nDoragyurosu. Soufflez entre deux\ncombats. Peu de gens vont au bout !"
+    },
+    "spa": {
+      "title": "La ruta de las ruinas",
+      "client": "Felyne guía de la ruta",
+      "objective": "Abate a todos los monstruos grandes",
+      "description": "Mi ruta cruza la vieja fortaleza, miau.\nVences a un monstruo ¡y llega el\nsiguiente! Hoy espera un Howling\nZinogre, luego un Voljang y, al final,\nun Doragyurosu. Descansa entre combate\ny combate. ¡Pocos llegan al final!"
+    },
+    "ger": {
+      "title": "Der Weg durch die Ruinen",
+      "client": "Felyne-Wegführer",
+      "objective": "Erlege alle großen Monster.",
+      "description": "Mein Weg führt durch die alte Festung,\nmiau. Besiegst du ein Monster, kommt\ndas nächste! Heute wartet ein Howling\nZinogre, dann ein Voljang und am Ende\nein Doragyurosu. Ruh dich dazwischen\naus. Nur wenige schaffen es ans Ende!"
+    },
+    "ita": {
+      "title": "La via delle rovine",
+      "client": "Felyne guida della via",
+      "objective": "Uccidi tutti i mostri grandi",
+      "description": "La mia via attraversa la vecchia\nfortezza, miao. Batti un mostro e\narriva il prossimo! Oggi c'è un Howling\nZinogre, poi un Voljang e, alla fine,\nun Doragyurosu. Riposa tra uno scontro\ne l'altro. Pochi arrivano in fondo!"
+    },
+    "chT": {
+      "title": "穿越遺跡之路",
+      "client": "艾路嚮導",
+      "objective": "討伐全部大型魔物",
+      "description": "我的路穿過舊要塞喵。\n打倒一頭，下一頭就會來！\n今天先是極吼雷狼龍，\n接著是紅蓮獅子，\n最後是冥雷龍。\n戰鬥之間記得休息，\n能走到終點的人很少喵！"
+    },
+    "chS": {
+      "title": "穿越遗迹之路",
+      "client": "艾路向导",
+      "objective": "讨伐全部大型魔物",
+      "description": "我的路穿过旧要塞喵。\n打倒一头，下一头就会来！\n今天先是极吼雷狼龙，\n接着是红莲狮子，\n最后是冥雷龙。\n战斗之间记得休息，\n能走到终点的人很少喵！"
+    }
   }
 }
