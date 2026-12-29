@@ -1,0 +1,156 @@
+{
+  "weapon": 10,
+  "archive": "arc\\frontier\\varu_bow",
+  "equipments": [
+    {
+      "id": 12927,
+      "rarity": 3,
+      "name": {
+        "default": "Flamehorn Bow",
+        "fre": "Arc corne ardente",
+        "spa": "Arco Cuerno Ígneo",
+        "ger": "Flammenhorn-Bogen",
+        "ita": "Arco corno ardente",
+        "chT": "炎角弓",
+        "chS": "炎角弓"
+      },
+      "details": {
+        "default": "A chain for a string and horns for\nlimbs. Its arrows arrive lit.",
+        "fre": "Une chaîne pour corde, des cornes\npour bras. Ses flèches brûlent.",
+        "spa": "Cadena por cuerda y cuernos por\npalas. Sus flechas llegan ardiendo.",
+        "ger": "Kette statt Sehne, Hörner statt\nHolz. Seine Pfeile kommen brennend.",
+        "ita": "Una catena per corda, corna per arco.\nLe frecce arrivano già accese.",
+        "chT": "以鎖鏈為弦，以雙角為臂。\n箭到之時，火已點燃。",
+        "chS": "以锁链为弦，以双角为臂。\n箭到之时，火已点燃。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 6,
+      "sound_material": 0,
+      "model": "weapon\\varu\\wi163",
+      "offhand_model": "weapon\\varu\\wi163_off",
+      "forge_recipe": {
+        "materials": [
+          [31188, 3],
+          [31183, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 5,
+          "slots": 0,
+          "element_value": 12,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [13, 8, 3, 9],
+          "coatings": [1, 0, 1, 0, 1, 1, 1, 0, 0, 0, 1, 1],
+          "upgrade_recipe": {
+            "materials": [
+              [31188, 4],
+              [31183, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 5,
+          "slots": 0,
+          "element_value": 14,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [13, 8, 3, 9],
+          "coatings": [1, 0, 1, 0, 1, 1, 1, 0, 0, 0, 1, 1],
+          "upgrade_recipe": {
+            "materials": [
+              [31185, 2],
+              [31188, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 10,
+          "slots": 1,
+          "element_value": 17,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [13, 8, 3, 9],
+          "coatings": [1, 0, 1, 0, 1, 1, 1, 0, 0, 0, 1, 1],
+          "upgrade_recipe": {
+            "materials": [
+              [31185, 3],
+              [31186, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "affinity": 10,
+          "slots": 1,
+          "element_value": 19,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [13, 8, 3, 9],
+          "coatings": [1, 0, 1, 0, 1, 1, 1, 0, 0, 0, 1, 1],
+          "upgrade_recipe": {
+            "materials": [
+              [31189, 3],
+              [31185, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 15,
+          "slots": 1,
+          "element_value": 24,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [13, 8, 3, 9],
+          "coatings": [1, 0, 1, 0, 1, 1, 1, 0, 0, 0, 1, 1],
+          "upgrade_recipe": {
+            "materials": [
+              [31193, 2],
+              [31191, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 285,
+          "affinity": 15,
+          "slots": 1,
+          "element_value": 26,
+          "arc_shot": 0,
+          "charge_levels": 4,
+          "charge_shots": [13, 8, 3, 9],
+          "coatings": [1, 0, 1, 0, 1, 1, 1, 0, 0, 0, 1, 1],
+          "upgrade_recipe": {
+            "materials": [
+              [31194, 2],
+              [31192, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 15,
+          "slots": 2,
+          "element_value": 28,
+          "arc_shot": 0,
+          "charge_levels": 4,
+          "charge_shots": [13, 8, 3, 9],
+          "coatings": [1, 0, 1, 0, 1, 1, 1, 0, 0, 0, 1, 1]
+        }
+      ]
+    }
+  ]
+}

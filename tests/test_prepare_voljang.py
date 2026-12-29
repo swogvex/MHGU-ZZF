@@ -1,7 +1,9 @@
 """tools/prepare_voljang.py, on made-up files."""
 
+import json
 import struct
 import zlib
+from pathlib import Path
 
 import pytest
 from fix_weapon_models import ENTRY, SIZE, fix_archive
@@ -10,15 +12,23 @@ from prepare_voljang import (
     BOSS,
     BOSSES,
     CARVES,
+    DORA_G,
+    DORA_HIGH,
+    DORA_LOW,
     LINK,
     MESSAGE,
     PARTS,
+    PAY,
+    PEAK,
+    PEAK_SPOT,
     QUEST,
     REWARDS,
     ROWS,
     RUINS,
     SPOT,
     SUPPLIES,
+    TEXTURE,
+    VARU_LOW,
     VOLCANO,
     VOLJANG,
     ZINOGRE,
@@ -27,10 +37,12 @@ from prepare_voljang import (
     entries,
     pack,
     pair_archive,
-    pair_data,
     prepared,
+    road_archive,
 )
 from test_fix_weapon_models import archive
+
+CONTENT = Path(__file__).resolve().parent.parent / "content"
 
 
 def parts(*rows: tuple[int, int]) -> bytes:
@@ -82,7 +94,14 @@ def test_quest_ranks_change_and_nothing_else() -> None:
     for number, theirs, ours in (
         (11000011, (16, 47, 69, 62), (19, 30, 69, 62)),
         (11000012, (16, 80, 122, 118), (19, 52, 105, 118)),
-        (11000001, (70, 24, 26, 20), (70, 24, 26, 20)),
+        (11000001, (70, 24, 26, 20), (70, 10, 20, 20)),
+        (11020013, (72, 24, 26, 20), (72, 24, 26, 20)),
+        (11000008, (16, 24, 26, 20), (PEAK, 10, 20, 20)),
+        (11000009, (16, 47, 69, 62), (PEAK, 30, 69, 62)),
+        (11000007, (16, 80, 122, 118), (PEAK, 52, 105, 118)),
+        (11000013, (ARENA, 24, 26, 20), (ARENA, 10, 20, 20)),
+        (11000014, (ARENA, 47, 69, 62), (ARENA, 30, 69, 62)),
+        (11000015, (ARENA, 80, 122, 118), (ARENA, 52, 105, 118)),
     ):
         after = change("questData_x", QUEST, ranks(number, *theirs))
         assert after == ranks(number, *ours)
@@ -176,21 +195,136 @@ def test_a_quest_with_both_monsters() -> None:
         b"\x24\x45"
     ] * 2
     assert data[179:189] == bytes(10)
-    base = quest(11000012, (VOLJANG, 1, 1)), 11020012, quest(11000003, (ZINOGRE, 1, 1))
-    data = pair_data(*base)  # both at once
-    assert (data[16], data[20], data[29]) == (0, RUINS, 1)
-    assert struct.unpack_from("<BHBxBHB", data, 31) == (1, VOLJANG, 1, 1, ZINOGRE, 1)
+    assert struct.unpack_from("<9I", data, 49) == PAY[11020011]
     assert b"Voljang" in files["spa\\quest\\questData\\questData_11020011_spa"][1]
     assert [(n, k, d) for n, (k, d) in files.items()] == entries(pack(files))
     with pytest.raises(ValueError, match="quest data"):
         pair_archive(pack({"q": (QUEST, quest(1, (5, 1, 1)))}), zinogre, 11020011)
 
 
-def test_zinogre_gives_high_rank_carves_in_high_rank() -> None:
+def test_a_road_of_three_monsters_one_after_another() -> None:
+    number = 11020016
+    kinds = {11000002: (ZINOGRE, "b_m70em057_11"), 11000011: (VOLJANG, "b_m16em111_00")}
+    kinds[11000009] = (0x96E, "b_m16em110_09")
+    archives = {}
+    for source, (monster, place) in kinds.items():
+        lanes = [f"rem_{lane}{source % 10**5:05}" for lane in (7, 8, 9)]
+        links = bytes(192) + "".join(lanes).encode()
+        pay = struct.pack("<8x2B14x", 1, 2) + struct.pack("<H2BH2B", source % 1000, 1, 90, 7, 1, 10)
+        archives[source] = pack(
+            {
+                f"quest\\boss\\setEmMain\\{place}": (SPOT, bytes(32)),
+                "quest\\boss\\setEmMain\\b_m00em000_00": (SPOT, bytes(32)),
+                f"loc\\quest\\questData\\questData_{source}": (
+                    QUEST,
+                    quest(source, (monster, 47, 69)),
+                ),
+                f"loc\\quest\\questLink\\questLink_{source}": (LINK, links),
+                **{f"quest\\rem\\{x}": (REWARDS, pay.ljust(184, b"\0")) for x in lanes},
+            }
+        )
+    files = road_archive(archives, number)
+    assert not any(str(source) in name for source in kinds for name in files)
+    data = files[f"loc\\quest\\questData\\questData_{number}"][1]
+    assert (data[16], data[20], data[29], data[178]) == (5, RUINS, 0, 0)
+    assert data[31:40] == b"\3" + bytes(8)
+    found = [struct.unpack_from("<HB2x2B", data, BOSSES + BOSS * i) for i in range(4)]
+    assert found == [(monster, 0, 36, 69) for monster, _ in kinds.values()] + [(0, 0, 0, 0)]
+    links = files[f"loc\\quest\\questLink\\questLink_{number}"][1]
+    assert [links[12 + 20 * i :][:13].decode() for i in range(3)] == [x for _, x in kinds.values()]
+    assert links.endswith(b"rem_720016rem_820016rem_920016")
+    # the same chance of each monster's things, and one of each always
+    rolled, always = (files[f"quest\\rem\\rem_{x}20016"][1] for x in (7, 9))
+    rows = [struct.unpack_from("<H2B", rolled, 24 + 4 * i) for i in range(6)]
+    assert [rows[i][2] + rows[i + 1][2] for i in (0, 2, 4)] == [34, 33, 33]
+    assert always[8:24] == bytes([3, 2] * 3 + [0] * 10)
+
+
+def test_zinogre_gives_the_materials_of_each_rank() -> None:
     rows = struct.pack("<26x2BH2BH4B", 12, 1, 1240, 68, 1, 1251, 255, 255, 0, 0)
     high = change("enemy\\hagi\\hagi_s2_em057_11", CARVES, rows)
     assert struct.unpack("<26x2BH2BH4B", high) == (12, 1, 1239, 68, 1, 1250, 255, 255, 0, 0)
+    low = change("enemy\\hagi\\hagi_s1_em057_11", CARVES, rows)
+    assert struct.unpack("<26x2BH2BH4B", low) == (12, 1, 1238, 68, 1, 1250, 255, 255, 0, 0)
     assert change("enemy\\hagi\\hagi_s4_em057_11", CARVES, rows) == rows
+    pay = struct.pack("<24xH2BH2B", 1240, 1, 30, 1256, 1, 4)
+    for number, plate in (("1", 1255), ("2", 1256), ("3", 1256)):
+        after = change(f"quest\\rem\\rem_70000{number}", REWARDS, pay)
+        assert struct.unpack("<24xH2BH2B", after) == (1237 + int(number), 1, 30, plate, 1, 4)
+
+
+def test_doragyurosu_gives_the_materials_of_each_rank() -> None:
+    items = json.loads((CONTENT / "item" / "doragyurosu.json").read_text(encoding="utf-8"))
+    rarity = {item["id"]: item["rarity"] for item in items["items"]}
+    low, high, g_rank = (
+        {number for number, value in rarity.items() if value in rarities}
+        for rarities in ((3,), (6,), (7, 8))
+    )
+    assert set(DORA_LOW.values()) == low
+    assert high < set(DORA_HIGH.values()) <= high | low
+    assert set(DORA_G.values()) == g_rank
+    rows = struct.pack("<26x2BH", 22, 1, 24351)
+    pay = struct.pack("<24xH2B", 26114, 1, 22)
+    for rank, body, quest_, items_ in (
+        ("low", 1, 8, DORA_LOW),
+        ("high", 2, 9, DORA_HIGH),
+        ("g", 4, 7, DORA_G),
+    ):
+        carve = change(f"enemy\\hagi\\hagi_s{body}_em110_09", CARVES, rows)
+        assert struct.unpack("<26x2BH", carve) == (22, 1, items_[24351]), rank
+        paid = change(f"quest\\rem\\rem_70000{quest_}", REWARDS, pay)
+        assert struct.unpack("<24xH2B", paid) == (items_[26114], 1, 22), rank
+
+
+def test_varusaburosu_keeps_his_blood_and_gem_out_of_low_rank() -> None:
+    low_rank, fang = 3, 31184
+    items = json.loads((CONTENT / "item" / "varusaburosu.json").read_text(encoding="utf-8"))
+    rarity = {item["id"]: item["rarity"] for item in items["items"]}
+    assert {number for number, value in rarity.items() if value > low_rank} == set(VARU_LOW)
+    assert {rarity[number] for number in VARU_LOW.values()} == {low_rank}
+    rows = struct.pack("<26x2BH", 5, 1, 31186)
+    low = change("enemy\\hagi\\hagi_s1_em007_11", CARVES, rows)
+    assert struct.unpack("<26x2BH", low) == (5, 1, 31188)
+    pay = struct.pack("<24xH2B", 31185, 1, 15)
+    assert struct.unpack("<24xH2B", change("quest\\rem\\rem_700013", REWARDS, pay))[0] == fang
+    for name, kind, data in (
+        ("enemy\\hagi\\hagi_s2_em007_11", CARVES, rows),
+        ("quest\\rem\\rem_700014", REWARDS, pay),
+        ("enemy\\dt_base\\em007_11_dtbparts", PARTS, parts((6, 2))),
+    ):
+        assert change(name, kind, data) == data
+
+
+def test_doragyurosu_stands_on_the_peak_and_keeps_its_breaks() -> None:
+    place = change("quest\\boss\\setEmMain\\b_m16em110_09", SPOT, bytes(32))
+    assert struct.unpack_from("<3f", place, 0x14) == PEAK_SPOT
+    slots = parts((0, 2), (5, 2))
+    assert change("enemy\\dt_base\\em110_09_dtbparts", PARTS, slots) == slots
+
+
+@pytest.mark.parametrize("number", [11000001, 11000008, 11000013])
+def test_quests_away_from_the_heat_get_no_cool_drinks(number: int) -> None:
+    box = struct.pack("<8x2H", 1716, 3) + bytes(156)
+    assert change(f"quest\\supp\\supp_{number}", SUPPLIES, box) == box
+
+
+def test_doragyurosu_s_pale_tones_come_down_and_his_reds_stay() -> None:
+    head = b"TEX\0" + bytes(8) + bytes([1, 7, 1, 0]) + struct.pack("<II", 12, 0)
+    skin = head + bytes([255, 255, 255, 9, 240, 60, 0, 8, 200, 180, 100, 7])
+    name = "enemy\\em110\\em110_09\\tex\\em110_09_"
+    assert change(name + "04", TEXTURE, skin) == head + bytes(
+        [166, 166, 166, 9, 240, 60, 0, 8, 173, 155, 86, 7]
+    )
+    assert change(name + "06", TEXTURE, skin) == skin  # his flash
+    assert change("effect\\frontier_em110_09\\t0", TEXTURE, skin) == skin
+    with pytest.raises(ValueError, match="texture"):
+        change(name + "04", TEXTURE, skin[:14] + b"\2" + skin[15:])
+
+
+def test_the_rock_doragyurosu_shatters_is_stone() -> None:
+    head = b"TEX\0" + bytes(8) + bytes([1, 7, 1, 0]) + struct.pack("<II", 8, 0)
+    rock = change("effect\\frontier_em110_09\\t2", TEXTURE, head + bytes([255] * 4 + [180] * 4))
+    assert rock == head + bytes([104, 96, 84, 255, 26, 24, 21, 180])
 
 
 def test_a_quest_archive_must_be_whole_and_voljang_s() -> None:

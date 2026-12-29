@@ -13,7 +13,7 @@ pytestmark = pytest.mark.skipif(
     SHELL is None or sys.platform != "win32", reason="Windows PowerShell only"
 )
 ARC = "romfs/nativeNX/arc/frontier/"
-# Writes two files that hold the word in made.txt, as many as the real converter makes for the axes
+# Writes two files that hold the word in made.txt, as many as the list of axes names
 STAND_IN = """
 using System.IO;
 class P { static void Main(string[] a) {
@@ -46,7 +46,7 @@ def setup(tmp: Path, exe: Path, word: str) -> tuple[Path, Path]:
     )
     shutil.copy(exe, top / "converter")
     (top / "converter/zzf-maps.exe").touch()
-    (top / "converter/axes/axes.json").touch()
+    (top / "converter/axes/axes.json").write_text("[{}, {}]", encoding="ascii")
     (top / "converter/axes/made.txt").write_text(word, encoding="ascii")
     recomp = tmp / "recomp"
     (recomp / "data/romfs/nativeNX/arc").mkdir(parents=True)

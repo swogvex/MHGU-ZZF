@@ -1,0 +1,221 @@
+{
+  "weapon": 4,
+  "archive": "arc\\frontier\\dora_hbg",
+  "equipments": [
+    {
+      "id": 10921,
+      "rarity": 3,
+      "name": {
+        "default": "Hawk Darkbolt Gun",
+        "fre": "Arbalète Épervier noir",
+        "spa": "Ballesta Gavilán oscura",
+        "ger": "Habicht-Schattenbüchse",
+        "ita": "Balestra Astore oscura",
+        "chT": "冥雷重弩【鷹】",
+        "chS": "冥雷重弩【鹰】"
+      },
+      "details": {
+        "default": "It watches from very high up and\nonly comes down once.",
+        "fre": "Il guette de très haut et ne descend\nqu'une seule fois.",
+        "spa": "Vigila desde muy alto y solo baja\nuna vez.",
+        "ger": "Er späht aus großer Höhe und stößt\nnur ein einziges Mal herab.",
+        "ita": "Scruta da molto in alto e scende\nuna volta sola.",
+        "chT": "在高空俯視。\n只俯衝一次。",
+        "chS": "在高空俯视。\n只俯冲一次。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 94,
+      "sound_material": 1,
+      "model": "weapon\\dora\\wf586",
+      "forge_recipe": {
+        "materials": [
+          [22958, 3],
+          [22959, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 135,
+          "affinity": 10,
+          "slots": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [20, 5, 0, 0, 0],
+          "unique_shell": [47, 74, 74, 74, 74],
+          "unique_have_shell_count": [6, 0, 0, 0, 0],
+          "unique_shell_count": [2, 0, 0, 0, 0],
+          "load_shell_count": [5, 6, 5, 4, 3, 0, 0, 3, 3, 2, 0, 1, 2, 1, 1, 0, 0, 0, 0, 2, 3, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "upgrade_recipe": {
+            "materials": [
+              [22958, 4],
+              [22959, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 150,
+          "affinity": 10,
+          "slots": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [20, 5, 0, 0, 0],
+          "unique_shell": [47, 74, 74, 74, 74],
+          "unique_have_shell_count": [8, 0, 0, 0, 0],
+          "unique_shell_count": [2, 0, 0, 0, 0],
+          "load_shell_count": [6, 6, 6, 4, 4, 3, 0, 3, 3, 2, 0, 1, 2, 1, 1, 0, 0, 0, 0, 2, 3, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "upgrade_recipe": {
+            "materials": [
+              [22960, 2],
+              [22958, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 10,
+          "slots": 1,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [20, 5, 0, 0, 0],
+          "unique_shell": [47, 74, 74, 74, 74],
+          "unique_have_shell_count": [9, 0, 0, 0, 0],
+          "unique_shell_count": [2, 0, 0, 0, 0],
+          "load_shell_count": [6, 7, 7, 5, 4, 3, 0, 3, 3, 2, 0, 1, 2, 1, 1, 0, 0, 0, 0, 3, 3, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "upgrade_recipe": {
+            "materials": [
+              [22961, 3],
+              [22962, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 210,
+          "affinity": 10,
+          "slots": 1,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [20, 5, 0, 0, 0],
+          "unique_shell": [47, 74, 74, 74, 74],
+          "unique_have_shell_count": [12, 0, 0, 0, 0],
+          "unique_shell_count": [2, 0, 0, 0, 0],
+          "load_shell_count": [7, 7, 7, 5, 5, 4, 0, 3, 3, 2, 0, 1, 2, 1, 1, 0, 0, 0, 0, 3, 3, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1]
+        }
+      ]
+    },
+    {
+      "id": 10922,
+      "rarity": 8,
+      "name": {
+        "default": "True Falcon Darkbolt Gun",
+        "fre": "Vraie arbalète Faucon",
+        "spa": "Ballesta Halcón genuina",
+        "ger": "Wahre Falkenbüchse",
+        "ita": "Vera balestra Falcone",
+        "chT": "真冥雷重弩【隼】",
+        "chS": "真冥雷重弩【隼】"
+      },
+      "details": {
+        "default": "Nothing with wings is faster. The\nblack bolt it spits is faster still.",
+        "fre": "Nulle aile n'est plus rapide, sauf\nla foudre noire qu'elle crache.",
+        "spa": "Nada con alas es más rápido, salvo\nel rayo negro que escupe.",
+        "ger": "Kein Flügel ist schneller, nur der\nschwarze Blitz, den sie speit.",
+        "ita": "Nulla con le ali è più veloce, salvo\nil fulmine nero che sputa.",
+        "chT": "世間飛鳥無出其右。\n唯有它吐出的黑雷更快。",
+        "chS": "世间飞鸟无出其右。\n唯有它吐出的黑雷更快。"
+      },
+      "price": 20000,
+      "sound_request": 94,
+      "sound_material": 1,
+      "model": "weapon\\dora\\wf587",
+      "forge_recipe": {
+        "materials": [
+          [32816, 3],
+          [32820, 2],
+          [330, 4]
+        ]
+      },
+      "derived_from": {
+        "from": 10921,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [32816, 3],
+            [22961, 3],
+            [330, 4]
+          ]
+        }
+      },
+      "levels": [
+        {
+          "attack": 270,
+          "affinity": 25,
+          "slots": 1,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [20, 5, 0, 0, 0],
+          "unique_shell": [47, 74, 74, 74, 74],
+          "unique_have_shell_count": [12, 0, 0, 0, 0],
+          "unique_shell_count": [2, 0, 0, 0, 0],
+          "load_shell_count": [7, 8, 8, 5, 5, 4, 0, 3, 3, 2, 0, 1, 2, 1, 1, 0, 0, 0, 0, 3, 3, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "upgrade_recipe": {
+            "materials": [
+              [32816, 5],
+              [32820, 3],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 300,
+          "affinity": 25,
+          "slots": 1,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [20, 5, 0, 0, 0],
+          "unique_shell": [47, 74, 74, 74, 74],
+          "unique_have_shell_count": [15, 0, 0, 0, 0],
+          "unique_shell_count": [3, 0, 0, 0, 0],
+          "load_shell_count": [8, 8, 9, 6, 6, 5, 0, 3, 3, 2, 0, 1, 2, 1, 1, 0, 0, 0, 0, 3, 3, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "upgrade_recipe": {
+            "materials": [
+              [22963, 3],
+              [25423, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 325,
+          "affinity": 25,
+          "slots": 2,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [20, 5, 0, 0, 0],
+          "unique_shell": [47, 74, 74, 74, 74],
+          "unique_have_shell_count": [15, 0, 0, 0, 0],
+          "unique_shell_count": [3, 0, 0, 0, 0],
+          "load_shell_count": [8, 9, 9, 6, 6, 6, 0, 3, 3, 2, 0, 1, 2, 1, 1, 0, 0, 0, 0, 4, 3, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1]
+        }
+      ]
+    }
+  ]
+}

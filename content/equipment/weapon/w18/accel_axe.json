@@ -232,7 +232,7 @@
     },
     {
       "id": 4611,
-      "rarity": 4,
+      "rarity": 3,
       "element": 3,
       "name": {
         "default": "Lightning Accel Axe",
@@ -253,7 +253,8 @@
         "chS": "在推进回路中导入雷光能量。\n以疾风迅雷般的突进斩断猎物。"
       },
       "model": "weapon\\xr\\accel_axe\\acaxe003",
-      "price": 10000,
+      "price": 4000,
+      "price_change_level": 2,
       "forge_recipe": {
         "materials": [
           [1269, 4],

@@ -259,7 +259,7 @@
     },
     {
       "id": 50108,
-      "rarity": 4,
+      "rarity": 3,
       "name": {
         "default": "Excited Melynx",
         "fre": "Melynx excité",
@@ -278,7 +278,8 @@
         "chT": "模仿梅拉路製成的穿龍棍。\n輕巧靈活，會心率高。",
         "chS": "模仿梅拉露制成的穿龙棍。\n轻巧灵活，会心率高。"
       },
-      "price": 8500,
+      "price": 4000,
+      "price_change_level": 3,
       "archive": "arc\\weapon\\tf01\\108",
       "model": "weapon\\tf01\\tf108\\tf_r108",
       "offhand_model": "weapon\\tf01\\tf108\\tf_l108",
@@ -2025,7 +2026,7 @@
           "upgrade_recipe": {
             "materials": [
               [33353, 3],
-              [33354, 2],
+              [33346, 3],
               [462, 2],
               [330, 4]
             ]
@@ -2129,7 +2130,7 @@
           "upgrade_recipe": {
             "materials": [
               [1240, 3],
-              [1254, 3],
+              [1242, 3],
               [465, 2],
               [330, 4]
             ]

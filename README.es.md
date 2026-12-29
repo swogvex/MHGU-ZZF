@@ -27,7 +27,7 @@ La 0.1.0 fue un primer paso dentro de otro mod. Ahora ZZF es un mod propio:
 |---|---|---|
 | **Necesita** | Definitive Edition y el Magnet Spike + Tonfa de 403JT | Ninguno de los dos: ZZF funciona sin ellos, nunca a su lado |
 | **Construido sobre** | Definitive Edition | [mhgu-mods](https://github.com/super-wzk/mhgu-mods), con cambios propios de ZZF |
-| **Añade** | Nada todavía, solo una línea en `log.txt` | Dos monstruos, dos mapas, tres tipos de arma, seis estilos, equipo y misiones |
+| **Añade** | Nada todavía, solo una línea en `log.txt` | Cuatro monstruos, cuatro mapas, tres tipos de arma, seis estilos, equipo y misiones |
 | **Se instala** | A mano, tercero en el orden de carga | Con `INSTALL-ZZF.bat`, todo en una carpeta |
 | **Se actualiza** | A mano | Con `UPDATE-ZZF.bat` |
 
@@ -40,6 +40,8 @@ Para pasar de la 0.1.0: [Si vienes de Definitive Edition](INSTALL.es.md#si-viene
 <tr>
 <td align="center" valign="top" width="110"><a href="MONSTERS.es.md#voljang"><img src="assets/monsters/voljang.png" width="72" alt=""><br>Voljang</a></td>
 <td align="center" valign="top" width="110"><a href="MONSTERS.es.md#howling-zinogre"><img src="assets/monsters/howling_zinogre.png" width="72" alt=""><br>Howling Zinogre</a></td>
+<td align="center" valign="top" width="110"><a href="MONSTERS.es.md#doragyurosu"><img src="assets/monsters/doragyurosu.png" width="72" alt=""><br>Doragyurosu</a></td>
+<td align="center" valign="top" width="110"><a href="MONSTERS.es.md#varusaburosu"><img src="assets/monsters/varusaburosu.png" width="72" alt=""><br>Varusaburosu</a></td>
 </tr>
 </table>
 
@@ -49,14 +51,16 @@ Frontier se abre junto al juego base y crece con él:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/way-up-dark.es.svg">
-  <img src="assets/readme/way-up-light.es.svg" width="100%" alt="El camino. Frontier se abre junto al juego base: Frontier Bajo tras Aldea 2 estrellas, previsto; Frontier Alto con el rango alto, Voljang en Campamento 7 estrellas; Frontier G con el rango G, Voljang en G4; Supremacía y Zenith tras G4, previsto">
+  <img src="assets/readme/way-up-light.es.svg" width="100%" alt="El camino. Frontier se abre junto al juego base: Frontier Bajo desde Campamento 3 estrellas, tres monstruos; Frontier Alto con el rango alto, cuatro monstruos en Campamento 7 estrellas; Frontier G con el rango G, cuatro monstruos en G4; Supremacía y Zenith tras G4, previsto">
 </picture>
 
 ## Nuevas formas de cazar
 
 - **Tres tipos de arma:** Magnet Spike, Tonfa y Accel Axe, cada uno con armas para forjar y mejorar hasta el rango G.
 - **Seis estilos Extreme:** gran espada, espadas dobles, espada larga, hacha espada, espada y escudo y lanza pistola.
-- **Dos mapas de Frontier:** las Ruinas del fuerte, con su campamento completo, y la arena volcánica.
+- **Cuatro mapas de Frontier:** las Ruinas antiguas, las Ruinas del fuerte y la Cima del bosque, con sus campamentos completos, y la arena volcánica.
+- **Tres camaradas cuando cazas en solitario,** y también en las aldeas: el siguiente de tu lista se une a tus dos y gana experiencia como ellos. Con dos cazadores cada uno lleva uno, y con tres o cuatro no va ninguno, como en el juego.
+- **Beber en marcha:** con cualquier poción, zumo o droga puedes seguir andando o corriendo.
 - **Todos los idiomas de MHGU**, siempre el que tenga puesto el juego.
 
 ## Instalar
@@ -68,6 +72,8 @@ Frontier se abre junto al juego base y crece con él:
 **El DLC gratuito se añade solo:** MHGU Recomp pone en la partida las 125 misiones de evento, los 40 desafíos y los lotes de objetos. No hay que descargar ni añadir nada.
 
 Todos los pasos están en **[INSTALL.es.md](INSTALL.es.md)**, y las versiones probadas en [COMPATIBILITY.es.md](COMPATIBILITY.es.md).
+
+**En Android** los `.bat` no funcionan: la carpeta de ZZF se copia a mano en `mods`, para instalar y para actualizar. Los pasos, con carpetas de ejemplo, están en [INSTALL.es.md](INSTALL.es.md#android).
 
 ### Archivos del jugador: dos opciones
 
@@ -88,7 +94,7 @@ En los dos casos, el juego tiene que ser una copia propia.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/roadmap-dark.es.svg">
-  <img src="assets/readme/roadmap-light.es.svg" width="100%" alt="Hoja de ruta. Hecho: de la 0.1 a la 0.4 los cimientos, 0.5.0 Voljang con tres tipos de arma y seis estilos, 0.6.0 primeros mapas, misiones y armas nuevas. Siguiente: 0.7.0 más monstruos y cazas de rango bajo. Previsto: 0.8.0 y siguientes Mezeporta y más monstruos, 1.0.0 el viaje completo">
+  <img src="assets/readme/roadmap-light.es.svg" width="100%" alt="Hoja de ruta. Hecho: de la 0.1 a la 0.4 los cimientos, 0.5.0 Voljang con tres tipos de arma y seis estilos, 0.6.0 primeros mapas, misiones y armas nuevas, 0.7.0 dos monstruos más, dos mapas y cazas de rango bajo. Siguiente: 0.8.0 y siguientes Mezeporta y más monstruos. Previsto: 1.0.0 el viaje completo">
 </picture>
 
 Una versión solo sale después de la prueba en el juego a **30 y 60 FPS**, las comprobaciones automáticas y una revisión que intenta romperla. Lo que trajo cada una está en el [CHANGELOG](CHANGELOG.md) (en inglés).

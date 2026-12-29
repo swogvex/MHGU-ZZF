@@ -58,7 +58,9 @@ def shell(script: Path, *more: str) -> tuple[int, str]:
     done = subprocess.run(
         args, stdin=subprocess.DEVNULL, capture_output=True, check=False, timeout=120
     )
-    return done.returncode, done.stdout.decode(errors="replace")
+    out = done.stdout.decode(errors="replace")
+    print(out)  # pytest shows it when a test fails
+    return done.returncode, out
 
 
 def snapshot(folder: Path) -> dict[str, bytes]:
@@ -68,6 +70,7 @@ def snapshot(folder: Path) -> dict[str, bytes]:
 
 def test_installs_one_mod_and_keeps_backups(tmp_path: Path) -> None:
     rel, recomp = setup(tmp_path)
+    (recomp / "mods" / "load_order.txt").chmod(0o444)
     code, out = run(rel, recomp, "-Yes")
     assert code == 0
     assert "NOTE" not in out
@@ -148,10 +151,21 @@ def test_a_file_in_use_loses_nothing(tmp_path: Path) -> None:
     assert run(rel, recomp, "-Yes")[0] == 0
 
 
-@pytest.mark.parametrize("content", [b"", b"ARC\0\x11\0\1\0" + bytes(4), b"AR"])
-def test_refuses_a_damaged_player_file(tmp_path: Path, content: bytes) -> None:
+TONFA = "romfs/nativeNX/arc/frontier/tonfa.arc"
+
+
+@pytest.mark.parametrize(
+    ("name", "content"),
+    [
+        (TONFA, b""),
+        (TONFA, b"ARC\0\x11\0\1\0" + bytes(4)),
+        (TONFA, b"AR"),
+        (f"{PLUGINS}/tonfa.nro", bytes(16) + b"NRO0" + bytes(4) + b"\xff\0\0\0"),
+    ],
+)
+def test_refuses_a_damaged_player_file(tmp_path: Path, name: str, content: bytes) -> None:
     rel, recomp = setup(tmp_path)
-    (rel / "player-files/romfs/nativeNX/arc/frontier/tonfa.arc").write_bytes(content)
+    (rel / "player-files" / name).write_bytes(content)
     before = snapshot(recomp)
     code, out = run(rel, recomp, "-Yes")
     assert code == 1
@@ -329,3 +343,57 @@ def test_list_names_only_files_inside_the_mod() -> None:
         assert re.fullmatch(r"[0-9a-f]{64}  ", line[:66])
         assert name.startswith("romfs/nativeNX/")
         assert ".." not in name
+
+
+BACK_BLAST = (
+    "e584103c e59d005c ebffeca2 e3100001 0aff85e4 e59d205c"
+    " e3000fec e19200b0 e0400001 e2800902 e6ff0070 eaff825a"
+)
+
+
+def test_changes_the_accel_axe_once(tmp_path: Path) -> None:
+    rel, recomp = setup(tmp_path)
+    before = bytes(0x28000)
+    after = bytearray(before)
+    for offset, word in {
+        0x2DD0: 0xEEB21A08,  # vmov s2, #12
+        0x2D34: 0xEEB21A00,  # 8
+        0x2DC8: 0xEEB31A04,  # 20
+        0x2D70: 0xEEB21A0E,  # 15
+        0x3FE0: 0xEEB31A06,  # 22
+        0x167A4: 0xEEB42A00,  # vmov s4, #0.125
+        0x41F4: 0xEA007DA1,  # b 0x23880
+        **{0x23880 + 4 * i: int(word, 16) for i, word in enumerate(BACK_BLAST.split())},
+    }.items():
+        after[offset : offset + 4] = word.to_bytes(4, "little")
+    old, new = (hashlib.sha256(b).hexdigest() for b in (before, after))
+    script = rel / "zzf-files" / "install-zzf.ps1"
+    beta = after[:0x41F4] + bytes(4) + after[0x41F8:0x23880] + bytes(len(after) - 0x23880)
+    text = re.sub(r"(AXE_FROM = ')\w+", rf"\g<1>{old}", script.read_text(encoding="utf-8"))
+    text = re.sub(r"(AXE_BETA = ')\w+", rf"\g<1>{hashlib.sha256(beta).hexdigest()}", text)
+    script.write_text(re.sub(r"(AXE_TO = ')\w+", rf"\g<1>{new}", text), encoding="utf-8")
+    axe = f"{PLUGINS}/accel_axe.nro"
+    (rel / "player-files" / axe).write_bytes(before)
+    (rel / "player-files" / axe).chmod(0o444)  # as copied from a disc
+    with (rel / "zzf-files" / "player-files.sha256").open("a", encoding="ascii") as table:
+        table.write(f"{old}  {axe}\n")
+    assert run(rel, recomp, "-Yes")[0] == 0
+    assert (recomp / "mods" / "MHGU-ZZF" / axe).read_bytes() == after
+    assert (rel / "player-files" / axe).read_bytes() == before
+    (rel / "player-files" / axe).chmod(0o644)
+    shutil.rmtree(rel / "player-files")  # an update takes the changed one from the installed ZZF
+    code, out = run(rel, recomp, "-Yes")
+    assert (code, "NOTE" in out) == (0, False)
+    assert (recomp / "mods" / "MHGU-ZZF" / axe).read_bytes() == after
+    shutil.rmtree(recomp / "zzf-backups")  # a test copy of 0.7.0, with no other axe to take
+    (recomp / "mods" / "MHGU-ZZF" / axe).write_bytes(beta)
+    code, out = run(rel, recomp, "-Yes")
+    assert (code, "NOTE" in out) == (0, False)
+    assert (recomp / "mods" / "MHGU-ZZF" / axe).read_bytes() == after
+
+
+def test_the_list_has_the_accel_axe_the_installer_changes() -> None:
+    script = (ROOT / "installer" / "install-zzf.ps1").read_text(encoding="utf-8")
+    values = dict(re.findall(r"\$(AXE\w*) = '([^']+)'", script))
+    table = (ROOT / "installer" / "player-files.sha256").read_text(encoding="ascii")
+    assert f"{values['AXE_FROM']}  {values['AXE']}\n" in table

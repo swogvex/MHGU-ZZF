@@ -1,0 +1,659 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\dora_10634_m",
+    "female": "arc\\frontier\\dora_10634_f"
+  },
+  "equipments": [
+    {
+      "id": 10634,
+      "part": 0,
+      "sort_id": 10634,
+      "symbol_color": 10,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Veldora Helm",
+        "fre": "Heaume Veldora",
+        "spa": "Casco de Veldora",
+        "ger": "Veldora-Helm",
+        "ita": "Elmo Veldora",
+        "chT": "冥雷頭盔",
+        "chS": "冥雷头盔"
+      },
+      "details": {
+        "default": "His great horn, made into a helm.\nIt hums before every storm.",
+        "fre": "Sa grande corne, devenue heaume.\nIl vibre avant chaque orage.",
+        "spa": "Su gran cuerno, convertido en casco.\nZumba antes de cada tormenta.",
+        "ger": "Sein großes Horn, zum Helm gemacht.\nVor jedem Sturm beginnt er zu summen.",
+        "ita": "Il suo grande corno, fatto elmo.\nRonza prima di ogni tempesta.",
+        "chT": "以其巨角製成的頭盔。\n暴風來臨前會低聲作響。",
+        "chS": "以其巨角制成的头盔。\n暴风来临前会低声作响。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-2, 0, 0, 0, 4],
+      "slots": 1,
+      "skills": [
+        [77, 2],
+        [31, 3]
+      ],
+      "model": {
+        "male": "armor\\head\\m_10634",
+        "female": "armor\\head\\f_10634"
+      },
+      "forge_recipe": {
+        "materials": [
+          [22961, 2],
+          [22960, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 56,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 80,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 96,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 100,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [32816, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [32820, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [22963, 1]
+            ]
+          }
+        },
+        {
+          "defense": 128,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 10634,
+      "part": 1,
+      "sort_id": 10634,
+      "symbol_color": 10,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Veldora Mail",
+        "fre": "Cotte Veldora",
+        "spa": "Malla de Veldora",
+        "ger": "Veldora-Harnisch",
+        "ita": "Cotta Veldora",
+        "chT": "冥雷鎧甲",
+        "chS": "冥雷铠甲"
+      },
+      "details": {
+        "default": "His tail hangs from the shoulder.\nIt still twitches at night.",
+        "fre": "Sa queue pend à l'épaule.\nElle tressaille encore la nuit.",
+        "spa": "Su cola cuelga del hombro.\nTodavía se mueve por las noches.",
+        "ger": "Sein Schweif hängt von der Schulter.\nNachts zuckt er noch immer.",
+        "ita": "La sua coda pende dalla spalla.\nDi notte si muove ancora.",
+        "chT": "龍尾自肩頭垂下。\n夜裡仍會微微抽動。",
+        "chS": "龙尾自肩头垂下。\n夜里仍会微微抽动。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-2, 0, 0, 0, 4],
+      "slots": 1,
+      "skills": [
+        [77, 2],
+        [31, 3]
+      ],
+      "model": {
+        "male": "armor\\body\\m_10634",
+        "female": "armor\\body\\f_10634"
+      },
+      "forge_recipe": {
+        "materials": [
+          [22960, 2],
+          [22961, 2],
+          [22962, 1],
+          [329, 4]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 56,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 80,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 96,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 100,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [32816, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [32820, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [22963, 1]
+            ]
+          }
+        },
+        {
+          "defense": 128,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 10634,
+      "part": 2,
+      "sort_id": 10634,
+      "symbol_color": 10,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Veldora Arms",
+        "fre": "Avant-bras Veldora",
+        "spa": "Brazales de Veldora",
+        "ger": "Veldora-Armschienen",
+        "ita": "Parabraccia Veldora",
+        "chT": "冥雷腕甲",
+        "chS": "冥雷腕甲"
+      },
+      "details": {
+        "default": "The claws dig into any grip.\nNo storm will take your weapon.",
+        "fre": "Les griffes mordent la poignée.\nNul orage ne prendra votre arme.",
+        "spa": "Las garras se clavan en la empuñadura.\nNinguna tormenta te quitará el arma.",
+        "ger": "Die Krallen beißen sich in den Griff.\nKein Sturm entreißt Euch die Waffe.",
+        "ita": "Gli artigli mordono l'impugnatura.\nNessuna tempesta ti toglierà l'arma.",
+        "chT": "利爪緊扣握柄。\n再強的暴風也奪不走武器。",
+        "chS": "利爪紧扣握柄。\n再强的暴风也夺不走武器。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-2, 0, 0, 0, 4],
+      "slots": 0,
+      "skills": [
+        [77, 2],
+        [31, 3]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_10634",
+        "female": "armor\\arm\\f_10634"
+      },
+      "forge_recipe": {
+        "materials": [
+          [22960, 2],
+          [22961, 1],
+          [329, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 56,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 80,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 96,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 100,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [32816, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [32820, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [22963, 1]
+            ]
+          }
+        },
+        {
+          "defense": 128,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 10634,
+      "part": 3,
+      "sort_id": 10634,
+      "symbol_color": 10,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Veldora Coil",
+        "fre": "Tassette Veldora",
+        "spa": "Muslera de Veldora",
+        "ger": "Veldora-Beinzeug",
+        "ita": "Falda Veldora",
+        "chT": "冥雷護裙",
+        "chS": "冥雷护裙"
+      },
+      "details": {
+        "default": "Its scales hiss when rain hits them.\nThe storm never really left.",
+        "fre": "Ses écailles sifflent sous la pluie.\nL'orage ne les a jamais quittées.",
+        "spa": "Sus escamas silban bajo la lluvia.\nLa tormenta nunca se fue del todo.",
+        "ger": "Im Regen zischen die Schuppen.\nDer Sturm steckt noch immer darin.",
+        "ita": "Le scaglie sibilano sotto la pioggia.\nLa tempesta è ancora lì dentro.",
+        "chT": "淋雨時鱗片會發出聲響。\n暴風從未真正離開。",
+        "chS": "淋雨时鳞片会发出声响。\n暴风从未真正离开。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-2, 0, 0, 0, 4],
+      "slots": 1,
+      "skills": [
+        [77, 2],
+        [31, 3]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_10634",
+        "female": "armor\\wst\\f_10634"
+      },
+      "forge_recipe": {
+        "materials": [
+          [22960, 1],
+          [22961, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 56,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 80,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 96,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 100,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [32816, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [32820, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [22963, 1]
+            ]
+          }
+        },
+        {
+          "defense": 128,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 10634,
+      "part": 4,
+      "sort_id": 10634,
+      "symbol_color": 10,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Veldora Greaves",
+        "fre": "Grèves Veldora",
+        "spa": "Grebas de Veldora",
+        "ger": "Veldora-Beinschienen",
+        "ita": "Schinieri Veldora",
+        "chT": "冥雷護腿",
+        "chS": "冥雷护腿"
+      },
+      "details": {
+        "default": "Boots with talons on the toes.\nPlease mind the floor at home.",
+        "fre": "Des bottes aux orteils griffus.\nAttention au plancher de la maison.",
+        "spa": "Botas con garras en las puntas.\nCuidado con el suelo de casa.",
+        "ger": "Stiefel mit Krallen an den Zehen.\nBitte zu Hause auf den Boden achten.",
+        "ita": "Stivali con artigli sulle punte.\nAttenzione al pavimento di casa.",
+        "chT": "腳尖帶爪的長靴。\n在家請小心地板。",
+        "chS": "脚尖带爪的长靴。\n在家请小心地板。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-2, 0, 0, 0, 4],
+      "slots": 1,
+      "skills": [
+        [77, 2],
+        [31, 3]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_10634",
+        "female": "armor\\leg\\f_10634"
+      },
+      "forge_recipe": {
+        "materials": [
+          [22960, 2],
+          [22961, 1],
+          [329, 3]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 56,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 80,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 96,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 100,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [32816, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [32820, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [22963, 1]
+            ]
+          }
+        },
+        {
+          "defense": 128,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

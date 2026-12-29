@@ -1,0 +1,82 @@
+{
+  "rewards": [
+    {
+      "species": 2823,
+      "rank": 1,
+      "groups": [
+        {
+          "condition": "part_break_1",
+          "entries": [
+            {
+              "item": 31188,
+              "quantity": 1,
+              "weight": 80
+            },
+            {
+              "item": 31184,
+              "quantity": 2,
+              "weight": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "species": 2823,
+      "rank": 2,
+      "groups": [
+        {
+          "condition": "part_break_1",
+          "entries": [
+            {
+              "item": 31188,
+              "quantity": 2,
+              "weight": 50
+            },
+            {
+              "item": 31188,
+              "quantity": 3,
+              "weight": 22
+            },
+            {
+              "item": 31185,
+              "quantity": 1,
+              "weight": 25
+            },
+            {
+              "item": 31186,
+              "quantity": 1,
+              "weight": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "species": 2823,
+      "rank": 4,
+      "groups": [
+        {
+          "condition": "part_break_1",
+          "entries": [
+            {
+              "item": 31194,
+              "quantity": 1,
+              "weight": 60
+            },
+            {
+              "item": 31190,
+              "quantity": 2,
+              "weight": 35
+            },
+            {
+              "item": 31192,
+              "quantity": 1,
+              "weight": 5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

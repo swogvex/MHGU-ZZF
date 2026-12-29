@@ -1,0 +1,141 @@
+{
+  "weapon": 0,
+  "archive": "arc\\frontier\\varu_gs",
+  "equipments": [
+    {
+      "id": 22818,
+      "rarity": 3,
+      "name": {
+        "default": "Hellfire Buster",
+        "fre": "Lame du feu infernal",
+        "spa": "Mandoble Fuego Infernal",
+        "ger": "Höllenfeuer-Großschwert",
+        "ita": "Spadone fuoco infernale",
+        "chT": "獄炎大劍",
+        "chS": "狱炎大剑"
+      },
+      "details": {
+        "default": "Two horns joined into a single blade.\nIt drinks the heat of every wound.",
+        "fre": "Deux cornes réunies en une lame.\nElle boit la chaleur des plaies.",
+        "spa": "Dos cuernos unidos en una sola hoja.\nBebe el calor de cada herida.",
+        "ger": "Zwei Hörner, zu einer Klinge vereint.\nSie trinkt die Hitze jeder Wunde.",
+        "ita": "Due corna unite in una sola lama.\nBeve il calore di ogni ferita.",
+        "chT": "雙角合為一刃，\n飲盡每道傷口的熱氣。",
+        "chS": "双角合为一刃，\n饮尽每道伤口的热气。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 13,
+      "sound_material": 0,
+      "model": "weapon\\varu\\wi159",
+      "forge_recipe": {
+        "materials": [
+          [31183, 3],
+          [31188, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 130,
+          "affinity": 5,
+          "element_value": 20,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [31183, 4],
+              [31188, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 145,
+          "affinity": 5,
+          "element_value": 24,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [31185, 2],
+              [31183, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 185,
+          "affinity": 10,
+          "element_value": 27,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31185, 3],
+              [31186, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 205,
+          "affinity": 10,
+          "element_value": 31,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31189, 3],
+              [31185, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 265,
+          "affinity": 15,
+          "element_value": 38,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31193, 2],
+              [31191, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 295,
+          "affinity": 15,
+          "element_value": 42,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31194, 2],
+              [31192, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 320,
+          "affinity": 15,
+          "element_value": 45,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

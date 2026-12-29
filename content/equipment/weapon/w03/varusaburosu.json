@@ -1,0 +1,142 @@
+{
+  "weapon": 3,
+  "archive": "arc\\frontier\\varu_lance",
+  "equipments": [
+    {
+      "id": 22828,
+      "rarity": 3,
+      "name": {
+        "default": "Hellfire Lance",
+        "fre": "Lance du feu infernal",
+        "spa": "Lanza Fuego Infernal",
+        "ger": "Höllenfeuer-Lanze",
+        "ita": "Lancia fuoco infernale",
+        "chT": "獄炎槍",
+        "chS": "狱炎枪"
+      },
+      "details": {
+        "default": "It digs through rock and dragon alike,\nand comes out hotter each time.",
+        "fre": "Elle fore la roche et le dragon,\net en ressort toujours plus chaude.",
+        "spa": "Excava la roca igual que al dragón,\ny sale cada vez más caliente.",
+        "ger": "Sie bohrt durch Fels und Drachen\nund kommt jedes Mal heißer heraus.",
+        "ita": "Scava la roccia come il drago\ne ne esce ogni volta più calda.",
+        "chT": "岩石也好，龍也好，\n每次貫穿都更加熾熱。",
+        "chS": "岩石也好，龙也好，\n每次贯穿都更加炽热。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 28,
+      "sound_material": 0,
+      "model": "weapon\\varu\\wi161",
+      "offhand_model": "weapon\\varu\\wi161_off",
+      "forge_recipe": {
+        "materials": [
+          [31187, 3],
+          [31183, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 5,
+          "element_value": 18,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [31187, 4],
+              [31183, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 5,
+          "element_value": 21,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [31185, 2],
+              [31187, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 10,
+          "element_value": 24,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31185, 3],
+              [31186, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "affinity": 10,
+          "element_value": 27,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31189, 3],
+              [31185, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 15,
+          "element_value": 33,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31193, 2],
+              [31191, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 285,
+          "affinity": 15,
+          "element_value": 36,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31194, 2],
+              [31192, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 315,
+          "affinity": 15,
+          "element_value": 38,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

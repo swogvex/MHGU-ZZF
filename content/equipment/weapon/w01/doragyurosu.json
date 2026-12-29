@@ -1,0 +1,183 @@
+{
+  "weapon": 1,
+  "archive": "arc\\frontier\\dora_sns",
+  "equipments": [
+    {
+      "id": 14855,
+      "rarity": 3,
+      "name": {
+        "default": "Dark Thunder Sword",
+        "fre": "Épée du tonnerre noir",
+        "spa": "Espada trueno oscuro",
+        "ger": "Dunkeldonner-Schwert",
+        "ita": "Spada tuono oscuro",
+        "chT": "冥雷劍",
+        "chS": "冥雷剑"
+      },
+      "details": {
+        "default": "Light as a wing, dark as a storm.\nThe shield still remembers the horn.",
+        "fre": "Légère comme l'aile, noire d'orage.\nLe bouclier se souvient de la corne.",
+        "spa": "Ligera como un ala, negra tormenta.\nEl escudo aún recuerda el cuerno.",
+        "ger": "Leicht wie ein Flügel, sturmschwarz.\nDer Schild denkt noch ans Horn.",
+        "ita": "Lieve come un'ala, scura di tempesta.\nLo scudo ricorda ancora il corno.",
+        "chT": "輕如翼，黑如暴風。\n盾上仍留著龍角的記憶。",
+        "chS": "轻如翼，黑如暴风。\n盾上仍留着龙角的记忆。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 4,
+      "sound_request": 35,
+      "sound_material": 0,
+      "model": "weapon\\dora\\wf572",
+      "offhand_model": "weapon\\dora\\wf572_off",
+      "forge_recipe": {
+        "materials": [
+          [22957, 3],
+          [22958, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 10,
+          "element_value": 16,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [22957, 4],
+              [22958, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 10,
+          "element_value": 19,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [22960, 2],
+              [22957, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 10,
+          "element_value": 22,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [22961, 3],
+              [22962, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "affinity": 10,
+          "element_value": 25,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 14858,
+      "rarity": 8,
+      "name": {
+        "default": "Dark Firebird Sword",
+        "fre": "Épée de l'oiseau de feu",
+        "spa": "Espada pájaro de fuego",
+        "ger": "Dunkles Feuervogelschwert",
+        "ita": "Spada uccello di fuoco",
+        "chT": "冥雷劍【火鳥】",
+        "chS": "冥雷剑【火鸟】"
+      },
+      "details": {
+        "default": "Each cut leaves a black feather of\nlight that takes a while to fade.",
+        "fre": "Chaque coup laisse une plume noire\nde lumière, lente à s'éteindre.",
+        "spa": "Cada corte deja una pluma de luz\nnegra que tarda en apagarse.",
+        "ger": "Jeder Hieb lässt eine Feder aus\nschwarzem Licht zurück.",
+        "ita": "Ogni taglio lascia una piuma di luce\nnera, lenta a spegnersi.",
+        "chT": "每一斬都留下黑色光羽。\n久久不散。",
+        "chS": "每一斩都留下黑色光羽。\n久久不散。"
+      },
+      "price": 20000,
+      "element": 4,
+      "sound_request": 35,
+      "sound_material": 0,
+      "model": "weapon\\dora\\wf573",
+      "offhand_model": "weapon\\dora\\wf573_off",
+      "forge_recipe": {
+        "materials": [
+          [32816, 3],
+          [32820, 2],
+          [330, 4]
+        ]
+      },
+      "derived_from": {
+        "from": 14855,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [32816, 3],
+            [22961, 3],
+            [330, 4]
+          ]
+        }
+      },
+      "levels": [
+        {
+          "attack": 250,
+          "affinity": 30,
+          "element_value": 29,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [32816, 5],
+              [32820, 3],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 280,
+          "affinity": 30,
+          "element_value": 32,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [22963, 3],
+              [25423, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "affinity": 30,
+          "element_value": 35,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

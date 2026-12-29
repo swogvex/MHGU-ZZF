@@ -1,0 +1,316 @@
+{
+  "items": [
+    {
+      "id": 31183,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 12,
+      "icon_color": 10,
+      "name": {
+        "eng": "Varusa Shell",
+        "fre": "Carapace Varusa",
+        "spa": "Caparazón de Varusa",
+        "ger": "Varusa-Panzer",
+        "ita": "Varusa: corazza",
+        "chT": "炎角龍的甲殼",
+        "chS": "炎角龙的甲壳"
+      },
+      "description": {
+        "eng": "Still hot long after carving.\nThey say it once warped a\nsmith's hammer.",
+        "fre": "Encore brûlante bien après la\ndécoupe. Elle aurait tordu un\nmarteau de forgeron.",
+        "spa": "Sigue caliente mucho después de\narrancarlo. Dicen que dobló el\nmartillo de un herrero.",
+        "ger": "Noch lange nach dem Zerlegen\nheiß. Er soll einen\nSchmiedehammer verbogen haben.",
+        "ita": "Resta calda a lungo. Si dice\nche abbia piegato il martello\ndi un fabbro.",
+        "chT": "剝下許久依然滾燙。\n據說曾把鐵匠的鎚子\n烤變了形。",
+        "chS": "剥下许久依然滚烫。\n据说曾把铁匠的锤子\n烤变了形。"
+      }
+    },
+    {
+      "id": 31184,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1500,
+      "icon_type": 10,
+      "icon_color": 10,
+      "name": {
+        "eng": "Varusa Fang",
+        "fre": "Croc Varusa",
+        "spa": "Colmillo de Varusa",
+        "ger": "Varusa-Zahn",
+        "ita": "Varusa: zanna",
+        "chT": "炎角龍的牙",
+        "chS": "炎角龙的牙"
+      },
+      "description": {
+        "eng": "Heavy, sharp and lukewarm.\nMade for biting cactus, but it\nis not picky.",
+        "fre": "Lourd, aiguisé et tiède. Fait\npour croquer du cactus, mais\npas difficile.",
+        "spa": "Pesado, afilado y tibio. Hecho\npara morder cactus, aunque no\nle hace ascos a nada.",
+        "ger": "Schwer, scharf und lauwarm. Für\nKakteen gemacht, aber nicht\nwählerisch.",
+        "ita": "Pesante, affilata e tiepida.\nFatta per i cactus, ma non è\nschizzinosa.",
+        "chT": "沉重、鋒利，帶著微溫。\n本是用來啃仙人掌的，\n不過它並不挑食。",
+        "chS": "沉重、锋利，带着微温。\n本是用来啃仙人掌的，\n不过它并不挑食。"
+      }
+    },
+    {
+      "id": 31185,
+      "rarity": 6,
+      "max_carry": 99,
+      "sell_price": 5000,
+      "icon_type": 22,
+      "icon_color": 10,
+      "name": {
+        "eng": "Varusa Blood",
+        "fre": "Sang Varusa",
+        "spa": "Sangre de Varusa",
+        "ger": "Varusa-Blut",
+        "ita": "Varusa: sangue",
+        "chT": "炎角龍的血",
+        "chS": "炎角龙的血"
+      },
+      "description": {
+        "eng": "One drop on the ground and a\nthread of smoke rises. Use a\nthick jar.",
+        "fre": "Une goutte au sol et un filet de\nfumée s'élève. Prenez un bocal\népais.",
+        "spa": "Una gota en el suelo y sube un\nhilo de humo. Usa un frasco\ngrueso.",
+        "ger": "Ein Tropfen am Boden, und Rauch\nsteigt auf. Ein dickes Glas\nnehmen.",
+        "ita": "Una goccia a terra e sale un\nfilo di fumo. Usa un vasetto\nspesso.",
+        "chT": "滴在地上，\n便會升起一縷白煙。\n請用厚瓶子盛裝。",
+        "chS": "滴在地上，\n便会升起一缕白烟。\n请用厚瓶子盛装。"
+      }
+    },
+    {
+      "id": 31186,
+      "rarity": 6,
+      "max_carry": 99,
+      "sell_price": 14000,
+      "icon_type": 15,
+      "icon_color": 10,
+      "name": {
+        "eng": "Varusa Scarlet Gem",
+        "fre": "Gemme écarlate Varusa",
+        "spa": "Gema escarlata Varusa",
+        "ger": "Varusa-Scharlachjuwel",
+        "ita": "Varusa: gemma rossa",
+        "chT": "炎角龍的朱玉",
+        "chS": "炎角龙的朱玉"
+      },
+      "description": {
+        "eng": "A lovely gem that grew inside\nhim. One good knock could make\nit explode.",
+        "fre": "Une belle gemme née dans son\ncorps. Un bon choc pourrait la\nfaire exploser.",
+        "spa": "Una gema preciosa que creció en\nsu interior. Un buen golpe\npodría hacerla explotar.",
+        "ger": "Ein schönes Juwel, das in ihm\nwuchs. Ein kräftiger Stoß, und\nes explodiert.",
+        "ita": "Una bella gemma cresciuta dentro\ndi lui. Un colpo forte potrebbe\nfarla esplodere.",
+        "chT": "在體內長成的美麗寶玉。\n用力一敲，\n說不定會爆炸。",
+        "chS": "在体内长成的美丽宝玉。\n用力一敲，\n说不定会爆炸。"
+      }
+    },
+    {
+      "id": 31187,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 2600,
+      "icon_type": 13,
+      "icon_color": 10,
+      "name": {
+        "eng": "Varusa Tail",
+        "fre": "Queue Varusa",
+        "spa": "Cola de Varusa",
+        "ger": "Varusa-Schweif",
+        "ita": "Varusa: coda",
+        "chT": "炎角龍的尾巴",
+        "chS": "炎角龙的尾巴"
+      },
+      "description": {
+        "eng": "How it makes its flames is a\nmystery. Do not wave it about\nindoors.",
+        "fre": "Nul ne sait d'où viennent ses\nflammes. Ne la secouez pas à\nl'intérieur.",
+        "spa": "Nadie sabe cómo hace las llamas.\nNo la sacudas dentro de casa.",
+        "ger": "Woher die Flammen kommen, weiß\nniemand. Nicht im Haus damit\nwedeln.",
+        "ita": "Nessuno sa come faccia le\nfiamme. Non agitarla in casa.",
+        "chT": "為何會噴出火焰，\n至今仍是個謎。\n請勿在屋內揮舞。",
+        "chS": "为何会喷出火焰，\n至今仍是个谜。\n请勿在屋内挥舞。"
+      }
+    },
+    {
+      "id": 31188,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 10,
+      "icon_color": 10,
+      "name": {
+        "eng": "Varusa Horn",
+        "fre": "Corne Varusa",
+        "spa": "Cuerno de Varusa",
+        "ger": "Varusa-Horn",
+        "ita": "Varusa: corno",
+        "chT": "炎角龍的角",
+        "chS": "炎角龙的角"
+      },
+      "description": {
+        "eng": "Curved to dig through hard\nground. A knight would want\nit for his lance.",
+        "fre": "Courbée pour creuser les sols\ndurs. Un chevalier en ferait\nsa lance.",
+        "spa": "Curvado para excavar suelo duro.\nCualquier caballero lo querría\npara su lanza.",
+        "ger": "Gebogen, um harten Boden zu\ndurchgraben. Jeder Ritter wollte\nes als Lanze.",
+        "ita": "Curvo per scavare il terreno\nduro. Un cavaliere ne farebbe\nla sua lancia.",
+        "chT": "彎曲的形狀利於\n鑽過堅硬的地面。\n騎士都想拿來做槍。",
+        "chS": "弯曲的形状利于\n钻过坚硬的地面。\n骑士都想拿来做枪。"
+      }
+    },
+    {
+      "id": 31189,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7800,
+      "icon_type": 12,
+      "icon_color": 1,
+      "name": {
+        "eng": "Varusa Fierce Shell",
+        "fre": "Carapace féroce Varusa",
+        "spa": "Capar. feroz Varusa",
+        "ger": "Wilder Varusa-Panzer",
+        "ita": "Varusa: guscio feroce",
+        "chT": "炎角龍的烈殼",
+        "chS": "炎角龙的烈壳"
+      },
+      "description": {
+        "eng": "Too hot to work as it is. The\nforge has to cool it, not heat\nit.",
+        "fre": "Trop chaude pour être forgée.\nIci, la forge doit refroidir et\nnon chauffer.",
+        "spa": "Demasiado caliente para la\nforja: hay que enfriarlo, no\ncalentarlo.",
+        "ger": "Zu heiß zum Schmieden. Hier muss\ngekühlt werden, nicht erhitzt.",
+        "ita": "Troppo caldo per la forgia: va\nraffreddato, non scaldato.",
+        "chT": "熱得無法直接鍛造。\n需要的不是加熱，\n而是冷卻。",
+        "chS": "热得无法直接锻造。\n需要的不是加热，\n而是冷却。"
+      }
+    },
+    {
+      "id": 31190,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7600,
+      "icon_type": 10,
+      "icon_color": 1,
+      "name": {
+        "eng": "Varusa Fierce Fang",
+        "fre": "Croc féroce Varusa",
+        "spa": "Colmillo feroz Varusa",
+        "ger": "Wilder Varusa-Zahn",
+        "ita": "Varusa: zanna feroce",
+        "chT": "炎角龍的烈牙",
+        "chS": "炎角龙的烈牙"
+      },
+      "description": {
+        "eng": "Whoever picks it up barehanded\nonly does it once.",
+        "fre": "Qui le prend à mains nues ne le\nfait qu'une fois.",
+        "spa": "Quien lo coge sin guantes solo\nlo hace una vez.",
+        "ger": "Mit bloßen Händen hebt ihn jeder\nnur einmal auf.",
+        "ita": "Chi la prende a mani nude lo fa\nuna volta sola.",
+        "chT": "徒手去撿它的人，\n一輩子只會撿一次。",
+        "chS": "徒手去捡它的人，\n一辈子只会捡一次。"
+      }
+    },
+    {
+      "id": 31191,
+      "rarity": 8,
+      "max_carry": 99,
+      "sell_price": 10000,
+      "icon_type": 22,
+      "icon_color": 1,
+      "name": {
+        "eng": "Varusa Searing Blood",
+        "fre": "Sang brûlant Varusa",
+        "spa": "Sangre ardiente Varusa",
+        "ger": "Siedendes Varusa-Blut",
+        "ita": "Varusa: sangue rovente",
+        "chT": "炎角龍的灼血",
+        "chS": "炎角龙的灼血"
+      },
+      "description": {
+        "eng": "It lights up as soon as it\ntouches the air. Open the jar\noutside.",
+        "fre": "Il s'enflamme au contact de\nl'air. Ouvrez le bocal dehors.",
+        "spa": "Se enciende en cuanto toca el\naire. Abre el frasco en la\ncalle.",
+        "ger": "Entzündet sich an der Luft. Das\nGlas nur draußen öffnen.",
+        "ita": "Si accende appena tocca l'aria.\nApri il vasetto all'aperto.",
+        "chT": "一接觸空氣就會起火。\n請到屋外再打開瓶子。",
+        "chS": "一接触空气就会起火。\n请到屋外再打开瓶子。"
+      }
+    },
+    {
+      "id": 31192,
+      "rarity": 8,
+      "max_carry": 99,
+      "sell_price": 16000,
+      "icon_type": 15,
+      "icon_color": 1,
+      "name": {
+        "eng": "Varusa Crimson Gem",
+        "fre": "Gemme cramoisie Varusa",
+        "spa": "Gema carmesí Varusa",
+        "ger": "Varusa-Karmesinjuwel",
+        "ita": "Varusa: gemma cremisi",
+        "chT": "炎角龍的緋玉",
+        "chS": "炎角龙的绯玉"
+      },
+      "description": {
+        "eng": "Bigger, finer and even more\nlikely to explode. Carry it at\narm's length.",
+        "fre": "Plus grosse, plus belle et plus\nexplosive encore. À porter à\nbout de bras.",
+        "spa": "Más grande, más fina y aún más\nexplosiva. Llévala con el brazo\nbien estirado.",
+        "ger": "Größer, feiner und noch eher\nbereit zu explodieren. Auf\nAbstand tragen.",
+        "ita": "Più grande, più bella e ancora\npiù esplosiva. Portala a braccio\nteso.",
+        "chT": "更大、更美，\n也更容易爆炸。\n請伸直手臂拿著走。",
+        "chS": "更大、更美，\n也更容易爆炸。\n请伸直手臂拿着走。"
+      }
+    },
+    {
+      "id": 31193,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 8600,
+      "icon_type": 13,
+      "icon_color": 1,
+      "name": {
+        "eng": "Varusa Inferno Tail",
+        "fre": "Queue infernale Varusa",
+        "spa": "Cola infernal Varusa",
+        "ger": "Varusa-Höllenschweif",
+        "ita": "Varusa: coda infernale",
+        "chT": "炎角龍的焰獄尾",
+        "chS": "炎角龙的焰狱尾"
+      },
+      "description": {
+        "eng": "There is gas inside and it burns\nvery well. No candles near the\nitem box.",
+        "fre": "Elle contient un gaz qui brûle\ntrès bien. Pas de bougie près du\ncoffre.",
+        "spa": "Dentro tiene un gas que arde de\nmaravilla. Nada de velas cerca\ndel baúl.",
+        "ger": "Darin ist Gas, das prächtig\nbrennt. Keine Kerzen neben der\nTruhe.",
+        "ita": "Dentro c'è un gas che brucia\nbenissimo. Niente candele vicino\nal baule.",
+        "chT": "裡面有易燃的氣體。\n請別在道具箱旁\n點火。",
+        "chS": "里面有易燃的气体。\n请别在道具箱旁\n点火。"
+      }
+    },
+    {
+      "id": 31194,
+      "rarity": 8,
+      "max_carry": 99,
+      "sell_price": 12000,
+      "icon_type": 10,
+      "icon_color": 1,
+      "name": {
+        "eng": "Varusa Twin Horns",
+        "fre": "Cornes jumelles Varusa",
+        "spa": "Cuernos gemelos Varusa",
+        "ger": "Varusa-Zwillingshörner",
+        "ita": "Varusa: corna gemelle",
+        "chT": "炎角龍的雙角",
+        "chS": "炎角龙的双角"
+      },
+      "description": {
+        "eng": "Both horns, whole to the root.\nThey would look lovely over a\nfireplace.",
+        "fre": "Les deux cornes, intactes\njusqu'à la racine. Superbes\nau-dessus d'une cheminée.",
+        "spa": "Los dos cuernos, enteros hasta\nla raíz. Quedarían de lujo\nencima de la chimenea.",
+        "ger": "Beide Hörner, heil bis zur\nWurzel. Über dem Kamin sähen sie\nprächtig aus.",
+        "ita": "Entrambe le corna, intere fino\nalla radice. Starebbero bene\nsopra il camino.",
+        "chT": "從根部完整取下的雙角。\n掛在壁爐上方\n一定很好看。",
+        "chS": "从根部完整取下的双角。\n挂在壁炉上方\n一定很好看。"
+      }
+    }
+  ]
+}

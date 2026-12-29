@@ -1,0 +1,181 @@
+{
+  "weapon": 0,
+  "archive": "arc\\frontier\\dora_gs",
+  "equipments": [
+    {
+      "id": 14914,
+      "rarity": 3,
+      "name": {
+        "default": "Dark Thunder Blade",
+        "fre": "Lame du tonnerre noir",
+        "spa": "Hoja trueno oscuro",
+        "ger": "Dunkeldonner-Klinge",
+        "ita": "Lama tuono oscuro",
+        "chT": "冥雷大劍",
+        "chS": "冥雷大剑"
+      },
+      "details": {
+        "default": "Black lightning sleeps in this blade.\nIt wakes when it smells a dragon.",
+        "fre": "La foudre noire dort dans la lame.\nL'odeur d'un dragon la réveille.",
+        "spa": "En su filo duerme un rayo negro.\nDespierta al oler a un dragón.",
+        "ger": "Schwarzer Blitz schläft darin.\nDrachengeruch weckt ihn auf.",
+        "ita": "Un fulmine nero dorme nella lama.\nL'odore di drago lo risveglia.",
+        "chT": "黑色雷電沉睡於刃中。\n嗅到龍的氣息便會甦醒。",
+        "chS": "黑色雷电沉睡于刃中。\n嗅到龙的气息便会苏醒。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 4,
+      "sound_request": 16,
+      "sound_material": 0,
+      "model": "weapon\\dora\\wf576",
+      "forge_recipe": {
+        "materials": [
+          [22954, 3],
+          [22959, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 130,
+          "affinity": 10,
+          "element_value": 18,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [22954, 4],
+              [22959, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 145,
+          "affinity": 10,
+          "element_value": 21,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [22960, 2],
+              [22954, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 185,
+          "affinity": 10,
+          "element_value": 25,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [22961, 3],
+              [22962, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 205,
+          "affinity": 10,
+          "element_value": 28,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 14917,
+      "rarity": 8,
+      "name": {
+        "default": "Dark Golden Eagle Blade",
+        "fre": "Lame de l'aigle d'or noir",
+        "spa": "Hoja águila áurea oscura",
+        "ger": "Dunkle Goldadler-Klinge",
+        "ita": "Lama aquila d'oro scura",
+        "chT": "冥雷大劍【金鷲】",
+        "chS": "冥雷大剑【金鹫】"
+      },
+      "details": {
+        "default": "It falls like an eagle at dusk.\nBy the time you look up, it is over.",
+        "fre": "Elle fond tel un aigle au crépuscule.\nLever les yeux, c'est déjà trop tard.",
+        "spa": "Cae como un águila al anochecer.\nCuando miras arriba, ya terminó.",
+        "ger": "Sie stürzt wie ein Adler im Dämmern.\nWer aufblickt, hat schon verloren.",
+        "ita": "Piomba come un'aquila al tramonto.\nQuando alzi gli occhi, è già finita.",
+        "chT": "如黃昏的金鷲俯衝而下。\n抬頭之時，勝負已分。",
+        "chS": "如黄昏的金鹫俯冲而下。\n抬头之时，胜负已分。"
+      },
+      "price": 20000,
+      "element": 4,
+      "sound_request": 16,
+      "sound_material": 0,
+      "model": "weapon\\dora\\wf577",
+      "forge_recipe": {
+        "materials": [
+          [32816, 3],
+          [32820, 2],
+          [330, 4]
+        ]
+      },
+      "derived_from": {
+        "from": 14914,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [32816, 3],
+            [22961, 3],
+            [330, 4]
+          ]
+        }
+      },
+      "levels": [
+        {
+          "attack": 260,
+          "affinity": 25,
+          "element_value": 34,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [32816, 5],
+              [32820, 3],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 290,
+          "affinity": 25,
+          "element_value": 38,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [22963, 3],
+              [25423, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 315,
+          "affinity": 25,
+          "element_value": 41,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

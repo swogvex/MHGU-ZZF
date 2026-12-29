@@ -1,0 +1,188 @@
+{
+  "weapon": 12,
+  "archive": "arc\\frontier\\dora_horn",
+  "equipments": [
+    {
+      "id": 15035,
+      "rarity": 3,
+      "name": {
+        "default": "Dark Thunder Bell",
+        "fre": "Cloche du tonnerre noir",
+        "spa": "Campana trueno oscuro",
+        "ger": "Dunkeldonner-Glocke",
+        "ita": "Campana tuono oscuro",
+        "chT": "冥雷笛",
+        "chS": "冥雷笛"
+      },
+      "details": {
+        "default": "Its deep toll sounds like thunder\nfrom behind the mountains.",
+        "fre": "Son glas profond gronde comme un\norage derrière les montagnes.",
+        "spa": "Su tañido grave suena como un trueno\ndetrás de las montañas.",
+        "ger": "Ihr tiefer Klang rollt wie Donner\nhinter den Bergen.",
+        "ita": "Il suo rintocco cupo sembra un tuono\ndietro le montagne.",
+        "chT": "低沉的聲響，\n宛如群山之後的雷鳴。",
+        "chS": "低沉的声响，\n宛如群山之后的雷鸣。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 4,
+      "sound_request": 9,
+      "sound_material": 0,
+      "model": "weapon\\dora\\wf584",
+      "forge_recipe": {
+        "materials": [
+          [22954, 3],
+          [22957, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 10,
+          "element_value": 16,
+          "music_type": 11,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [22954, 4],
+              [22957, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 10,
+          "element_value": 19,
+          "music_type": 11,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [22960, 2],
+              [22954, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 170,
+          "affinity": 10,
+          "element_value": 23,
+          "music_type": 11,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [22961, 3],
+              [22962, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 10,
+          "element_value": 26,
+          "music_type": 11,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 15038,
+      "rarity": 8,
+      "name": {
+        "default": "Dark Cuckoo Bell",
+        "fre": "Cloche du coucou noir",
+        "spa": "Campana cuco oscuro",
+        "ger": "Dunkle Kuckucksglocke",
+        "ita": "Campana cuculo oscuro",
+        "chT": "冥雷笛【時鳥】",
+        "chS": "冥雷笛【时鸟】"
+      },
+      "details": {
+        "default": "When this cuckoo sings, count the\nseconds until the lightning.",
+        "fre": "Quand ce coucou chante, comptez les\nsecondes jusqu'à l'éclair.",
+        "spa": "Cuando canta este cuco, cuenta los\nsegundos hasta el relámpago.",
+        "ger": "Wenn dieser Kuckuck ruft, zählt die\nSekunden bis zum Blitz.",
+        "ita": "Quando canta questo cuculo, conta i\nsecondi fino al lampo.",
+        "chT": "當這隻時鳥啼叫時，\n開始倒數落雷吧。",
+        "chS": "当这只时鸟啼叫时，\n开始倒数落雷吧。"
+      },
+      "price": 20000,
+      "element": 4,
+      "sound_request": 9,
+      "sound_material": 0,
+      "model": "weapon\\dora\\wf585",
+      "forge_recipe": {
+        "materials": [
+          [32816, 3],
+          [32820, 2],
+          [330, 4]
+        ]
+      },
+      "derived_from": {
+        "from": 15035,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [32816, 3],
+            [22961, 3],
+            [330, 4]
+          ]
+        }
+      },
+      "levels": [
+        {
+          "attack": 245,
+          "affinity": 30,
+          "element_value": 32,
+          "music_type": 11,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [32816, 5],
+              [32820, 3],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 270,
+          "affinity": 30,
+          "element_value": 36,
+          "music_type": 11,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [22963, 3],
+              [25423, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 295,
+          "affinity": 30,
+          "element_value": 40,
+          "music_type": 11,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

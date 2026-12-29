@@ -18,6 +18,8 @@ flowchart LR
 
 ## Antes de empezar
 
+Estos son los pasos para Windows. En un móvil o una tableta, ve a [Android](#android).
+
 - [ ] Windows 10 u 11 de 64 bits, con una tarjeta gráfica compatible con Vulkan 1.2.
 - [ ] Tu **propia** copia de Monster Hunter Generations Ultimate con la actualización **1.4.0**.
 - [ ] Una copia de toda tu carpeta `save_0` ([dónde está](#usar-otra-partida)), fuera de las carpetas del juego.
@@ -66,12 +68,14 @@ Solo los necesitas una vez: las actualizaciones aprovechan los que ya están ins
 
 [`player-files.sha256`](installer/player-files.sha256) tiene la lista de archivos con su ruta. Necesitas [Python](https://www.python.org/downloads/) 3.12 o posterior y este repositorio (*Code*, *Download ZIP*); ejecuta los comandos en su carpeta `tools`.
 
-- **Tipos de arma, estilos Extreme, Voljang y Howling Zinogre:** los plugins y archivos de [mhgu-mods](https://github.com/super-wzk/mhgu-mods), commit `bb7437a` (su `docs/build.md`, en chino, explica cómo se hacen).
+- **Tipos de arma, estilos Extreme, Voljang, Howling Zinogre, Doragyurosu y Varusaburosu:** los plugins y archivos de [mhgu-mods](https://github.com/super-wzk/mhgu-mods), commit `bb7437a` (su `docs/build.md`, en chino, explica cómo se hacen). Varusaburosu necesita además unos cambios que ZZF todavía no ha publicado: hechos solo con ese commit, sus archivos no pasan la comprobación. El plugin de la espada larga Extreme es el commit `bc994a0` con el cambio de `battle.rs` del commit `f639ad86`.
 - **Textos, recompensas, vida y ataque en rango G de Voljang:** `python prepare_voljang.py <carpeta nativeNX de mhgu-mods> <carpeta nativeNX de player-files>`.
+- **Entradas de Voljang y Doragyurosu:** `python add_entrances.py <carpeta nativeNX de mhgu-mods> <carpeta nativeNX de player-files>`.
+- **Aura de Doragyurosu despierto**, que sin esto se ve como placas negras: necesita `python -m pip install numpy==2.5.5` y va después de `prepare_voljang.py`, sobre el archivo que ese deja en player-files: `python fix_aura.py <carpeta nativeNX de player-files>/arc/enemy/em110_09.arc <el mismo archivo>`.
 - **Modelos de Tonfas y Magnet Spikes:** el [Magnet Spike + Tonfa](https://github.com/403JT/MHGURecomp-Magnet-Spike) v0.5.2 de 403JT. Ejecuta `python fix_weapon_models.py <carpeta de 403JT> <carpeta de player-files>` una vez con `arc\weapon\tf01` y otra con `arc\weapon\w05`.
-- **Misiones de Voljang:** ese mismo comando crea también las cacerías con Howling Zinogre y la de la arena volcánica.
-- **Los dos mapas de Frontier, Volja Kaldera y Rayo aullante (0.6.0):** extrae el zip de ZZF y haz doble clic en `MAKE-PLAYER-FILES.bat`. Te pide la carpeta de MHGU Recomp y la de Monster Hunter Frontier (la que tiene `dat`, o `Client` dentro), solo las lee y deja los archivos, ya comprobados, en `player-files`. Los mapas necesitan tu propio cliente de Frontier; las dos Accel Axe no: pulsa Intro sin escribir ninguna carpeta para crear solo las hachas. ¿Vas a actualizar con `UPDATE-ZZF.bat`? Copia antes esa carpeta `player-files` junto a `mhgurecomp.exe`.
-- **Equipo de Voljang:** tus propios modelos, convertidos en archivos del juego con el [conversor de modelos](converter/README.md#conversor-de-modelos-de-zzf) de ZZF.
+- **Misiones:** ese mismo comando crea también las misiones propias de Howling Zinogre, Doragyurosu y Varusaburosu, las cacerías con varios monstruos y la de la arena volcánica.
+- **Los cuatro mapas de Frontier, Volja Kaldera, Rayo aullante, Segadora del Trueno Oscuro y Grilletes de Brasa:** extrae el zip de ZZF y haz doble clic en `MAKE-PLAYER-FILES.bat`. Te pide la carpeta de MHGU Recomp y la de Monster Hunter Frontier (la que tiene `dat`, o `Client` dentro), solo las lee y deja los archivos, ya comprobados, en `player-files`. Los mapas necesitan tu propio cliente de Frontier; las cuatro Accel Axe no: pulsa Intro sin escribir ninguna carpeta para crear solo las hachas. ¿Vas a actualizar con `UPDATE-ZZF.bat`? Copia antes esa carpeta `player-files` junto a `mhgurecomp.exe`.
+- **Equipo de los monstruos:** tus propios modelos, convertidos en archivos del juego con el [conversor de modelos](converter/README.md#conversor-de-modelos-de-zzf) de ZZF.
 
 ## 3. ZZF
 
@@ -105,10 +109,74 @@ Cierra el juego y haz doble clic en `UPDATE-ZZF.bat`, que el instalador deja jun
 Lee antes las notas de la versión: dicen si necesita otro Recomp o archivos del jugador nuevos. Los archivos nuevos van en una carpeta `player-files` junto a `mhgurecomp.exe`; si faltan o son antiguos, el actualizador se detiene, te dice cuáles son y no cambia nada. Si haces tú los archivos del jugador, deja ahí tus copias en cada actualización.
 
 > [!IMPORTANT]
-> - **De la 0.6.0 a la 0.6.1:** no hacen falta archivos del jugador nuevos. Actualiza también MHGU Recomp a la versión de [COMPATIBILITY.es.md](COMPATIBILITY.es.md): lo hace `mhgurecomp-updater.exe`, que conserva tus carpetas `mods` y `data`. Si en `mhgurecomp.ini` pone `Updates = Off`, cámbialo antes a `Ask`: con `Off` solo abre el juego.
-> - **Desde la 0.5.0 o anterior: necesitas los archivos del jugador de la 0.6.0** (los mapas, las misiones y las armas nuevas). Pon primero la carpeta `player-files` nueva y después abre `UPDATE-ZZF.bat`.
+> - **Desde la 0.6.1 o anterior: necesitas los archivos del jugador nuevos** (dos mapas más, Doragyurosu, Varusaburosu, misiones nuevas, los modelos nuevos de las Accel Axe y algunos archivos cambiados). Pon primero la carpeta `player-files` nueva y después abre `UPDATE-ZZF.bat`.
+> - **Desde la 0.6.0 o anterior**, actualiza también MHGU Recomp a la versión de [COMPATIBILITY.es.md](COMPATIBILITY.es.md): lo hace `mhgurecomp-updater.exe`, que conserva tus carpetas `mods` y `data`. Si en `mhgurecomp.ini` pone `Updates = Off`, cámbialo antes a `Ask`: con `Off` solo abre el juego.
+
+**¿Se cortó una actualización a medias?** (un apagón, la ventana cerrada) No abras el juego todavía: actualiza antes a mano, como se explica abajo.
 
 También puedes actualizar a mano: extrae el zip nuevo en una carpeta nueva y abre su `INSTALL-ZZF.bat`.
+
+## Android
+
+ZZF se hace y se prueba en Windows, pero también hay jugadores que lo usan en Android, con una aplicación de MHGU Recomp. Ahí los `.bat` no funcionan: la carpeta de ZZF se pone a mano.
+
+**Antes de empezar:** el juego ya tiene que abrirse en tu móvil o tableta sin ZZF. Sigue la guía de la aplicación que uses, como [la de MHGU Recomp](https://github.com/morerokk/MHGURecomp#android) (en inglés).
+
+### 1. Consigue la carpeta `MHGU-ZZF` completa
+
+Lleva ZZF **y** los archivos del jugador: 423 archivos en la 0.7.0, unos 190 MB. Hay dos formas:
+
+- **Hacerla en un PC con Windows:** instala o actualiza ZZF ahí, como arriba. El instalador comprueba todos los archivos y deja la carpeta lista en `mods\MHGU-ZZF`, dentro de tu carpeta de MHGU Recomp.
+- **Descargarla ya hecha:** la descarga completa de la [página de archivos](#2-tus-archivos-del-jugador) ya la trae, en `Game/mods/MHGU-ZZF`.
+
+No montes la carpeta a mano con el zip de ZZF y `player-files`: el instalador también ajusta la Accel Axe, y sin ese paso la tuya funcionaría distinta a la de los demás.
+
+### 2. Busca la carpeta `mods`
+
+Depende de dónde guarde el juego tu aplicación. Son ejemplos; las tuyas pueden llamarse de otra forma:
+
+| Dónde está el juego | Dónde va ZZF |
+|---|---|
+| En una carpeta tuya | `Almacenamiento interno/MHGU/mods/MHGU-ZZF` |
+| En una carpeta de la tarjeta SD | `Tarjeta SD/MHGU/mods/MHGU-ZZF` |
+| En la carpeta de la aplicación | `Almacenamiento interno/Android/data/<nombre de la aplicación>/files/mods/MHGU-ZZF` |
+
+En una carpeta tuya, `mods` está junto a `exefs` y `romfs`. Si no existe, créala, en minúsculas. Bien puesta, queda así:
+
+```text
+MHGU/
+├─ exefs/
+├─ romfs/                  el juego: nunca copies ZZF aquí
+└─ mods/
+   └─ MHGU-ZZF/
+      ├─ version.txt
+      └─ romfs/
+         └─ nativeNX/
+```
+
+En las versiones recientes de Android, el gestor de archivos del móvil no puede abrir `Android/data`. Conecta el móvil a un PC con un cable USB y elige *Transferencia de archivos*, o usa el botón de la propia aplicación para importar un mod, si lo tiene.
+
+### 3. Instala
+
+1. Cierra el juego del todo y copia tu carpeta de partida entera en un sitio seguro. Es la que se llama `save_0`, o la que tiene el archivo `system`; la guía de la aplicación dice dónde está.
+2. ¿Tienes Definitive Edition o el Magnet Spike + Tonfa de 403JT? Nunca funcionan junto a ZZF. Con ellos todavía puestos, equípate un arma y una armadura del juego base, borra los sets que usen su equipo, vende sus armas y guarda. Después, sácalos de `mods`.
+3. Copia `MHGU-ZZF` dentro de `mods` y espera a que termine la copia.
+4. Si en `mods` hay un `load_order.txt`, tiene que llevar una línea que diga `MHGU-ZZF`. Si tu aplicación tiene una página de mods, comprueba que ZZF esté activado.
+5. Abre el juego. Si la pantalla de título muestra el logo de ZZF, funciona.
+
+### Actualizar en Android
+
+1. Lee las notas de la versión y consigue la carpeta `MHGU-ZZF` nueva y completa, como en el paso 1.
+2. Cierra el juego del todo y copia tu carpeta de partida entera en un sitio seguro.
+3. Borra la `MHGU-ZZF` antigua de `mods` y copia la nueva en su lugar. Reemplazar los archivos también sirve, pero deja dentro lo que la versión nueva haya retirado.
+4. Abre el juego.
+
+> [!WARNING]
+> - **No abras el juego entre borrar la carpeta antigua y copiar la nueva:** sin ZZF, un cazador que lleve su equipo hace que el juego se cierre, o no carga.
+> - **No dejes la copia antigua dentro de `mods`,** ni con otro nombre: el juego podría cargar las dos.
+> - **El equipo de ZZF está en los archivos `mhgu-sdk-*` de la carpeta de partida,** junto a `system` y `system_backup`. El botón de una aplicación para exportar o importar la partida puede dejarlos fuera: copia la carpeta entera.
+
+Algunas aplicaciones de Android no traen el DLC gratuito del juego; su guía dice cómo añadirlo. Si algo falla, pide ayuda con el `log.txt` de la aplicación y di qué aplicación y qué móvil usas.
 
 ## Usar otra partida
 

@@ -39,6 +39,8 @@ CONVERTER_FILES = (
     "axes/axes.json",
     "axes/volja_kaldera.glb",
     "axes/zinogre_accel.glb",
+    "axes/dora_accel.glb",
+    "axes/varu_accel.glb",
 )
 LICENCES = ("LICENSE", "THIRD_PARTY_NOTICES.md")
 FILES = "zzf-files"  # everything of the zip that the player does not open
@@ -85,6 +87,8 @@ TITLE_PATH = "romfs/nativeNX/zzf/title.tex"
 ICONS = {
     "voljang.png": "romfs/nativeNX/GUI/frontier/species/em111_00.tex",
     "howling_zinogre.png": "romfs/nativeNX/GUI/frontier/species/em057_11.tex",
+    "doragyurosu.png": "romfs/nativeNX/GUI/frontier/species/em110_09.tex",
+    "varusaburosu.png": "romfs/nativeNX/GUI/frontier/species/em007_11.tex",
 }
 # The tables the MHGU SDK reads (weapons, styles, texts); in the repository, without game folders.
 CONTENT = ROOT / "content"

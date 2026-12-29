@@ -12,6 +12,9 @@
 > [!NOTE]
 > ZZF 0.1.0 no añade equipo ni cambia nada de tu partida. Para quitarlo, cierra el juego, borra la carpeta `MHGU-DE-ZZF` de `mods\` y quita su línea de `mods\load_order.txt`. Las formas de abajo son para las versiones que añaden equipo.
 
+> [!NOTE]
+> **En Android** las formas de abajo son las mismas, con la carpeta `mods` y la carpeta de partida de tu aplicación ([dónde están](INSTALL.es.md#android)).
+
 ## Elige una forma
 
 | Forma | Cuándo | Qué conservas |

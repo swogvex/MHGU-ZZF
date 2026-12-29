@@ -1,0 +1,221 @@
+{
+  "weapon": 6,
+  "archive": "arc\\frontier\\dora_lbg",
+  "equipments": [
+    {
+      "id": 10942,
+      "rarity": 3,
+      "name": {
+        "default": "Albatros Darkbolt Gun",
+        "fre": "Arbalète Albatros noir",
+        "spa": "Ballesta Albatros oscura",
+        "ger": "Albatros-Schattenbüchse",
+        "ita": "Balestra Albatros oscura",
+        "chT": "冥雷輕弩【信天翁】",
+        "chS": "冥雷轻弩【信天翁】"
+      },
+      "details": {
+        "default": "It rides the wind for days. Its shots\nland long before its sound does.",
+        "fre": "Il plane des jours. Ses tirs arrivent\nbien avant leur bruit.",
+        "spa": "Vuela días sobre el viento. Sus balas\nllegan mucho antes que el ruido.",
+        "ger": "Er segelt tagelang. Seine Schüsse\ntreffen lange vor dem Knall.",
+        "ita": "Vola giorni sul vento. I colpi\narrivano ben prima del rumore.",
+        "chT": "乘風飛行數日而不落。\n彈先至，聲後到。",
+        "chS": "乘风飞行数日而不落。\n弹先至，声后到。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 93,
+      "sound_material": 1,
+      "model": "weapon\\dora\\wf588",
+      "forge_recipe": {
+        "materials": [
+          [22955, 3],
+          [22959, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 130,
+          "affinity": 10,
+          "slots": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [20, 5, 0, 0, 0],
+          "unique_shell": [47, 74, 74, 74, 74],
+          "unique_have_shell_count": [6, 0, 0, 0, 0],
+          "unique_shell_count": [2, 0, 0, 0, 0],
+          "load_shell_count": [5, 5, 4, 3, 3, 0, 0, 3, 3, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 2, 3, 0, 0, 0, 2, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1, 1],
+          "upgrade_recipe": {
+            "materials": [
+              [22955, 4],
+              [22959, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 145,
+          "affinity": 10,
+          "slots": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [20, 5, 0, 0, 0],
+          "unique_shell": [47, 74, 74, 74, 74],
+          "unique_have_shell_count": [8, 0, 0, 0, 0],
+          "unique_shell_count": [2, 0, 0, 0, 0],
+          "load_shell_count": [6, 6, 5, 4, 3, 0, 0, 3, 3, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 2, 3, 0, 0, 0, 2, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1, 1],
+          "upgrade_recipe": {
+            "materials": [
+              [22960, 2],
+              [22955, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 185,
+          "affinity": 10,
+          "slots": 1,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [20, 5, 0, 0, 0],
+          "unique_shell": [47, 74, 74, 74, 74],
+          "unique_have_shell_count": [9, 0, 0, 0, 0],
+          "unique_shell_count": [2, 0, 0, 0, 0],
+          "load_shell_count": [6, 7, 6, 4, 4, 3, 0, 3, 3, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 3, 3, 0, 0, 0, 2, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1, 1],
+          "upgrade_recipe": {
+            "materials": [
+              [22961, 3],
+              [22962, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 205,
+          "affinity": 10,
+          "slots": 1,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [20, 5, 0, 0, 0],
+          "unique_shell": [47, 74, 74, 74, 74],
+          "unique_have_shell_count": [12, 0, 0, 0, 0],
+          "unique_shell_count": [2, 0, 0, 0, 0],
+          "load_shell_count": [6, 8, 7, 5, 4, 3, 0, 3, 3, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 3, 3, 0, 0, 0, 2, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1, 1]
+        }
+      ]
+    },
+    {
+      "id": 10943,
+      "rarity": 8,
+      "name": {
+        "default": "True Canary Darkbolt Gun",
+        "fre": "Vraie arbalète Canari",
+        "spa": "Ballesta Canario genuina",
+        "ger": "Wahre Kanarienbüchse",
+        "ita": "Vera balestra Canarino",
+        "chT": "真冥雷輕弩【金絲雀】",
+        "chS": "真冥雷轻弩【金丝雀】"
+      },
+      "details": {
+        "default": "Small, golden and very loud. No one\nwill ever take it into a mine.",
+        "fre": "Petit, doré et très bruyant.\nNul ne l'emmènera à la mine.",
+        "spa": "Pequeño, dorado y muy ruidoso.\nNadie lo bajaría a una mina.",
+        "ger": "Klein, golden und sehr laut. Niemand\nnähme ihn mit in eine Mine.",
+        "ita": "Piccolo, dorato e molto rumoroso.\nNessuno lo porterebbe in miniera.",
+        "chT": "嬌小、金黃、聲音極大。\n沒有人會帶它下礦坑。",
+        "chS": "娇小、金黄、声音极大。\n没有人会带它下矿坑。"
+      },
+      "price": 20000,
+      "sound_request": 93,
+      "sound_material": 1,
+      "model": "weapon\\dora\\wf589",
+      "forge_recipe": {
+        "materials": [
+          [32816, 3],
+          [32820, 2],
+          [330, 4]
+        ]
+      },
+      "derived_from": {
+        "from": 10942,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [32816, 3],
+            [22961, 3],
+            [330, 4]
+          ]
+        }
+      },
+      "levels": [
+        {
+          "attack": 265,
+          "affinity": 25,
+          "slots": 1,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [20, 5, 0, 0, 0],
+          "unique_shell": [47, 74, 74, 74, 74],
+          "unique_have_shell_count": [12, 0, 0, 0, 0],
+          "unique_shell_count": [2, 0, 0, 0, 0],
+          "load_shell_count": [7, 8, 8, 5, 5, 3, 0, 3, 3, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 3, 3, 0, 0, 0, 2, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1, 1],
+          "upgrade_recipe": {
+            "materials": [
+              [32816, 5],
+              [32820, 3],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 290,
+          "affinity": 25,
+          "slots": 1,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [20, 5, 0, 0, 0],
+          "unique_shell": [47, 74, 74, 74, 74],
+          "unique_have_shell_count": [15, 0, 0, 0, 0],
+          "unique_shell_count": [2, 0, 0, 0, 0],
+          "load_shell_count": [7, 9, 8, 5, 5, 4, 0, 3, 3, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 3, 3, 0, 0, 0, 2, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1, 1],
+          "upgrade_recipe": {
+            "materials": [
+              [22963, 3],
+              [25423, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 315,
+          "affinity": 25,
+          "slots": 2,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [20, 5, 0, 0, 0],
+          "unique_shell": [47, 74, 74, 74, 74],
+          "unique_have_shell_count": [15, 0, 0, 0, 0],
+          "unique_shell_count": [3, 0, 0, 0, 0],
+          "load_shell_count": [8, 9, 9, 6, 5, 4, 0, 3, 3, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 4, 3, 0, 0, 0, 2, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1, 1]
+        }
+      ]
+    }
+  ]
+}

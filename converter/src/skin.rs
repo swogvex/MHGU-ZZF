@@ -255,6 +255,7 @@ pub fn bare(game: &Game, female: bool) -> Result<Mesh> {
         .collect();
     let indices = triangles.into_iter().flatten().map(|i| i as u16).collect();
     Ok(Mesh {
+        group: 0,
         vertices,
         indices,
         image: None,

@@ -15,6 +15,8 @@ use std::{
 };
 
 pub struct Mesh {
+    /// 0: always shown. GU shows the others with a bowgun's long barrel (1) and its silencer or shield (2).
+    pub group: u8,
     pub vertices: Vec<Vertex>,
     /// Three for each triangle.
     pub indices: Vec<u16>,
@@ -23,10 +25,20 @@ pub struct Mesh {
     pub cutout: bool,
 }
 
+/// Hair, a cape or a skirt: joints that swing from one of the hunter's. The last is only the tip.
+pub struct Hanging {
+    pub from: u8,
+    pub at: Vec<Vec3>,
+}
+
 /// A model in GU's space, in centimetres.
 pub struct Raw {
-    /// GU's joints of a weapon, or those of a cape: number and where it rests.
+    /// GU's joints of a weapon: number and where it rests.
     pub parts: Vec<(u8, Vec3)>,
+    /// Hanging pieces of an armour. Their joints are numbered from 20, one piece after the other.
+    pub hanging: Vec<Hanging>,
+    /// A joint of a weapon that follows another instead of the grip: both numbers.
+    pub hung: Option<(u8, u8)>,
     pub meshes: Vec<Mesh>,
     pub images: Vec<Image>,
 }
@@ -153,18 +165,17 @@ fn hunter(female: bool) -> Vec<Joint> {
 }
 
 const CHAIN: u32 = 0x535d969f;
-/// GU's chain resource for one hanging piece: joints 20.. at `at` (GU space); the last is only the tip.
-fn chain(at: &[Vec3]) -> Vec<u8> {
+/// GU's chain resource for the hanging pieces of a model.
+fn chain(pieces: &[Hanging]) -> Vec<u8> {
     let mut out = b"CTC\0".to_vec();
     let mut put = |v: &[u32]| v.iter().for_each(|x| out.extend(x.to_le_bytes()));
-    let n = at.len() as u32;
     let f = f32::to_bits;
     put(&[
         0x16,
         0,
         1000,
-        1,
-        n,
+        pieces.len() as u32,
+        pieces.iter().map(|p| p.at.len() as u32).sum(),
         0,
         f(1. / 60.),
         f(1.),
@@ -176,20 +187,21 @@ fn chain(at: &[Vec3]) -> Vec<u8> {
         0x101,
     ]);
     // gravity, then damping, spring and limits inside the range GU's own capes use
-    put(&[n, 0x2304, !0, 1, 1, 0, 0, 0, 0, f(-1500.), 0, 0]);
-    put(&[f(0.1), f(1.), f(0.015), f(1.), f(80.), 0, f(0.1), 0]);
-    for (i, p) in at.iter().enumerate() {
+    for piece in pieces {
+        let n = piece.at.len() as u32;
+        put(&[n, 0x2304, !0, 1, 1, 0, 0, 0, 0, f(-1500.), 0, 0]);
+        put(&[f(0.1), f(1.), f(0.015), f(1.), f(80.), 0, f(0.1), 0]);
+    }
+    let nodes = pieces
+        .iter()
+        .flat_map(|p| p.at.iter().enumerate().map(|n| (&p.at, n)));
+    for (joint, (at, (i, p))) in (20..).zip(nodes) {
         let x = at.get(i + 1).map_or(Vec3::X, |q| (*q - *p).normalize());
         let z = if i + 1 < at.len() { Vec3::X } else { Vec3::Z };
         let y = z.cross(x);
-        put(&[
-            (20 + i as u32) | (u32::from(i == 0) << 16),
-            0x0101_0001,
-            f(5.),
-            0,
-        ]);
+        put(&[joint | (u32::from(i == 0) << 16), 0x0101_0001, f(5.), 0]);
         put(&[x, y, z].map(|v| [f(v.x), f(v.y), f(v.z), 0]).concat());
-        put(&[f(p.x), f(p.y), f(p.z), f(1.)]);
+        put(&[f(p.x), f(p.y + 1.), f(p.z), f(1.)]);
         put(&[f([0.5, 0.4, 0.4, 0.79][i.min(3)]), f(1.), f(1.), 0]);
     }
     out
@@ -198,9 +210,12 @@ fn chain(at: &[Vec3]) -> Vec<u8> {
 fn convert(name: &str, raw: Raw, glow: &[usize], game: &Game) -> Result<Vec<Asset>> {
     let Raw {
         parts,
+        hanging,
+        hung,
         meshes,
         images,
     } = raw;
+    let groups: Vec<u8> = meshes.iter().map(|m| m.group).collect();
     let mut objects = Vec::new();
     let mut rows = Vec::new();
     let mut layers = SkinLayers {
@@ -213,20 +228,14 @@ fn convert(name: &str, raw: Raw, glow: &[usize], game: &Game) -> Result<Vec<Asse
     let armour = name.starts_with("armor");
     let female = name.contains(r"\f_");
     let mut joints = hunter(female);
-    let hanging = armour && parts[0].1 != Vec3::ZERO;
-    if hanging {
-        for (i, (_, p)) in parts.iter().enumerate() {
-            let (parent, from) = if i == 0 {
-                (2, Vec3::new(0., 14.4, 0.))
-            } else {
-                (19 + i as u8, parts[i - 1].1)
-            };
-            joints.push(Joint(
-                20 + i as u8,
-                Some(parent),
-                (*p - from).into(),
-                (*p).into(),
-            ));
+    for piece in &hanging {
+        let mut parent = piece.from;
+        let start = joints.iter().find(|j| j.0 == parent);
+        let mut from = Vec3::from(start.context("a piece hangs from an unknown joint")?.3);
+        for &p in &piece.at {
+            let id = joints.last().map_or(0, |j| j.0).max(19) + 1;
+            joints.push(Joint(id, Some(parent), (p - from).into(), p.into()));
+            (parent, from) = (id, p);
         }
     }
     let black = images.len(); // the texture after the model's own
@@ -347,30 +356,33 @@ fn convert(name: &str, raw: Raw, glow: &[usize], game: &Game) -> Result<Vec<Asse
         parts
             .iter()
             .map(|&(id, rest)| {
-                let at = Mat4::from_translation(rest);
+                let from = hung.filter(|h| h.0 == id).map_or(0, |h| h.1);
+                let parent = parts.iter().position(|p| p.0 == from).unwrap_or(0);
                 let bone = Bone {
-                    parent: (id != 0).then_some(0),
-                    local: at,
-                    world: at,
+                    parent: (id != 0).then_some(parent as u8),
+                    local: Mat4::from_translation(
+                        rest - if id == 0 { Vec3::ZERO } else { parts[parent].1 },
+                    ),
+                    world: Mat4::from_translation(rest),
                 };
                 (bone, id)
             })
             .unzip()
     };
-    if hanging {
-        let data = chain(&parts.iter().map(|p| p.1 + Vec3::Y).collect::<Vec<_>>());
+    if !hanging.is_empty() {
         assets.push(Asset {
             name: name.to_owned(),
             kind: CHAIN,
-            data,
+            data: chain(&hanging),
         });
     }
     let names: Vec<_> = rows.into_iter().map(|m| m.name).collect();
     let mut data = encode_layered_skin(&bones, &objects, &names, &ids, &BTreeMap::new(), &layers)?;
-    // Draw group 0 is always shown; GU switches others (a bowgun's long barrel is 1, its shield 2).
     let at = u32::from_le_bytes(data[0x30..0x34].try_into()?) as usize;
-    for i in 0..usize::from(u16::from_le_bytes([data[8], data[9]])) {
-        data[at + 48 * i + 4] = 0;
+    let count = usize::from(u16::from_le_bytes([data[8], data[9]]));
+    ensure!(count == groups.len(), "unexpected number of meshes");
+    for (i, group) in groups.into_iter().enumerate() {
+        data[at + 48 * i + 4] = group;
     }
     assets.push(Asset {
         name: name.to_owned(),
@@ -378,4 +390,20 @@ fn convert(name: &str, raw: Raw, glow: &[usize], game: &Game) -> Result<Vec<Asse
         data,
     });
     Ok(assets)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn each_hanging_piece_starts_a_chain_of_its_own() {
+        let at = |x: f32| [0., -10., -20.].map(|y| Vec3::new(x, y, 0.)).into();
+        let data = chain(&[-5., 5.].map(|x| Hanging { from: 0, at: at(x) }));
+        assert_eq!(data.len(), 60 + 2 * 80 + 6 * 96);
+        let first: Vec<_> = (0..6)
+            .map(|i| u32::from_le_bytes(data[220 + 96 * i..][..4].try_into().unwrap()))
+            .collect();
+        assert_eq!(first, [0x10014, 21, 22, 0x10017, 24, 25]);
+    }
 }

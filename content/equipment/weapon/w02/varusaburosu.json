@@ -1,0 +1,141 @@
+{
+  "weapon": 2,
+  "archive": "arc\\frontier\\varu_hammer",
+  "equipments": [
+    {
+      "id": 22823,
+      "rarity": 3,
+      "name": {
+        "default": "Hellfire Hammer",
+        "fre": "Marteau du feu infernal",
+        "spa": "Martillo Fuego Infernal",
+        "ger": "Höllenfeuer-Hammer",
+        "ita": "Martello fuoco infernale",
+        "chT": "獄炎錘",
+        "chS": "狱炎锤"
+      },
+      "details": {
+        "default": "Hot iron held between two horns.\nEverything is an anvil to it.",
+        "fre": "Du fer ardent entre deux cornes.\nPour lui, tout est une enclume.",
+        "spa": "Hierro al rojo entre dos cuernos.\nPara él, todo es un yunque.",
+        "ger": "Glühendes Eisen zwischen Hörnern.\nFür ihn ist alles ein Amboss.",
+        "ita": "Ferro rovente fra due corna.\nPer lui tutto è un'incudine.",
+        "chT": "雙角之間夾著熾熱的鐵。\n對它而言，萬物皆是砧。",
+        "chS": "双角之间夹着炽热的铁。\n对它而言，万物皆是砧。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 8,
+      "sound_material": 0,
+      "model": "weapon\\varu\\wi160",
+      "forge_recipe": {
+        "materials": [
+          [31188, 3],
+          [31187, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 130,
+          "affinity": 5,
+          "element_value": 14,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [31188, 4],
+              [31187, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 145,
+          "affinity": 5,
+          "element_value": 16,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [31185, 2],
+              [31188, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 185,
+          "affinity": 10,
+          "element_value": 19,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31185, 3],
+              [31186, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 205,
+          "affinity": 10,
+          "element_value": 21,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31189, 3],
+              [31185, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 265,
+          "affinity": 15,
+          "element_value": 26,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31193, 2],
+              [31191, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 295,
+          "affinity": 15,
+          "element_value": 28,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [31194, 2],
+              [31192, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 320,
+          "affinity": 15,
+          "element_value": 30,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

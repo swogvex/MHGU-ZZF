@@ -27,7 +27,7 @@ Version 0.1.0 was a first step inside another mod. ZZF is now a mod of its own:
 |---|---|---|
 | **Needs** | Definitive Edition and 403JT's Magnet Spike + Tonfa | Neither: ZZF runs without them, never beside them |
 | **Built on** | Definitive Edition | [mhgu-mods](https://github.com/super-wzk/mhgu-mods), with ZZF's own changes |
-| **Adds** | Nothing yet, only a line in `log.txt` | Two monsters, two maps, three weapon types, six styles, gear and quests |
+| **Adds** | Nothing yet, only a line in `log.txt` | Four monsters, four maps, three weapon types, six styles, gear and quests |
 | **Installed** | By hand, third in the load order | `INSTALL-ZZF.bat`, everything in one folder |
 | **Updated** | By hand | `UPDATE-ZZF.bat` |
 
@@ -40,6 +40,8 @@ Moving from 0.1.0: [Coming from Definitive Edition](INSTALL.md#coming-from-defin
 <tr>
 <td align="center" valign="top" width="110"><a href="MONSTERS.md#voljang"><img src="assets/monsters/voljang.png" width="72" alt=""><br>Voljang</a></td>
 <td align="center" valign="top" width="110"><a href="MONSTERS.md#howling-zinogre"><img src="assets/monsters/howling_zinogre.png" width="72" alt=""><br>Howling Zinogre</a></td>
+<td align="center" valign="top" width="110"><a href="MONSTERS.md#doragyurosu"><img src="assets/monsters/doragyurosu.png" width="72" alt=""><br>Doragyurosu</a></td>
+<td align="center" valign="top" width="110"><a href="MONSTERS.md#varusaburosu"><img src="assets/monsters/varusaburosu.png" width="72" alt=""><br>Varusaburosu</a></td>
 </tr>
 </table>
 
@@ -49,14 +51,16 @@ Frontier opens beside the base game and grows with it:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/way-up-dark.svg">
-  <img src="assets/readme/way-up-light.svg" width="100%" alt="The way up. Frontier opens beside the base game: Frontier Low after Village 2-star, planned; Frontier High with High Rank, Voljang at Hub 7-star; Frontier G with G Rank, Voljang at G4; Supremacy and Zenith after G4, planned">
+  <img src="assets/readme/way-up-light.svg" width="100%" alt="The way up. Frontier opens beside the base game: Frontier Low from Hub 3-star, three monsters; Frontier High with High Rank, four monsters at Hub 7-star; Frontier G with G Rank, four monsters at G4; Supremacy and Zenith after G4, planned">
 </picture>
 
 ## New ways to hunt
 
 - **Three weapon types:** Magnet Spike, Tonfa and Accel Axe, each with weapons to forge and upgrade up to G Rank.
 - **Six Extreme styles:** Great Sword, Dual Blades, Long Sword, Switch Axe, Sword & Shield and Gunlance.
-- **Two Frontier maps:** the Fortress Ruins, with its whole camp, and the volcanic arena.
+- **Four Frontier maps:** the Ancient Ruins, the Fortress Ruins and the Great Forest Peak, with their whole camps, and the volcanic arena.
+- **Three Palicos when you hunt alone,** and in the villages: the next one of your list joins your two and earns experience like them. With two hunters each brings one, and with three or four none come, as in the game.
+- **Drink on the move:** every potion, juice and drug lets you keep walking or running.
 - **Every language MHGU has**, always the one the game is set to.
 
 ## Install
@@ -68,6 +72,8 @@ Frontier opens beside the base game and grows with it:
 **The free DLC comes by itself:** MHGU Recomp puts the 125 event quests, the 40 challenge quests and the item packs in your save. There is nothing to download or add.
 
 Every step is in **[INSTALL.md](INSTALL.md)**, and the tested versions in [COMPATIBILITY.md](COMPATIBILITY.md).
+
+**On Android** the `.bat` files do not work: you copy ZZF's folder into the app's `mods` by hand, to install and to update. The steps, with example folders, are in [INSTALL.md](INSTALL.md#android).
 
 ### Player files: two ways
 
@@ -88,7 +94,7 @@ Either way, the game itself has to be your own copy.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/roadmap-dark.svg">
-  <img src="assets/readme/roadmap-light.svg" width="100%" alt="Roadmap. Done: 0.1 to 0.4 foundations, 0.5.0 Voljang with three weapon types and six styles, 0.6.0 first maps, new quests and weapons. Next: 0.7.0 new monsters and Low Rank hunts. Planned: 0.8.0 and later Mezeporta and more monsters, 1.0.0 the full journey">
+  <img src="assets/readme/roadmap-light.svg" width="100%" alt="Roadmap. Done: 0.1 to 0.4 foundations, 0.5.0 Voljang with three weapon types and six styles, 0.6.0 first maps, new quests and weapons, 0.7.0 two new monsters, two maps and Low Rank hunts. Next: 0.8.0 and later Mezeporta and more monsters. Planned: 1.0.0 the full journey">
 </picture>
 
 A version ships only after the in-game test at **30 and 60 FPS**, the automatic checks and a review that tries to break it. What each one brought is in the [CHANGELOG](CHANGELOG.md).

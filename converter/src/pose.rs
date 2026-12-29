@@ -1,6 +1,6 @@
 //! Moves a Frontier model to where GU expects it: centimetres, GU's joints and GU's rest pose.
 use crate::glb::{Glb, index};
-use crate::gu::{Mesh, Raw};
+use crate::gu::{Hanging, Mesh, Raw};
 use anyhow::{Context, Result, ensure};
 use glam::{DMat4, DQuat, DVec3, Vec3};
 use mhgu_resource::model::Vertex;
@@ -39,6 +39,28 @@ const ACCEL_AXE: [(u8, [f32; 3]); 7] = [
     (5, [0., -20., 126.]),
     (7, [0., 0., 0.]),
 ];
+
+/// Frontier's own bones from `first` down, as a piece that hangs from the hunter's joint above them.
+fn hanging(nodes: &Nodes, first: usize, scale: f64) -> Result<(Vec<usize>, Hanging)> {
+    let mut bones = vec![first];
+    while let Some(next) = nodes.nodes[bones[bones.len() - 1]]["children"].get(0) {
+        bones.push(index(next)?);
+    }
+    let mut at: Vec<Vec3> = bones
+        .iter()
+        .map(|&b| (nodes.rest(b).w_axis.truncate() * scale).as_vec3())
+        .collect();
+    let [.., above, last] = at[..] else {
+        anyhow::bail!("models.json: a hanging piece needs two bones");
+    };
+    at.push(last * 2. - above);
+    ensure!(
+        at.windows(2).all(|p| p[0].distance(p[1]) > 0.1),
+        "models.json: a hanging piece with two bones in one place"
+    );
+    let from = nodes.hunter(*nodes.parent.get(&first).context("a loose bone")?)?;
+    Ok((bones, Hanging { from, at }))
+}
 
 /// A list of mesh numbers in models.json; `None` when it is not there.
 pub fn numbers(v: &Value) -> Result<Option<Vec<usize>>> {
@@ -137,7 +159,8 @@ fn moving(kind: &str) -> Result<&'static [Moving]> {
         ],
         // GU's barrel rests open and Frontier's folded: half a turn round x
         "heavy-bowgun" => &[("02", 1, Some([0., -40., 12.]), -1.)],
-        "hunting-horn" => &[("02", 1, None, 1.)],
+        "hunting-horn" | "lance" => &[("02", 1, None, 1.)],
+        "gunlance" | "light-bowgun" | "bow" => &[("02", 1, None, 1.), ("03", 2, None, 1.)],
         "accel-axe" => &[
             ("lever", 1, None, 1.),
             ("drum", 2, None, 1.),
@@ -224,6 +247,12 @@ fn pieces(vertices: &[Vertex], indices: &[u16]) -> Vec<usize> {
     (0..vertices.len()).map(|i| root(&mut up, i)).collect()
 }
 
+/// A colour with its light tones lowered: white loses `amount` of itself, black nothing.
+fn dim(c: u8, amount: f64) -> u8 {
+    let c = f64::from(c);
+    (c * (1. - amount * c / 255.)).round() as u8
+}
+
 /// Hangs the loose piece that Frontier ties to `bone` from GU's chain: rigid above it, then two joints a height.
 fn cape(vertices: &mut [Vertex], indices: &[u16], own: &[bool]) -> bool {
     let piece = pieces(vertices, indices);
@@ -266,14 +295,48 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
     ensure!(scale > 0., "models.json: bad scale");
     let raise = Raise::read(&part["raise"])?;
     let pick = numbers(&part["meshes"])?;
+    let groups = numbers(&part["groups"])?.unwrap_or_default();
     let nodes = Nodes::new(json)?;
     let mut parts: Vec<_> = if kind == "accel-axe" {
         ACCEL_AXE.map(|(id, at)| (id, at.into())).into()
     } else {
         (0..4).map(|id| (id, Vec3::ZERO)).collect()
     };
+    let (mut hanging_bones, mut hanging_pieces) = (Vec::new(), Vec::new());
+    ensure!(
+        part["hang"].is_null() || part["hang"].is_array(),
+        "models.json: \"hang\" is a list of bones"
+    );
+    for name in part["hang"].as_array().into_iter().flatten() {
+        let name = name.as_str().context("models.json: bad hang")?;
+        let first = (0..nodes.nodes.len())
+            .find(|&i| nodes.name(i).ends_with(name))
+            .with_context(|| format!("models.json: no bone {name}"))?;
+        let (bones, piece) = hanging(&nodes, first, scale)?;
+        // the tip has a joint too, but no vertices
+        hanging_bones.extend(bones.into_iter().map(Some).chain([None]));
+        hanging_pieces.push(piece);
+    }
+    ensure!(
+        hanging_bones.is_empty() || armour && part["cape"].is_null() && hanging_bones.len() < 64,
+        "models.json: \"hang\" is for armour, without \"cape\" and with less than 64 joints"
+    );
     let mut meshes = Vec::new();
-    let images = glb.images()?;
+    let mut images = glb.images()?;
+    if !part["dim"].is_null() {
+        let amount = part["dim"]
+            .as_f64()
+            .filter(|d| (0. ..=0.5).contains(d))
+            .context("models.json: \"dim\" goes from 0 to 0.5")?;
+        for pixel in images
+            .iter_mut()
+            .flat_map(|i| i.rgba.as_chunks_mut::<4>().0)
+        {
+            for c in &mut pixel[..3] {
+                *c = dim(*c, amount);
+            }
+        }
+    }
     for (k, m) in json["meshes"]
         .as_array()
         .context("no meshes")?
@@ -345,7 +408,12 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
         let hunter = if armour {
             bones
                 .iter()
-                .map(|&b| nodes.hunter(b))
+                .map(
+                    |&b| match hanging_bones.iter().position(|&h| h == Some(b)) {
+                        Some(i) => Ok(20 + i as u8),
+                        None => nodes.hunter(b),
+                    },
+                )
                 .collect::<Result<Vec<_>>>()?
         } else {
             Vec::new()
@@ -380,7 +448,8 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
                 })
                 .collect();
             if cape(&mut vertices, &indices, &own) {
-                parts = (0..).zip(CAPE.map(Vec3::from)).collect();
+                let at = CAPE.map(Vec3::from).into();
+                hanging_pieces = vec![Hanging { from: 2, at }];
             }
         }
         let material = &json["materials"][index(&p["material"])?];
@@ -388,7 +457,10 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
         let image = index(&json["textures"][texture]["source"])?;
         ensure!(image < images.len(), "mesh {k}: missing texture");
         let cutout = material["alphaMode"].as_str().unwrap_or("OPAQUE") != "OPAQUE";
+        let group = groups.get(meshes.len()).copied().unwrap_or(0);
+        ensure!(group <= 2, "models.json: a group is 0, 1 or 2");
         meshes.push(Mesh {
+            group: group as u8,
             vertices,
             indices,
             image: Some(image),
@@ -396,8 +468,15 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
         });
     }
     ensure!(!meshes.is_empty(), "no mesh was picked");
+    ensure!(
+        groups.is_empty() || groups.len() == meshes.len(),
+        "models.json: groups needs one number for each mesh used"
+    );
     Ok(Raw {
         parts,
+        hanging: hanging_pieces,
+        // GU hangs a gunlance's bolt from its barrel
+        hung: (kind == "gunlance").then_some((2, 1)),
         meshes,
         images,
     })
@@ -406,6 +485,12 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn dim_lowers_only_the_light_tones() {
+        assert_eq!([0, 40, 255].map(|c| dim(c, 0.3)), [0, 38, 179]);
+        assert!((0..255).all(|c| dim(c, 0.5) <= dim(c + 1, 0.5)));
+    }
 
     #[test]
     fn curve_is_flat_past_its_ends() {
@@ -418,9 +503,9 @@ mod tests {
 
     #[test]
     fn zzf_own_axes_have_every_moving_part() {
-        for file in ["volja_kaldera.glb", "zinogre_accel.glb"] {
+        for file in ["volja_kaldera", "zinogre_accel", "dora_accel", "varu_accel"] {
             let data =
-                std::fs::read(format!("{}/axes/{file}", env!("CARGO_MANIFEST_DIR"))).unwrap();
+                std::fs::read(format!("{}/axes/{file}.glb", env!("CARGO_MANIFEST_DIR"))).unwrap();
             let part = serde_json::json!({ "kind": "accel-axe" });
             let raw = build(&Glb::parse(&data).unwrap(), &part).unwrap();
             assert!(
@@ -434,6 +519,19 @@ mod tests {
                 assert!(raw.meshes[0].vertices.iter().any(|v| v.bones[0] == bone));
             }
         }
+    }
+
+    #[test]
+    fn groups_name_every_mesh() {
+        let file = concat!(env!("CARGO_MANIFEST_DIR"), "/axes/volja_kaldera.glb");
+        let data = std::fs::read(file).unwrap();
+        let glb = Glb::parse(&data).unwrap();
+        let read = |groups: &[u8]| {
+            let part = serde_json::json!({ "kind": "accel-axe", "groups": groups });
+            build(&glb, &part).map(|raw| raw.meshes.iter().map(|m| m.group).collect::<Vec<_>>())
+        };
+        assert_eq!(read(&[0, 2]).unwrap(), [0, 2]);
+        assert!(read(&[1]).is_err() && read(&[0, 3]).is_err() && read(&[0, 1, 2]).is_err());
     }
 
     #[test]

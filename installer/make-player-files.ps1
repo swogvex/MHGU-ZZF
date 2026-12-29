@@ -1,5 +1,5 @@
-# Makes some of the player files (player-files.sha256) on the player's own PC: ZZF's two Accel Axes, from the player's
-# MHGU, and the two Frontier maps, from the player's MHGU and Frontier client. Both games are only read.
+# Makes some of the player files (player-files.sha256) on the player's own PC: ZZF's four Accel Axes, from the player's
+# MHGU, and the four Frontier maps, from the player's MHGU and Frontier client. Both games are only read.
 param(
     [string]$RecompDir = '',   # the folder with mhgurecomp.exe; default: the folder of MAKE-PLAYER-FILES.bat, else asked
     [string]$Frontier = '',    # the Frontier client, or its dat folder; asked when missing, empty = no maps
@@ -32,7 +32,7 @@ if ($RecompDir -eq '' -or -not (Test-Path -LiteralPath "$game\arc")) {
     Stop-Make "there is no game in '$game'." "no hay ningun juego en '$game'."
 }
 if ($Frontier -eq '') {
-    $Frontier = Read-Folder 'Monster Hunter Frontier folder, for the two maps (Enter = without maps) / Carpeta de Monster Hunter Frontier, para los dos mapas (Intro = sin mapas)'
+    $Frontier = Read-Folder 'Monster Hunter Frontier folder, for the four maps (Enter = without maps) / Carpeta de Monster Hunter Frontier, para los cuatro mapas (Intro = sin mapas)'
 }
 $dat = ''
 if ($Frontier -ne '') {
@@ -64,7 +64,8 @@ try {
     }
     $list = @([IO.File]::ReadAllLines((Join-Path $PSScriptRoot 'player-files.sha256')))
     $made = @(Get-ChildItem -LiteralPath $work -Recurse -File)
-    $expected = if ($dat) { 56 } else { 2 }  # 2 axes, 54 files of the maps
+    $expected = (Get-Content -LiteralPath (Join-Path $axes 'axes.json') -Raw | ConvertFrom-Json).Count
+    if ($dat) { $expected += 108 }  # files of the maps
     if ($made.Count -ne $expected) {
         Stop-Make "$($made.Count) files made instead of $expected. Is your game complete?" "se han creado $($made.Count) archivos en vez de $expected. Tu juego esta completo?"
     }
@@ -100,6 +101,6 @@ if ($kept.Count -gt 0) {
 }
 Say "Done: $($made.Count) files in '$PlayerFiles', $($made.Count - $other.Count) of them checked." `
     "Listo: $($made.Count) archivos en '$PlayerFiles', $($made.Count - $other.Count) comprobados."
-if (-not $dat) { Say 'The two maps were not made.' 'Los dos mapas no se han creado.' }
+if (-not $dat) { Say 'The four maps were not made.' 'Los cuatro mapas no se han creado.' }
 Say 'Once the other player files are there too (INSTALL.md, section 2), open INSTALL-ZZF.bat.' `
     'Cuando esten tambien los demas archivos del jugador (INSTALL.es.md, apartado 2), abre INSTALL-ZZF.bat.'

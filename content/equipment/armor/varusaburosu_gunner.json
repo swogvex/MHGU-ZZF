@@ -1,0 +1,668 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\varu_11657_m",
+    "female": "arc\\frontier\\varu_11657_f"
+  },
+  "equipments": [
+    {
+      "id": 11657,
+      "part": 0,
+      "sort_id": 11657,
+      "symbol_color": 10,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Varusa Cap",
+        "fre": "Calot Varusa",
+        "spa": "Gorro de Varusa",
+        "ger": "Varusa-Kappe",
+        "ita": "Cappello Varusa",
+        "chT": "炎角帽",
+        "chS": "炎角帽"
+      },
+      "details": {
+        "default": "It shades your eyes from the glare\nof your own shots.",
+        "fre": "Il protège les yeux de l'éclat\nde vos propres tirs.",
+        "spa": "Te protege los ojos del brillo de\ntus propios disparos.",
+        "ger": "Sie schützt die Augen vor dem\nGlanz der eigenen Schüsse.",
+        "ita": "Ripara gli occhi dal bagliore dei\ntuoi stessi colpi.",
+        "chT": "能替雙眼擋住\n自己射擊的火光。",
+        "chS": "能替双眼挡住\n自己射击的火光。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [4, -3, -3, -1, 4],
+      "slots": 1,
+      "skills": [
+        [70, 2],
+        [27, 2],
+        [46, 2]
+      ],
+      "model": {
+        "male": "armor\\head\\m_11657",
+        "female": "armor\\head\\f_11657"
+      },
+      "forge_recipe": {
+        "materials": [
+          [31188, 3],
+          [31185, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 28,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 32,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 36,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 40,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 46,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 48,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 50,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31189, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31190, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31194, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11657,
+      "part": 1,
+      "sort_id": 11657,
+      "symbol_color": 10,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Varusa Vest",
+        "fre": "Tunique Varusa",
+        "spa": "Chaleco de Varusa",
+        "ger": "Varusa-Weste",
+        "ita": "Pettorina Varusa",
+        "chT": "炎角輕甲",
+        "chS": "炎角轻甲"
+      },
+      "details": {
+        "default": "The powder stays dry in here. It is\nthe hunter who gets toasted.",
+        "fre": "Ici, la poudre reste sèche. C'est\nle chasseur qui grille.",
+        "spa": "Aquí la pólvora siempre está seca.\nEl que se tuesta es el cazador.",
+        "ger": "Hier bleibt das Pulver trocken.\nNur der Jäger wird geröstet.",
+        "ita": "Qui la polvere resta asciutta. È il\ncacciatore che si tosta.",
+        "chT": "火藥在這裡永遠乾燥。\n被烤熟的是獵人。",
+        "chS": "火药在这里永远干燥。\n被烤熟的是猎人。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [4, -3, -3, -1, 4],
+      "slots": 1,
+      "skills": [
+        [70, 2],
+        [27, 2],
+        [46, 2]
+      ],
+      "model": {
+        "male": "armor\\body\\m_11657",
+        "female": "armor\\body\\f_11657"
+      },
+      "forge_recipe": {
+        "materials": [
+          [31183, 5],
+          [31185, 2],
+          [31186, 1],
+          [329, 4]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 28,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 32,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 36,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 40,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 46,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 48,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 50,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31189, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31190, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31194, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11657,
+      "part": 2,
+      "sort_id": 11657,
+      "symbol_color": 10,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Varusa Guard",
+        "fre": "Gardes Varusa",
+        "spa": "Guardabr. de Varusa",
+        "ger": "Varusa-Armschutz",
+        "ita": "Protezioni Varusa",
+        "chT": "炎角手甲",
+        "chS": "炎角手甲"
+      },
+      "details": {
+        "default": "Two wide sleeves that drink the\nkick of any gun.",
+        "fre": "Deux larges manches qui boivent le\nrecul de n'importe quelle arme.",
+        "spa": "Dos mangas anchas que se beben el\nretroceso de cualquier ballesta.",
+        "ger": "Zwei weite Ärmel, die jeden\nRückstoß schlucken.",
+        "ita": "Due maniche larghe che bevono il\nrinculo di ogni arma.",
+        "chT": "寬大的雙袖，\n能吞下任何後座力。",
+        "chS": "宽大的双袖，\n能吞下任何后座力。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [4, -3, -3, -1, 4],
+      "slots": 0,
+      "skills": [
+        [70, 2],
+        [27, 2],
+        [46, 2]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_11657",
+        "female": "armor\\arm\\f_11657"
+      },
+      "forge_recipe": {
+        "materials": [
+          [31184, 4],
+          [31185, 1],
+          [329, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 28,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 32,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 36,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 40,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 46,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 48,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 50,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31189, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31190, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31194, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11657,
+      "part": 3,
+      "sort_id": 11657,
+      "symbol_color": 10,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Varusa Coat",
+        "fre": "Taille Varusa",
+        "spa": "Cota de Varusa",
+        "ger": "Varusa-Waffenrock",
+        "ita": "Fiancale Varusa",
+        "chT": "炎角護腰",
+        "chS": "炎角护腰"
+      },
+      "details": {
+        "default": "Light folds of scale. Each one hides\na shot that is already warm.",
+        "fre": "Des plis d'écailles légers. Chacun\ncache une munition déjà tiède.",
+        "spa": "Pliegues ligeros de escamas. Cada\nuno guarda una bala ya tibia.",
+        "ger": "Leichte Falten aus Schuppen. In\njeder steckt ein warmer Schuss.",
+        "ita": "Pieghe leggere di scaglie. Ognuna\nnasconde un colpo già tiepido.",
+        "chT": "輕盈的鱗褶。\n每一層都藏著溫熱的彈藥。",
+        "chS": "轻盈的鳞褶。\n每一层都藏着温热的弹药。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [4, -3, -3, -1, 4],
+      "slots": 1,
+      "skills": [
+        [70, 2],
+        [27, 2],
+        [46, 2]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_11657",
+        "female": "armor\\wst\\f_11657"
+      },
+      "chain": {
+        "male": "armor\\wst\\m_11657",
+        "female": "armor\\wst\\f_11657"
+      },
+      "forge_recipe": {
+        "materials": [
+          [31187, 2],
+          [31185, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 28,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 32,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 36,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 40,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 46,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 48,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 50,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31189, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31190, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31194, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11657,
+      "part": 4,
+      "sort_id": 11657,
+      "symbol_color": 10,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Varusa Leggings",
+        "fre": "Cuissard Varusa",
+        "spa": "Calzas de Varusa",
+        "ger": "Varusa-Gamaschen",
+        "ita": "Gambali Varusa",
+        "chT": "炎角脛甲",
+        "chS": "炎角胫甲"
+      },
+      "details": {
+        "default": "Dig your heels in and fire. The\nground will melt a little.",
+        "fre": "Plantez les talons et tirez.\nLe sol fondra un peu.",
+        "spa": "Clava los talones y dispara.\nEl suelo se derretirá un poco.",
+        "ger": "Fersen in den Boden und Feuer.\nDer Boden schmilzt ein wenig.",
+        "ita": "Pianta i talloni e spara.\nIl terreno si scioglierà un po'.",
+        "chT": "站穩腳跟，然後開火。\n地面會稍微融化。",
+        "chS": "站稳脚跟，然后开火。\n地面会稍微融化。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [4, -3, -3, -1, 4],
+      "slots": 1,
+      "skills": [
+        [70, 2],
+        [27, 2],
+        [46, 2]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_11657",
+        "female": "armor\\leg\\f_11657"
+      },
+      "forge_recipe": {
+        "materials": [
+          [31183, 4],
+          [31185, 1],
+          [329, 3]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 28,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 32,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 36,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 40,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 46,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 48,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 50,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31189, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31190, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [31194, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

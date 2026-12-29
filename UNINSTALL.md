@@ -12,6 +12,9 @@
 > [!NOTE]
 > ZZF 0.1.0 adds no gear and changes nothing in your save. To remove it, close the game, delete the `MHGU-DE-ZZF` folder from `mods\` and remove its line from `mods\load_order.txt`. The ways below are for the versions that add gear.
 
+> [!NOTE]
+> **On Android** the ways below are the same, with the `mods` folder and the save folder of your app ([where they are](INSTALL.md#android)).
+
 ## Pick one way
 
 | Way | When | What you keep |

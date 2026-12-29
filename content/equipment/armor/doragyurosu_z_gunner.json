@@ -1,0 +1,506 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\dora_12118_m",
+    "female": "arc\\frontier\\dora_12118_f"
+  },
+  "equipments": [
+    {
+      "id": 12118,
+      "part": 0,
+      "sort_id": 12118,
+      "symbol_color": 10,
+      "rarity": 9,
+      "price": 11200,
+      "name": {
+        "default": "Dora Z Cap",
+        "fre": "Calot Dora Z",
+        "spa": "Gorro de Dora Z",
+        "ger": "Dora-Z-Kappe",
+        "ita": "Cappello Dora Z",
+        "chT": "冥雷Z帽",
+        "chS": "冥雷Z帽"
+      },
+      "details": {
+        "default": "It shows where lightning will strike.\nYou only have to shoot there.",
+        "fre": "Il montre où la foudre va tomber.\nIl suffit de tirer là.",
+        "spa": "Muestra dónde va a caer el rayo.\nSolo tienes que disparar ahí.",
+        "ger": "Sie zeigt, wo der Blitz einschlägt.\nMan muss nur noch dorthin schießen.",
+        "ita": "Mostra dove cadrà il fulmine.\nBasta sparare proprio lì.",
+        "chT": "能看見雷電將落之處。\n只要朝那裡射擊就好。",
+        "chS": "能看见雷电将落之处。\n只要朝那里射击就好。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-3, -3, 1, 1, 4],
+      "slots": 1,
+      "skills": [
+        [72, 2],
+        [75, 3],
+        [95, 1],
+        [18, 2]
+      ],
+      "model": {
+        "male": "armor\\head\\m_12118",
+        "female": "armor\\head\\f_12118"
+      },
+      "chain": {
+        "male": "armor\\head\\m_12118",
+        "female": "armor\\head\\f_12118"
+      },
+      "forge_recipe": {
+        "materials": [
+          [26114, 1],
+          [32820, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 74,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 82,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 87,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [32820, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [22963, 1]
+            ]
+          }
+        },
+        {
+          "defense": 98,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 12118,
+      "part": 1,
+      "sort_id": 12118,
+      "symbol_color": 10,
+      "rarity": 9,
+      "price": 11200,
+      "name": {
+        "default": "Dora Z Vest",
+        "fre": "Tunique Dora Z",
+        "spa": "Chaleco de Dora Z",
+        "ger": "Dora-Z-Weste",
+        "ita": "Pettorina Dora Z",
+        "chT": "冥雷Z輕甲",
+        "chS": "冥雷Z轻甲"
+      },
+      "details": {
+        "default": "A red wing guards the left shoulder.\nIt stirs by itself when you aim.",
+        "fre": "Une aile rouge garde l'épaule gauche.\nElle bouge seule quand on vise.",
+        "spa": "Un ala roja protege el hombro\nizquierdo. Se mueve sola al apuntar.",
+        "ger": "Ein roter Flügel schützt die linke\nSchulter. Beim Zielen regt er sich.",
+        "ita": "Un'ala rossa protegge la spalla\nsinistra. Si muove quando miri.",
+        "chT": "赤紅之翼守護左肩。\n瞄準時會自己動起來。",
+        "chS": "赤红之翼守护左肩。\n瞄准时会自己动起来。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-3, -3, 1, 1, 4],
+      "slots": 1,
+      "skills": [
+        [72, 3],
+        [75, 2],
+        [95, 2],
+        [18, 1]
+      ],
+      "model": {
+        "male": "armor\\body\\m_12118",
+        "female": "armor\\body\\f_12118"
+      },
+      "chain": {
+        "male": "armor\\body\\m_12118",
+        "female": "armor\\body\\f_12118"
+      },
+      "forge_recipe": {
+        "materials": [
+          [32816, 4],
+          [22963, 2],
+          [25423, 1],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 74,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 82,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 87,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [32820, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [22963, 1]
+            ]
+          }
+        },
+        {
+          "defense": 98,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 12118,
+      "part": 2,
+      "sort_id": 12118,
+      "symbol_color": 10,
+      "rarity": 9,
+      "price": 11200,
+      "name": {
+        "default": "Dora Z Guard",
+        "fre": "Gardes Dora Z",
+        "spa": "Guardabr. de Dora Z",
+        "ger": "Dora-Z-Armschutz",
+        "ita": "Protezioni Dora Z",
+        "chT": "冥雷Z手甲",
+        "chS": "冥雷Z手甲"
+      },
+      "details": {
+        "default": "Hold your breath and they stop\ntrembling. So does your prey.",
+        "fre": "Retenez votre souffle : elles ne\ntremblent plus. Votre proie non plus.",
+        "spa": "Contén el aliento y dejarán de\ntemblar. Tu presa también.",
+        "ger": "Haltet den Atem an, und das Zittern\nhört auf. Auch das der Beute.",
+        "ita": "Trattieni il respiro: non tremano\npiù. Nemmeno la preda.",
+        "chT": "屏住呼吸，顫動便會停止。\n獵物也是。",
+        "chS": "屏住呼吸，颤动便会停止。\n猎物也是。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-3, -3, 1, 1, 4],
+      "slots": 1,
+      "skills": [
+        [72, 1],
+        [75, 2],
+        [95, 3],
+        [18, 2]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_12118",
+        "female": "armor\\arm\\f_12118"
+      },
+      "forge_recipe": {
+        "materials": [
+          [32820, 3],
+          [32816, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 74,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 82,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 87,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [32820, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [22963, 1]
+            ]
+          }
+        },
+        {
+          "defense": 98,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 12118,
+      "part": 3,
+      "sort_id": 12118,
+      "symbol_color": 10,
+      "rarity": 9,
+      "price": 11200,
+      "name": {
+        "default": "Dora Z Coat",
+        "fre": "Taille Dora Z",
+        "spa": "Cota de Dora Z",
+        "ger": "Dora-Z-Waffenrock",
+        "ita": "Fiancale Dora Z",
+        "chT": "冥雷Z護腰",
+        "chS": "冥雷Z护腰"
+      },
+      "details": {
+        "default": "Woven under a sky without stars.\nIt weighs less than a feather.",
+        "fre": "Tissée sous un ciel sans étoiles.\nElle pèse moins qu'une plume.",
+        "spa": "Tejida bajo un cielo sin estrellas.\nPesa menos que una pluma.",
+        "ger": "Unter sternlosem Himmel gewebt.\nLeichter als eine Feder.",
+        "ita": "Tessuto sotto un cielo senza stelle.\nPesa meno di una piuma.",
+        "chT": "在無星的夜空下織成。\n比羽毛還輕。",
+        "chS": "在无星的夜空下织成。\n比羽毛还轻。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-3, -3, 1, 1, 4],
+      "slots": 1,
+      "skills": [
+        [72, 2],
+        [75, 1],
+        [95, 2],
+        [18, 3]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_12118",
+        "female": "armor\\wst\\f_12118"
+      },
+      "forge_recipe": {
+        "materials": [
+          [32816, 3],
+          [32820, 2],
+          [26114, 1]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 74,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 82,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 87,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [32820, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [22963, 1]
+            ]
+          }
+        },
+        {
+          "defense": 98,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 12118,
+      "part": 4,
+      "sort_id": 12118,
+      "symbol_color": 10,
+      "rarity": 9,
+      "price": 11200,
+      "name": {
+        "default": "Dora Z Leggings",
+        "fre": "Cuissard Dora Z",
+        "spa": "Calzas de Dora Z",
+        "ger": "Dora-Z-Gamaschen",
+        "ita": "Gambali Dora Z",
+        "chT": "冥雷Z脛甲",
+        "chS": "冥雷Z胫甲"
+      },
+      "details": {
+        "default": "Black lightning runs along the seams.\nPuddles are best avoided.",
+        "fre": "La foudre noire court sur ses\ncoutures. Évitez les flaques.",
+        "spa": "Un rayo negro recorre las costuras.\nMejor no pisar charcos.",
+        "ger": "Schwarzer Blitz läuft die Nähte\nentlang. Pfützen besser meiden.",
+        "ita": "Un fulmine nero corre lungo le\ncuciture. Meglio evitare le pozze.",
+        "chT": "黑雷沿著縫線流竄。\n最好別踩水坑。",
+        "chS": "黑雷沿着缝线流窜。\n最好别踩水坑。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-3, -3, 1, 1, 4],
+      "slots": 1,
+      "skills": [
+        [72, 2],
+        [75, 2],
+        [95, 2],
+        [18, 2]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_12118",
+        "female": "armor\\leg\\f_12118"
+      },
+      "forge_recipe": {
+        "materials": [
+          [32816, 3],
+          [32820, 2],
+          [330, 3]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 74,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 82,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 87,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [32820, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [22963, 1]
+            ]
+          }
+        },
+        {
+          "defense": 98,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

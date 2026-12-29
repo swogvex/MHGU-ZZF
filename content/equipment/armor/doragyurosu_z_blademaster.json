@@ -1,0 +1,506 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\dora_12117_m",
+    "female": "arc\\frontier\\dora_12117_f"
+  },
+  "equipments": [
+    {
+      "id": 12117,
+      "part": 0,
+      "sort_id": 12117,
+      "symbol_color": 10,
+      "rarity": 9,
+      "price": 11200,
+      "name": {
+        "default": "Dora Z Helm",
+        "fre": "Heaume Dora Z",
+        "spa": "Casco de Dora Z",
+        "ger": "Dora-Z-Helm",
+        "ita": "Elmo Dora Z",
+        "chT": "冥雷Z頭盔",
+        "chS": "冥雷Z头盔"
+      },
+      "details": {
+        "default": "The wearer hears a single thunderclap.\nOnly they can hear it.",
+        "fre": "On y entend un seul coup de tonnerre.\nPersonne d'autre ne l'entend.",
+        "spa": "Quien se lo pone oye un solo trueno.\nNadie más puede oírlo.",
+        "ger": "Wer ihn trägt, hört einen Donner.\nNiemand sonst kann ihn hören.",
+        "ita": "Chi lo indossa sente un solo tuono.\nNessun altro può sentirlo.",
+        "chT": "戴上的人會聽見一聲雷鳴。\n旁人什麼也聽不到。",
+        "chS": "戴上的人会听见一声雷鸣。\n旁人什么也听不到。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-3, -3, 1, 1, 4],
+      "slots": 1,
+      "skills": [
+        [72, 2],
+        [75, 3],
+        [74, 1],
+        [18, 2]
+      ],
+      "model": {
+        "male": "armor\\head\\m_12117",
+        "female": "armor\\head\\f_12117"
+      },
+      "chain": {
+        "male": "armor\\head\\m_12117",
+        "female": "armor\\head\\f_12117"
+      },
+      "forge_recipe": {
+        "materials": [
+          [26114, 1],
+          [32820, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 124,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 130,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 136,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 144,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [32820, 1]
+            ]
+          }
+        },
+        {
+          "defense": 152,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [22963, 1]
+            ]
+          }
+        },
+        {
+          "defense": 162,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 12117,
+      "part": 1,
+      "sort_id": 12117,
+      "symbol_color": 10,
+      "rarity": 9,
+      "price": 11200,
+      "name": {
+        "default": "Dora Z Mail",
+        "fre": "Cotte Dora Z",
+        "spa": "Malla de Dora Z",
+        "ger": "Dora-Z-Harnisch",
+        "ita": "Cotta Dora Z",
+        "chT": "冥雷Z鎧甲",
+        "chS": "冥雷Z铠甲"
+      },
+      "details": {
+        "default": "Forged from a shell that never died.\nIt beats faster when blood is near.",
+        "fre": "Forgée d'une carapace immortelle.\nElle bat plus vite près du sang.",
+        "spa": "Forjada con un caparazón inmortal.\nLate más rápido si huele sangre.",
+        "ger": "Aus einem unsterblichen Panzer.\nNaht Blut, schlägt er schneller.",
+        "ita": "Forgiata da un guscio immortale.\nBatte più forte vicino al sangue.",
+        "chT": "以不死之殼鍛成。\n鮮血臨近時，跳動便會加快。",
+        "chS": "以不死之壳锻成。\n鲜血临近时，跳动便会加快。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-3, -3, 1, 1, 4],
+      "slots": 1,
+      "skills": [
+        [72, 3],
+        [75, 2],
+        [74, 2],
+        [18, 1]
+      ],
+      "model": {
+        "male": "armor\\body\\m_12117",
+        "female": "armor\\body\\f_12117"
+      },
+      "forge_recipe": {
+        "materials": [
+          [32816, 4],
+          [22963, 2],
+          [25423, 1],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 124,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 130,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 136,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 144,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [32820, 1]
+            ]
+          }
+        },
+        {
+          "defense": 152,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [22963, 1]
+            ]
+          }
+        },
+        {
+          "defense": 162,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 12117,
+      "part": 2,
+      "sort_id": 12117,
+      "symbol_color": 10,
+      "rarity": 9,
+      "price": 11200,
+      "name": {
+        "default": "Dora Z Arms",
+        "fre": "Avant-bras Dora Z",
+        "spa": "Brazales de Dora Z",
+        "ger": "Dora-Z-Armschienen",
+        "ita": "Parabraccia Dora Z",
+        "chT": "冥雷Z腕甲",
+        "chS": "冥雷Z腕甲"
+      },
+      "details": {
+        "default": "Every strike calls for the next one.\nStopping is the hard part.",
+        "fre": "Chaque coup appelle le suivant.\nLe plus dur est de s'arrêter.",
+        "spa": "Cada golpe pide otro más.\nLo difícil es parar.",
+        "ger": "Jeder Hieb verlangt den nächsten.\nSchwer ist nur das Aufhören.",
+        "ita": "Ogni colpo chiama il successivo.\nIl difficile è fermarsi.",
+        "chT": "每一擊都渴求著下一擊。\n難的是停下來。",
+        "chS": "每一击都渴求着下一击。\n难的是停下来。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-3, -3, 1, 1, 4],
+      "slots": 1,
+      "skills": [
+        [72, 1],
+        [75, 2],
+        [74, 3],
+        [18, 2]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_12117",
+        "female": "armor\\arm\\f_12117"
+      },
+      "forge_recipe": {
+        "materials": [
+          [32820, 3],
+          [32816, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 124,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 130,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 136,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 144,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [32820, 1]
+            ]
+          }
+        },
+        {
+          "defense": 152,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [22963, 1]
+            ]
+          }
+        },
+        {
+          "defense": 162,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 12117,
+      "part": 3,
+      "sort_id": 12117,
+      "symbol_color": 10,
+      "rarity": 9,
+      "price": 11200,
+      "name": {
+        "default": "Dora Z Coil",
+        "fre": "Tassette Dora Z",
+        "spa": "Muslera de Dora Z",
+        "ger": "Dora-Z-Beinzeug",
+        "ita": "Falda Dora Z",
+        "chT": "冥雷Z護裙",
+        "chS": "冥雷Z护裙"
+      },
+      "details": {
+        "default": "Two long tassets sway like wings.\nAt full speed they look like three.",
+        "fre": "Deux longs pans, tels des ailes.\nÀ pleine vitesse, on en voit trois.",
+        "spa": "Dos faldones largos como alas.\nA toda velocidad parecen tres.",
+        "ger": "Zwei lange Schöße wie Flügel.\nBei vollem Tempo sieht man drei.",
+        "ita": "Due lunghi lembi come ali.\nA tutta velocità sembrano tre.",
+        "chT": "兩片長擺宛如雙翼。\n全速奔跑時看似有三片。",
+        "chS": "两片长摆宛如双翼。\n全速奔跑时看似有三片。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-3, -3, 1, 1, 4],
+      "slots": 1,
+      "skills": [
+        [72, 2],
+        [75, 1],
+        [74, 2],
+        [18, 3]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_12117",
+        "female": "armor\\wst\\f_12117"
+      },
+      "chain": {
+        "male": "armor\\wst\\m_12117",
+        "female": "armor\\wst\\f_12117"
+      },
+      "forge_recipe": {
+        "materials": [
+          [32816, 3],
+          [32820, 2],
+          [26114, 1]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 124,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 130,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 136,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 144,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [32820, 1]
+            ]
+          }
+        },
+        {
+          "defense": 152,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [22963, 1]
+            ]
+          }
+        },
+        {
+          "defense": 162,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 12117,
+      "part": 4,
+      "sort_id": 12117,
+      "symbol_color": 10,
+      "rarity": 9,
+      "price": 11200,
+      "name": {
+        "default": "Dora Z Greaves",
+        "fre": "Grèves Dora Z",
+        "spa": "Grebas de Dora Z",
+        "ger": "Dora-Z-Beinschienen",
+        "ita": "Schinieri Dora Z",
+        "chT": "冥雷Z護腿",
+        "chS": "冥雷Z护腿"
+      },
+      "details": {
+        "default": "The ground turns black behind them.\nGrass grows back by spring.",
+        "fre": "Le sol noircit derrière elles.\nL'herbe repousse au printemps.",
+        "spa": "El suelo se vuelve negro a su paso.\nLa hierba vuelve en primavera.",
+        "ger": "Hinter ihnen wird der Boden schwarz.\nIm Frühling wächst wieder Gras.",
+        "ita": "Dietro di loro il suolo si annerisce.\nL'erba ricresce in primavera.",
+        "chT": "所經之處地面盡黑。\n到了春天，草會再長出來。",
+        "chS": "所经之处地面尽黑。\n到了春天，草会再长出来。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-3, -3, 1, 1, 4],
+      "slots": 1,
+      "skills": [
+        [72, 2],
+        [75, 2],
+        [74, 2],
+        [18, 2]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_12117",
+        "female": "armor\\leg\\f_12117"
+      },
+      "forge_recipe": {
+        "materials": [
+          [32816, 3],
+          [32820, 2],
+          [330, 3]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 124,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 130,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 136,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 144,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [32820, 1]
+            ]
+          }
+        },
+        {
+          "defense": 152,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [22963, 1]
+            ]
+          }
+        },
+        {
+          "defense": 162,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}
