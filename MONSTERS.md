@@ -22,7 +22,6 @@ A horned black lion with fire in its blood. **In ZZF since 0.5.0.**
 | **The Lion That Swallowed the Sun** | Hunters' Pub G★4 | Slay a Voljang | At HR 12, with the G★4 quests |
 | **The Forge Beneath the Clouds** | Hunters' Pub G★4 | Slay a Voljang | With the quest above (new in 0.6.0) |
 | **When Thunder Answers Fire** | Hunters Hub 7★ | Slay Voljang and Howling Zinogre, one after the other, with a minute to carve in between | At HR 7 (new in 0.6.0) |
-| **A Storm of Fire and Thunder** | Hunters' Pub G★4 | Slay Voljang and Howling Zinogre, both at once | At HR 12 (new in 0.6.0) |
 | **The Road Through the Ruins** | Hunters Hub 7★ | Slay Howling Zinogre, Voljang and Doragyurosu, one after another, with a minute between them | At HR 7 (new in 0.7.0) |
 | **The Ruins Never Sleep** | Hunters' Pub G★4 | The same three, one after another, in G Rank | At HR 12 (new in 0.7.0) |
 
@@ -73,11 +72,11 @@ The thunder wolf of Frontier, whose howl calls the lightning. **In ZZF since 0.6
 | **The Storm That Walks** | Hunters Hub 7★ | Slay a Howling Zinogre | At HR 7 (new in 0.7.0) |
 | **Where Thunder Is Born** | Hunters' Pub G★4 | Slay a Howling Zinogre | At HR 12 (new in 0.7.0) |
 
-It also hunts beside Voljang in When Thunder Answers Fire (Hub 7★) and A Storm of Fire and Thunder (Pub G★4), and opens The Road Through the Ruins (Hub 7★) and The Ruins Never Sleep (Pub G★4), in the tables of [Voljang](#voljang).
+It also hunts beside Voljang in When Thunder Answers Fire (Hub 7★), and opens The Road Through the Ruins (Hub 7★) and The Ruins Never Sleep (Pub G★4), in the tables of [Voljang](#voljang).
 
 **Where it lives:** its three quests are in Frontier's Ancient Ruins, with their own camp.
 
-**Materials:** breaking its parts and cutting its tail give the materials of the game's Zinogre, each rank its own. Its own quests pay with them too. Both hunts with Voljang give at least four of them every time, beside his.
+**Materials:** breaking its parts and cutting its tail give the materials of the game's Zinogre, each rank its own. Its own quests pay with them too. When Thunder Answers Fire gives at least four of them every time, beside his.
 
 **Gear**, forged in High Rank and upgraded up to G Rank, with the materials of the game's Zinogre
 

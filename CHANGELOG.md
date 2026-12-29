@@ -28,13 +28,18 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 - **Voljang and Doragyurosu no longer stand still before the fight:** as in Frontier, Voljang looks around and turns on the spot, and Doragyurosu also walks from place to place. Move near them and they turn towards the noise and look for you before they discover you.
 - **Voljang and Doragyurosu make their entrance:** as in Frontier, when they discover you they turn to you and make their own opening move before the first attack, and again if they lose you and find you later.
 - **Hunts of the rank before keep their worth:** the first G Rank level of the weapons made from Voljang, Howling Zinogre, Doragyurosu and Varusaburosu also takes a High Rank part, and the first High Rank level a Low Rank one. As in the game, a weapon's rarity tells the rank it is born in: 1 to 3 Low, 4 to 7 High, 8 and up G; Carp Magnet Spike, Excited Melynx and Lightning Accel Axe go from 4 to 3 and cost less to forge.
-- **The two hunts with Voljang and Howling Zinogre pay for two monsters:** 21,300z and 37,800z, like the game's own.
+- **"When Thunder Answers Fire" pays for two monsters:** 21,300z, like the game's own.
 - Frost Magnet Spike takes High Rank and G Rank ice instead of Ice Crystals.
 - **The Accel Axe's blasts are no longer endless:** slashes give about half the fuel (12, 8 and 20 instead of 25, 15 and 40), and hits during Full Accel barely prolong it. The installer changes the tested `accel_axe.nro` by itself; one you built yourself with other contents stays as it is.
 - **ZZF's two Accel Axes are rebuilt**, so every piece is joined to the next, closed and open: the lid turns on an arm, the drum on two pins, and the nozzles sit on a plate.
 
+### Removed
+
+- **"A Storm of Fire and Thunder"** (Pub G★4): Voljang and Howling Zinogre at once were too much. For both in G Rank, one after another, there is "The Ruins Never Sleep". Your save stays as it is.
+
 ### Fixed
 
+- **Extreme Long Sword:** the hunter no longer keeps turning by itself in the chain of slashes and thrusts once you let go of the stick (mhgu-mods' own fix).
 - The installer and the updater no longer stop with "Access to the path is denied" when an antivirus is still reading the files just copied: they try again for a few seconds.
 
 ## [0.6.1] - 2026-12-27

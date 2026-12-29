@@ -6,9 +6,9 @@ mhgu-mods breaks the head, arms and tail without a reward: this names a reward s
 content/monster_reward/voljang.json fills. The texts are in content/quest_text/voljang.json.
 Its G-star 4 quest also hits twice as hard as the game's own, and MHGU Recomp gives both quests
 half as much health again: this brings them to the level of the game's own quests. Both are sent
-to the game's volcano island (map 19), with its Cool Drinks. Two new quests join Voljang and Howling
-Zinogre in the Fortress Ruins (map 71), built like the game's own quests with two monsters. A third
-one is Voljang alone in Frontier's volcanic arena (map 72).
+to the game's volcano island (map 19), with its Cool Drinks. One new quest has Voljang and then
+Howling Zinogre in the Fortress Ruins (map 71), like the game's own quests with two monsters in
+waves. Another one is Voljang alone in Frontier's volcanic arena (map 72).
 Howling Zinogre's three quests, in the Ancient Ruins (map 70), come down to the game's level too.
 mhgu-mods gives his G Rank materials in every rank: each rank gets its own ones.
 Doragyurosu's three quests move to the Great Forest Peak (map 73) with the same health and attack,
@@ -53,7 +53,7 @@ NOBODY = "em000_00"  # how an empty place ends
 FULL = 100  # what the chances of a row of rewards add up to
 QUEST_ID, KIND, MAP = 12, 16, 20  # in a quest's data; kind 5 has waves
 BOTH = 29  # 1: both objectives are needed
-FIRST, SECOND = 31, 36  # objectives: kind, monster, how many
+FIRST = 31  # objectives: kind, monster, how many
 MONEY = 49  # nine numbers: the fee, nothing, the reward and what follows from it
 BOSSES, BOSS = 100, 13  # rows: monster, ...
 HEALTH, ATTACK = 105, 106  # the first row's ranks: rows of the game's em_nando_tbl
@@ -165,18 +165,12 @@ RANKS = {  # quest: rank: mhgu-mods' value, ZZF's
 }
 MAPS = {11000011: VOLCANO, 11000012: VOLCANO, 11000007: PEAK, 11000008: PEAK, 11000009: PEAK}
 NOT_HOT = tuple(str(quest) for quest in RANKS if MAPS.get(quest) != VOLCANO)
-# New quest: Voljang's quest and Zinogre's it is made from, whether Zinogre is a second wave,
-# health and attack. Recomp leaves these numbers alone; the ranks are the middle of the
-# game's own quests with two monsters: 7-star (36 health) and G-star 4 (62 health, 105 attack).
+# New quest: Voljang's quest and Zinogre's it is made from, health and attack. Recomp leaves these
+# numbers alone; the health is the middle of the game's own 7-star quests with two monsters.
 PAIRS = {
-    11020011: (11000011, 11000002, True, 36, 69),
-    11020012: (11000012, 11000003, False, 62, 105),
+    11020011: (11000011, 11000002, 36, 69),
 }
-# They pay as the game's own quests 10740 (two monsters in waves) and 11469 (two at once)
-PAY = {
-    11020011: (2200, 0, 21300, 2400, 2130, 0, 240, 1130, 110),
-    11020012: (3800, 0, 37800, 4500, 3030, 0, 450, 1740, 170),
-}
+PAY = {11020011: (2200, 0, 21300, 2400, 2130, 0, 240, 1130, 110)}  # as the game's 10740, in waves
 # The Hunter's Road of Frontier: in the Fortress Ruins, one monster after another. The quests it is
 # made from, in order, and where each monster stands.
 ROADS = {
@@ -290,22 +284,18 @@ def cool_drinks(data: bytes) -> bytes:
 
 
 def pair_data(data: bytes, quest: int, zinogre: bytes) -> bytes:
-    """Voljang's quest with Howling Zinogre's row next to his, both needed."""
-    _, _, waits, health, attack = PAIRS[quest]
+    """Voljang's quest with Howling Zinogre after him: hunt all, he comes once the body is gone."""
+    _, _, health, attack = PAIRS[quest]
     row = zinogre[BOSSES : BOSSES + BOSS]
     if data[BOSSES] != VOLJANG or struct.unpack_from("<H", row)[0] != ZINOGRE:
         raise ValueError("not the quest data ZZF knows")
     out = bytearray(data)
     struct.pack_into("<I", out, QUEST_ID, quest)
     struct.pack_into("<9I", out, MONEY, *PAY[quest])
-    out[MAP], out[BOTH] = RUINS, 1
-    struct.pack_into("<BHB", out, FIRST, 1, VOLJANG, 1)
-    struct.pack_into("<BHB", out, SECOND, 1, ZINOGRE, 1)
+    out[KIND], out[MAP], out[BOTH], out[WAVES] = 5, RUINS, 0, 0
+    out[FIRST : FIRST + 9] = bytes((3,)).ljust(9, b"\0")
     out[BOSSES + BOSS : BOSSES + 2 * BOSS] = row
     out[ARRIVALS : ARRIVALS + 10] = bytes(10)
-    if waits:  # as the game's arena quests: hunt all, and each comes once the body before is gone
-        out[KIND], out[BOTH], out[WAVES] = 5, 0, 0
-        out[FIRST : FIRST + 9] = bytes((3,)).ljust(9, b"\0")
     for at in (HEALTH, HEALTH + BOSS):
         out[at : at + 2] = bytes((health, attack))
     return bytes(out)
@@ -348,8 +338,7 @@ def pair_archive(voljang: bytes, zinogre: bytes, quest: int) -> dict[str, tuple[
     data = next(content for _, kind, content in theirs if kind == QUEST)
     spot = next(x for x in theirs if x[0].endswith(ZINOGRE_SPOT))
     pay = next(x[2] for x in theirs if x[1] == REWARDS and MAIN in x[0])
-    if PAIRS[quest][2]:  # the High Rank one: his table has G Rank materials in both
-        pay = of_rank(pay, FIRST_REWARD, HIGH_ITEM)
+    pay = of_rank(pay, FIRST_REWARD, HIGH_ITEM)  # his table has G Rank materials in every rank
     old, new = str(PAIRS[quest][0]), str(quest)
     lanes = {  # empty in Voljang's own quest: the new name and what it gives now
         f"{SECOND_LANE}{old[3:]}": (f"{SECOND_LANE}{new[3:]}", pay),

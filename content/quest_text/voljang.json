@@ -527,50 +527,6 @@
       "description": "那座旧要塞自围城后就空着。\n昨晚城墙亮了两次，\n先是红光，再是蓝光。\n红莲狮子烧了城门，\n山上传来一声长嚎回应它。\n打倒第一头，第二头就会来。\n帐篷里有补给，祝你好运！"
     }
   },
-  "11020012": {
-    "eng": {
-      "title": "A Storm of Fire and Thunder",
-      "client": "Nervous Cartographer",
-      "objective": "Slay Voljang and Howling Zinogre",
-      "description": "I only wanted to map the ruins! Two\nmonsters met in the courtyard: one\npunches fire, the other howls thunder.\nNeither will leave, so they turn on\nwhoever walks in. That will be you.\nDon't let them corner you, and bring\nback my map. It's under the big one."
-    },
-    "fre": {
-      "title": "Tempête de feu et de foudre",
-      "client": "Cartographe nerveux",
-      "objective": "Tuer Voljang et Howling Zinogre",
-      "description": "Je voulais juste cartographier les\nruines ! Deux monstres s'y font face :\nl'un frappe le feu, l'autre hurle la\nfoudre. Aucun ne veut partir et ils\ns'en prennent à qui entre : vous. Ne\nvous laissez pas coincer, et rapportez\nma carte. Elle est sous le plus gros."
-    },
-    "spa": {
-      "title": "Tormenta de fuego y trueno",
-      "client": "Cartógrafo nervioso",
-      "objective": "Abate a Voljang y Howling Zinogre",
-      "description": "¡Yo solo quería dibujar el mapa de las\nruinas! Dos monstruos se han juntado en\nel patio: uno golpea fuego y el otro\naúlla truenos. Ninguno se va, y atacan\na quien entre. O sea, a ti. Que no te\nacorralen, y tráeme el mapa. Está\ndebajo del más grande."
-    },
-    "ger": {
-      "title": "Sturm aus Feuer und Donner",
-      "client": "Nervöser Kartograf",
-      "objective": "Erlege Voljang und Howling Zinogre.",
-      "description": "Ich wollte nur die Ruinen zeichnen!\nZwei Monster stehen nun im Hof: Eins\nschlägt Feuer, das andere heult\nDonner. Keins will gehen, und sie\ngreifen jeden an, der kommt. Also dich.\nLass dich nicht einkesseln und bring\nmeine Karte mit. Sie liegt darunter."
-    },
-    "ita": {
-      "title": "Tempesta di fuoco e tuono",
-      "client": "Cartografo nervoso",
-      "objective": "Uccidi Voljang e Howling Zinogre",
-      "description": "Volevo solo disegnare le rovine! Due\nmostri si sono trovati nel cortile: uno\npicchia fuoco, l'altro ulula tuoni.\nNessuno se ne va e attaccano chiunque\nentri. Cioè te. Non farti chiudere\nall'angolo e riportami la mappa. È\nsotto quello più grosso."
-    },
-    "chT": {
-      "title": "烈火與雷霆的風暴",
-      "client": "緊張的地圖師",
-      "objective": "討伐紅蓮獅子和極吼雷狼龍",
-      "description": "我只是想畫張遺跡的地圖啊！\n兩頭怪物在中庭碰上了，\n一頭揮拳生火，\n一頭嚎叫引雷，誰都不肯走，\n還會攻擊踏進去的人，\n也就是你。別被牠們夾擊，\n順便幫我把地圖撿回來。"
-    },
-    "chS": {
-      "title": "烈火与雷霆的风暴",
-      "client": "紧张的地图师",
-      "objective": "讨伐红莲狮子和极吼雷狼龙",
-      "description": "我只是想画张遗迹的地图啊！\n两头怪物在中庭碰上了，\n一头挥拳生火，\n一头嚎叫引雷，谁都不肯走，\n还会攻击踏进去的人，\n也就是你。别被它们夹击，\n顺便帮我把地图捡回来。"
-    }
-  },
   "11020013": {
     "eng": {
       "title": "The Forge Beneath the Clouds",

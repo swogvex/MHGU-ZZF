@@ -22,7 +22,6 @@ Un león negro con cuernos y fuego en la sangre. **En ZZF desde la 0.5.0.**
 | **El león que se tragó el sol** | Taberna de cazadores G★4 | Abate un Voljang | Con RC 12, junto a las misiones de G★4 |
 | **La forja bajo las nubes** | Taberna de cazadores G★4 | Abate un Voljang | Con la misión anterior (nueva en la 0.6.0) |
 | **Cuando el trueno responde** | Campamento de cazadores 7★ | Abate a Voljang y Howling Zinogre, uno tras otro, con un minuto para extraer materiales | Con RC 7 (nueva en la 0.6.0) |
-| **Tormenta de fuego y trueno** | Taberna de cazadores G★4 | Abate a Voljang y Howling Zinogre, los dos a la vez | Con RC 12 (nueva en la 0.6.0) |
 | **La ruta de las ruinas** | Campamento de cazadores 7★ | Abate a Howling Zinogre, Voljang y Doragyurosu, uno tras otro, con un minuto entre ellos | Con RC 7 (nueva en la 0.7.0) |
 | **Las ruinas nunca duermen** | Taberna de cazadores G★4 | Los mismos tres, uno tras otro, en rango G | Con RC 12 (nueva en la 0.7.0) |
 
@@ -73,11 +72,11 @@ El lobo del trueno de Frontier, que llama a los rayos con su aullido. **En ZZF d
 | **La tormenta que camina** | Campamento de cazadores 7★ | Abate un Howling Zinogre | Con RC 7 (nueva en la 0.7.0) |
 | **Donde nace el trueno** | Taberna de cazadores G★4 | Abate un Howling Zinogre | Con RC 12 (nueva en la 0.7.0) |
 
-También sale junto a Voljang en Cuando el trueno responde (Campamento 7★) y Tormenta de fuego y trueno (Taberna G★4), y abre La ruta de las ruinas (Campamento 7★) y Las ruinas nunca duermen (Taberna G★4), en las tablas de [Voljang](#voljang).
+También sale junto a Voljang en Cuando el trueno responde (Campamento 7★), y abre La ruta de las ruinas (Campamento 7★) y Las ruinas nunca duermen (Taberna G★4), en las tablas de [Voljang](#voljang).
 
 **Dónde vive:** sus tres misiones son en las Ruinas antiguas de Frontier, con su propio campamento.
 
-**Materiales:** al romper sus partes y cortarle la cola da los materiales del Zinogre del juego, los de cada rango. Sus misiones propias también los dan al terminar. Las dos con Voljang dan al menos cuatro cada vez, junto a los de él.
+**Materiales:** al romper sus partes y cortarle la cola da los materiales del Zinogre del juego, los de cada rango. Sus misiones propias también los dan al terminar. Cuando el trueno responde da al menos cuatro cada vez, junto a los de él.
 
 **Equipo**, que se forja en rango alto y se mejora hasta el rango G, con los materiales del Zinogre del juego
 

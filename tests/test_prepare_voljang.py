@@ -37,7 +37,6 @@ from prepare_voljang import (
     entries,
     pack,
     pair_archive,
-    pair_data,
     prepared,
     road_archive,
 )
@@ -197,10 +196,6 @@ def test_a_quest_with_both_monsters() -> None:
     ] * 2
     assert data[179:189] == bytes(10)
     assert struct.unpack_from("<9I", data, 49) == PAY[11020011]
-    base = quest(11000012, (VOLJANG, 1, 1)), 11020012, quest(11000003, (ZINOGRE, 1, 1))
-    data = pair_data(*base)  # both at once
-    assert (data[16], data[20], data[29]) == (0, RUINS, 1)
-    assert struct.unpack_from("<BHBxBHB", data, 31) == (1, VOLJANG, 1, 1, ZINOGRE, 1)
     assert b"Voljang" in files["spa\\quest\\questData\\questData_11020011_spa"][1]
     assert [(n, k, d) for n, (k, d) in files.items()] == entries(pack(files))
     with pytest.raises(ValueError, match="quest data"):
