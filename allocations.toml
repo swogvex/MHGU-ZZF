@@ -279,6 +279,12 @@ range = [20000, 39999]
 source = "mhgu-mods bb7437a, docs/content-ids.md: 20000 + Frontier's item ID; Voljang 31714 and 33346-33359 (content/item/voljang.json); Doragyurosu 22954-22963, 25423, 26114, 32816 and 32820 (content/item/doragyurosu.json); Varusaburosu 31183-31194 (content/item/varusaburosu.json); the 0.8.0 pack's own Inagami 29585 and 29630-29642, Hyujikiki 29650-29659, Toa Tesukatora 29660-29667 and Frontier's 32826-32832, Keoaruboru 29680-29687"
 
 [[taken]]
+space = "sdk_item"
+by = "mhgu-mods"
+range = [40000, 42999]
+source = "mhgu-mods bb7437a, docs/content-ids.md: 40000 + MH4U's item ID; ZZF uses none"
+
+[[taken]]
 space = "sdk_quest"
 by = "mhgu-mods"
 range = [11000000, 11999999]
@@ -849,8 +855,8 @@ released = false
 [[zzf]]
 space = "sdk_item"
 name = "ZZF Low and High Rank materials"
-range = [40000, 40199]
-source = "owner 2026-12-29: parts for ranks Frontier does not have; Inagami 40000-40003, Hyujikiki 40004-40011, Toa Tesukatora 40012, Keoaruboru 40013-40020 (content/item/)"
+range = [50000, 50199]
+source = "owner 2026-12-29: parts for ranks Frontier does not have; Inagami 50000-50003, Hyujikiki 50004-50011, Toa Tesukatora 50012, Keoaruboru 50013-50020 (content/item/)"
 released = false
 
 [[zzf]]

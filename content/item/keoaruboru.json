@@ -209,7 +209,7 @@
       }
     },
     {
-      "id": 40013,
+      "id": 50013,
       "rarity": 3,
       "max_carry": 99,
       "sell_price": 1700,
@@ -235,7 +235,7 @@
       }
     },
     {
-      "id": 40014,
+      "id": 50014,
       "rarity": 3,
       "max_carry": 99,
       "sell_price": 1700,
@@ -261,7 +261,7 @@
       }
     },
     {
-      "id": 40015,
+      "id": 50015,
       "rarity": 3,
       "max_carry": 99,
       "sell_price": 1700,
@@ -287,7 +287,7 @@
       }
     },
     {
-      "id": 40016,
+      "id": 50016,
       "rarity": 3,
       "max_carry": 99,
       "sell_price": 1700,
@@ -313,7 +313,7 @@
       }
     },
     {
-      "id": 40017,
+      "id": 50017,
       "rarity": 5,
       "max_carry": 99,
       "sell_price": 3000,
@@ -339,7 +339,7 @@
       }
     },
     {
-      "id": 40018,
+      "id": 50018,
       "rarity": 5,
       "max_carry": 99,
       "sell_price": 3000,
@@ -365,7 +365,7 @@
       }
     },
     {
-      "id": 40019,
+      "id": 50019,
       "rarity": 5,
       "max_carry": 99,
       "sell_price": 3000,
@@ -391,7 +391,7 @@
       }
     },
     {
-      "id": 40020,
+      "id": 50020,
       "rarity": 6,
       "max_carry": 99,
       "sell_price": 5000,

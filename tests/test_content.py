@@ -446,22 +446,22 @@ ITEM_LANGUAGES = LANGUAGES - {"default"} | {"eng"}  # the SDK's item tables name
         ("varusaburosu", [*range(31183, 31195)], LOW_RANK + HIGH_RANK + G_RANK),
         (
             "inagami",
-            [29585, *range(29630, 29643), *range(40000, 40004)],
+            [29585, *range(29630, 29643), *range(50000, 50004)],
             LOW_RANK + HIGH_RANK + G_RANK,
         ),
         (
             "hyujikiki",
-            [*range(29650, 29660), *range(40004, 40012)],
+            [*range(29650, 29660), *range(50004, 50012)],
             LOW_RANK + HIGH_RANK + G_RANK,
         ),
         (
             "toa_tesukatora",
-            [*range(29660, 29668), *range(32826, 32833), 40012],
+            [*range(29660, 29668), *range(32826, 32833), 50012],
             LOW_RANK + HIGH_RANK + G_RANK,
         ),
         (
             "keoaruboru",
-            [*range(29680, 29688), *range(40013, 40021)],
+            [*range(29680, 29688), *range(50013, 50021)],
             LOW_RANK + HIGH_RANK + G_RANK,
         ),
     ],

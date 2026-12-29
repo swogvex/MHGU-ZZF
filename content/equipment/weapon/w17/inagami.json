@@ -30,8 +30,8 @@
       "offhand_model": "weapon\\inagami\\ina_tonfa_off",
       "forge_recipe": {
         "materials": [
-          [40002, 3],
-          [40003, 2],
+          [50002, 3],
+          [50003, 2],
           [320, 5]
         ]
       },
@@ -45,8 +45,8 @@
           "slots": 0,
           "upgrade_recipe": {
             "materials": [
-              [40000, 4],
-              [40002, 3],
+              [50000, 4],
+              [50002, 3],
               [325, 4]
             ]
           }
@@ -61,7 +61,7 @@
           "upgrade_recipe": {
             "materials": [
               [29635, 2],
-              [40000, 3],
+              [50000, 3],
               [329, 4]
             ]
           }

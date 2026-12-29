@@ -365,7 +365,7 @@
       }
     },
     {
-      "id": 40000,
+      "id": 50000,
       "rarity": 3,
       "max_carry": 99,
       "sell_price": 1700,
@@ -391,7 +391,7 @@
       }
     },
     {
-      "id": 40001,
+      "id": 50001,
       "rarity": 3,
       "max_carry": 99,
       "sell_price": 1700,
@@ -417,7 +417,7 @@
       }
     },
     {
-      "id": 40002,
+      "id": 50002,
       "rarity": 3,
       "max_carry": 99,
       "sell_price": 1700,
@@ -443,7 +443,7 @@
       }
     },
     {
-      "id": 40003,
+      "id": 50003,
       "rarity": 3,
       "max_carry": 99,
       "sell_price": 1700,
