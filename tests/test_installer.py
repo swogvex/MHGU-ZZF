@@ -70,6 +70,7 @@ def snapshot(folder: Path) -> dict[str, bytes]:
 
 def test_installs_one_mod_and_keeps_backups(tmp_path: Path) -> None:
     rel, recomp = setup(tmp_path)
+    (recomp / "mods" / "load_order.txt").chmod(0o444)
     code, out = run(rel, recomp, "-Yes")
     assert code == 0
     assert "NOTE" not in out
@@ -150,10 +151,21 @@ def test_a_file_in_use_loses_nothing(tmp_path: Path) -> None:
     assert run(rel, recomp, "-Yes")[0] == 0
 
 
-@pytest.mark.parametrize("content", [b"", b"ARC\0\x11\0\1\0" + bytes(4), b"AR"])
-def test_refuses_a_damaged_player_file(tmp_path: Path, content: bytes) -> None:
+TONFA = "romfs/nativeNX/arc/frontier/tonfa.arc"
+
+
+@pytest.mark.parametrize(
+    ("name", "content"),
+    [
+        (TONFA, b""),
+        (TONFA, b"ARC\0\x11\0\1\0" + bytes(4)),
+        (TONFA, b"AR"),
+        (f"{PLUGINS}/tonfa.nro", bytes(16) + b"NRO0" + bytes(4) + b"\xff\0\0\0"),
+    ],
+)
+def test_refuses_a_damaged_player_file(tmp_path: Path, name: str, content: bytes) -> None:
     rel, recomp = setup(tmp_path)
-    (rel / "player-files/romfs/nativeNX/arc/frontier/tonfa.arc").write_bytes(content)
+    (rel / "player-files" / name).write_bytes(content)
     before = snapshot(recomp)
     code, out = run(rel, recomp, "-Yes")
     assert code == 1

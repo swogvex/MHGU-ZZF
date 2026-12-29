@@ -66,10 +66,13 @@ function Set-AxeBalance([string]$path) {
     [IO.File]::WriteAllBytes($path, $bytes)
     if ((Get-Sha $path) -ne $AXE_TO) { throw "$AXE could not be changed / no se ha podido cambiar" }
 }
-# Empty, or a game archive (header, then 80 bytes an entry) that ends before its contents do
+# Empty, or a plugin or a game archive (header, then 80 bytes an entry) that ends before its contents do
 function Test-Cut([string]$path) {
     $data = [IO.File]::ReadAllBytes($path)
     if ($data.Length -eq 0) { return $true }
+    if ($path -like '*.nro') {  # a plugin: "NRO0" at 16, then its own size at 24
+        return $data.Length -ge 28 -and [Text.Encoding]::ASCII.GetString($data, 16, 4) -eq 'NRO0' -and [BitConverter]::ToUInt32($data, 24) -gt $data.Length
+    }
     if ($path -notlike '*.arc') { return $false }
     if ($data.Length -lt 12) { return $true }
     $header = if ($data[8] -ne 0) { 8 } else { 12 }
@@ -162,8 +165,8 @@ if ($missing.Count + $outdated.Count -gt 0) {
 }
 if ($other.Count -gt 0) {
     $other | ForEach-Object { Write-Host "  - $($_.Name)" }
-    Say 'NOTE: the files above are not the ones ZZF was tested with. They are installed anyway. To change them later, put the right ones in player-files and open INSTALL-ZZF.bat again.' `
-        'AVISO: los archivos de arriba no son los que se probaron con ZZF. Se instalan igualmente. Para cambiarlos despues, pon los buenos en player-files y abre otra vez INSTALL-ZZF.bat.'
+    Say 'NOTE: the files above are not the ones ZZF was tested with. They are installed anyway. To change them later, put the right ones in player-files and open INSTALL-ZZF.bat, from the release zip, again.' `
+        'AVISO: los archivos de arriba no son los que se probaron con ZZF. Se instalan igualmente. Para cambiarlos despues, pon los buenos en player-files y abre otra vez INSTALL-ZZF.bat, el del zip de la version.'
 }
 if (-not $Yes -and $old.Count -gt 0) {
     Say "403JT's Magnet-Spike is installed and will be taken out. First, with it still installed: equip a base-game weapon, clear the equipment sets that use its weapons, sell those weapons, save and back up your save." `
@@ -212,6 +215,7 @@ try {
     $ours = "^\s*(#\s*off:\s*)?($(@(@($ZZF_FOLDER, $MS_FOLDER) + $old | ForEach-Object { [regex]::Escape($_) }) -join '|'))\s*$"
     $lines = @($lines | Where-Object { $_.Trim() -ne '' -and $_ -notmatch $ours })
     $lines += $ZZF_FOLDER
+    if (Test-Path -LiteralPath $order) { (Get-Item -LiteralPath $order).IsReadOnly = $false }
     [IO.File]::WriteAllText($order, (($lines -join "`n") + "`n"))  # UTF-8 without BOM, as Recomp writes it
     Copy-Item -LiteralPath (Join-Path $here 'UPDATE-ZZF.bat') -Destination $RecompDir -Force
     Say "load_order.txt: $($lines -join ', ')" "load_order.txt: $($lines -join ', ')"

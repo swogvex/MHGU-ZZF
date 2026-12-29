@@ -110,6 +110,8 @@ Read the release notes first: they say if the version needs another Recomp or ne
 > - **From 0.6.1 or older: you need the new player files** (two more maps, Doragyurosu, Varusaburosu, new quests, new Accel Axe models and some changed files). Put the new `player-files` folder in place first, then open `UPDATE-ZZF.bat`.
 > - **From 0.6.0 or older**, update MHGU Recomp to the version in [COMPATIBILITY.md](COMPATIBILITY.md) too: `mhgurecomp-updater.exe` does it and keeps your `mods` and `data` folders. If `mhgurecomp.ini` says `Updates = Off`, change it to `Ask` first: with `Off` it only starts the game.
 
+**Was an update cut off halfway** (a power cut, a closed window)? Do not start the game yet: update by hand first, as below.
+
 You can also update by hand: extract the new zip into a new folder and run its `INSTALL-ZZF.bat`.
 
 ## Use another save
