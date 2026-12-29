@@ -1,0 +1,675 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\inagami_11550_m",
+    "female": "arc\\frontier\\inagami_11550_f"
+  },
+  "equipments": [
+    {
+      "id": 11550,
+      "part": 0,
+      "sort_id": 11550,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Inagami Helm",
+        "fre": "Heaume Inagami",
+        "spa": "Casco de Inagami",
+        "ger": "Inagami-Helm",
+        "ita": "Elmo Inagami",
+        "chT": "雅翁頭盔",
+        "chS": "雅翁头盔"
+      },
+      "details": {
+        "default": "Woven like a bamboo grove. Whoever\nwears it stands up after every storm.",
+        "fre": "Tissée comme une bambouseraie. Après\nchaque tempête, on se relève.",
+        "spa": "Tejida como un bosque de bambú. Quien\nla lleva se levanta tras la tormenta.",
+        "ger": "Geflochten wie ein Bambushain. Wer sie\nträgt, steht nach jedem Sturm auf.",
+        "ita": "Intrecciata come un bosco di bambù.\nDopo ogni tempesta ci si rialza.",
+        "chT": "如竹林般交織而成。\n風暴過後，總能再次站起。",
+        "chS": "如竹林般交织而成。\n风暴过后，总能再次站起。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-4, 4, -2, 4, -2],
+      "slots": 1,
+      "skills": [
+        [70, 3],
+        [85, 2],
+        [37, 4],
+        [120, 5]
+      ],
+      "model": {
+        "male": "armor\\head\\m_11550",
+        "female": "armor\\head\\f_11550"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29630, 3],
+          [29631, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [29630, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [29631, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29636, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29637, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29640, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11550,
+      "part": 1,
+      "sort_id": 11550,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Inagami Mail",
+        "fre": "Cotte Inagami",
+        "spa": "Malla de Inagami",
+        "ger": "Inagami-Harnisch",
+        "ita": "Cotta Inagami",
+        "chT": "雅翁鎧甲",
+        "chS": "雅翁铠甲"
+      },
+      "details": {
+        "default": "Woven like a bamboo grove. Whoever\nwears it stands up after every storm.",
+        "fre": "Tissée comme une bambouseraie. Après\nchaque tempête, on se relève.",
+        "spa": "Tejida como un bosque de bambú. Quien\nla lleva se levanta tras la tormenta.",
+        "ger": "Geflochten wie ein Bambushain. Wer sie\nträgt, steht nach jedem Sturm auf.",
+        "ita": "Intrecciata come un bosco di bambù.\nDopo ogni tempesta ci si rialza.",
+        "chT": "如竹林般交織而成。\n風暴過後，總能再次站起。",
+        "chS": "如竹林般交织而成。\n风暴过后，总能再次站起。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-4, 4, -2, 4, -2],
+      "slots": 0,
+      "skills": [
+        [70, 3],
+        [85, 2]
+      ],
+      "model": {
+        "male": "armor\\body\\m_11550",
+        "female": "armor\\body\\f_11550"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29631, 3],
+          [29632, 2],
+          [29585, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [29630, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [29631, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29636, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29637, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29640, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11550,
+      "part": 2,
+      "sort_id": 11550,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Inagami Arms",
+        "fre": "Avant-bras Inagami",
+        "spa": "Brazales de Inagami",
+        "ger": "Inagami-Armschienen",
+        "ita": "Parabraccia Inagami",
+        "chT": "雅翁腕甲",
+        "chS": "雅翁腕甲"
+      },
+      "details": {
+        "default": "Woven like a bamboo grove. Whoever\nwears it stands up after every storm.",
+        "fre": "Tissée comme une bambouseraie. Après\nchaque tempête, on se relève.",
+        "spa": "Tejida como un bosque de bambú. Quien\nla lleva se levanta tras la tormenta.",
+        "ger": "Geflochten wie ein Bambushain. Wer sie\nträgt, steht nach jedem Sturm auf.",
+        "ita": "Intrecciata come un bosco di bambù.\nDopo ogni tempesta ci si rialza.",
+        "chT": "如竹林般交織而成。\n風暴過後，總能再次站起。",
+        "chS": "如竹林般交织而成。\n风暴过后，总能再次站起。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-4, 4, -2, 4, -2],
+      "slots": 1,
+      "skills": [
+        [70, 3],
+        [85, 2],
+        [37, 3],
+        [120, 5]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_11550",
+        "female": "armor\\arm\\f_11550"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29632, 3],
+          [29633, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [29630, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [29631, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29636, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29637, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29640, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11550,
+      "part": 3,
+      "sort_id": 11550,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Inagami Coil",
+        "fre": "Tassette Inagami",
+        "spa": "Muslera de Inagami",
+        "ger": "Inagami-Beinzeug",
+        "ita": "Falda Inagami",
+        "chT": "雅翁護裙",
+        "chS": "雅翁护裙"
+      },
+      "details": {
+        "default": "Woven like a bamboo grove. Whoever\nwears it stands up after every storm.",
+        "fre": "Tissée comme une bambouseraie. Après\nchaque tempête, on se relève.",
+        "spa": "Tejida como un bosque de bambú. Quien\nla lleva se levanta tras la tormenta.",
+        "ger": "Geflochten wie ein Bambushain. Wer sie\nträgt, steht nach jedem Sturm auf.",
+        "ita": "Intrecciata come un bosco di bambù.\nDopo ogni tempesta ci si rialza.",
+        "chT": "如竹林般交織而成。\n風暴過後，總能再次站起。",
+        "chS": "如竹林般交织而成。\n风暴过后，总能再次站起。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-4, 4, -2, 4, -2],
+      "slots": 0,
+      "skills": [
+        [70, 3],
+        [85, 2],
+        [37, 3]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_11550",
+        "female": "armor\\wst\\f_11550"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29633, 3],
+          [29635, 2],
+          [29585, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [29630, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [29631, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29636, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29637, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29640, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11550,
+      "part": 4,
+      "sort_id": 11550,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Inagami Greaves",
+        "fre": "Grèves Inagami",
+        "spa": "Grebas de Inagami",
+        "ger": "Inagami-Beinschienen",
+        "ita": "Schinieri Inagami",
+        "chT": "雅翁護腿",
+        "chS": "雅翁护腿"
+      },
+      "details": {
+        "default": "Woven like a bamboo grove. Whoever\nwears it stands up after every storm.",
+        "fre": "Tissée comme une bambouseraie. Après\nchaque tempête, on se relève.",
+        "spa": "Tejida como un bosque de bambú. Quien\nla lleva se levanta tras la tormenta.",
+        "ger": "Geflochten wie ein Bambushain. Wer sie\nträgt, steht nach jedem Sturm auf.",
+        "ita": "Intrecciata come un bosco di bambù.\nDopo ogni tempesta ci si rialza.",
+        "chT": "如竹林般交織而成。\n風暴過後，總能再次站起。",
+        "chS": "如竹林般交织而成。\n风暴过后，总能再次站起。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-4, 4, -2, 4, -2],
+      "slots": 1,
+      "skills": [
+        [70, 3],
+        [85, 2]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_11550",
+        "female": "armor\\leg\\f_11550"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29635, 3],
+          [29630, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [29630, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [29631, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29636, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29637, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29640, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

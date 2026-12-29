@@ -324,7 +324,18 @@ def test_frontier_armour_has_whole_sets_of_its_ranks() -> None:
         ("doragyurosu_z_gunner", 12118, True, [10] * 4, 4),
         ("varusaburosu_blademaster", 11656, False, [10] * 3, 7),
         ("varusaburosu_gunner", 11657, True, [10] * 3, 7),
+        ("inagami_blademaster", 11550, False, [10, 10, 10, 15], 7),
+        ("inagami_gunner", 11551, True, [10, 10, 10, 15], 7),
+        ("inagami_g_blademaster", 11637, False, [10, 10, 10, 15], 5),
+        ("inagami_g_gunner", 11638, True, [10, 10, 10, 15], 5),
+        ("hyujikiki_blademaster", 11185, False, [10] * 4, 5),
+        ("hyujikiki_gunner", 11186, True, [10] * 4, 5),
+        ("toa_tesukatora_blademaster", 11875, False, [10, 10, 10, 15], 5),
+        ("toa_tesukatora_gunner", 11876, True, [10, 10, 10, 15], 5),
+        ("keoaruboru_blademaster", 11942, False, [10, 10, 15], 5),
+        ("keoaruboru_gunner", 11943, True, [10] * 4, 5),
     )
+    born_in_high = ("veldora", "inagami_blademaster", "inagami_gunner")
     for name, number, gunner, skills, limit in sets:
         path = CONTENT / "equipment" / "armor" / f"{name}.json"
         parts = json.loads(path.read_text(encoding="utf-8"))["equipments"]
@@ -347,11 +358,16 @@ def test_frontier_armour_has_whole_sets_of_its_ranks() -> None:
             assert all("upgrade_recipe" in x for x in levels[:-1])
             assert "upgrade_recipe" not in levels[-1]
             varusa = name.startswith("varusaburosu")
-            used = used_ranks([part["forge_recipe"]], "varusaburosu" if varusa else "doragyurosu")
+            monster = next(
+                (x for x in ("varusaburosu", *NEW_WEAPONS) if name.startswith(x)), "doragyurosu"
+            )
+            used = used_ranks([part["forge_recipe"]], monster)
             if varusa:  # its High Rank also gives the Low Rank ones
                 assert used == {*LOW_RANK, 6}, name
             else:
-                assert used and used <= set(HIGH_RANK if "veldora" in name else G_RANK), name
+                assert used and used <= set(
+                    HIGH_RANK if name.startswith(born_in_high) else G_RANK
+                ), name
         assert sorted(points.values()) == skills
 
 

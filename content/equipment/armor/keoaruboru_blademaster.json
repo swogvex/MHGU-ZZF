@@ -1,0 +1,533 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\keoaruboru_11942_m",
+    "female": "arc\\frontier\\keoaruboru_11942_f"
+  },
+  "equipments": [
+    {
+      "id": 11942,
+      "part": 0,
+      "sort_id": 11942,
+      "symbol_color": 1,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Keo Helm",
+        "fre": "Heaume Keo",
+        "spa": "Casco de Keo",
+        "ger": "Keo-Helm",
+        "ita": "Elmo Keo",
+        "chT": "焰岳頭盔",
+        "chS": "焰岳头盔"
+      },
+      "details": {
+        "default": "A mountain that learned to walk now\nwalks with you, one step at a time.",
+        "fre": "Une montagne qui savait marcher vous\naccompagne, pas après pas.",
+        "spa": "Una montaña que aprendió a andar\nahora camina contigo, paso a paso.",
+        "ger": "Ein Berg, der laufen lernte, geht nun\nmit dir, Schritt für Schritt.",
+        "ita": "Una montagna che ha imparato a\ncamminare ora viene con te.",
+        "chT": "學會行走的山，\n如今一步一步與你同行。",
+        "chS": "学会行走的山，\n如今一步一步与你同行。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [5, 0, 5, -5, -5],
+      "slots": 0,
+      "skills": [
+        [181, 2],
+        [72, 2],
+        [18, 5]
+      ],
+      "model": {
+        "male": "armor\\head\\m_11942",
+        "female": "armor\\head\\f_11942"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29680, 3],
+          [29681, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 132,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 139,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 153,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 160,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29681, 1]
+            ]
+          }
+        },
+        {
+          "defense": 167,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29683, 1]
+            ]
+          }
+        },
+        {
+          "defense": 174,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11942,
+      "part": 1,
+      "sort_id": 11942,
+      "symbol_color": 1,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Keo Mail",
+        "fre": "Cotte Keo",
+        "spa": "Malla de Keo",
+        "ger": "Keo-Harnisch",
+        "ita": "Cotta Keo",
+        "chT": "焰岳鎧甲",
+        "chS": "焰岳铠甲"
+      },
+      "details": {
+        "default": "A mountain that learned to walk now\nwalks with you, one step at a time.",
+        "fre": "Une montagne qui savait marcher vous\naccompagne, pas après pas.",
+        "spa": "Una montaña que aprendió a andar\nahora camina contigo, paso a paso.",
+        "ger": "Ein Berg, der laufen lernte, geht nun\nmit dir, Schritt für Schritt.",
+        "ita": "Una montagna che ha imparato a\ncamminare ora viene con te.",
+        "chT": "學會行走的山，\n如今一步一步與你同行。",
+        "chS": "学会行走的山，\n如今一步一步与你同行。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [5, 0, 5, -5, -5],
+      "slots": 0,
+      "skills": [
+        [181, 2],
+        [72, 2],
+        [18, 5]
+      ],
+      "model": {
+        "male": "armor\\body\\m_11942",
+        "female": "armor\\body\\f_11942"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29681, 3],
+          [29682, 2],
+          [29683, 2],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 132,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 139,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 153,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 160,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29681, 1]
+            ]
+          }
+        },
+        {
+          "defense": 167,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29683, 1]
+            ]
+          }
+        },
+        {
+          "defense": 174,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11942,
+      "part": 2,
+      "sort_id": 11942,
+      "symbol_color": 1,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Keo Arms",
+        "fre": "Avant-bras Keo",
+        "spa": "Brazales de Keo",
+        "ger": "Keo-Armschienen",
+        "ita": "Parabraccia Keo",
+        "chT": "焰岳腕甲",
+        "chS": "焰岳腕甲"
+      },
+      "details": {
+        "default": "A mountain that learned to walk now\nwalks with you, one step at a time.",
+        "fre": "Une montagne qui savait marcher vous\naccompagne, pas après pas.",
+        "spa": "Una montaña que aprendió a andar\nahora camina contigo, paso a paso.",
+        "ger": "Ein Berg, der laufen lernte, geht nun\nmit dir, Schritt für Schritt.",
+        "ita": "Una montagna che ha imparato a\ncamminare ora viene con te.",
+        "chT": "學會行走的山，\n如今一步一步與你同行。",
+        "chS": "学会行走的山，\n如今一步一步与你同行。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [5, 0, 5, -5, -5],
+      "slots": 1,
+      "skills": [
+        [181, 2],
+        [72, 2],
+        [18, 5]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_11942",
+        "female": "armor\\arm\\f_11942"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29682, 3],
+          [29684, 2],
+          [338, 1]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 132,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 139,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 153,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 160,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29681, 1]
+            ]
+          }
+        },
+        {
+          "defense": 167,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29683, 1]
+            ]
+          }
+        },
+        {
+          "defense": 174,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11942,
+      "part": 3,
+      "sort_id": 11942,
+      "symbol_color": 1,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Keo Coil",
+        "fre": "Tassette Keo",
+        "spa": "Muslera de Keo",
+        "ger": "Keo-Beinzeug",
+        "ita": "Falda Keo",
+        "chT": "焰岳護裙",
+        "chS": "焰岳护裙"
+      },
+      "details": {
+        "default": "A mountain that learned to walk now\nwalks with you, one step at a time.",
+        "fre": "Une montagne qui savait marcher vous\naccompagne, pas après pas.",
+        "spa": "Una montaña que aprendió a andar\nahora camina contigo, paso a paso.",
+        "ger": "Ein Berg, der laufen lernte, geht nun\nmit dir, Schritt für Schritt.",
+        "ita": "Una montagna che ha imparato a\ncamminare ora viene con te.",
+        "chT": "學會行走的山，\n如今一步一步與你同行。",
+        "chS": "学会行走的山，\n如今一步一步与你同行。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [5, 0, 5, -5, -5],
+      "slots": 0,
+      "skills": [
+        [181, 2],
+        [72, 2]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_11942",
+        "female": "armor\\wst\\f_11942"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29684, 3],
+          [29685, 2],
+          [29683, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 132,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 139,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 153,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 160,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29681, 1]
+            ]
+          }
+        },
+        {
+          "defense": 167,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29683, 1]
+            ]
+          }
+        },
+        {
+          "defense": 174,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11942,
+      "part": 4,
+      "sort_id": 11942,
+      "symbol_color": 1,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Keo Greaves",
+        "fre": "Grèves Keo",
+        "spa": "Grebas de Keo",
+        "ger": "Keo-Beinschienen",
+        "ita": "Schinieri Keo",
+        "chT": "焰岳護腿",
+        "chS": "焰岳护腿"
+      },
+      "details": {
+        "default": "A mountain that learned to walk now\nwalks with you, one step at a time.",
+        "fre": "Une montagne qui savait marcher vous\naccompagne, pas après pas.",
+        "spa": "Una montaña que aprendió a andar\nahora camina contigo, paso a paso.",
+        "ger": "Ein Berg, der laufen lernte, geht nun\nmit dir, Schritt für Schritt.",
+        "ita": "Una montagna che ha imparato a\ncamminare ora viene con te.",
+        "chT": "學會行走的山，\n如今一步一步與你同行。",
+        "chS": "学会行走的山，\n如今一步一步与你同行。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [5, 0, 5, -5, -5],
+      "slots": 1,
+      "skills": [
+        [181, 2],
+        [72, 2]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_11942",
+        "female": "armor\\leg\\f_11942"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29685, 3],
+          [29686, 2],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 132,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 139,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 153,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 160,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29681, 1]
+            ]
+          }
+        },
+        {
+          "defense": 167,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29683, 1]
+            ]
+          }
+        },
+        {
+          "defense": 174,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

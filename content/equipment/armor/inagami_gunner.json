@@ -1,0 +1,677 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\inagami_11551_m",
+    "female": "arc\\frontier\\inagami_11551_f"
+  },
+  "equipments": [
+    {
+      "id": 11551,
+      "part": 0,
+      "sort_id": 11551,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Inagami Cap",
+        "fre": "Calot Inagami",
+        "spa": "Gorro de Inagami",
+        "ger": "Inagami-Kappe",
+        "ita": "Cappello Inagami",
+        "chT": "雅翁帽",
+        "chS": "雅翁帽"
+      },
+      "details": {
+        "default": "Made to wait among the leaves.\nEven the birds sit down on it.",
+        "fre": "Faite pour attendre sous les feuilles.\nMême les oiseaux s'y posent.",
+        "spa": "Hecha para esperar entre las hojas.\nHasta los pájaros se posan en ella.",
+        "ger": "Zum Warten im Laub gemacht.\nSelbst Vögel setzen sich darauf.",
+        "ita": "Fatta per aspettare tra le foglie.\nPersino gli uccelli vi si posano.",
+        "chT": "為了在葉間等待而生。\n連鳥兒都會停在上面。",
+        "chS": "为了在叶间等待而生。\n连鸟儿都会停在上面。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-4, 4, -2, 4, -2],
+      "slots": 1,
+      "skills": [
+        [46, 2],
+        [70, 4],
+        [18, 2]
+      ],
+      "model": {
+        "male": "armor\\head\\m_11551",
+        "female": "armor\\head\\f_11551"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29632, 3],
+          [29633, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [29632, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [29633, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29638, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29639, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29640, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11551,
+      "part": 1,
+      "sort_id": 11551,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Inagami Vest",
+        "fre": "Tunique Inagami",
+        "spa": "Chaleco de Inagami",
+        "ger": "Inagami-Weste",
+        "ita": "Pettorina Inagami",
+        "chT": "雅翁輕甲",
+        "chS": "雅翁轻甲"
+      },
+      "details": {
+        "default": "Made to wait among the leaves.\nEven the birds sit down on it.",
+        "fre": "Faite pour attendre sous les feuilles.\nMême les oiseaux s'y posent.",
+        "spa": "Hecha para esperar entre las hojas.\nHasta los pájaros se posan en ella.",
+        "ger": "Zum Warten im Laub gemacht.\nSelbst Vögel setzen sich darauf.",
+        "ita": "Fatta per aspettare tra le foglie.\nPersino gli uccelli vi si posano.",
+        "chT": "為了在葉間等待而生。\n連鳥兒都會停在上面。",
+        "chS": "为了在叶间等待而生。\n连鸟儿都会停在上面。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-4, 4, -2, 4, -2],
+      "slots": 0,
+      "skills": [
+        [46, 2],
+        [70, 4],
+        [18, 2],
+        [120, 3]
+      ],
+      "model": {
+        "male": "armor\\body\\m_11551",
+        "female": "armor\\body\\f_11551"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29633, 3],
+          [29635, 2],
+          [29585, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [29632, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [29633, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29638, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29639, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29640, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11551,
+      "part": 2,
+      "sort_id": 11551,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Inagami Guard",
+        "fre": "Gardes Inagami",
+        "spa": "Guardabr. de Inagami",
+        "ger": "Inagami-Armschutz",
+        "ita": "Protezioni Inagami",
+        "chT": "雅翁手甲",
+        "chS": "雅翁手甲"
+      },
+      "details": {
+        "default": "Made to wait among the leaves.\nEven the birds sit down on it.",
+        "fre": "Faite pour attendre sous les feuilles.\nMême les oiseaux s'y posent.",
+        "spa": "Hecha para esperar entre las hojas.\nHasta los pájaros se posan en ella.",
+        "ger": "Zum Warten im Laub gemacht.\nSelbst Vögel setzen sich darauf.",
+        "ita": "Fatta per aspettare tra le foglie.\nPersino gli uccelli vi si posano.",
+        "chT": "為了在葉間等待而生。\n連鳥兒都會停在上面。",
+        "chS": "为了在叶间等待而生。\n连鸟儿都会停在上面。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-4, 4, -2, 4, -2],
+      "slots": 1,
+      "skills": [
+        [46, 2],
+        [70, 4],
+        [18, 2]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_11551",
+        "female": "armor\\arm\\f_11551"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29635, 3],
+          [29630, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [29632, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [29633, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29638, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29639, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29640, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11551,
+      "part": 3,
+      "sort_id": 11551,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Inagami Coat",
+        "fre": "Taille Inagami",
+        "spa": "Cota de Inagami",
+        "ger": "Inagami-Waffenrock",
+        "ita": "Fiancale Inagami",
+        "chT": "雅翁護腰",
+        "chS": "雅翁护腰"
+      },
+      "details": {
+        "default": "Made to wait among the leaves.\nEven the birds sit down on it.",
+        "fre": "Faite pour attendre sous les feuilles.\nMême les oiseaux s'y posent.",
+        "spa": "Hecha para esperar entre las hojas.\nHasta los pájaros se posan en ella.",
+        "ger": "Zum Warten im Laub gemacht.\nSelbst Vögel setzen sich darauf.",
+        "ita": "Fatta per aspettare tra le foglie.\nPersino gli uccelli vi si posano.",
+        "chT": "為了在葉間等待而生。\n連鳥兒都會停在上面。",
+        "chS": "为了在叶间等待而生。\n连鸟儿都会停在上面。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-4, 4, -2, 4, -2],
+      "slots": 0,
+      "skills": [
+        [46, 2],
+        [70, 3],
+        [18, 2],
+        [120, 3]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_11551",
+        "female": "armor\\wst\\f_11551"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29630, 3],
+          [29631, 2],
+          [29585, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [29632, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [29633, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29638, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29639, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29640, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11551,
+      "part": 4,
+      "sort_id": 11551,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Inagami Leggings",
+        "fre": "Cuissard Inagami",
+        "spa": "Calzas de Inagami",
+        "ger": "Inagami-Gamaschen",
+        "ita": "Gambali Inagami",
+        "chT": "雅翁脛甲",
+        "chS": "雅翁胫甲"
+      },
+      "details": {
+        "default": "Made to wait among the leaves.\nEven the birds sit down on it.",
+        "fre": "Faite pour attendre sous les feuilles.\nMême les oiseaux s'y posent.",
+        "spa": "Hecha para esperar entre las hojas.\nHasta los pájaros se posan en ella.",
+        "ger": "Zum Warten im Laub gemacht.\nSelbst Vögel setzen sich darauf.",
+        "ita": "Fatta per aspettare tra le foglie.\nPersino gli uccelli vi si posano.",
+        "chT": "為了在葉間等待而生。\n連鳥兒都會停在上面。",
+        "chS": "为了在叶间等待而生。\n连鸟儿都会停在上面。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-4, 4, -2, 4, -2],
+      "slots": 1,
+      "skills": [
+        [46, 2],
+        [18, 2],
+        [120, 4]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_11551",
+        "female": "armor\\leg\\f_11551"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29631, 3],
+          [29632, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [29632, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [29633, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29638, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29639, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [29640, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}
