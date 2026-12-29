@@ -42,6 +42,7 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 
 - **Extreme Long Sword:** the hunter no longer keeps turning by itself in the chain of slashes and thrusts once you let go of the stick (mhgu-mods' own fix).
 - The installer and the updater no longer stop with "Access to the path is denied" when an antivirus is still reading the files just copied: they try again for a few seconds.
+- **A weapon no longer stays a plain Great Sword** in the smithy's preview or on your back when its model fails to load once: ZZF loads it again. Before, it stayed so until you closed the game.
 - The installer refuses a player plugin that was cut short, as it already did with the game archives, and a read-only `load_order.txt` no longer stops it.
 
 ## [0.6.1] - 2026-12-27

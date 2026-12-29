@@ -111,7 +111,7 @@ index f689dc9..3e36bca 100644
      // Only intercept normal quest scenes where bank 4 (+6800) is otherwise unused.
 diff --git a/plugins/mhgu-sdk-runtime/src/drink.rs b/plugins/mhgu-sdk-runtime/src/drink.rs
 new file mode 100644
-index 0000000..01709e5
+index 0000000..e88db77
 --- /dev/null
 +++ b/plugins/mhgu-sdk-runtime/src/drink.rs
 @@ -0,0 +1,162 @@
@@ -218,10 +218,10 @@ index 0000000..01709e5
 +        }
 +        let motion = if party::member(actor).is_some_and(|m| m.role.controlled()) {
 +            let motion = steer(actor, frames);
-+            if motion != NONE && action::current(actor) == FLEX && action::phase(actor) != 0 {
++            if motion.is_some() && action::current(actor) == FLEX && action::phase(actor) != 0 {
 +                set(actor, FLAGS, read::<u8>(actor, FLAGS) | ENDED);
 +            }
-+            motion
++            motion.unwrap_or(NONE)
 +        } else {
 +            // Another player's hunter: its legs follow the pace of its position, which comes in
 +            // uneven steps, so a run only ends when it stops.
@@ -236,21 +236,21 @@ index 0000000..01709e5
 +    });
 +}
 +
-+/// Turn toward the stick. No step at a ledge: GU's drop would cut the drink.
-+unsafe fn steer(actor: u32, frames: f32) -> u32 {
++/// Turn toward the stick; `None` at rest. No step at a ledge: GU's drop would cut the drink.
++unsafe fn steer(actor: u32, frames: f32) -> Option<u32> {
 +    unsafe {
 +        let stick = gu!(0x27e608, actor, 0);
 +        if stick == 0 {
-+            return NONE;
++            return None;
 +        }
 +        let turn = gu!(0x27f678, actor).wrapping_sub(read::<u32>(actor, 4076)) as i16;
 +        let most = (1280. * frames) as i32;
 +        movement::turn(actor, i32::from(turn).clamp(-most, most) as u16);
-+        match (gu!(0x2a8458, actor), stick) {
++        Some(match (gu!(0x2a8458, actor), stick) {
 +            (1, _) => NONE,
 +            (_, 1) => WALK,
 +            _ => RUN,
-+        }
++        })
 +    }
 +}
 +
@@ -9558,6 +9558,107 @@ index c24120a..d8ed149 100644
                  .flatten()
          })
  }
+diff --git a/plugins/mhgu-sdk-runtime/src/weapon/resource.rs b/plugins/mhgu-sdk-runtime/src/weapon/resource.rs
+index 61e30c9..d19d916 100644
+--- a/plugins/mhgu-sdk-runtime/src/weapon/resource.rs
++++ b/plugins/mhgu-sdk-runtime/src/weapon/resource.rs
+@@ -4,7 +4,18 @@ use alloc::collections::BTreeMap;
+ use core::{ffi::CStr, sync::atomic::Ordering};
+ use mhgu_sdk::sync::Shared;
+ 
+-static RESOURCES: Shared<BTreeMap<(u32, &'static CStr), u32>> = Shared::new(BTreeMap::new());
++/// Each resource and how many times it was found failed and still loading.
++type Kept = (u32, u8, u16);
++static RESOURCES: Shared<BTreeMap<(u32, &'static CStr), Kept>> = Shared::new(BTreeMap::new());
++
++/// A failure may pass: an archive can say it is ready before its model can be found, and GU then
++/// looks for a loose file that is not there. Asked about each frame, a failed resource is loaded
++/// again every 16th time and only counts as missing after 10 loads.
++const EACH: u8 = 16;
++const GIVE_UP: u8 = 160;
++/// Still loading after this many questions counts as missing until it is ready: the loading
++/// screen waits for a hunter's weapon.
++const LATE: u16 = 900;
+ 
+ unsafe fn read(addr: u32) -> u32 {
+     unsafe { (addr as *const u32).read_unaligned() }
+@@ -28,8 +39,7 @@ pub(crate) fn request(kind: u32, path: &'static CStr) -> Load {
+ }
+ 
+ pub(super) fn cached_ready(kind: u32, path: &'static CStr) -> Option<u32> {
+-    let ptr = RESOURCES.with(|r| r.get(&(kind, path)).copied())?;
+-    match status(ptr) {
++    match RESOURCES.with(|r| r.get(&(kind, path)).map(|kept| status(kept.0)))? {
+         Load::Ready(ptr) => Some(ptr),
+         _ => None,
+     }
+@@ -41,9 +51,39 @@ pub(crate) fn request_async(kind: u32, path: &'static CStr) -> Load {
+ 
+ fn request_with_mode(kind: u32, path: &'static CStr, mode: u32) -> Load {
+     let base = forge::mem::text_addr();
+-    let cached = RESOURCES.with(|r| r.get(&(kind, path)).copied());
++    let mut failed = 0;
++    let cached = RESOURCES.with(|r| {
++        let (ptr, failures, waits) = r.get_mut(&(kind, path))?;
++        match status(*ptr) {
++            Load::Missing if *failures < GIVE_UP => {
++                *failures += 1;
++                if *failures % EACH != 0 {
++                    return Some(Load::Pending);
++                }
++            }
++            Load::Pending => {
++                *waits = waits.saturating_add(1);
++                if *waits < LATE {
++                    return Some(Load::Pending);
++                }
++                if *waits == LATE {
++                    forge::log::prelude::warn!("[mhgu-sdk] {path:?} is still loading");
++                }
++                return Some(Load::Missing);
++            }
++            state => return Some(state),
++        }
++        failed = *failures;
++        if failed == EACH {
++            forge::log::prelude::warn!("[mhgu-sdk] {path:?} failed to load: asking again");
++        }
++        // SAFETY: this map holds the reference it releases, and nobody was given a failed one.
++        unsafe { gu!(0x887660, *ptr) };
++        r.remove(&(kind, path));
++        None
++    });
+     let ptr = match cached {
+-        Some(ptr) => ptr,
++        Some(state) => return state,
+         None => unsafe {
+             let manager = read(base + 0x2126a64);
+             if manager == 0 {
+@@ -57,8 +97,10 @@ fn request_with_mode(kind: u32, path: &'static CStr, mode: u32) -> Load {
+             }
+             // Keep the resource alive while native objects can use it.
+             let (kept, duplicate) = RESOURCES.with(|r| match r.entry((kind, path)) {
+-                alloc::collections::btree_map::Entry::Vacant(slot) => (*slot.insert(ptr), false),
+-                alloc::collections::btree_map::Entry::Occupied(slot) => (*slot.get(), true),
++                alloc::collections::btree_map::Entry::Vacant(slot) => {
++                    (slot.insert((ptr, failed, 0)).0, false)
++                }
++                alloc::collections::btree_map::Entry::Occupied(slot) => (slot.get().0, true),
+             });
+             if duplicate {
+                 gu!(0x887660, ptr);
+@@ -66,7 +108,10 @@ fn request_with_mode(kind: u32, path: &'static CStr, mode: u32) -> Load {
+             kept
+         },
+     };
+-    status(ptr)
++    match status(ptr) {
++        Load::Missing => Load::Pending,
++        state => state,
++    }
+ }
+ 
+ fn status(ptr: u32) -> Load {
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/skills.rs b/plugins/mhgu-sdk-runtime/src/weapon/skills.rs
 new file mode 100644
 index 0000000..1b48da7
@@ -10723,7 +10824,7 @@ index fbec93a..fd227eb 100644
 -| GU 材质 | `mrl::encode_stage` 写入受光 `MaterialStd`（`0x5fb0ebe4`）、无光照 `MaterialConstant`（`0x23823d1b`）及混合、深度与光栅化状态。`StageUvAnim` 写入 MRL v0x22 的 `CBMaterial`（`0x6c801214`，`target = 0x85008d01`）UV 动画 |
 +The formats are those of [mhfz-resource](../mhfz-resource/README.md) and [mhgu-resource](../../crates/mhgu-resource).
 diff --git a/tools/mhfz-stage-port/src/main.rs b/tools/mhfz-stage-port/src/main.rs
-index 6e35653..5b1c6db 100644
+index 6e35653..92854f6 100644
 --- a/tools/mhfz-stage-port/src/main.rs
 +++ b/tools/mhfz-stage-port/src/main.rs
 @@ -1,15 +1,16 @@
@@ -10748,7 +10849,7 @@ index 6e35653..5b1c6db 100644
      image as mhf_image,
      stage::{NsoArchive, NsoMeta, NsoPlacement, NsoSubObject, StagePac, read_map_txb_png},
  };
-@@ -39,14 +40,264 @@ use std::{
+@@ -39,14 +40,265 @@ use std::{
  
  const LANGUAGES: [&str; 7] = ["eng", "fre", "ger", "ita", "spa", "chS", "chT"];
  
@@ -10900,7 +11001,8 @@ index 6e35653..5b1c6db 100644
 +/// `st245` and `st246`.
 +const GREAT_FOREST_PEAK: Layout = Layout {
 +    shift: [[-10700.0, 0.0, -10000.0], [-10300.0, -653.0, -11300.0]],
-+    spawn: [([11120.0, 9900.0], 0x8000), ([12500.0, 12700.0], 0xA000)],
++    // Into the camp, not towards the way out: the Felynes' cart drops the hunter some 700 ahead.
++    spawn: [([10700.0, 9380.0], 0x0000), ([12500.0, 12700.0], 0xA000)],
 +    bed: ([11347.0, 10200.0], 0x4000),
 +    supply_box: [10890.0, 10160.0],
 +    delivery_box: [10530.0, 9632.0],
@@ -11020,7 +11122,7 @@ index 6e35653..5b1c6db 100644
  const MINIMAP_HALF_SPAN: i16 = 10000;
  const OVERVIEW_HALF_SPAN: f32 = 15000.0;
  
-@@ -67,23 +318,6 @@ const EMPTY_PEL: [u8; 20] = [
+@@ -67,23 +319,6 @@ const EMPTY_PEL: [u8; 20] = [
      b'P', b'E', b'L', 0, 0x0f, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
  ];
  
@@ -11044,7 +11146,7 @@ index 6e35653..5b1c6db 100644
  #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
  struct MatKey {
      nso_id: u32,
-@@ -147,9 +381,21 @@ fn sub_object_transform(
+@@ -147,9 +382,21 @@ fn sub_object_transform(
      area_shift: [f32; 3],
  ) -> (Mat4, Mat3) {
      let scl = Vec3::new(
@@ -11069,7 +11171,7 @@ index 6e35653..5b1c6db 100644
      );
      let rot = Mat4::from_euler(
          EulerRot::ZYX,
-@@ -161,9 +407,21 @@ fn sub_object_transform(
+@@ -161,9 +408,21 @@ fn sub_object_transform(
  
      let inst = if let Some(p) = placement {
          let iscl = Vec3::new(
@@ -11094,7 +11196,7 @@ index 6e35653..5b1c6db 100644
          );
          Mat4::from_translation(Vec3::from_array(p.pos)) * Mat4::from_scale(iscl)
      } else {
-@@ -190,8 +448,7 @@ fn classify_blend_and_lighting(
+@@ -190,8 +449,7 @@ fn classify_blend_and_lighting(
          return (StageBlendMode::Opaque, true, true, false);
      }
      let is_additive = sub.is_additive_override()
@@ -11104,7 +11206,7 @@ index 6e35653..5b1c6db 100644
      let blend = if is_additive {
          StageBlendMode::Additive
      } else if is_water_scroll
-@@ -353,8 +610,16 @@ fn extrude_hull_outward_walls(hull: &[[f32; 2]], y_bot: f32, y_top: f32) -> Vec<
+@@ -353,8 +611,16 @@ fn extrude_hull_outward_walls(hull: &[[f32; 2]], y_bot: f32, y_top: f32) -> Vec<
          } else {
              (p0, p1)
          };
@@ -11123,7 +11225,7 @@ index 6e35653..5b1c6db 100644
      }
      walls
  }
-@@ -438,9 +703,7 @@ fn patch_koware_sdl_template(
+@@ -438,9 +704,7 @@ fn patch_koware_sdl_template(
      write_u32s(&mut data, 2592, &[u32::from(area_idx), u32::from(area_idx)]); // mSdlSeReqArea
  
      let short_name = format!("m{map_id:02}a{area_idx:02}d-k{k:02}m01");
@@ -11134,7 +11236,7 @@ index 6e35653..5b1c6db 100644
      data = retarget_fixed_ascii(
          data,
          &[
-@@ -600,7 +863,10 @@ fn build_area_collisions(
+@@ -600,7 +864,10 @@ fn build_area_collisions(
          raw_walkable.push(v);
          raw_ground.push((v, stage_index));
      }
@@ -11146,7 +11248,7 @@ index 6e35653..5b1c6db 100644
  
      let mut wall_tris = Vec::new();
      let mut barrier_wall_tris = Vec::new();
-@@ -632,7 +898,10 @@ fn build_area_collisions(
+@@ -632,7 +899,10 @@ fn build_area_collisions(
          });
      }
      let destructibles = extract_nso_destructible_obstacles(pac, shift)?;
@@ -11158,7 +11260,7 @@ index 6e35653..5b1c6db 100644
  
      // Keep destructible obstacle interiors walkable in `playable_grid` and `ground_sbc` so
      // hunters and monsters can traverse the footprint once `uKowareObj` disables SBC group `k`.
-@@ -667,8 +936,10 @@ fn build_area_collisions(
+@@ -667,8 +937,10 @@ fn build_area_collisions(
      );
      cam_tris.extend(cam_wall_tris);
  
@@ -11171,7 +11273,7 @@ index 6e35653..5b1c6db 100644
      for obs in &destructibles {
          let mut ow = Vec::new();
          let mut oc = Vec::new();
-@@ -967,11 +1238,7 @@ fn resolve_cloud_dome_scroll_strips<'a>(
+@@ -967,11 +1239,7 @@ fn resolve_cloud_dome_scroll_strips<'a>(
                  dphi += std::f32::consts::TAU;
              }
              let du = uv1[0] - uv0[0];
@@ -11184,7 +11286,7 @@ index 6e35653..5b1c6db 100644
                  continue;
              }
              let slope = du / dphi;
-@@ -1073,6 +1340,7 @@ fn convert_stage_area_visuals(
+@@ -1073,6 +1341,7 @@ fn convert_stage_area_visuals(
      map_id: u8,
      area_idx: u8,
      shift: [f32; 3],
@@ -11192,7 +11294,7 @@ index 6e35653..5b1c6db 100644
      mrl_templates: &[&[u8]],
  ) -> Result<Vec<Asset>> {
      let prefix = format!("stage\\m{map_id:02}d\\m{map_id:02}a{area_idx:02}d");
-@@ -1084,6 +1352,7 @@ fn convert_stage_area_visuals(
+@@ -1084,6 +1353,7 @@ fn convert_stage_area_visuals(
          &stem,
          &stem,
          shift,
@@ -11200,7 +11302,7 @@ index 6e35653..5b1c6db 100644
          mrl_templates,
          |_, nso| !nso.has_chunk_type(13),
      )
-@@ -1108,7 +1377,11 @@ fn convert_stage_area_destructibles(
+@@ -1108,7 +1378,11 @@ fn convert_stage_area_destructibles(
          let tex_stem = format!("m{map_id:02}a{area_idx:02}d-k{k:02}");
          // Author the breakable prop MOD in local coordinates around its XZ center so `uKowareModel`
          // places it at `mPos[0] = [cx, 0, cz]` and drops it to `[cx, -2000, cz]` on break.
@@ -11213,7 +11315,7 @@ index 6e35653..5b1c6db 100644
          let prop_assets = convert_nso_visual_subset(
              pac,
              area_idx,
-@@ -1116,6 +1389,7 @@ fn convert_stage_area_destructibles(
+@@ -1116,6 +1390,7 @@ fn convert_stage_area_destructibles(
              &model_stem,
              &tex_stem,
              local_shift,
@@ -11221,7 +11323,7 @@ index 6e35653..5b1c6db 100644
              mrl_templates,
              |nso_id, _| nso_id == obs.nso_id,
          )?;
-@@ -1144,12 +1418,20 @@ fn convert_nso_visual_subset<F>(
+@@ -1144,12 +1419,20 @@ fn convert_nso_visual_subset<F>(
      model_stem: &str,
      tex_stem: &str,
      shift: [f32; 3],
@@ -11242,7 +11344,7 @@ index 6e35653..5b1c6db 100644
      let bundle = pac
          .nso_bundle
          .as_ref()
-@@ -1203,10 +1485,9 @@ where
+@@ -1203,10 +1486,9 @@ where
              }
              // MHF-Z stores 6 weather/time-of-day sky systems in one NSO; evaluate Slot 1 (Daytime)
              // so sunset, night, storm, and grey fallback sky domes stay hidden (`alpha == 0`).
@@ -11256,7 +11358,7 @@ index 6e35653..5b1c6db 100644
              if color_tint[3] == 0 {
                  continue;
              }
-@@ -1281,7 +1562,7 @@ where
+@@ -1281,7 +1563,7 @@ where
                          .map(|&c| [c[0] / 255.0, c[1] / 255.0, c[2] / 255.0, c[3] / 255.0])
                          .unwrap_or([1.0; 4])
                  };
@@ -11265,7 +11367,7 @@ index 6e35653..5b1c6db 100644
                      raw_rgba[0] * tint_f[0],
                      raw_rgba[1] * tint_f[1],
                      raw_rgba[2] * tint_f[2],
-@@ -1291,6 +1572,9 @@ where
+@@ -1291,6 +1573,9 @@ where
                  if faded {
                      verts_have_alpha_fade = true;
                  } else {
@@ -11275,7 +11377,7 @@ index 6e35653..5b1c6db 100644
                      opaque_verts += 1;
                  }
                  vert_faded.push(faded);
-@@ -1308,8 +1592,7 @@ where
+@@ -1308,8 +1593,7 @@ where
              if sub.is_uv_flipbook() && sub.has_transform_track() {
                  continue;
              }
@@ -11285,7 +11387,7 @@ index 6e35653..5b1c6db 100644
              {
                  continue;
              }
-@@ -1329,9 +1612,7 @@ where
+@@ -1329,9 +1613,7 @@ where
                      bmax = bmax.max(wp);
                      let wn = normals
                          .and_then(|ns| ns.get(vi))
@@ -11296,7 +11398,7 @@ index 6e35653..5b1c6db 100644
                          .unwrap_or(Vec3::Y);
                      let src = &vertices[vi];
                      vertices.push(StageVertex {
-@@ -1350,8 +1631,8 @@ where
+@@ -1350,8 +1632,8 @@ where
              } else {
                  0.0
              };
@@ -11307,7 +11409,7 @@ index 6e35653..5b1c6db 100644
              let is_base_sky_dome = !is_near_ground_or_prop
                  && max_span_xz > 50000.0
                  && !verts_have_alpha_fade
-@@ -1424,6 +1705,8 @@ where
+@@ -1424,6 +1706,8 @@ where
              let mut opaque_unlit = false;
              let mut trans_strips: BTreeMap<u32, Vec<u16>> = BTreeMap::new();
              let mut trans_unlit = false;
@@ -11316,7 +11418,7 @@ index 6e35653..5b1c6db 100644
              let mut ordinal = 0usize;
  
              for g in &faces.groups {
-@@ -1443,6 +1726,33 @@ where
+@@ -1443,6 +1727,33 @@ where
                      if strip.indices.len() < 3 {
                          continue;
                      }
@@ -11350,7 +11452,7 @@ index 6e35653..5b1c6db 100644
  
                      let (albedo_slot, has_cutout, has_soft, has_soft_foam) = match fmod_mats
                          .get(fmod_mat as usize)
-@@ -1577,7 +1887,10 @@ where
+@@ -1577,7 +1888,10 @@ where
          }
      }
  
@@ -11362,7 +11464,7 @@ index 6e35653..5b1c6db 100644
      tiered_groups.sort_by_key(|(tier, _)| *tier);
      let groups: Vec<StageMeshGroup> = tiered_groups.into_iter().map(|(_, g)| g).collect();
  
-@@ -1611,35 +1924,25 @@ where
+@@ -1611,35 +1925,26 @@ where
      Ok(assets)
  }
  
@@ -11394,13 +11496,14 @@ index 6e35653..5b1c6db 100644
 -    let exit_nx = 0.9657f32;
 -    let exit_nz = -0.2598f32;
 +    // Area 0, the camp: every spot is snapped to the floor, so the game finds the hunter standing there.
-+    // The way out is four overlapping walk-in cylinders across the west corridor.
++    // The way out is four overlapping walk-in cylinders; a narrow one gets small ones.
 +    let [camp_shift, arena_shift] = layout.shift;
 +    let spot = |[x, z]: [f32; 2], label: &str| -> Result<[f32; 3]> {
 +        let y = snap_floor_y(&camp.ground_hits, x, z, label)?;
 +        Ok(shift_pos([x, y, z], camp_shift))
 +    };
 +    let [exit_p0, exit_p1, [exit_nx, exit_nz]] = layout.exit;
++    let width = (exit_p1[0] - exit_p0[0]).hypot(exit_p1[1] - exit_p0[1]);
      let mut area_moves = Vec::with_capacity(4);
      for u in [0.125f32, 0.375, 0.625, 0.875] {
          let px = exit_p0[0] + (exit_p1[0] - exit_p0[0]) * u;
@@ -11411,14 +11514,15 @@ index 6e35653..5b1c6db 100644
              px + 150.0 * exit_nx,
              pz + 150.0 * exit_nz,
              "camp corridor exit",
-@@ -1648,15 +1951,16 @@ fn build_ancient_ruins_sis(
+@@ -1648,15 +1953,16 @@ fn build_ancient_ruins_sis(
              1,
              shift_pos(
                  [px + 200.0 * exit_nx, y_exit, pz + 200.0 * exit_nz],
 -                A00_SHIFT,
 +                camp_shift,
              ),
-             520.0,
+-            520.0,
++            width.min(520.0),
              800.0,
          ));
      }
@@ -11431,7 +11535,7 @@ index 6e35653..5b1c6db 100644
  
      let sis_a00 = StageInfoSet {
          default_spawn: SiSpawn {
-@@ -1667,21 +1971,21 @@ fn build_ancient_ruins_sis(
+@@ -1667,21 +1973,21 @@ fn build_ancient_ruins_sis(
          acts: vec![
              SiActCylinder::new(
                  ActKind::Bed,
@@ -11457,7 +11561,7 @@ index 6e35653..5b1c6db 100644
                  0x0000,
                  280.0,
                  300.0,
-@@ -1695,12 +1999,17 @@ fn build_ancient_ruins_sis(
+@@ -1695,12 +2001,17 @@ fn build_ancient_ruins_sis(
          sun_shades: Vec::new(),
      };
  
@@ -11480,7 +11584,7 @@ index 6e35653..5b1c6db 100644
  
      let sis_a01 = StageInfoSet {
          default_spawn: SiSpawn {
-@@ -1720,6 +2029,67 @@ fn build_ancient_ruins_sis(
+@@ -1720,6 +2031,67 @@ fn build_ancient_ruins_sis(
      Ok((sis_a00, sis_a01))
  }
  
@@ -11548,7 +11652,7 @@ index 6e35653..5b1c6db 100644
  const PLAYABLE_GRID_RES: usize = 512;
  const PLAYABLE_GRID_HALF_SPAN: f32 = 10000.0;
  
-@@ -1731,10 +2101,7 @@ impl PlayableGrid {
+@@ -1731,10 +2103,7 @@ impl PlayableGrid {
      fn contains_world(&self, wx: f32, wz: f32) -> bool {
          let gx = ((wx / PLAYABLE_GRID_HALF_SPAN) * 0.5 + 0.5) * (PLAYABLE_GRID_RES as f32);
          let gz = ((wz / PLAYABLE_GRID_HALF_SPAN) * 0.5 + 0.5) * (PLAYABLE_GRID_RES as f32);
@@ -11560,7 +11664,7 @@ index 6e35653..5b1c6db 100644
          {
              return false;
          }
-@@ -1786,12 +2153,10 @@ impl PlayableGrid {
+@@ -1786,12 +2155,10 @@ impl PlayableGrid {
              ],
          ];
          samples.into_iter().any(|p| {
@@ -11577,7 +11681,7 @@ index 6e35653..5b1c6db 100644
              for dz in -2isize..=2 {
                  for dx in -2isize..=2 {
                      let nx = gx + dx;
-@@ -1936,7 +2301,10 @@ fn build_playable_floor_grid(
+@@ -1936,7 +2303,10 @@ fn build_playable_floor_grid(
              break;
          }
      }
@@ -11589,7 +11693,7 @@ index 6e35653..5b1c6db 100644
  
      while let Some((cx, cy)) = queue.pop_front() {
          for (dx, dy) in [(-1isize, 0isize), (1, 0), (0, -1), (0, 1)] {
-@@ -1977,7 +2345,7 @@ fn build_playable_floor_grid(
+@@ -1977,7 +2347,7 @@ fn build_playable_floor_grid(
      Ok(PlayableGrid { mask })
  }
  
@@ -11598,7 +11702,7 @@ index 6e35653..5b1c6db 100644
  #[derive(Clone, Copy, Debug)]
  struct PixelBounds {
      min_x: f32,
-@@ -1994,16 +2362,20 @@ impl PixelBounds {
+@@ -1994,16 +2364,20 @@ impl PixelBounds {
          (self.max_y - self.min_y).max(1.0)
      }
      fn center(self) -> (f32, f32) {
@@ -11622,7 +11726,7 @@ index 6e35653..5b1c6db 100644
          img.width,
          img.height
      );
-@@ -2019,19 +2391,22 @@ fn extract_ancient_ruins_map_regions(
+@@ -2019,19 +2393,22 @@ fn extract_ancient_ruins_map_regions(
      for y in 0..img.height {
          for x in 0..img.width {
              let i = ((y * img.width + x) * 4) as usize;
@@ -11650,7 +11754,7 @@ index 6e35653..5b1c6db 100644
                  a0_min_x = a0_min_x.min(x);
                  a0_max_x = a0_max_x.max(x);
                  a0_min_y = a0_min_y.min(y);
-@@ -2041,7 +2416,7 @@ fn extract_ancient_ruins_map_regions(
+@@ -2041,7 +2418,7 @@ fn extract_ancient_ruins_map_regions(
      }
      ensure!(
          a1_min_x <= a1_max_x && a0_min_x <= a0_max_x,
@@ -11659,7 +11763,7 @@ index 6e35653..5b1c6db 100644
      );
      Ok((
          PixelBounds {
-@@ -2184,7 +2559,10 @@ fn hide_sanctuary_gui_highlight(gui: &mut [u8], expected_size: [f32; 2]) -> Resu
+@@ -2184,7 +2561,10 @@ fn hide_sanctuary_gui_highlight(gui: &mut [u8], expected_size: [f32; 2]) -> Resu
      );
      let sbase = u32::from_le_bytes(gui[0x104..0x108].try_into()?) as usize;
      let p_vec = u32::from_le_bytes(gui[0x114..0x118].try_into()?) as usize;
@@ -11671,7 +11775,7 @@ index 6e35653..5b1c6db 100644
  
      let mut pattern = [0u8; 32];
      for (i, f) in [
-@@ -2254,18 +2632,359 @@ fn write_arc(path: &Path, assets: &[Asset]) -> Result<()> {
+@@ -2254,18 +2634,359 @@ fn write_arc(path: &Path, assets: &[Asset]) -> Result<()> {
      Ok(())
  }
  
@@ -12040,7 +12144,7 @@ index 6e35653..5b1c6db 100644
      let m16_a00_arc = read_arc(&native.join("arc/stage/m16d/a00.arc"))?;
      let m02_a00_arc = read_arc(&native.join("arc/stage/m02d/a00.arc"))?;
      let m16_mrl = m16_a00_arc
-@@ -2282,39 +3001,25 @@ fn main() -> Result<()> {
+@@ -2282,39 +3003,25 @@ fn main() -> Result<()> {
          .clone();
      let mrl_templates: [&[u8]; 2] = [&m16_mrl, &m02_mrl];
  
@@ -12092,7 +12196,7 @@ index 6e35653..5b1c6db 100644
                  out_assets.push(a);
              }
          }
-@@ -2329,7 +3034,7 @@ fn main() -> Result<()> {
+@@ -2329,7 +3036,7 @@ fn main() -> Result<()> {
              }
          }
          write_arc(
@@ -12101,7 +12205,7 @@ index 6e35653..5b1c6db 100644
              &out_assets,
          )?;
      }
-@@ -2357,13 +3062,13 @@ fn main() -> Result<()> {
+@@ -2357,13 +3064,13 @@ fn main() -> Result<()> {
              out_assets.push(a);
          }
  
@@ -12118,7 +12222,7 @@ index 6e35653..5b1c6db 100644
                  &mrl_templates,
                  &koware_sdl_template,
                  sync_start,
-@@ -2373,101 +3078,42 @@ fn main() -> Result<()> {
+@@ -2373,101 +3080,42 @@ fn main() -> Result<()> {
          }
  
          write_arc(
@@ -12238,7 +12342,7 @@ index 6e35653..5b1c6db 100644
          };
          let set_item_data = SetItemData::camp_and_arenas(2, false);
  
-@@ -2480,28 +3126,19 @@ fn main() -> Result<()> {
+@@ -2480,28 +3128,19 @@ fn main() -> Result<()> {
              }
              let new_path = rename_stage_path(&a.name, map_id);
              let is_a00 = new_path.contains(&format!("m{map_id:02}a00"));
@@ -12274,7 +12378,7 @@ index 6e35653..5b1c6db 100644
                      };
                  }
                  AREA_INFO => {
-@@ -2539,93 +3176,20 @@ fn main() -> Result<()> {
+@@ -2539,93 +3178,20 @@ fn main() -> Result<()> {
              });
          }
          write_arc(
@@ -12372,7 +12476,7 @@ index 6e35653..5b1c6db 100644
                  } else if a.kind == GUI_RESOURCE && a.name.contains("map16dn") {
                      let mut gui = retarget_fixed_ascii(
                          std::mem::take(&mut a.data),
-@@ -2641,17 +3205,18 @@ fn main() -> Result<()> {
+@@ -2641,17 +3207,18 @@ fn main() -> Result<()> {
                  a.name = rename_stage_path(&a.name, map_id);
              }
              write_arc(
@@ -12394,7 +12498,7 @@ index 6e35653..5b1c6db 100644
                  let target_area_tag = format!("m{map_id:02}a{area_idx:02}dn");
                  let mut assets: Vec<Asset> = template_assets
                      .iter()
-@@ -2682,7 +3247,7 @@ fn main() -> Result<()> {
+@@ -2682,7 +3249,7 @@ fn main() -> Result<()> {
                      }
                  }
                  write_arc(
@@ -12403,7 +12507,7 @@ index 6e35653..5b1c6db 100644
                          "{lang}/arc/stage/mapUI/m{map_id:02}d/a{area_idx:02}_ui_{lang}.arc"
                      )),
                      &assets,
-@@ -2691,9 +3256,39 @@ fn main() -> Result<()> {
+@@ -2691,9 +3258,39 @@ fn main() -> Result<()> {
          }
      }
  
@@ -12445,7 +12549,7 @@ index 6e35653..5b1c6db 100644
      Ok(())
  }
  
-@@ -2705,8 +3300,16 @@ mod tests {
+@@ -2705,8 +3302,16 @@ mod tests {
      fn floor_flood_fill_stops_at_waist_walls_and_resamples_map_cleanly() {
          // Huge outer floor [-9000..9000]^2 enclosed by a waist-height box wall [-2000..2000]^2.
          let floor = [
@@ -12464,7 +12568,7 @@ index 6e35653..5b1c6db 100644
          ];
          let wall_seg = |x0: f32, z0: f32, x1: f32, z1: f32| -> [[[f32; 3]; 3]; 2] {
              [
-@@ -2724,7 +3327,10 @@ mod tests {
+@@ -2724,7 +3329,10 @@ mod tests {
          assert!(grid.contains_world(0.0, 0.0));
          assert!(!grid.contains_world(-6000.0, -6000.0));
          let wb = grid.world_bounds();
@@ -12476,7 +12580,7 @@ index 6e35653..5b1c6db 100644
          assert!(grid.overlaps_ground_triangle(&[
              [-100.0, 0.0, -100.0],
              [100.0, 0.0, -100.0],
-@@ -2746,15 +3352,15 @@ mod tests {
+@@ -2746,15 +3354,15 @@ mod tests {
              [0.0, -2000.0, 100.0],
          ]));
  
@@ -12497,7 +12601,7 @@ index 6e35653..5b1c6db 100644
                  }
              }
          }
-@@ -2763,21 +3369,16 @@ mod tests {
+@@ -2763,21 +3371,16 @@ mod tests {
              height: 256,
              rgba,
          };
@@ -12527,7 +12631,7 @@ index 6e35653..5b1c6db 100644
          assert_eq!(&resampled[0..4], &[0, 0, 0, 0]);
          assert!((OVERVIEW_PX_PER_UNIT - 128.0 / 15000.0).abs() < 1e-7);
  
-@@ -2825,9 +3426,13 @@ mod tests {
+@@ -2825,9 +3428,13 @@ mod tests {
              let e1 = Vec3::from_array(v[1]) - Vec3::from_array(v[0]);
              let e2 = Vec3::from_array(v[2]) - Vec3::from_array(v[0]);
              let n = e1.cross(e2);
@@ -12543,7 +12647,7 @@ index 6e35653..5b1c6db 100644
          }
  
          let dummy_sub = |flags: u32, alpha_ref: u8| NsoSubObject {
-@@ -2855,24 +3460,64 @@ mod tests {
+@@ -2855,24 +3462,64 @@ mod tests {
  
          // Base vertex-colored sky dome stays opaque unlit with depth write enabled.
          assert_eq!(
@@ -12612,7 +12716,7 @@ index 6e35653..5b1c6db 100644
              (StageBlendMode::Cutout, false, true, true)
          );
          // Additive render state (`src_blend == 1 && dest_blend == 1 && blend_op == 0`) encodes Additive.
-@@ -2880,7 +3525,17 @@ mod tests {
+@@ -2880,7 +3527,17 @@ mod tests {
          add_rw.src_blend = 1;
          add_rw.dest_blend = 1;
          assert_eq!(
@@ -12631,7 +12735,7 @@ index 6e35653..5b1c6db 100644
              (StageBlendMode::Additive, true, true, true)
          );
      }
-@@ -3075,4 +3730,19 @@ mod tests {
+@@ -3075,4 +3732,19 @@ mod tests {
          };
          assert_ne!(k0, k1);
      }
