@@ -4230,7 +4230,7 @@ index 0000000..74f02c3
 +    CODES[language()]
 +}
 diff --git a/plugins/mhgu-sdk-runtime/src/monster.rs b/plugins/mhgu-sdk-runtime/src/monster.rs
-index e7c040e..17f65bb 100644
+index e7c040e..cf35a57 100644
 --- a/plugins/mhgu-sdk-runtime/src/monster.rs
 +++ b/plugins/mhgu-sdk-runtime/src/monster.rs
 @@ -8,6 +8,7 @@ use core::{
@@ -4241,7 +4241,31 @@ index e7c040e..17f65bb 100644
      monster::{
          ActionDecision, ActionId, BehaviorEvent, MonsterKind, MonsterSelector, TransitionMode,
          behavior::{
-@@ -661,6 +662,117 @@ unsafe fn action_dispatch(actor: u32, group: u32, slot: i32, mode: i32, extra: i
+@@ -30,6 +31,7 @@ use mhgu_sdk::{
+ };
+ 
+ pub(crate) mod damage;
++mod entrance;
+ pub(crate) mod network;
+ 
+ struct HookEntry {
+@@ -170,6 +172,7 @@ struct RegistryState {
+     effects: Vec<EffectEntry>,
+     middlewares: Vec<MiddlewareEntry>,
+     seen_actors: Vec<(u32, u8)>,
++    entrances: Vec<(u32, entrance::Entrance)>,
+     rng_state: u32,
+ }
+ 
+@@ -187,6 +190,7 @@ impl RegistryState {
+             effects: Vec::new(),
+             middlewares: Vec::new(),
+             seen_actors: Vec::new(),
++            entrances: Vec::new(),
+             rng_state: 0x1357_9bdf,
+         }
+     }
+@@ -661,6 +665,117 @@ unsafe fn action_dispatch(actor: u32, group: u32, slot: i32, mode: i32, extra: i
      }
  }
  
@@ -4359,7 +4383,7 @@ index e7c040e..17f65bb 100644
  // AD7B4 calls this once per enabled simulation frame after the actor is initialized.
  #[forge::hook(offset = 0xadb3c)]
  unsafe fn enemy_update(actor: u32) {
-@@ -690,6 +802,8 @@ unsafe fn enemy_update(actor: u32) {
+@@ -690,6 +805,8 @@ unsafe fn enemy_update(actor: u32) {
          is_new_actor = true;
      }
  
@@ -4368,7 +4392,24 @@ index e7c040e..17f65bb 100644
      if let Some(hooks) = state.match_hooks(&ctx) {
          if let Some(from) = area_changed_from {
              if let Some(on_event) = hooks.on_event {
-@@ -854,14 +968,16 @@ unsafe fn enemy_cmd_tables(actor: u32) -> u32 {
+@@ -713,7 +830,16 @@ unsafe fn enemy_update(actor: u32) {
+ 
+         if let Some(on_tick) = hooks.on_action_tick {
+             let current = ctx.current_action();
++            let entering = ctx.entering_action();
+             unsafe { on_tick(&mut ctx, current) };
++            if let Some(way) = entrance::of(ctx.kind()) {
++                let known = state.entrances.iter().position(|(seen, _)| *seen == actor);
++                let at = known.unwrap_or_else(|| {
++                    state.entrances.push((actor, Default::default()));
++                    state.entrances.len() - 1
++                });
++                state.entrances[at].1.tick(&mut ctx, way, current, entering);
++            }
+         }
+     }
+ 
+@@ -854,14 +980,16 @@ unsafe fn enemy_cmd_tables(actor: u32) -> u32 {
      }
      let stem = if registered {
          format!("em{:03}_{:02}", ctx.kind().base_id(), ctx.kind().sub_id())
@@ -4389,7 +4430,15 @@ index e7c040e..17f65bb 100644
          return original;
      };
      let ptr = tables.as_ptr();
-@@ -1061,7 +1177,14 @@ unsafe fn reset_part(actor: u32, part: u32, reset: u32) -> u32 {
+@@ -1027,6 +1155,7 @@ unsafe fn enemy_dtor(actor: u32) -> i32 {
+     if on_game_thread() {
+         let state = unsafe { state_mut() };
+         state.seen_actors.retain(|(seen, _)| *seen != actor);
++        state.entrances.retain(|(seen, _)| *seen != actor);
+         state.actor_emc_bindings.retain(|b| b.actor != actor);
+         state.native_actors.remove(&actor);
+     }
+@@ -1061,7 +1190,14 @@ unsafe fn reset_part(actor: u32, part: u32, reset: u32) -> u32 {
  
  // GU 178B00 writes a per-hunter pending record after collision/guard checks.
  #[forge::hook(offset = 0x178b00)]
@@ -4405,7 +4454,7 @@ index e7c040e..17f65bb 100644
      // GU reaction 65 returns before initializing the pending record.
      let owner = unsafe {
          let monster_contact = *((hit_raw + 58) as *const u8) != 65
-@@ -1130,7 +1253,8 @@ static HIT_SERVICE: hit::Service = hit::Service {
+@@ -1130,7 +1266,8 @@ static HIT_SERVICE: hit::Service = hit::Service {
      register: register_hunter_hit,
  };
  
@@ -4415,7 +4464,7 @@ index e7c040e..17f65bb 100644
  static DAMAGE_INSTALLED: AtomicBool = AtomicBool::new(false);
  static ATTACK_BONUSES: Shared<BTreeMap<MonsterKind, AttackRateBonusFn>> =
      Shared::new(BTreeMap::new());
-@@ -1148,7 +1272,14 @@ unsafe fn credit_damage(actor: u32, kind: u32, slot: u32, amount: i32, mode: i32
+@@ -1148,7 +1285,14 @@ unsafe fn credit_damage(actor: u32, kind: u32, slot: u32, amount: i32, mode: i32
          && ctx.locally_owned()
          && let Some(callback) = DAMAGE_CREDITS.with(|handlers| handlers.get(&ctx.kind()).copied())
      {
@@ -4431,7 +4480,7 @@ index e7c040e..17f65bb 100644
      }
      result
  }
-@@ -1293,7 +1424,10 @@ unsafe extern "C" fn register_destroy_observer(callback: MonsterDestroyFn) -> bo
+@@ -1293,7 +1437,10 @@ unsafe extern "C" fn register_destroy_observer(callback: MonsterDestroyFn) -> bo
          return false;
      }
      DESTROY_OBSERVERS.with(|list| {
@@ -4443,7 +4492,7 @@ index e7c040e..17f65bb 100644
              list.push(callback);
          }
      });
-@@ -1334,6 +1468,7 @@ pub(super) fn install(base: u32) {
+@@ -1334,6 +1481,7 @@ pub(super) fn install(base: u32) {
      }
      forge::install_hook!(base, action_dispatch);
      forge::install_hook!(base, enemy_update);
@@ -4451,6 +4500,212 @@ index e7c040e..17f65bb 100644
      forge::install_hook!(base, enemy_cmd_tables);
      forge::install_hook!(base, emc_interpret);
      forge::install_hook!(base, enemy_dtor);
+diff --git a/plugins/mhgu-sdk-runtime/src/monster/entrance.rs b/plugins/mhgu-sdk-runtime/src/monster/entrance.rs
+new file mode 100644
+index 0000000..20f9af9
+--- /dev/null
++++ b/plugins/mhgu-sdk-runtime/src/monster/entrance.rs
+@@ -0,0 +1,200 @@
++//! What Voljang and Doragyurosu do in Frontier when they discover a hunter: turn to them and play
++//! one animation, before the first attack. Their plugins choose that attack in the same frame in
++//! which they see the hunter, so it is swapped here for the turn, and what follows it for the
++//! entrance. The player's files give both actions to the plugins (ZZF's tools/add_entrances.py).
++
++use mhgu_sdk::{
++    combat::collision::scene_frames,
++    geometry::{Angle, Bearing},
++    monster::{ActionId, MonsterKind, TransitionMode, context::MonsterContext},
++};
++
++const IDLE: ActionId = ActionId::new(3, 128); // of both plugins
++const REACTIONS: u8 = 10; // GU's groups from here on: hurt, caught, dead
++
++pub struct Way {
++    entrance: ActionId,
++    turn: Turn,
++    /// From this slot on, the plugin's actions that cannot wait: his collapse, landing.
++    urgent: u8,
++}
++
++enum Turn {
++    /// The plugin's own turn is Frontier's.
++    Plugin(ActionId),
++    /// Frontier's calm turn (1:0), which the plugin lacks: clip 6 to the left, 5 to the right.
++    Calm { left: ActionId, right: ActionId },
++}
++
++const VOLJANG: Way = Way {
++    entrance: ActionId::new(3, 164),
++    turn: Turn::Calm {
++        left: ActionId::new(3, 144),
++        right: ActionId::new(3, 153),
++    },
++    urgent: u8::MAX,
++};
++const DORAGYUROSU: Way = Way {
++    entrance: ActionId::new(3, 145),
++    turn: Turn::Plugin(ActionId::new(3, 129)),
++    urgent: 240,
++};
++
++pub fn of(kind: MonsterKind) -> Option<&'static Way> {
++    match kind.get() {
++        0x6f => Some(&VOLJANG),
++        0x96e => Some(&DORAGYUROSU),
++        _ => None,
++    }
++}
++
++#[derive(Default, PartialEq)]
++enum Stage {
++    #[default]
++    None,
++    Discovered,
++    Turning,
++    Entering,
++}
++
++#[derive(Default)]
++pub struct Entrance {
++    fighting: bool,
++    stage: Stage,
++    goal: Option<Angle>,
++    elapsed: f32,
++}
++
++// Frontier's calm turn: a quarter turn between frames 2 and 50, at the speed of its other moves.
++const SPEED: f32 = 0.8;
++const START: f32 = 2.;
++const END: f32 = 50.;
++const PER_FRAME: f32 = 16384. / (END - START);
++
++impl Entrance {
++    /// After the plugin's own tick: `before` is the action it ran, `entering` if it started then.
++    pub fn tick(
++        &mut self,
++        ctx: &mut MonsterContext<'_>,
++        way: &Way,
++        before: ActionId,
++        entering: bool,
++    ) {
++        if let Turn::Calm { left, right } = way.turn
++            && (before == left || before == right)
++        {
++            self.turn(ctx, entering);
++        } else if before != IDLE {
++            self.goal = None;
++        }
++        if !ctx.locally_owned() {
++            // Taking over a fight that another player's game ran is not a discovery.
++            self.fighting = true;
++            self.stage = Stage::None;
++            return;
++        }
++        let fighting = ctx.in_battle();
++        if !fighting {
++            self.stage = Stage::None;
++        } else if !self.fighting {
++            self.stage = Stage::Discovered;
++            self.goal = None;
++        }
++        self.fighting = fighting;
++        let action = ctx.current_action();
++        match self.stage {
++            Stage::None => {}
++            // His rage or his awakening go first: he is already fighting.
++            _ if ctx.is_enraged() || ctx.health().0 == 0 => self.stage = Stage::None,
++            _ if action.group == 3 && action.slot >= way.urgent => self.stage = Stage::None,
++            Stage::Discovered if before == IDLE && action != IDLE => {
++                if action.group < REACTIONS {
++                    self.stage = Stage::Turning;
++                    request(ctx, self.next_turn(ctx, way));
++                }
++            }
++            Stage::Discovered => {}
++            _ if action.group >= REACTIONS => self.stage = Stage::None,
++            Stage::Turning if action != IDLE && !way.turns(action) => {
++                let next = if matches!(way.turn, Turn::Calm { .. }) && !self.faces(ctx) {
++                    self.next_turn(ctx, way)
++                } else {
++                    self.stage = Stage::Entering;
++                    way.entrance
++                };
++                request(ctx, next);
++            }
++            Stage::Entering if action != way.entrance => {
++                // The plugin would go on with the attack that was swapped: let it choose again.
++                self.stage = Stage::None;
++                if action != IDLE {
++                    request(ctx, IDLE);
++                }
++            }
++            _ => {}
++        }
++    }
++
++    fn next_turn(&self, ctx: &MonsterContext<'_>, way: &Way) -> ActionId {
++        match way.turn {
++            Turn::Plugin(action) => action,
++            Turn::Calm { left, right } => {
++                let heading = Angle::from_units(ctx.yaw());
++                let delta = self
++                    .goal
++                    .or(bearing(ctx))
++                    .map_or(0, |to| heading.delta_to(to));
++                if delta >= 0 { left } else { right }
++            }
++        }
++    }
++
++    // Frontier turns again when a quarter turn was not enough, to where the hunter was at first.
++    fn faces(&self, ctx: &MonsterContext<'_>) -> bool {
++        let left = self
++            .goal
++            .map_or(0, |to| Angle::from_units(ctx.yaw()).delta_to(to));
++        f32::from(left).abs() <= 2. * SPEED * PER_FRAME
++    }
++
++    fn turn(&mut self, ctx: &mut MonsterContext<'_>, entering: bool) {
++        ctx.set_motion_speed(SPEED);
++        if entering {
++            self.goal = self.goal.or(bearing(ctx));
++            self.elapsed = 0.;
++            return;
++        }
++        let from = self.elapsed.max(START);
++        self.elapsed += scene_frames() * SPEED;
++        let frames = (self.elapsed.min(END) - from).max(0.);
++        if let Some(goal) = self.goal {
++            let heading = Angle::from_units(ctx.yaw());
++            ctx.set_yaw(heading.step_toward(goal, (frames * PER_FRAME) as u16));
++        }
++    }
++}
++
++impl Way {
++    fn turns(&self, action: ActionId) -> bool {
++        match self.turn {
++            Turn::Plugin(turn) => action == turn,
++            Turn::Calm { left, right } => action == left || action == right,
++        }
++    }
++}
++
++fn bearing(ctx: &MonsterContext<'_>) -> Option<Angle> {
++    let [x, _, z] = ctx.simulation_position();
++    let [to_x, _, to_z] = ctx.primary_target_position()?;
++    Some(Bearing::between_xz((x, z), (to_x, to_z)).yaw)
++}
++
++// As both plugins do: GU only sends the action to the other players in the normal mode.
++fn request(ctx: &mut MonsterContext<'_>, action: ActionId) {
++    let mode = if ctx.network_controller().is_some() {
++        TransitionMode::Normal
++    } else {
++        TransitionMode::Force
++    };
++    ctx.request_action(action, mode);
++}
 diff --git a/plugins/mhgu-sdk-runtime/src/monster_rewards/manifest.rs b/plugins/mhgu-sdk-runtime/src/monster_rewards/manifest.rs
 index 7ed7971..605b79b 100644
 --- a/plugins/mhgu-sdk-runtime/src/monster_rewards/manifest.rs
