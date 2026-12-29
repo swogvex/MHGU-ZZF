@@ -39,6 +39,8 @@ pub struct Raw {
     pub hanging: Vec<Hanging>,
     /// A joint of a weapon that follows another instead of the grip: both numbers.
     pub hung: Option<(u8, u8)>,
+    /// A weapon that keeps Frontier's own joints instead of `parts`: parent, place from it and rest place.
+    pub own: Vec<(Option<u8>, Mat4, Mat4)>,
     pub meshes: Vec<Mesh>,
     pub images: Vec<Image>,
 }
@@ -212,6 +214,7 @@ fn convert(name: &str, raw: Raw, glow: &[usize], game: &Game) -> Result<Vec<Asse
         parts,
         hanging,
         hung,
+        own,
         meshes,
         images,
     } = raw;
@@ -350,6 +353,20 @@ fn convert(name: &str, raw: Raw, glow: &[usize], game: &Game) -> Result<Vec<Asse
                     world: Mat4::from_translation(rest.into()),
                 };
                 (bone, id)
+            })
+            .unzip()
+    } else if !own.is_empty() {
+        own.into_iter()
+            .zip(0..)
+            .map(|((parent, local, world), id)| {
+                (
+                    Bone {
+                        parent,
+                        local,
+                        world,
+                    },
+                    id,
+                )
             })
             .unzip()
     } else {

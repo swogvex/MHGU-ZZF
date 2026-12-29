@@ -27,9 +27,9 @@
       "element": 8,
       "sound_request": 33,
       "sound_material": 0,
-      "archive": "arc\\weapon\\fr420\\one15227",
-      "model": "weapon\\fr420\\one15227",
-      "offhand_model": "weapon\\fr420\\sld15227",
+      "archive": "arc\\frontier\\ina_sns",
+      "model": "weapon\\inagami\\ina_sns",
+      "offhand_model": "weapon\\inagami\\ina_sns_off",
       "forge_recipe": {
         "materials": [
           [40002, 3],
@@ -164,9 +164,9 @@
       "element": 8,
       "sound_request": 39,
       "sound_material": 1,
-      "archive": "arc\\weapon\\fr420\\one15228",
-      "model": "weapon\\fr420\\one15228",
-      "offhand_model": "weapon\\fr420\\sld15228",
+      "archive": "arc\\frontier\\neg_sns",
+      "model": "weapon\\inagami\\neg_sns",
+      "offhand_model": "weapon\\inagami\\neg_sns_off",
       "forge_recipe": {
         "materials": [
           [40003, 3],

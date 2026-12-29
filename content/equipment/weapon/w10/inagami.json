@@ -26,9 +26,9 @@
       "price_change_level": 3,
       "sound_request": 123,
       "sound_material": 0,
-      "archive": "arc\\weapon\\fr420\\bow15231",
-      "model": "weapon\\fr420\\bow15231",
-      "offhand_model": "weapon\\fr420\\ya15231",
+      "archive": "arc\\frontier\\ina_bow",
+      "model": "weapon\\inagami\\ina_bow",
+      "offhand_model": "weapon\\inagami\\ina_bow_off",
       "forge_recipe": {
         "materials": [
           [40002, 3],
@@ -176,9 +176,9 @@
       "price_change_level": 3,
       "sound_request": 123,
       "sound_material": 0,
-      "archive": "arc\\weapon\\fr420\\bow15232",
-      "model": "weapon\\fr420\\bow15232",
-      "offhand_model": "weapon\\fr420\\ya15232",
+      "archive": "arc\\frontier\\neg_bow",
+      "model": "weapon\\inagami\\neg_bow",
+      "offhand_model": "weapon\\inagami\\neg_bow_off",
       "forge_recipe": {
         "materials": [
           [40003, 3],

@@ -60,6 +60,7 @@ def test_every_weapon_has_its_own_id_and_text_in_every_language() -> None:
     ]
     varusaburosu = [12922, 12927, 22813, 22818, 22823, 22828, 25072]
     block = [*range(15219, 15237), *range(15245, 15253)]  # their pack's numbers, from Inagami on
+    block += [13784, 13788, 13916, 13920, 25606, 26104, 26108, 26112, 26944, 26960]
     classes = sorted(voljang + doragyurosu + varusaburosu + block)
     assert sorted(ids) == prototypes + classes + tonfas + magnet_spikes + own
 
@@ -192,8 +193,8 @@ def test_varusaburosu_weapons_climb_the_three_ranks() -> None:
 
 
 NEW_WEAPONS = {  # monster: how many weapons
-    "inagami": 12,
-    "hyujikiki": 6,
+    "inagami": 18,
+    "hyujikiki": 10,
     "toa_tesukatora": 4,
     "keoaruboru": 4,
 }

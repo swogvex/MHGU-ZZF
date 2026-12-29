@@ -27,8 +27,8 @@
       "element": 1,
       "sound_request": 13,
       "sound_material": 0,
-      "archive": "arc\\weapon\\fr420\\two15249",
-      "model": "weapon\\fr420\\two15249",
+      "archive": "arc\\frontier\\keo_gs",
+      "model": "weapon\\keo\\keo_gs",
       "forge_recipe": {
         "materials": [
           [40013, 3],

@@ -45,6 +45,9 @@
         "male": "armor\\head\\m_11550",
         "female": "armor\\head\\f_11550"
       },
+      "chain": {
+        "female": "armor\\head\\f_11550"
+      },
       "forge_recipe": {
         "materials": [
           [29630, 3],
@@ -444,6 +447,9 @@
       "model": {
         "male": "armor\\wst\\m_11550",
         "female": "armor\\wst\\f_11550"
+      },
+      "chain": {
+        "male": "armor\\wst\\m_11550"
       },
       "forge_recipe": {
         "materials": [

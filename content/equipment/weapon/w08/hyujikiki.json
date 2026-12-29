@@ -1,0 +1,137 @@
+{
+  "weapon": 8,
+  "equipments": [
+    {
+      "id": 25606,
+      "rarity": 3,
+      "name": {
+        "default": "Hyuhyuji Vuxin",
+        "fre": "Hyuhyuji Vuxin",
+        "spa": "Hyuhyuji Vuxin",
+        "ger": "Hyuhyuji Vuxin",
+        "ita": "Hyuhyuji Vuxin",
+        "chT": "飛針斬擊斧",
+        "chS": "飞针斩击斧"
+      },
+      "details": {
+        "default": "Folded, it sleeps like its owner did.\nOpen, every needle stands on end.",
+        "fre": "Pliée, elle dort comme la bête.\nOuverte, ses aiguilles se dressent.",
+        "spa": "Plegada, duerme como su dueño.\nAbierta, se le erizan las púas.",
+        "ger": "Geklappt schläft sie wie das Tier.\nOffen sträubt sich jede Nadel.",
+        "ita": "Chiusa, dorme come la belva.\nAperta, le si rizzano gli aghi.",
+        "chT": "收起時如野獸般沉睡。\n展開時，每根針都豎了起來。",
+        "chS": "收起时如野兽般沉睡。\n展开时，每根针都竖了起来。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 16,
+      "sound_material": 1,
+      "bin_type": 1,
+      "archive": "arc\\frontier\\hyu_sa",
+      "model": "weapon\\hyujikiki\\hyu_sa",
+      "pwl": {
+        "gmk_mot_no": 20
+      },
+      "forge_recipe": {
+        "materials": [
+          [40006, 3],
+          [40007, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 10,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40004, 4],
+              [40006, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 10,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40008, 2],
+              [40004, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 20,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [40009, 3],
+              [40011, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 25,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29656, 3],
+              [40008, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 250,
+          "affinity": 30,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29657, 4],
+              [29658, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 275,
+          "affinity": 35,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29650, 2],
+              [29659, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 300,
+          "affinity": 40,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

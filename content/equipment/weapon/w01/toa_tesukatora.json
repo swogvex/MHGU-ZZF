@@ -27,9 +27,9 @@
       "element": 5,
       "sound_request": 10,
       "sound_material": 1,
-      "archive": "arc\\weapon\\fr420\\one15246",
-      "model": "weapon\\fr420\\one15246",
-      "offhand_model": "weapon\\fr420\\sld15246",
+      "archive": "arc\\frontier\\toa_sns",
+      "model": "weapon\\toa\\toa_sns",
+      "offhand_model": "weapon\\toa\\toa_sns_off",
       "forge_recipe": {
         "materials": [
           [32827, 3],

@@ -27,8 +27,8 @@
       "element": 8,
       "sound_request": 122,
       "sound_material": 0,
-      "archive": "arc\\weapon\\fr420\\hue15235",
-      "model": "weapon\\fr420\\hue15235",
+      "archive": "arc\\frontier\\ina_horn",
+      "model": "weapon\\inagami\\ina_horn",
       "forge_recipe": {
         "materials": [
           [40002, 3],
@@ -170,8 +170,8 @@
       "element": 8,
       "sound_request": 140,
       "sound_material": 1,
-      "archive": "arc\\weapon\\fr420\\hue15236",
-      "model": "weapon\\fr420\\hue15236",
+      "archive": "arc\\frontier\\neg_horn",
+      "model": "weapon\\inagami\\neg_horn",
       "forge_recipe": {
         "materials": [
           [40003, 3],

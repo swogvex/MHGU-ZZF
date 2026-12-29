@@ -1,0 +1,142 @@
+{
+  "weapon": 7,
+  "equipments": [
+    {
+      "id": 26104,
+      "rarity": 3,
+      "name": {
+        "default": "Inagami Edge \"Briar\"",
+        "fre": "Lame Inagami \"Ronce\"",
+        "spa": "Filo Inagami \"Zarza\"",
+        "ger": "Inagami-Schneide \"Dorn\"",
+        "ita": "Filo Inagami \"Rovo\"",
+        "chT": "雅翁太刀【花荊】",
+        "chS": "雅翁太刀【花荆】"
+      },
+      "details": {
+        "default": "One slow cut, like a branch in wind.\nThe forest falls silent behind it.",
+        "fre": "Un coup lent, tel une branche au vent.\nPuis la forêt se tait.",
+        "spa": "Un corte lento, como rama al viento.\nTras él, el bosque queda en silencio.",
+        "ger": "Ein Schnitt, sacht wie ein Ast im\nWind. Danach schweigt der Wald.",
+        "ita": "Un taglio lento, un ramo nel vento.\nPoi il bosco resta in silenzio.",
+        "chT": "如風中枝條般緩緩一斬。\n身後的森林隨之寂靜。",
+        "chS": "如风中枝条般缓缓一斩。\n身后的森林随之寂静。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 8,
+      "sound_request": 176,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\ina_ls",
+      "model": "weapon\\inagami\\ina_ls",
+      "offhand_model": "weapon\\inagami\\ina_ls_off",
+      "forge_recipe": {
+        "materials": [
+          [40000, 3],
+          [40001, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 130,
+          "affinity": 0,
+          "element_value": 12,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40002, 4],
+              [40000, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 145,
+          "affinity": 0,
+          "element_value": 14,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [29632, 2],
+              [40002, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 0,
+          "element_value": 16,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29633, 3],
+              [29634, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 0,
+          "element_value": 18,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29636, 3],
+              [29632, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 260,
+          "affinity": 0,
+          "element_value": 22,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29637, 4],
+              [29638, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 290,
+          "affinity": 0,
+          "element_value": 24,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29639, 2],
+              [29640, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 315,
+          "affinity": 0,
+          "element_value": 26,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

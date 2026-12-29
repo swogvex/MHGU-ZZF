@@ -27,9 +27,9 @@
       "element": 1,
       "sound_request": 28,
       "sound_material": 0,
-      "archive": "arc\\weapon\\fr420\\lan15251",
-      "model": "weapon\\fr420\\lan15251",
-      "offhand_model": "weapon\\fr420\\sld15251",
+      "archive": "arc\\frontier\\keo_lance",
+      "model": "weapon\\keo\\keo_lance",
+      "offhand_model": "weapon\\keo\\keo_lance_off",
       "forge_recipe": {
         "materials": [
           [40015, 3],

@@ -5,7 +5,7 @@
       "id": 15219,
       "rarity": 3,
       "name": {
-        "default": "Hedge Blade",
+        "default": "Spike Coupe",
         "fre": "Lame hérisson",
         "spa": "Hoja Erizo",
         "ger": "Igelklinge",
@@ -26,8 +26,8 @@
       "price_change_level": 3,
       "sound_request": 144,
       "sound_material": 1,
-      "archive": "arc\\weapon\\fr420\\two15219",
-      "model": "weapon\\fr420\\two15219",
+      "archive": "arc\\frontier\\hyu_gs",
+      "model": "weapon\\hyujikiki\\hyu_gs",
       "forge_recipe": {
         "materials": [
           [40004, 3],

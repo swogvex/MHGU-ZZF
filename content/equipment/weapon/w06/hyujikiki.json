@@ -26,8 +26,8 @@
       "price_change_level": 3,
       "sound_request": 93,
       "sound_material": 1,
-      "archive": "arc\\weapon\\fr420\\lbg15221",
-      "model": "weapon\\fr420\\lbg15221",
+      "archive": "arc\\frontier\\hyu_lbg",
+      "model": "weapon\\hyujikiki\\hyu_lbg",
       "forge_recipe": {
         "materials": [
           [40006, 3],

@@ -414,5 +414,438 @@
       {"name": "armor\\wst\\f_11657", "file": "varusa-g_f_waist.glb", "kind": "armour", "hang": ["bone07", "bone10"]},
       {"name": "armor\\leg\\f_11657", "file": "varusa-g_f_legs.glb", "kind": "armour"}
     ]
+  },
+  {
+    "archive": "ina_gs",
+    "parts": [
+      {"name": "weapon\\inagami\\ina_gs", "file": "ina_gs.glb", "kind": "weapon"}
+    ]
+  },
+  {
+    "archive": "ina_sns",
+    "parts": [
+      {"name": "weapon\\inagami\\ina_sns", "file": "ina_sns.glb", "kind": "weapon", "meshes": [0], "scale": 0.72},
+      {"name": "weapon\\inagami\\ina_sns_off", "file": "ina_sns.glb", "kind": "weapon", "meshes": [1], "scale": 0.72}
+    ]
+  },
+  {
+    "archive": "ina_db",
+    "parts": [
+      {"name": "weapon\\inagami\\ina_db", "file": "ina_db.glb", "kind": "weapon", "meshes": [0], "scale": 0.78},
+      {"name": "weapon\\inagami\\ina_db_off", "file": "ina_db.glb", "kind": "weapon", "meshes": [1], "scale": 0.78}
+    ]
+  },
+  {
+    "archive": "ina_horn",
+    "parts": [
+      {"name": "weapon\\inagami\\ina_horn", "file": "ina_horn.glb", "kind": "hunting-horn"}
+    ]
+  },
+  {
+    "archive": "ina_gl",
+    "parts": [
+      {"name": "weapon\\inagami\\ina_gl", "file": "ina_gl.glb", "kind": "gunlance", "meshes": [1, 2, 3]},
+      {"name": "weapon\\inagami\\ina_gl_off", "file": "ina_gl.glb", "kind": "weapon", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "ina_bow",
+    "parts": [
+      {"name": "weapon\\inagami\\ina_bow", "file": "ina_bow.glb", "kind": "bow", "meshes": [1, 2, 3]},
+      {"name": "weapon\\inagami\\ina_bow_off", "file": "ina_bow.glb", "kind": "weapon", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "neg_gs",
+    "parts": [
+      {"name": "weapon\\inagami\\neg_gs", "file": "neg_gs.glb", "kind": "weapon"}
+    ]
+  },
+  {
+    "archive": "neg_sns",
+    "parts": [
+      {"name": "weapon\\inagami\\neg_sns", "file": "neg_sns.glb", "kind": "weapon", "meshes": [0], "scale": 0.72},
+      {"name": "weapon\\inagami\\neg_sns_off", "file": "neg_sns.glb", "kind": "weapon", "meshes": [1], "scale": 0.72}
+    ]
+  },
+  {
+    "archive": "neg_db",
+    "parts": [
+      {"name": "weapon\\inagami\\neg_db", "file": "neg_db.glb", "kind": "weapon", "meshes": [0], "scale": 0.78},
+      {"name": "weapon\\inagami\\neg_db_off", "file": "neg_db.glb", "kind": "weapon", "meshes": [1], "scale": 0.78}
+    ]
+  },
+  {
+    "archive": "neg_horn",
+    "parts": [
+      {"name": "weapon\\inagami\\neg_horn", "file": "neg_horn.glb", "kind": "hunting-horn"}
+    ]
+  },
+  {
+    "archive": "neg_gl",
+    "parts": [
+      {"name": "weapon\\inagami\\neg_gl", "file": "neg_gl.glb", "kind": "gunlance", "meshes": [1, 2, 3]},
+      {"name": "weapon\\inagami\\neg_gl_off", "file": "neg_gl.glb", "kind": "weapon", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "neg_bow",
+    "parts": [
+      {"name": "weapon\\inagami\\neg_bow", "file": "neg_bow.glb", "kind": "bow", "meshes": [1, 2, 3]},
+      {"name": "weapon\\inagami\\neg_bow_off", "file": "neg_bow.glb", "kind": "weapon", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "ina_ls",
+    "parts": [
+      {"name": "weapon\\inagami\\ina_ls", "file": "ina_ls.glb", "kind": "weapon", "meshes": [0, 5], "scale": 0.76, "glow": [1]},
+      {"name": "weapon\\inagami\\ina_ls_off", "file": "ina_ls.glb", "kind": "weapon", "meshes": [3], "scale": 0.76}
+    ]
+  },
+  {
+    "archive": "ina_lance",
+    "parts": [
+      {"name": "weapon\\inagami\\ina_lance", "file": "ina_lance.glb", "kind": "lance", "meshes": [0, 1], "scale": 0.8, "glow": [1]},
+      {"name": "weapon\\inagami\\ina_lance_off", "file": "ina_lance.glb", "kind": "weapon", "meshes": [2, 3], "glow": [1]}
+    ]
+  },
+  {
+    "archive": "ina_tonfa",
+    "parts": [
+      {"name": "weapon\\inagami\\ina_tonfa", "file": "ina_tonfa.glb", "kind": "tonfa", "meshes": [0, 1], "glow": [1]},
+      {"name": "weapon\\inagami\\ina_tonfa_off", "file": "ina_tonfa.glb", "kind": "tonfa", "meshes": [2, 3], "glow": [1]}
+    ]
+  },
+  {
+    "archive": "ina_ms",
+    "parts": [
+      {"name": "weapon\\inagami\\ina_ms", "file": "ina_ms.glb", "kind": "magnet-spike"}
+    ]
+  },
+  {
+    "archive": "ina_lbg",
+    "parts": [
+      {"name": "weapon\\inagami\\ina_lbg", "file": "ina_lbg.glb", "kind": "light-bowgun", "groups": [0, 1, 2, 0], "glow": [3]}
+    ]
+  },
+  {
+    "archive": "ina_hbg",
+    "parts": [
+      {"name": "weapon\\inagami\\ina_hbg", "file": "ina_hbg.glb", "kind": "heavy-bowgun", "groups": [0, 1, 2, 0, 1, 2], "glow": [3, 4, 5]}
+    ]
+  },
+  {
+    "archive": "hyu_gs",
+    "parts": [
+      {"name": "weapon\\hyujikiki\\hyu_gs", "file": "hyu_gs.glb", "kind": "weapon"}
+    ]
+  },
+  {
+    "archive": "hyu_hammer",
+    "parts": [
+      {"name": "weapon\\hyujikiki\\hyu_hammer", "file": "hyu_hammer.glb", "kind": "weapon", "scale": 0.92}
+    ]
+  },
+  {
+    "archive": "hyu_gl",
+    "parts": [
+      {"name": "weapon\\hyujikiki\\hyu_gl", "file": "hyu_gl.glb", "kind": "gunlance", "meshes": [1, 2, 3]},
+      {"name": "weapon\\hyujikiki\\hyu_gl_off", "file": "hyu_gl.glb", "kind": "weapon", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "hyu_lbg",
+    "parts": [
+      {"name": "weapon\\hyujikiki\\hyu_lbg", "file": "hyu_lbg.glb", "kind": "light-bowgun", "groups": [0, 1, 2]}
+    ]
+  },
+  {
+    "archive": "hyu_db",
+    "parts": [
+      {"name": "weapon\\hyujikiki\\hyu_db", "file": "hyu_db.glb", "kind": "weapon", "meshes": [0], "scale": 0.78},
+      {"name": "weapon\\hyujikiki\\hyu_db_off", "file": "hyu_db.glb", "kind": "weapon", "meshes": [1], "scale": 0.78}
+    ]
+  },
+  {
+    "archive": "hyu_tonfa",
+    "parts": [
+      {"name": "weapon\\hyujikiki\\hyu_tonfa", "file": "hyu_tonfa.glb", "kind": "tonfa", "meshes": [0]},
+      {"name": "weapon\\hyujikiki\\hyu_tonfa_off", "file": "hyu_tonfa.glb", "kind": "tonfa", "meshes": [1]}
+    ]
+  },
+  {
+    "archive": "hyu_sa",
+    "parts": [
+      {"name": "weapon\\hyujikiki\\hyu_sa", "file": "hyu_sa.glb", "kind": "switch-axe"}
+    ]
+  },
+  {
+    "archive": "hyu_hbg",
+    "parts": [
+      {"name": "weapon\\hyujikiki\\hyu_hbg", "file": "hyu_hbg.glb", "kind": "heavy-bowgun", "groups": [0, 1, 2]}
+    ]
+  },
+  {
+    "archive": "hyu_bow",
+    "parts": [
+      {"name": "weapon\\hyujikiki\\hyu_bow", "file": "hyu_bow.glb", "kind": "bow", "meshes": [1, 2, 3, 4]},
+      {"name": "weapon\\hyujikiki\\hyu_bow_off", "file": "hyu_bow.glb", "kind": "weapon", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "hyu_ms",
+    "parts": [
+      {"name": "weapon\\hyujikiki\\hyu_ms", "file": "hyu_ms.glb", "kind": "magnet-spike"}
+    ]
+  },
+  {
+    "archive": "toa_gs",
+    "parts": [
+      {"name": "weapon\\toa\\toa_gs", "file": "toa_gs.glb", "kind": "weapon"}
+    ]
+  },
+  {
+    "archive": "toa_sns",
+    "parts": [
+      {"name": "weapon\\toa\\toa_sns", "file": "toa_sns.glb", "kind": "weapon", "meshes": [0, 1], "scale": 0.72},
+      {"name": "weapon\\toa\\toa_sns_off", "file": "toa_sns.glb", "kind": "weapon", "meshes": [2, 3], "scale": 0.72}
+    ]
+  },
+  {
+    "archive": "toa_hammer",
+    "parts": [
+      {"name": "weapon\\toa\\toa_hammer", "file": "toa_hammer.glb", "kind": "weapon", "scale": 0.92}
+    ]
+  },
+  {
+    "archive": "toa_lbg",
+    "parts": [
+      {"name": "weapon\\toa\\toa_lbg", "file": "toa_lbg.glb", "kind": "light-bowgun", "groups": [0, 1, 2, 0, 1, 2]}
+    ]
+  },
+  {
+    "archive": "keo_gs",
+    "parts": [
+      {"name": "weapon\\keo\\keo_gs", "file": "keo_gs.glb", "kind": "weapon", "glow": [1]}
+    ]
+  },
+  {
+    "archive": "keo_hammer",
+    "parts": [
+      {"name": "weapon\\keo\\keo_hammer", "file": "keo_hammer.glb", "kind": "weapon", "scale": 0.92, "glow": [1]}
+    ]
+  },
+  {
+    "archive": "keo_lance",
+    "parts": [
+      {"name": "weapon\\keo\\keo_lance", "file": "keo_lance.glb", "kind": "lance", "meshes": [0, 1], "scale": 0.8, "glow": [1]},
+      {"name": "weapon\\keo\\keo_lance_off", "file": "keo_lance.glb", "kind": "weapon", "meshes": [2]}
+    ]
+  },
+  {
+    "archive": "keo_sa",
+    "parts": [
+      {"name": "weapon\\keo\\keo_sa", "file": "keo_sa.glb", "kind": "switch-axe", "glow": [1]}
+    ]
+  },
+  {
+    "archive": "hyujikiki_11185_m",
+    "parts": [
+      {"name": "armor\\head\\m_11185", "file": "hyu_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_11185", "file": "hyu_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_11185", "file": "hyu_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_11185", "file": "hyu_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_11185", "file": "hyu_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "hyujikiki_11185_f",
+    "parts": [
+      {"name": "armor\\head\\f_11185", "file": "hyu_f_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\f_11185", "file": "hyu_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_11185", "file": "hyu_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_11185", "file": "hyu_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_11185", "file": "hyu_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "hyujikiki_11186_m",
+    "parts": [
+      {"name": "armor\\head\\m_11186", "file": "hyu-g_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_11186", "file": "hyu-g_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_11186", "file": "hyu-g_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_11186", "file": "hyu-g_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_11186", "file": "hyu-g_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "hyujikiki_11186_f",
+    "parts": [
+      {"name": "armor\\head\\f_11186", "file": "hyu-g_f_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\f_11186", "file": "hyu-g_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_11186", "file": "hyu-g_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_11186", "file": "hyu-g_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_11186", "file": "hyu-g_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "inagami_11550_m",
+    "parts": [
+      {"name": "armor\\head\\m_11550", "file": "ina_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_11550", "file": "ina_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_11550", "file": "ina_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_11550", "file": "ina_m_waist.glb", "kind": "armour", "hang": ["bone07", "bone10"]},
+      {"name": "armor\\leg\\m_11550", "file": "ina_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "inagami_11550_f",
+    "parts": [
+      {"name": "armor\\head\\f_11550", "file": "ina_f_head.glb", "kind": "armour", "hang": ["bone08", "bone11"]},
+      {"name": "armor\\body\\f_11550", "file": "ina_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_11550", "file": "ina_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_11550", "file": "ina_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_11550", "file": "ina_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "inagami_11551_m",
+    "parts": [
+      {"name": "armor\\head\\m_11551", "file": "ina-g_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_11551", "file": "ina-g_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_11551", "file": "ina-g_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_11551", "file": "ina-g_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_11551", "file": "ina-g_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "inagami_11551_f",
+    "parts": [
+      {"name": "armor\\head\\f_11551", "file": "ina-g_f_head.glb", "kind": "armour", "hang": ["bone04", "bone08", "bone11"]},
+      {"name": "armor\\body\\f_11551", "file": "ina-g_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_11551", "file": "ina-g_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_11551", "file": "ina-g_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_11551", "file": "ina-g_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "inagami_11637_m",
+    "parts": [
+      {"name": "armor\\head\\m_11637", "file": "inaG_m_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\m_11637", "file": "inaG_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_11637", "file": "inaG_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_11637", "file": "inaG_m_waist.glb", "kind": "armour", "hang": ["bone07", "bone10", "bone13"]},
+      {"name": "armor\\leg\\m_11637", "file": "inaG_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "inagami_11637_f",
+    "parts": [
+      {"name": "armor\\head\\f_11637", "file": "inaG_f_head.glb", "kind": "armour", "hang": ["bone08", "bone11"]},
+      {"name": "armor\\body\\f_11637", "file": "inaG_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_11637", "file": "inaG_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_11637", "file": "inaG_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_11637", "file": "inaG_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "inagami_11638_m",
+    "parts": [
+      {"name": "armor\\head\\m_11638", "file": "inaG-g_m_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\m_11638", "file": "inaG-g_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_11638", "file": "inaG-g_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_11638", "file": "inaG-g_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_11638", "file": "inaG-g_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "inagami_11638_f",
+    "parts": [
+      {"name": "armor\\head\\f_11638", "file": "inaG-g_f_head.glb", "kind": "armour", "hang": ["bone04", "bone08", "bone11"]},
+      {"name": "armor\\body\\f_11638", "file": "inaG-g_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_11638", "file": "inaG-g_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_11638", "file": "inaG-g_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_11638", "file": "inaG-g_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "toa_11875_m",
+    "parts": [
+      {"name": "armor\\head\\m_11875", "file": "toa_m_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\m_11875", "file": "toa_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_11875", "file": "toa_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_11875", "file": "toa_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_11875", "file": "toa_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "toa_11875_f",
+    "parts": [
+      {"name": "armor\\head\\f_11875", "file": "toa_f_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\f_11875", "file": "toa_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_11875", "file": "toa_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_11875", "file": "toa_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_11875", "file": "toa_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "toa_11876_m",
+    "parts": [
+      {"name": "armor\\head\\m_11876", "file": "toa-g_m_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\m_11876", "file": "toa-g_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_11876", "file": "toa-g_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_11876", "file": "toa-g_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_11876", "file": "toa-g_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "toa_11876_f",
+    "parts": [
+      {"name": "armor\\head\\f_11876", "file": "toa-g_f_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\f_11876", "file": "toa-g_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_11876", "file": "toa-g_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_11876", "file": "toa-g_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_11876", "file": "toa-g_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "keoaruboru_11942_m",
+    "parts": [
+      {"name": "armor\\head\\m_11942", "file": "keo_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_11942", "file": "keo_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_11942", "file": "keo_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_11942", "file": "keo_m_waist.glb", "kind": "armour", "hang": ["bone07"]},
+      {"name": "armor\\leg\\m_11942", "file": "keo_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "keoaruboru_11942_f",
+    "parts": [
+      {"name": "armor\\head\\f_11942", "file": "keo_f_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\f_11942", "file": "keo_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_11942", "file": "keo_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_11942", "file": "keo_f_waist.glb", "kind": "armour", "hang": ["bone07", "bone10", "bone13"]},
+      {"name": "armor\\leg\\f_11942", "file": "keo_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "keoaruboru_11943_m",
+    "parts": [
+      {"name": "armor\\head\\m_11943", "file": "keo-g_m_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\m_11943", "file": "keo-g_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_11943", "file": "keo-g_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_11943", "file": "keo-g_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_11943", "file": "keo-g_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "keoaruboru_11943_f",
+    "parts": [
+      {"name": "armor\\head\\f_11943", "file": "keo-g_f_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\f_11943", "file": "keo-g_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_11943", "file": "keo-g_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_11943", "file": "keo-g_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_11943", "file": "keo-g_f_legs.glb", "kind": "armour"}
+    ]
   }
 ]

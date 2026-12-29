@@ -24,9 +24,9 @@
       },
       "price": 3000,
       "price_change_level": 3,
-      "archive": "arc\\weapon\\fr420\\tf15224",
-      "model": "weapon\\fr420\\tf15224",
-      "offhand_model": "weapon\\fr420\\tf_off15224",
+      "archive": "arc\\frontier\\hyu_tonfa",
+      "model": "weapon\\hyujikiki\\hyu_tonfa",
+      "offhand_model": "weapon\\hyujikiki\\hyu_tonfa_off",
       "forge_recipe": {
         "materials": [
           [40005, 3],

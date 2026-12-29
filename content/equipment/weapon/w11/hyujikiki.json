@@ -26,9 +26,9 @@
       "price_change_level": 3,
       "sound_request": 36,
       "sound_material": 0,
-      "archive": "arc\\weapon\\fr420\\sou_l15223",
-      "model": "weapon\\fr420\\sou_l15223",
-      "offhand_model": "weapon\\fr420\\sou_r15223",
+      "archive": "arc\\frontier\\hyu_db",
+      "model": "weapon\\hyujikiki\\hyu_db",
+      "offhand_model": "weapon\\hyujikiki\\hyu_db_off",
       "forge_recipe": {
         "materials": [
           [40004, 3],

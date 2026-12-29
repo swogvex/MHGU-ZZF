@@ -5,7 +5,7 @@
       "id": 15220,
       "rarity": 3,
       "name": {
-        "default": "Hedge Hammer",
+        "default": "Punky Crush",
         "fre": "Marteau hérisson",
         "spa": "Martillo Erizo",
         "ger": "Igelhammer",
@@ -26,8 +26,8 @@
       "price_change_level": 3,
       "sound_request": 155,
       "sound_material": 1,
-      "archive": "arc\\weapon\\fr420\\ham15220",
-      "model": "weapon\\fr420\\ham15220",
+      "archive": "arc\\frontier\\hyu_hammer",
+      "model": "weapon\\hyujikiki\\hyu_hammer",
       "forge_recipe": {
         "materials": [
           [40005, 3],

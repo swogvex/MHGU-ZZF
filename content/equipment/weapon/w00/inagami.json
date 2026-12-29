@@ -27,8 +27,8 @@
       "element": 8,
       "sound_request": 153,
       "sound_material": 0,
-      "archive": "arc\\weapon\\fr420\\two15225",
-      "model": "weapon\\fr420\\two15225",
+      "archive": "arc\\frontier\\ina_gs",
+      "model": "weapon\\inagami\\ina_gs",
       "forge_recipe": {
         "materials": [
           [40000, 3],
@@ -163,8 +163,8 @@
       "element": 8,
       "sound_request": 61,
       "sound_material": 1,
-      "archive": "arc\\weapon\\fr420\\two15226",
-      "model": "weapon\\fr420\\two15226",
+      "archive": "arc\\frontier\\neg_gs",
+      "model": "weapon\\inagami\\neg_gs",
       "forge_recipe": {
         "materials": [
           [40001, 3],

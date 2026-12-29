@@ -27,8 +27,8 @@
       "element": 1,
       "sound_request": 8,
       "sound_material": 0,
-      "archive": "arc\\weapon\\fr420\\ham15250",
-      "model": "weapon\\fr420\\ham15250",
+      "archive": "arc\\frontier\\keo_hammer",
+      "model": "weapon\\keo\\keo_hammer",
       "forge_recipe": {
         "materials": [
           [40014, 3],

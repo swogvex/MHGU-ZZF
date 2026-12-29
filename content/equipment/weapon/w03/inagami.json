@@ -1,0 +1,142 @@
+{
+  "weapon": 3,
+  "equipments": [
+    {
+      "id": 26108,
+      "rarity": 3,
+      "name": {
+        "default": "Inagami Pike \"Chrysanth\"",
+        "fre": "Pique Inagami \"Mum\"",
+        "spa": "Pica Inagami \"Crisantemo\"",
+        "ger": "Inagami-Pike \"Aster\"",
+        "ita": "Picca Inagami \"Crisantemo\"",
+        "chT": "雅翁長槍【菊花】",
+        "chS": "雅翁长枪【菊花】"
+      },
+      "details": {
+        "default": "Its petals open only in battle.\nWhoever smells them wants to rest.",
+        "fre": "Ses pétales s'ouvrent au combat.\nQui les respire veut dormir.",
+        "spa": "Sus pétalos solo se abren luchando.\nQuien los huele quiere descansar.",
+        "ger": "Ihre Blüten öffnen sich nur im Kampf.\nWer daran riecht, möchte ruhen.",
+        "ita": "I petali si aprono solo in lotta.\nChi li annusa vuole riposare.",
+        "chT": "花瓣只在戰鬥中綻放。\n聞到花香者，都想休息。",
+        "chS": "花瓣只在战斗中绽放。\n闻到花香者，都想休息。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 8,
+      "sound_request": 158,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\ina_lance",
+      "model": "weapon\\inagami\\ina_lance",
+      "offhand_model": "weapon\\inagami\\ina_lance_off",
+      "forge_recipe": {
+        "materials": [
+          [40001, 3],
+          [40002, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 0,
+          "element_value": 13,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40003, 4],
+              [40001, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 0,
+          "element_value": 15,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [29633, 2],
+              [40003, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 0,
+          "element_value": 17,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29635, 3],
+              [29585, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 0,
+          "element_value": 20,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29637, 3],
+              [29633, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 0,
+          "element_value": 24,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29638, 4],
+              [29639, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 285,
+          "affinity": 0,
+          "element_value": 26,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29641, 2],
+              [29640, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 0,
+          "element_value": 28,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

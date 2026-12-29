@@ -5,7 +5,7 @@
       "id": 15222,
       "rarity": 3,
       "name": {
-        "default": "Hedge Gunlance",
+        "default": "D921 Fimknights Gore",
         "fre": "Lancecanon hérisson",
         "spa": "Lanza pistola Erizo",
         "ger": "Igel-Gewehrlanze",
@@ -27,9 +27,9 @@
       "sound_request": 9,
       "sound_material": 0,
       "shoot_type": 1,
-      "archive": "arc\\weapon\\fr420\\gun15222",
-      "model": "weapon\\fr420\\gun15222",
-      "offhand_model": "weapon\\fr420\\sld15222",
+      "archive": "arc\\frontier\\hyu_gl",
+      "model": "weapon\\hyujikiki\\hyu_gl",
+      "offhand_model": "weapon\\hyujikiki\\hyu_gl_off",
       "forge_recipe": {
         "materials": [
           [40007, 3],

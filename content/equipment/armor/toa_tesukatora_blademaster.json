@@ -44,6 +44,10 @@
         "male": "armor\\head\\m_11875",
         "female": "armor\\head\\f_11875"
       },
+      "chain": {
+        "male": "armor\\head\\m_11875",
+        "female": "armor\\head\\f_11875"
+      },
       "forge_recipe": {
         "materials": [
           [29660, 3],

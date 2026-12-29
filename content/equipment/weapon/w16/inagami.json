@@ -1,0 +1,139 @@
+{
+  "weapon": 16,
+  "equipments": [
+    {
+      "id": 26960,
+      "rarity": 3,
+      "name": {
+        "default": "Inagami Spike \"Frigion\"",
+        "fre": "Pointe Inagami \"Frigion\"",
+        "spa": "Púa Inagami \"Frigion\"",
+        "ger": "Inagami-Dorn \"Frigion\"",
+        "ita": "Aculeo Inagami \"Frigion\"",
+        "chT": "雅翁磁斬錘【冬花】",
+        "chS": "雅翁磁斩锤【冬花】"
+      },
+      "details": {
+        "default": "It pulls you in like a warm bed.\nThe blow comes before the dream.",
+        "fre": "Elle attire comme un lit chaud.\nLe coup arrive avant le rêve.",
+        "spa": "Atrae como una cama calentita.\nEl golpe llega antes que el sueño.",
+        "ger": "Er zieht an wie ein warmes Bett.\nDer Hieb kommt vor dem Traum.",
+        "ita": "Attira come un letto caldo.\nIl colpo arriva prima del sogno.",
+        "chT": "如溫暖的床鋪般吸引著你。\n夢境之前，先來的是重擊。",
+        "chS": "如温暖的床铺般吸引着你。\n梦境之前，先来的是重击。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 8,
+      "archive": "arc\\frontier\\ina_ms",
+      "model": "weapon\\inagami\\ina_ms",
+      "forge_recipe": {
+        "materials": [
+          [40001, 3],
+          [40002, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 130,
+          "affinity": 0,
+          "element_value": 14,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40003, 4],
+              [40001, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 145,
+          "affinity": 0,
+          "element_value": 16,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [29632, 2],
+              [40003, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 0,
+          "element_value": 19,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29633, 3],
+              [29585, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 0,
+          "element_value": 21,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29642, 3],
+              [29632, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 260,
+          "affinity": 0,
+          "element_value": 26,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29636, 4],
+              [29637, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 290,
+          "affinity": 0,
+          "element_value": 28,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29638, 2],
+              [29640, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 315,
+          "affinity": 0,
+          "element_value": 30,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

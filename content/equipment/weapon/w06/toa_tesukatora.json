@@ -26,8 +26,8 @@
       "price_change_level": 3,
       "sound_request": 93,
       "sound_material": 1,
-      "archive": "arc\\weapon\\fr420\\lbg15248",
-      "model": "weapon\\fr420\\lbg15248",
+      "archive": "arc\\frontier\\toa_lbg",
+      "model": "weapon\\toa\\toa_lbg",
       "forge_recipe": {
         "materials": [
           [32832, 3],

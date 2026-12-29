@@ -1,0 +1,148 @@
+{
+  "weapon": 10,
+  "equipments": [
+    {
+      "id": 13788,
+      "rarity": 3,
+      "name": {
+        "default": "Hyuhyuji Ramina",
+        "fre": "Hyuhyuji Ramina",
+        "spa": "Hyuhyuji Ramina",
+        "ger": "Hyuhyuji Ramina",
+        "ita": "Hyuhyuji Ramina",
+        "chT": "飛針弓",
+        "chS": "飞针弓"
+      },
+      "details": {
+        "default": "No need to carry arrows. Pull the\nstring and it offers one of its own.",
+        "fre": "Inutile d'emporter des flèches:\ntendez la corde, il offre la sienne.",
+        "spa": "No hace falta llevar flechas.\nTensa la cuerda y te da una suya.",
+        "ger": "Pfeile braucht man keine: Spann die\nSehne, und er gibt dir seine eigenen.",
+        "ita": "Non servono frecce. Tendi la corda\ne te ne offre una delle sue.",
+        "chT": "不必攜帶箭矢。\n拉開弓弦，它便獻上自己的針。",
+        "chS": "不必携带箭矢。\n拉开弓弦，它便献上自己的针。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 141,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\hyu_bow",
+      "model": "weapon\\hyujikiki\\hyu_bow",
+      "offhand_model": "weapon\\hyujikiki\\hyu_bow_off",
+      "forge_recipe": {
+        "materials": [
+          [40004, 3],
+          [40005, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 10,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [8, 3, 9, 14],
+          "coatings": [1, 1, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40006, 4],
+              [40004, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 10,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [8, 3, 9, 14],
+          "coatings": [1, 1, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40010, 2],
+              [40006, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 20,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [8, 3, 9, 14],
+          "coatings": [1, 1, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [40008, 3],
+              [40011, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 25,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [8, 3, 9, 14],
+          "coatings": [1, 1, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29658, 3],
+              [40010, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 250,
+          "affinity": 30,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [8, 3, 9, 14],
+          "coatings": [1, 1, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29650, 4],
+              [29651, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 275,
+          "affinity": 35,
+          "arc_shot": 0,
+          "charge_levels": 4,
+          "charge_shots": [8, 3, 9, 14],
+          "coatings": [1, 1, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29652, 2],
+              [29659, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 300,
+          "affinity": 40,
+          "arc_shot": 0,
+          "charge_levels": 4,
+          "charge_shots": [8, 3, 9, 14],
+          "coatings": [1, 1, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1],
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}
