@@ -24,6 +24,7 @@ Un león negro con cuernos y fuego en la sangre. **En ZZF desde la 0.5.0.**
 | **Cuando el trueno responde** | Campamento de cazadores 7★ | Abate a Voljang y Howling Zinogre, uno tras otro, con un minuto para extraer materiales | Con RC 7 (nueva en la 0.6.0) |
 | **Tormenta de fuego y trueno** | Taberna de cazadores G★4 | Abate a Voljang y Howling Zinogre, los dos a la vez | Con RC 12 (nueva en la 0.6.0) |
 | **La ruta de las ruinas** | Campamento de cazadores 7★ | Abate a Howling Zinogre, Voljang y Doragyurosu, uno tras otro, con un minuto entre ellos | Con RC 7 (nueva en la 0.7.0) |
+| **Las ruinas nunca duermen** | Taberna de cazadores G★4 | Los mismos tres, uno tras otro, en rango G | Con RC 12 (nueva en la 0.7.0) |
 
 **Dónde vive:** las dos primeras misiones son en el volcán del juego, la Isla Ingel; La forja bajo las nubes, en la arena volcánica de Frontier; las cacerías con dos o tres monstruos, en las Ruinas del fuerte de Frontier. Como en las misiones del propio juego que tienen una sola arena, en el cofre azul no hay mapa.
 
@@ -72,7 +73,7 @@ El lobo del trueno de Frontier, que llama a los rayos con su aullido. **En ZZF d
 | **La tormenta que camina** | Campamento de cazadores 7★ | Abate un Howling Zinogre | Con RC 7 (nueva en la 0.7.0) |
 | **Donde nace el trueno** | Taberna de cazadores G★4 | Abate un Howling Zinogre | Con RC 12 (nueva en la 0.7.0) |
 
-También sale junto a Voljang en Cuando el trueno responde (Campamento 7★) y Tormenta de fuego y trueno (Taberna G★4), y abre La ruta de las ruinas (Campamento 7★), en las tablas de [Voljang](#voljang).
+También sale junto a Voljang en Cuando el trueno responde (Campamento 7★) y Tormenta de fuego y trueno (Taberna G★4), y abre La ruta de las ruinas (Campamento 7★) y Las ruinas nunca duermen (Taberna G★4), en las tablas de [Voljang](#voljang).
 
 **Dónde vive:** sus tres misiones son en las Ruinas antiguas de Frontier, con su propio campamento.
 
@@ -101,7 +102,7 @@ Un wyvern pálido que hace caer rayos negros del cielo. En Frontier es su forma 
 | **La cima se quedó muda** | Campamento de cazadores 7★ | Abate un Doragyurosu | Con RC 7 |
 | **Trueno del inframundo** | Taberna de cazadores G★4 | Abate un Doragyurosu | Con RC 12 |
 
-También es el último de los tres en La ruta de las ruinas (Campamento 7★), en la tabla de [Voljang](#voljang).
+También es el último de los tres en La ruta de las ruinas (Campamento 7★) y Las ruinas nunca duermen (Taberna G★4), en la tabla de [Voljang](#voljang).
 
 No se puede capturar.
 

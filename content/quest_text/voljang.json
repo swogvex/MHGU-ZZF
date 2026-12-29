@@ -658,5 +658,49 @@
       "objective": "讨伐全部大型魔物",
       "description": "我的路穿过旧要塞喵。\n打倒一头，下一头就会来！\n今天先是极吼雷狼龙，\n接着是红莲狮子，\n最后是冥雷龙。\n战斗之间记得休息，\n能走到终点的人很少喵！"
     }
+  },
+  "11020017": {
+    "eng": {
+      "title": "The Ruins Never Sleep",
+      "client": "Felyne Road Guide",
+      "objective": "Slay all large monsters",
+      "description": "My road again, but now it bites, meow!\nIn G Rank the same three wait: Howling\nZinogre, Voljang and Doragyurosu, one\nafter another and in a foul mood. Bring\npotions, bring courage... and come back\nto tell me how it ends!"
+    },
+    "fre": {
+      "title": "Les ruines ne dorment pas",
+      "client": "Guide Felyne de la route",
+      "objective": "Tuer tous les grands monstres",
+      "description": "Encore ma route, mais elle mord, miaou !\nAu rang G, les trois mêmes attendent :\nHowling Zinogre, Voljang et Doragyurosu,\nl'un après l'autre, et furieux. Prenez\ndes potions, du courage... et revenez\nme raconter la fin !"
+    },
+    "spa": {
+      "title": "Las ruinas nunca duermen",
+      "client": "Felyne guía de la ruta",
+      "objective": "Abate a todos los monstruos grandes",
+      "description": "Es mi ruta otra vez, ¡pero ahora muerde,\nmiau! En rango G esperan los mismos\ntres: Howling Zinogre, Voljang y\nDoragyurosu, uno tras otro y de muy mal\nhumor. Trae pociones, trae valor... ¡y\nvuelve para contarme el final!"
+    },
+    "ger": {
+      "title": "Die Ruinen schlafen nie",
+      "client": "Felyne-Wegführer",
+      "objective": "Erlege alle großen Monster.",
+      "description": "Wieder mein Weg, aber jetzt beißt er,\nmiau! Im G-Rang warten dieselben drei:\nHowling Zinogre, Voljang, Doragyurosu,\neiner nach dem anderen und schlecht\ngelaunt. Bring Tränke und Mut mit und\nerzähl mir, wie es ausgeht!"
+    },
+    "ita": {
+      "title": "Le rovine non dormono mai",
+      "client": "Felyne guida della via",
+      "objective": "Uccidi tutti i mostri grandi",
+      "description": "Ancora la mia via, ma ora morde, miao!\nNel grado G aspettano gli stessi tre:\nHowling Zinogre, Voljang e Doragyurosu,\nuno dopo l'altro e di pessimo umore.\nPorta pozioni, porta coraggio... e torna\na raccontarmi come finisce!"
+    },
+    "chT": {
+      "title": "不眠的遺跡",
+      "client": "艾路嚮導",
+      "objective": "討伐全部大型魔物",
+      "description": "又是我的路，但這次會咬人喵！\nG級的還是那三頭：\n極吼雷狼龍、紅蓮獅子、冥雷龍，\n一頭接一頭，心情都很差。\n帶上藥水，帶上勇氣……\n回來告訴我結局喵！"
+    },
+    "chS": {
+      "title": "不眠的遗迹",
+      "client": "艾路向导",
+      "objective": "讨伐全部大型魔物",
+      "description": "又是我的路，但这次会咬人喵！\nG级的还是那三头：\n极吼雷狼龙、红莲狮子、冥雷龙，\n一头接一头，心情都很差。\n带上药水，带上勇气……\n回来告诉我结局喵！"
+    }
   }
 }

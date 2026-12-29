@@ -185,9 +185,16 @@ ROADS = {
         (11000011, (-600, 16, -1100)),
         (11000009, (600, 16, -1100)),
     ),
+    11020017: (
+        (11000003, (0, 16, 900)),
+        (11000012, (-600, 16, -1100)),
+        (11000007, (600, 16, -1100)),
+    ),
 }
-ROAD_RANKS = {11020016: (36, 69)}  # health and attack: the game's 7-star hunts of three have 37
+# Health and attack: the game's 7-star hunts of three have 37, and G-star 4 ones 65 to 78
+ROAD_RANKS = {11020016: (36, 69), 11020017: (58, 102)}
 PAY[11020016] = (2800, 0, 27300, 2400, 2730, 0, 240, 1490, 150)  # as its quest 10743
+PAY[11020017] = (4700, 0, 46200, 5100, 3700, 0, 510, 2180, 220)  # and 11488
 ALONE = {11020013: (11000012, 80, 105)}  # the G-star 4 quest again, free of that x1.5
 SOURCES = {x for pair in PAIRS.values() for x in pair[:2]} | {x for x, *_ in ALONE.values()}
 SOURCES |= {x for road in ROADS.values() for x, _ in road}
