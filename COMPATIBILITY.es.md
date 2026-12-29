@@ -14,7 +14,7 @@ ZZF añade al juego y nunca sustituye un archivo del juego base. Va por su cuent
 |---|---|:-:|
 | MHGU | 1.4.0, build `FB08F1D20FD1204FE7070672777F869B` | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | MHGU Recomp | 0.24.2 | ![probado](https://img.shields.io/badge/-test%20bench-f5b93a?style=flat-square) |
-| Archivos del jugador | los 353 archivos que ZZF no puede incluir ([INSTALL.es.md](INSTALL.es.md), apartado 2); SHA-256 en [`player-files.sha256`](installer/player-files.sha256) | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
+| Archivos del jugador | los 363 archivos que ZZF no puede incluir ([INSTALL.es.md](INSTALL.es.md), apartado 2); SHA-256 en [`player-files.sha256`](installer/player-files.sha256) | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | SDK de MHGU | mhgu-mods `bb7437a` con los cambios de ZZF (`sdk/zzf.patch`), en el zip de ZZF | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | Magnet Spike + Tonfa (403JT) | ninguna | ![no compatible](https://img.shields.io/badge/-not%20compatible-555?style=flat-square) |
 | MHGU Definitive Edition | ninguna | ![no compatible](https://img.shields.io/badge/-not%20compatible-555?style=flat-square) |
@@ -28,7 +28,7 @@ ZZF se queda en estas versiones a propósito: solo pasa a una nueva después de 
 
 **En línea.** Todos los jugadores de una sala necesitan las mismas versiones de Recomp y ZZF y los mismos archivos del jugador. Los mapas y las cacerías nuevos desde la 0.6.0 aún no se han jugado en línea: cualquier informe ayuda.
 
-**Vida de los monstruos.** Está ajustada para el valor normal de MHGU Recomp, `HubHP = 1.5` (`[Village Quests]` en `mhgurecomp.ini`), que también afecta a Puños de fuego, El león que se tragó el sol, las tres misiones de Howling Zinogre solo, las tres de Doragyurosu y las tres de Varusaburosu. Las misiones nuevas de la 0.6.0 no dependen de él. Con otro valor, el monstruo tendrá más o menos vida de la prevista; en una sala cuenta el valor del anfitrión.
+**Vida de los monstruos.** Está ajustada para el valor normal de MHGU Recomp, `HubHP = 1.5` (`[Village Quests]` en `mhgurecomp.ini`), que también afecta a Puños de fuego, El león que se tragó el sol, las tres misiones de Howling Zinogre solo, las tres de Doragyurosu y las tres de Varusaburosu. La forja bajo las nubes y las cacerías de dos o tres monstruos no dependen de él. Con otro valor, el monstruo tendrá más o menos vida de la prevista; en una sala cuenta el valor del anfitrión.
 
 **Idioma.** Los nombres, descripciones, listas de controles y avisos de caza de las armas y estilos de ZZF están en todos los idiomas que tiene MHGU, y siguen siempre el idioma de la partida ([INSTALL.es.md](INSTALL.es.md)). El francés, alemán, italiano y chino aún no los ha revisado nadie que los hable como lengua materna. Las líneas de ZZF en `log.txt` siempre salen en inglés.
 

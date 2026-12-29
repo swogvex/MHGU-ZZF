@@ -17,6 +17,7 @@ ACTUALIZAR
   ¿Vienes de la 0.6.1 o anterior? Necesitas archivos del jugador NUEVOS: pon antes la carpeta "player-files"
   nueva junto a mhgurecomp.exe.
   Actualiza después MHGU Recomp con mhgurecomp-updater.exe: esta versión está probada en la 0.24.2.
+  Si en mhgurecomp.ini pone "Updates = Off", cámbialo antes a "Ask".
 
 QUITARLO
   No borres la carpeta del mod sin más: sigue https://github.com/swogvex/MHGU-ZZF/blob/main/UNINSTALL.es.md

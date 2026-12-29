@@ -51,7 +51,7 @@ Frontier se abre junto al juego base y crece con él:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/way-up-dark.es.svg">
-  <img src="assets/readme/way-up-light.es.svg" width="100%" alt="El camino. Frontier se abre junto al juego base: Frontier Bajo tras Aldea 2 estrellas, previsto; Frontier Alto con el rango alto, Voljang en Campamento 7 estrellas; Frontier G con el rango G, Voljang en G4; Supremacía y Zenith tras G4, previsto">
+  <img src="assets/readme/way-up-light.es.svg" width="100%" alt="El camino. Frontier se abre junto al juego base: Frontier Bajo desde Campamento 3 estrellas, tres monstruos; Frontier Alto con el rango alto, cuatro monstruos en Campamento 7 estrellas; Frontier G con el rango G, cuatro monstruos en G4; Supremacía y Zenith tras G4, previsto">
 </picture>
 
 ## Nuevas formas de cazar
@@ -92,7 +92,7 @@ En los dos casos, el juego tiene que ser una copia propia.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/roadmap-dark.es.svg">
-  <img src="assets/readme/roadmap-light.es.svg" width="100%" alt="Hoja de ruta. Hecho: de la 0.1 a la 0.4 los cimientos, 0.5.0 Voljang con tres tipos de arma y seis estilos, 0.6.0 primeros mapas, misiones y armas nuevas. Siguiente: 0.7.0 más monstruos y cazas de rango bajo. Previsto: 0.8.0 y siguientes Mezeporta y más monstruos, 1.0.0 el viaje completo">
+  <img src="assets/readme/roadmap-light.es.svg" width="100%" alt="Hoja de ruta. Hecho: de la 0.1 a la 0.4 los cimientos, 0.5.0 Voljang con tres tipos de arma y seis estilos, 0.6.0 primeros mapas, misiones y armas nuevas, 0.7.0 dos monstruos más, dos mapas y cazas de rango bajo. Siguiente: 0.8.0 y siguientes Mezeporta y más monstruos. Previsto: 1.0.0 el viaje completo">
 </picture>
 
 Una versión solo sale después de la prueba en el juego a **30 y 60 FPS**, las comprobaciones automáticas y una revisión que intenta romperla. Lo que trajo cada una está en el [CHANGELOG](CHANGELOG.md) (en inglés).

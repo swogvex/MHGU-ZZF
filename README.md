@@ -51,7 +51,7 @@ Frontier opens beside the base game and grows with it:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/way-up-dark.svg">
-  <img src="assets/readme/way-up-light.svg" width="100%" alt="The way up. Frontier opens beside the base game: Frontier Low after Village 2-star, planned; Frontier High with High Rank, Voljang at Hub 7-star; Frontier G with G Rank, Voljang at G4; Supremacy and Zenith after G4, planned">
+  <img src="assets/readme/way-up-light.svg" width="100%" alt="The way up. Frontier opens beside the base game: Frontier Low from Hub 3-star, three monsters; Frontier High with High Rank, four monsters at Hub 7-star; Frontier G with G Rank, four monsters at G4; Supremacy and Zenith after G4, planned">
 </picture>
 
 ## New ways to hunt
@@ -92,7 +92,7 @@ Either way, the game itself has to be your own copy.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/roadmap-dark.svg">
-  <img src="assets/readme/roadmap-light.svg" width="100%" alt="Roadmap. Done: 0.1 to 0.4 foundations, 0.5.0 Voljang with three weapon types and six styles, 0.6.0 first maps, new quests and weapons. Next: 0.7.0 new monsters and Low Rank hunts. Planned: 0.8.0 and later Mezeporta and more monsters, 1.0.0 the full journey">
+  <img src="assets/readme/roadmap-light.svg" width="100%" alt="Roadmap. Done: 0.1 to 0.4 foundations, 0.5.0 Voljang with three weapon types and six styles, 0.6.0 first maps, new quests and weapons, 0.7.0 two new monsters, two maps and Low Rank hunts. Next: 0.8.0 and later Mezeporta and more monsters. Planned: 1.0.0 the full journey">
 </picture>
 
 A version ships only after the in-game test at **30 and 60 FPS**, the automatic checks and a review that tries to break it. What each one brought is in the [CHANGELOG](CHANGELOG.md).
