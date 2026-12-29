@@ -363,6 +363,110 @@
         "chT": "專為引誘獵物而演化出的雅翁龍尾巴。\n具有極為優異的伸縮性。",
         "chS": "专为引诱猎物而演化出的雅翁龙尾巴。\n具有极为优异的伸缩性。"
       }
+    },
+    {
+      "id": 40000,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 11,
+      "icon_color": 10,
+      "name": {
+        "eng": "Inagami Thin Hide",
+        "fre": "Peau fine d'Inagami",
+        "spa": "Pellejo fino de Inagami",
+        "ger": "Dünne Inagami-Haut",
+        "ita": "Inagami: pelle sottile",
+        "chT": "雅翁龍的薄皮",
+        "chS": "雅翁龙的薄皮"
+      },
+      "description": {
+        "eng": "Light hide of a young Inagami. Soft,\nbut it does not tear easily.",
+        "fre": "Peau légère d'un jeune Inagami.\nSouple, mais dure à déchirer.",
+        "spa": "Pellejo ligero de un Inagami joven.\nEs blando, pero cuesta romperlo.",
+        "ger": "Leichte Haut eines jungen Inagami.\nWeich, doch sie reißt kaum.",
+        "ita": "Pelle leggera di un giovane Inagami.\nMorbida, ma difficile da strappare.",
+        "chT": "年輕雅翁龍的輕薄外皮。柔軟，\n卻不易撕裂。",
+        "chS": "年轻雅翁龙的轻薄外皮。柔软，\n却不易撕裂。"
+      }
+    },
+    {
+      "id": 40001,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 11,
+      "icon_color": 4,
+      "name": {
+        "eng": "Inagami Soft Fur",
+        "fre": "Pelage doux d'Inagami",
+        "spa": "Pelaje suave de Inagami",
+        "ger": "Weiches Inagami-Fell",
+        "ita": "Inagami: pelo morbido",
+        "chT": "雅翁龍的軟毛",
+        "chS": "雅翁龙的软毛"
+      },
+      "description": {
+        "eng": "Short, fluffy fur. Good for lining\ngear on cold nights.",
+        "fre": "Pelage court et duveteux. Idéal pour\ndoubler l'équipement.",
+        "spa": "Pelaje corto y mullido. Bueno para\nforrar el equipo en noches frías.",
+        "ger": "Kurzes, flauschiges Fell. Gut als\nFutter für kalte Nächte.",
+        "ita": "Pelo corto e soffice. Ottimo per\nfoderare l'equipaggiamento.",
+        "chT": "短而蓬鬆的毛。\n適合縫在裝備內側禦寒。",
+        "chS": "短而蓬松的毛。\n适合缝在装备内侧御寒。"
+      }
+    },
+    {
+      "id": 40002,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 12,
+      "icon_color": 10,
+      "name": {
+        "eng": "Inagami Small Scale",
+        "fre": "Petite écaille d'Inagami",
+        "spa": "Escama menor de Inagami",
+        "ger": "Kleine Inagami-Schuppe",
+        "ita": "Inagami: scaglia piccola",
+        "chT": "雅翁龍的小鱗",
+        "chS": "雅翁龙的小鳞"
+      },
+      "description": {
+        "eng": "A small scale, still thin. Many are\nneeded to cover a shield.",
+        "fre": "Petite écaille encore fine. Il en\nfaut beaucoup pour un bouclier.",
+        "spa": "Escama pequeña y todavía fina. Hacen\nfalta muchas para un escudo.",
+        "ger": "Kleine, noch dünne Schuppe. Ein\nSchild braucht sehr viele davon.",
+        "ita": "Scaglia piccola e ancora sottile.\nPer uno scudo ne servono molte.",
+        "chT": "仍然偏薄的小型鱗片。\n要鋪滿盾牌需要很多片。",
+        "chS": "仍然偏薄的小型鳞片。\n要铺满盾牌需要很多片。"
+      }
+    },
+    {
+      "id": 40003,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 14,
+      "icon_color": 0,
+      "name": {
+        "eng": "Inagami Bone",
+        "fre": "Os d'Inagami",
+        "spa": "Hueso de Inagami",
+        "ger": "Inagami-Knochen",
+        "ita": "Inagami: osso",
+        "chT": "雅翁龍的骨",
+        "chS": "雅翁龙的骨"
+      },
+      "description": {
+        "eng": "A light and sturdy bone. Smiths use\nit for grips and frames.",
+        "fre": "Os léger et solide. Les forgerons en\nfont des manches.",
+        "spa": "Hueso ligero y firme. Los herreros\nlo usan para mangos y armazones.",
+        "ger": "Leichter, stabiler Knochen. Schmiede\nmachen Griffe daraus.",
+        "ita": "Osso leggero e robusto. I fabbri ne\nricavano manici e telai.",
+        "chT": "輕巧而結實的骨頭。\n鐵匠常用來製作握柄。",
+        "chS": "轻巧而结实的骨头。\n铁匠常用来制作握柄。"
+      }
     }
   ]
 }

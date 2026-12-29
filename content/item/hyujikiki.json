@@ -259,6 +259,214 @@
         "chT": "魔物體內形成的結晶。\n被視為生命力的源泉，\n可用於鍛造多種武具。",
         "chS": "怪物体内形成的结晶。\n被视为生命力的源泉，\n可用于锻造多种武具。"
       }
+    },
+    {
+      "id": 40004,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 11,
+      "icon_color": 7,
+      "name": {
+        "eng": "Hyuji Thin Pelt",
+        "fre": "Toison fine d'Hyuji",
+        "spa": "Pelaje fino de Hyuji",
+        "ger": "Dünnes Hyuji-Fell",
+        "ita": "Hyuji: pelo sottile",
+        "chT": "針纏龍的薄毛皮",
+        "chS": "针缠龙的薄毛皮"
+      },
+      "description": {
+        "eng": "A pelt whose hairs have not hardened\nyet. It only stings a little.",
+        "fre": "Toison aux poils encore souples.\nElle ne pique qu'un peu.",
+        "spa": "Pelaje cuyos pelos aún no se han\nendurecido. Solo pincha un poco.",
+        "ger": "Fell, dessen Haare noch nicht hart\nsind. Es sticht nur ein wenig.",
+        "ita": "Pelo non ancora indurito. Punge\nsoltanto un poco.",
+        "chT": "毛髮尚未硬化的毛皮。\n摸起來只有一點刺手。",
+        "chS": "毛发尚未硬化的毛皮。\n摸起来只有一点刺手。"
+      }
+    },
+    {
+      "id": 40005,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 10,
+      "icon_color": 7,
+      "name": {
+        "eng": "Hyuji Small Fang",
+        "fre": "Petit croc d'Hyuji",
+        "spa": "Colmillo menor de Hyuji",
+        "ger": "Kleiner Hyuji-Fangzahn",
+        "ita": "Hyuji: zanna piccola",
+        "chT": "針纏龍的小牙",
+        "chS": "针缠龙的小牙"
+      },
+      "description": {
+        "eng": "A tiny fang. It is sharper than it\nlooks, so mind your fingers.",
+        "fre": "Croc minuscule, plus tranchant qu'il\nn'en a l'air. Gare aux doigts.",
+        "spa": "Colmillo diminuto. Corta más de lo\nque parece: cuidado con los dedos.",
+        "ger": "Winziger Fangzahn. Schärfer, als er\naussieht: Finger weg.",
+        "ita": "Zanna minuscola, più affilata di\nquanto sembri. Attenti alle dita.",
+        "chT": "細小的牙齒。比看上去更鋒利，\n小心手指。",
+        "chS": "细小的牙齿。比看上去更锋利，\n小心手指。"
+      }
+    },
+    {
+      "id": 40006,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 13,
+      "icon_color": 7,
+      "name": {
+        "eng": "Hyuji Short Spike",
+        "fre": "Épine courte d'Hyuji",
+        "spa": "Espina corta de Hyuji",
+        "ger": "Kurzer Hyuji-Dorn",
+        "ita": "Hyuji: spina corta",
+        "chT": "針纏龍的短棘",
+        "chS": "针缠龙的短棘"
+      },
+      "description": {
+        "eng": "A short spike shed by a Hyujikiki.\nIt makes a good arrowhead.",
+        "fre": "Épine courte perdue par un\nHyujikiki. Bonne pointe de flèche.",
+        "spa": "Espina corta que suelta un\nHyujikiki. Sirve como punta de\nflecha.",
+        "ger": "Kurzer Dorn, den ein Hyujikiki\nverliert. Eine gute Pfeilspitze.",
+        "ita": "Spina corta persa da un Hyujikiki.\nOttima come punta di freccia.",
+        "chT": "針纏龍脫落的短棘。很適合做成箭頭。",
+        "chS": "针缠龙脱落的短棘。很适合做成箭头。"
+      }
+    },
+    {
+      "id": 40007,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 14,
+      "icon_color": 0,
+      "name": {
+        "eng": "Hyuji Bone",
+        "fre": "Os d'Hyuji",
+        "spa": "Hueso de Hyuji",
+        "ger": "Hyuji-Knochen",
+        "ita": "Hyuji: osso",
+        "chT": "針纏龍的骨",
+        "chS": "针缠龙的骨"
+      },
+      "description": {
+        "eng": "A slim, springy bone that helps this\nmonster leap about.",
+        "fre": "Os fin et souple qui aide ce monstre\nà bondir.",
+        "spa": "Hueso delgado y flexible que ayuda a\neste monstruo a saltar.",
+        "ger": "Schlanker, federnder Knochen, der\ndiesem Monster beim Springen hilft.",
+        "ita": "Osso sottile ed elastico che aiuta\nquesto mostro a balzare.",
+        "chT": "纖細而有彈性的骨頭，\n讓牠能靈活跳躍。",
+        "chS": "纤细而有弹性的骨头，\n让它能灵活跳跃。"
+      }
+    },
+    {
+      "id": 40008,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 11,
+      "icon_color": 7,
+      "name": {
+        "eng": "Hyuji Rough Pelt",
+        "fre": "Toison rêche d'Hyuji",
+        "spa": "Pelaje áspero de Hyuji",
+        "ger": "Raues Hyuji-Fell",
+        "ita": "Hyuji: pelo ruvido",
+        "chT": "針纏龍的粗毛皮",
+        "chS": "针缠龙的粗毛皮"
+      },
+      "description": {
+        "eng": "Its hairs are turning into needles.\nHandle it only with gloves.",
+        "fre": "Ses poils deviennent des aiguilles.\nÀ manier avec des gants.",
+        "spa": "Sus pelos empiezan a ser agujas. Hay\nque tocarlo con guantes.",
+        "ger": "Die Haare werden schon zu Nadeln.\nNur mit Handschuhen anfassen.",
+        "ita": "I peli stanno diventando aghi. Va\nmaneggiato con i guanti.",
+        "chT": "毛髮正逐漸變成尖針。\n觸碰時請戴上手套。",
+        "chS": "毛发正逐渐变成尖针。\n触碰时请戴上手套。"
+      }
+    },
+    {
+      "id": 40009,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 10,
+      "icon_color": 7,
+      "name": {
+        "eng": "Hyuji Keen Fang",
+        "fre": "Croc aiguisé d'Hyuji",
+        "spa": "Colmillo agudo de Hyuji",
+        "ger": "Scharfer Hyuji-Fangzahn",
+        "ita": "Hyuji: zanna aguzza",
+        "chT": "針纏龍的利牙",
+        "chS": "针缠龙的利牙"
+      },
+      "description": {
+        "eng": "A hard, well-honed fang. It goes\nthrough leather with no effort.",
+        "fre": "Croc dur et bien affûté. Il perce le\ncuir sans effort.",
+        "spa": "Colmillo duro y afilado. Atraviesa\nel cuero sin esfuerzo.",
+        "ger": "Harter, geschliffener Fangzahn. Er\ndurchsticht Leder mühelos.",
+        "ita": "Zanna dura e ben affilata. Fora il\ncuoio senza sforzo.",
+        "chT": "堅硬而銳利的牙。\n能毫不費力地刺穿皮革。",
+        "chS": "坚硬而锐利的牙。\n能毫不费力地刺穿皮革。"
+      }
+    },
+    {
+      "id": 40010,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 13,
+      "icon_color": 7,
+      "name": {
+        "eng": "Hyuji Long Spike",
+        "fre": "Épine longue d'Hyuji",
+        "spa": "Espina larga de Hyuji",
+        "ger": "Langer Hyuji-Dorn",
+        "ita": "Hyuji: spina lunga",
+        "chT": "針纏龍的長棘",
+        "chS": "针缠龙的长棘"
+      },
+      "description": {
+        "eng": "A long, straight spike. It stays\nsharp even after a hard blow.",
+        "fre": "Longue épine droite. Elle reste\npointue même après un choc.",
+        "spa": "Espina larga y recta. No pierde la\npunta ni con un golpe fuerte.",
+        "ger": "Langer, gerader Dorn. Er bleibt\nselbst nach harten Hieben spitz.",
+        "ita": "Spina lunga e dritta. Resta\nappuntita anche dopo un forte colpo.",
+        "chT": "又長又直的棘。\n即使受到重擊也不會變鈍。",
+        "chS": "又长又直的棘。\n即使受到重击也不会变钝。"
+      }
+    },
+    {
+      "id": 40011,
+      "rarity": 6,
+      "max_carry": 99,
+      "sell_price": 5000,
+      "icon_type": 28,
+      "icon_color": 6,
+      "name": {
+        "eng": "Hyuji Jewel",
+        "fre": "Joyau d'Hyuji",
+        "spa": "Joya de Hyuji",
+        "ger": "Hyuji-Juwel",
+        "ita": "Hyuji: gioiello",
+        "chT": "針纏龍的寶玉",
+        "chS": "针缠龙的宝玉"
+      },
+      "description": {
+        "eng": "A rare jewel from inside a\nHyujikiki. Tiny needles sparkle in\nit.",
+        "fre": "Joyau rare venu d'un Hyujikiki. De\nfines aiguilles y brillent.",
+        "spa": "Joya rara del interior de un\nHyujikiki. Dentro brillan finas\nagujas.",
+        "ger": "Seltenes Juwel aus einem Hyujikiki.\nFeine Nadeln funkeln darin.",
+        "ita": "Raro gioiello di un Hyujikiki.\nAll'interno brillano sottili aghi.",
+        "chT": "針纏龍體內罕見的寶玉。\n內部有細針閃爍。",
+        "chS": "针缠龙体内罕见的宝玉。\n内部有细针闪烁。"
+      }
     }
   ]
 }
