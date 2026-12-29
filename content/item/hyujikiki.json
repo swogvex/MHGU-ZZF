@@ -1,0 +1,264 @@
+{
+  "items": [
+    {
+      "id": 29650,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 11,
+      "icon_color": 7,
+      "name": {
+        "eng": "Hyuji Bristle Pelt",
+        "fre": "Toison d'Hyuji",
+        "spa": "Pelaje erizado de Hyuji",
+        "ger": "Hyuji-Borstenfell",
+        "ita": "Hyuji: pelo ispido",
+        "chT": "針纏龍的毛皮",
+        "chS": "针缠龙的毛皮"
+      },
+      "description": {
+        "eng": "The coat of a Hyujikiki. Its hairs\nharden into spines to keep foes\naway.",
+        "fre": "Pelage d'un Hyujikiki. Ses poils\ndurcissent en épines contre\nl'ennemi.",
+        "spa": "Pelaje de Hyujikiki. Sus pelos se\nendurecen como púas para defenderse.",
+        "ger": "Fell eines Hyujikiki. Die Haare\nhärten zu Stacheln gegen Feinde aus.",
+        "ita": "Pelo di Hyujikiki. S'indurisce in\naculei per tenere lontani i nemici.",
+        "chT": "針纏龍全身的毛髮會硬化，\n如荊棘般銳利，足以抵禦外敵。",
+        "chS": "针缠龙全身的毛发会硬化，\n如荆棘般锐利，足以抵御外敌。"
+      }
+    },
+    {
+      "id": 29651,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 10,
+      "icon_color": 7,
+      "name": {
+        "eng": "Hyuji Fang",
+        "fre": "Croc d'Hyuji",
+        "spa": "Colmillo de Hyuji",
+        "ger": "Hyuji-Fangzahn",
+        "ita": "Hyuji: zanna",
+        "chT": "針纏龍的牙",
+        "chS": "针缠龙的牙"
+      },
+      "description": {
+        "eng": "Small but very sharp. It tears\nthrough prey with ease.",
+        "fre": "Petit mais très tranchant. Il\ndéchire les proies sans effort.",
+        "spa": "Pequeño pero muy afilado. Desgarra a\nsus presas con facilidad.",
+        "ger": "Klein, aber sehr scharf. Zerreißt\nBeute ohne Mühe.",
+        "ita": "Piccola ma molto affilata. Lacera le\nprede con facilità.",
+        "chT": "針纏龍的牙齒雖小卻十分鋒利，\n能輕易撕開獵物的皮肉。",
+        "chS": "针缠龙的牙齿虽小却十分锋利，\n能轻易撕开猎物的皮肉。"
+      }
+    },
+    {
+      "id": 29652,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 13,
+      "icon_color": 7,
+      "name": {
+        "eng": "Hyuji Thorn Spike",
+        "fre": "Épine d'Hyuji",
+        "spa": "Espina de Hyuji",
+        "ger": "Hyuji-Dorn",
+        "ita": "Hyuji: spina",
+        "chT": "針纏龍的棘",
+        "chS": "针缠龙的棘"
+      },
+      "description": {
+        "eng": "A fallen Hyujikiki bristle. Only the\nlargest and hardest get this name.",
+        "fre": "Poil tombé d'un Hyujikiki. Seuls les\nplus gros et durs ont ce nom.",
+        "spa": "Púa caída de un Hyujikiki. Solo las\nmás grandes y duras se llaman así.",
+        "ger": "Abgefallener Stachel. Nur die\ngrößten und härtesten heißen so.",
+        "ita": "Aculeo caduto da un Hyujikiki. Solo\ni più grandi e duri si chiamano\ncosì.",
+        "chT": "針纏龍脫落的針毛中，\n格外粗大、堅硬的部分稱為棘。",
+        "chS": "针缠龙脱落的针毛中，\n格外粗大、坚硬的部分称为棘。"
+      }
+    },
+    {
+      "id": 29653,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 13,
+      "icon_color": 1,
+      "name": {
+        "eng": "Hyuji Red Needle",
+        "fre": "Aiguille rouge d'Hyuji",
+        "spa": "Aguja roja de Hyuji",
+        "ger": "Hyuji-Rotnadel",
+        "ita": "Hyuji: ago rosso",
+        "chT": "針纏龍的紅針",
+        "chS": "针缠龙的红针"
+      },
+      "description": {
+        "eng": "A bristle whose tip turns crimson\nwhen the Hyujikiki gets angry.",
+        "fre": "Poil dont la pointe devient écarlate\nquand le Hyujikiki s'énerve.",
+        "spa": "Púa cuya punta se vuelve carmesí\ncuando el Hyujikiki se enfurece.",
+        "ger": "Stachel, dessen Spitze sich rot\nfärbt, wenn der Hyujikiki wütend\nwird.",
+        "ita": "Aculeo la cui punta diventa cremisi\nquando il Hyujikiki si infuria.",
+        "chT": "針纏龍激動時，\n針毛的尖端會染上鮮紅色，\n因而得名紅針。",
+        "chS": "针缠龙激动时，\n针毛的尖端会染上鲜红色，\n因而得名红针。"
+      }
+    },
+    {
+      "id": 29654,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 13,
+      "icon_color": 7,
+      "name": {
+        "eng": "Hyuji Tail",
+        "fre": "Queue d'Hyuji",
+        "spa": "Cola de Hyuji",
+        "ger": "Hyuji-Schweif",
+        "ita": "Hyuji: coda",
+        "chT": "針纏龍的尾巴",
+        "chS": "针缠龙的尾巴"
+      },
+      "description": {
+        "eng": "At its tip the bristles harden\ntogether into one huge needle.",
+        "fre": "Au bout, les poils durcissent\nensemble en une aiguille géante.",
+        "spa": "En la punta, las púas se unen y\nforman una aguja enorme.",
+        "ger": "An der Spitze verhärten die Stacheln\nzu einer riesigen Nadel.",
+        "ita": "Sulla punta gli aculei si uniscono\nin un ago enorme.",
+        "chT": "針纏龍的尾巴。\n密集的針毛在尾端硬化，\n形成一根巨針。",
+        "chS": "针缠龙的尾巴。\n密集的针毛在尾端硬化，\n形成一根巨针。"
+      }
+    },
+    {
+      "id": 29655,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 10,
+      "icon_color": 7,
+      "name": {
+        "eng": "Hyuji Horn",
+        "fre": "Corne d'Hyuji",
+        "spa": "Cuerno de Hyuji",
+        "ger": "Hyuji-Horn",
+        "ita": "Hyuji: corno",
+        "chT": "針纏龍的角",
+        "chS": "针缠龙的角"
+      },
+      "description": {
+        "eng": "A horn of a strange shape. Only a\nheavy blow can mark it.",
+        "fre": "Corne à la forme étrange. Seul un\ncoup puissant peut la marquer.",
+        "spa": "Cuerno de forma extraña. Solo un\ngolpe muy fuerte puede marcarlo.",
+        "ger": "Horn von seltsamer Form. Nur ein\nschwerer Hieb hinterlässt Spuren.",
+        "ita": "Corno dalla forma strana. Solo un\ncolpo potente può scalfirlo.",
+        "chT": "形狀獨特的針纏龍角。\n尋常的攻擊根本無法撼動它。",
+        "chS": "形状独特的针缠龙角。\n寻常的攻击根本无法撼动它。"
+      }
+    },
+    {
+      "id": 29656,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 29,
+      "icon_color": 5,
+      "name": {
+        "eng": "Miasma Sac",
+        "fre": "Sac à miasmes",
+        "spa": "Saco de miasma",
+        "ger": "Miasmasack",
+        "ita": "Sacca di miasma",
+        "chT": "疫毒袋",
+        "chS": "疫毒袋"
+      },
+      "description": {
+        "eng": "An organ that makes a strong poison.\nHandle with great care.",
+        "fre": "Organe qui produit un poison\nviolent. À manier avec prudence.",
+        "spa": "Órgano que produce un veneno\npotente. Hay que tratarlo con\ncuidado.",
+        "ger": "Organ, das ein starkes Gift bildet.\nMit großer Vorsicht behandeln.",
+        "ita": "Organo che produce un veleno\npotente. Da maneggiare con cura.",
+        "chT": "分泌劇毒的器官。\n處理時務必格外小心。",
+        "chS": "分泌剧毒的器官。\n处理时务必格外小心。"
+      }
+    },
+    {
+      "id": 29657,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 29,
+      "icon_color": 4,
+      "name": {
+        "eng": "Immobilizing Sac",
+        "fre": "Sac immobilisant",
+        "spa": "Saco inmovilizador",
+        "ger": "Starresack",
+        "ita": "Sacca immobilizzante",
+        "chT": "強麻痺袋",
+        "chS": "强麻痹袋"
+      },
+      "description": {
+        "eng": "An organ that makes a strong nerve\ntoxin. Handle with great care.",
+        "fre": "Organe qui produit une forte\nneurotoxine. À manier avec prudence.",
+        "spa": "Órgano que produce una toxina\nparalizante. Hay que tratarlo con\ncuidado.",
+        "ger": "Organ, das ein starkes Nervengift\nbildet. Mit großer Vorsicht\nbehandeln.",
+        "ita": "Organo che produce una tossina\nnervosa. Da maneggiare con cura.",
+        "chT": "分泌強力神經毒素的器官。\n處理時務必格外小心。",
+        "chS": "分泌强力神经毒素的器官。\n处理时务必格外小心。"
+      }
+    },
+    {
+      "id": 29658,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 29,
+      "icon_color": 6,
+      "name": {
+        "eng": "Deep Coma Sac",
+        "fre": "Sac de coma profond",
+        "spa": "Saco de coma profundo",
+        "ger": "Tiefkomasack",
+        "ita": "Sacca di coma profondo",
+        "chT": "爆睡袋",
+        "chS": "爆睡袋"
+      },
+      "description": {
+        "eng": "An organ that makes a strong\nsedative. Handle with great care.",
+        "fre": "Organe qui produit un puissant\nsédatif. À manier avec prudence.",
+        "spa": "Órgano que produce un sedante\npotente. Hay que tratarlo con\ncuidado.",
+        "ger": "Organ, das ein starkes Schlafmittel\nbildet. Mit Vorsicht behandeln.",
+        "ita": "Organo che produce un potente\nsedativo. Da maneggiare con cura.",
+        "chT": "分泌強效催眠物質的器官。\n處理時務必格外小心。",
+        "chS": "分泌强效催眠物质的器官。\n处理时务必格外小心。"
+      }
+    },
+    {
+      "id": 29659,
+      "rarity": 8,
+      "max_carry": 99,
+      "sell_price": 12000,
+      "icon_type": 28,
+      "icon_color": 6,
+      "name": {
+        "eng": "GR3 Gem",
+        "fre": "Gemme GR3",
+        "spa": "Gema GR3",
+        "ger": "GR3-Edelstein",
+        "ita": "Gemma GR3",
+        "chT": "絕玉",
+        "chS": "绝玉"
+      },
+      "description": {
+        "eng": "A crystal born inside a monster.\nThey say it holds its life force.",
+        "fre": "Cristal né dans un monstre. On dit\nqu'il contient sa force vitale.",
+        "spa": "Cristal nacido dentro de un\nmonstruo. Dicen que guarda su fuerza\nvital.",
+        "ger": "Kristall aus dem Inneren eines\nMonsters. Er soll dessen Kraft\nbergen.",
+        "ita": "Cristallo nato dentro un mostro. Si\ndice che ne custodisca la forza.",
+        "chT": "魔物體內形成的結晶。\n被視為生命力的源泉，\n可用於鍛造多種武具。",
+        "chS": "怪物体内形成的结晶。\n被视为生命力的源泉，\n可用于锻造多种武具。"
+      }
+    }
+  ]
+}

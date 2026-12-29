@@ -396,6 +396,10 @@ ITEM_LANGUAGES = LANGUAGES - {"default"} | {"eng"}  # the SDK's item tables name
             LOW_RANK + HIGH_RANK + G_RANK,
         ),
         ("varusaburosu", [*range(31183, 31195)], LOW_RANK + HIGH_RANK + G_RANK),
+        ("inagami", [29585, *range(29630, 29643)], HIGH_RANK + G_RANK),
+        ("hyujikiki", [*range(29650, 29660)], G_RANK),
+        ("toa_tesukatora", [*range(29660, 29668)], G_RANK),
+        ("keoaruboru", [*range(29680, 29688)], G_RANK),
     ],
 )
 def test_materials_fit_the_game(monster: str, numbers: list[int], ranks: tuple[int, ...]) -> None:

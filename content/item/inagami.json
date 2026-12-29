@@ -1,0 +1,368 @@
+{
+  "items": [
+    {
+      "id": 29585,
+      "rarity": 6,
+      "max_carry": 99,
+      "sell_price": 5000,
+      "icon_type": 36,
+      "icon_color": 5,
+      "name": {
+        "eng": "Inagami Proof",
+        "fre": "Preuve d'Inagami",
+        "spa": "Prueba de Inagami",
+        "ger": "Inagami-Beweis",
+        "ita": "Prova di Inagami",
+        "chT": "雅翁龍討伐之證",
+        "chS": "雅翁龙讨伐之证"
+      },
+      "description": {
+        "eng": "Proof of a brave hunter who survived\nthe harsh hunt of an Inagami.",
+        "fre": "Preuve d'un chasseur courageux qui a\nsurvécu à la chasse d'un Inagami.",
+        "spa": "Prueba de un cazador valiente que\nsobrevivió a la dura caza de un\nInagami.",
+        "ger": "Beweis eines mutigen Jägers, der die\nharte Jagd auf einen Inagami\nüberlebte.",
+        "ita": "Prova di un cacciatore coraggioso\nche è sopravvissuto a un Inagami.",
+        "chT": "僅有完成嚴酷狩獵的獵人才能獲得的勇\n猛之證。",
+        "chS": "仅有完成严酷狩猎的猎人才能获得的勇\n猛之证。"
+      }
+    },
+    {
+      "id": 29630,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 11,
+      "icon_color": 10,
+      "name": {
+        "eng": "Inagami Hide",
+        "fre": "Peau d'Inagami",
+        "spa": "Pellejo de Inagami",
+        "ger": "Inagami-Haut",
+        "ita": "Inagami: pelle",
+        "chT": "雅翁龍的皮",
+        "chS": "雅翁龙的皮"
+      },
+      "description": {
+        "eng": "Smooth and strong Inagami hide. Gear\nmade from it lasts for years.",
+        "fre": "Peau d'Inagami lisse et solide. Un\néquipement qui dure des années.",
+        "spa": "Pellejo liso y fuerte de Inagami. El\nequipo hecho con él dura años.",
+        "ger": "Glatte, feste Inagami-Haut.\nAusrüstung daraus hält viele Jahre.",
+        "ita": "Pelle di Inagami liscia e robusta.\nL'equipaggiamento dura per anni.",
+        "chT": "質感滑順且強度極高的雅翁龍之皮。\n加工製成的裝備非常耐用。",
+        "chS": "质感滑顺且强度极高的雅翁龙之皮。\n加工制成的装备非常耐用。"
+      }
+    },
+    {
+      "id": 29631,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 11,
+      "icon_color": 4,
+      "name": {
+        "eng": "Inagami Fur",
+        "fre": "Pelage d'Inagami",
+        "spa": "Pelaje de Inagami",
+        "ger": "Inagami-Fell",
+        "ita": "Inagami: pelo",
+        "chT": "雅翁龍的毛",
+        "chS": "雅翁龙的毛"
+      },
+      "description": {
+        "eng": "Glossy and strong Inagami fur. Gear\nmade from it lasts for years.",
+        "fre": "Pelage d'Inagami brillant et solide.\nUn équipement qui dure des années.",
+        "spa": "Pelaje brillante y fuerte de\nInagami. El equipo hecho con él dura\naños.",
+        "ger": "Glänzendes, festes Inagami-Fell.\nAusrüstung daraus hält viele Jahre.",
+        "ita": "Pelo di Inagami lucido e robusto.\nL'equipaggiamento dura per anni.",
+        "chT": "充滿光澤且強度極高的雅翁龍之毛。\n加工製成的裝備非常耐用。",
+        "chS": "充满光泽且强度极高的雅翁龙之毛。\n加工制成的装备非常耐用。"
+      }
+    },
+    {
+      "id": 29632,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 12,
+      "icon_color": 10,
+      "name": {
+        "eng": "Inagami Scale",
+        "fre": "Écaille d'Inagami",
+        "spa": "Escama de Inagami",
+        "ger": "Inagami-Schuppe",
+        "ita": "Inagami: scaglia",
+        "chT": "雅翁龍的鱗",
+        "chS": "雅翁龙的鳞"
+      },
+      "description": {
+        "eng": "A hard scale that stops almost any\nblow. Not easy to work with.",
+        "fre": "Écaille dure qui arrête presque tous\nles coups. Difficile à travailler.",
+        "spa": "Escama dura que detiene casi\ncualquier golpe. Difícil de\ntrabajar.",
+        "ger": "Harte Schuppe, die fast jeden Hieb\nabhält. Schwer zu bearbeiten.",
+        "ita": "Scaglia dura che ferma quasi ogni\ncolpo. Difficile da lavorare.",
+        "chT": "堅硬無比的雅翁龍之鱗。因強度過高，\n難以加工。",
+        "chS": "坚硬无比的雅翁龙之鳞。因强度过高，\n难以加工。"
+      }
+    },
+    {
+      "id": 29633,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 13,
+      "icon_color": 1,
+      "name": {
+        "eng": "Inagami Tendon",
+        "fre": "Tendon d'Inagami",
+        "spa": "Tendón de Inagami",
+        "ger": "Inagami-Sehne",
+        "ita": "Inagami: tendine",
+        "chT": "雅翁龍的腱",
+        "chS": "雅翁龙的腱"
+      },
+      "description": {
+        "eng": "A springy tendon. Every one of its\nfibres is surprisingly tough.",
+        "fre": "Tendon élastique. Chacune de ses\nfibres est étonnamment solide.",
+        "spa": "Tendón elástico. Cada una de sus\nfibras es sorprendentemente dura.",
+        "ger": "Federnde Sehne. Jede einzelne Faser\nist erstaunlich zäh.",
+        "ita": "Tendine elastico. Ogni sua fibra è\nsorprendentemente resistente.",
+        "chT": "彈性極佳且實用的雅翁龍之腱。\n每條纖維都擁有極高的強度。",
+        "chS": "弹性极佳且实用的雅翁龙之腱。\n每条纤维都拥有极高的强度。"
+      }
+    },
+    {
+      "id": 29634,
+      "rarity": 6,
+      "max_carry": 99,
+      "sell_price": 5000,
+      "icon_type": 13,
+      "icon_color": 1,
+      "name": {
+        "eng": "Inagami Marrow",
+        "fre": "Moelle d'Inagami",
+        "spa": "Médula de Inagami",
+        "ger": "Inagami-Mark",
+        "ita": "Inagami: midollo",
+        "chT": "雅翁龍的髓",
+        "chS": "雅翁龙的髓"
+      },
+      "description": {
+        "eng": "Soft tissue from inside Inagami\nbones. Very hard to work with.",
+        "fre": "Tissu mou venu des os d'un Inagami.\nTrès difficile à travailler.",
+        "spa": "Tejido blando del interior de los\nhuesos. Muy difícil de trabajar.",
+        "ger": "Weiches Gewebe aus Inagami-Knochen.\nSehr schwer zu bearbeiten.",
+        "ita": "Tessuto molle dalle ossa di Inagami.\nMolto difficile da lavorare.",
+        "chT": "存在於雅翁龍骨骼中的柔軟組織。\n在眾多素材中也屬於難以處理的一類。",
+        "chS": "存在于雅翁龙骨骼中的柔软组织。\n在众多素材中也属于难以处理的一类。"
+      }
+    },
+    {
+      "id": 29635,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 13,
+      "icon_color": 10,
+      "name": {
+        "eng": "Inagami Tail",
+        "fre": "Queue d'Inagami",
+        "spa": "Cola de Inagami",
+        "ger": "Inagami-Schweif",
+        "ita": "Inagami: coda",
+        "chT": "雅翁龍的尾",
+        "chS": "雅翁龙的尾"
+      },
+      "description": {
+        "eng": "A tail shaped like a lure. Inagami\nuses it to tempt its prey.",
+        "fre": "Queue en forme de leurre. L'Inagami\ns'en sert pour attirer ses proies.",
+        "spa": "Cola con forma de cebo. Inagami la\nusa para atraer a sus presas.",
+        "ger": "Schweif in Form eines Köders. Damit\nlockt der Inagami seine Beute an.",
+        "ita": "Coda a forma di esca. L'Inagami la\nusa per attirare le prede.",
+        "chT": "據說是為了引誘獵物而演化出的擬餌狀\n尾巴。",
+        "chS": "据说是为了引诱猎物而演化出的拟饵状\n尾巴。"
+      }
+    },
+    {
+      "id": 29636,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 11,
+      "icon_color": 10,
+      "name": {
+        "eng": "Inagami Piel",
+        "fre": "Cuir d'Inagami",
+        "spa": "Piel gruesa de Inagami",
+        "ger": "Inagami-Dickhaut",
+        "ita": "Inagami: pelle spessa",
+        "chT": "雅翁龍的堅皮",
+        "chS": "雅翁龙的坚皮"
+      },
+      "description": {
+        "eng": "Denser and tougher than common\nInagami hide. It lasts for ages.",
+        "fre": "Plus dense et plus solide que la\npeau ordinaire. Il dure une\néternité.",
+        "spa": "Más densa y resistente que el\npellejo común. Dura muchísimo\ntiempo.",
+        "ger": "Dichter und zäher als gewöhnliche\nInagami-Haut. Hält ewig.",
+        "ita": "Più densa e robusta della pelle\ncomune. Dura un'eternità.",
+        "chT": "比一般皮更加堅韌的雅翁龍堅皮。\n加工製成的裝備非常耐用。",
+        "chS": "比一般皮更加坚韧的雅翁龙坚皮。\n加工制成的装备非常耐用。"
+      }
+    },
+    {
+      "id": 29637,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 11,
+      "icon_color": 4,
+      "name": {
+        "eng": "Inagami Glosshair",
+        "fre": "Crin d'Inagami",
+        "spa": "Crin lustroso de Inagami",
+        "ger": "Inagami-Glanzhaar",
+        "ita": "Inagami: crine lucido",
+        "chT": "雅翁龍的艷毛",
+        "chS": "雅翁龙的艳毛"
+      },
+      "description": {
+        "eng": "Fine Inagami fur with a deep shine.\nGear made from it lasts for ages.",
+        "fre": "Pelage fin d'Inagami au bel éclat.\nIl dure une éternité.",
+        "spa": "Pelaje fino de Inagami, muy\nbrillante. Dura muchísimo tiempo.",
+        "ger": "Feines Inagami-Fell mit tiefem\nGlanz. Hält ewig.",
+        "ita": "Pelo fine di Inagami, molto lucente.\nDura un'eternità.",
+        "chT": "比一般毛更加上等的雅翁龍艷毛。\n加工製成的裝備非常耐用。",
+        "chS": "比一般毛更加上等的雅翁龙艳毛。\n加工制成的装备非常耐用。"
+      }
+    },
+    {
+      "id": 29638,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 12,
+      "icon_color": 10,
+      "name": {
+        "eng": "Inagami Shard",
+        "fre": "Éclat d'Inagami",
+        "spa": "Lasca de Inagami",
+        "ger": "Inagami-Splitter",
+        "ita": "Inagami: scheggia",
+        "chT": "雅翁龍的頑鱗",
+        "chS": "雅翁龙的顽鳞"
+      },
+      "description": {
+        "eng": "A thick Inagami scale that shrugs\noff most blows. Very hard to forge.",
+        "fre": "Écaille épaisse qui se rit des\ncoups. Très difficile à forger.",
+        "spa": "Escama gruesa que aguanta casi todo.\nMuy difícil de forjar.",
+        "ger": "Dicke Schuppe, der kaum ein Hieb\nschadet. Sehr schwer zu schmieden.",
+        "ita": "Scaglia spessa che regge quasi ogni\ncolpo. Molto difficile da forgiare.",
+        "chT": "連一般衝擊都無法留下傷痕的雅翁龍頑\n鱗。加工起來極其困難。",
+        "chS": "连一般冲击都无法留下伤痕的雅翁龙顽\n鳞。加工起来极其困难。"
+      }
+    },
+    {
+      "id": 29639,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 13,
+      "icon_color": 1,
+      "name": {
+        "eng": "Inagami Muscle",
+        "fre": "Muscle d'Inagami",
+        "spa": "Músculo de Inagami",
+        "ger": "Inagami-Muskel",
+        "ita": "Inagami: muscolo",
+        "chT": "雅翁龍的頑腱",
+        "chS": "雅翁龙的顽腱"
+      },
+      "description": {
+        "eng": "A very strong and springy tendon.\nSoft tissue of the best quality.",
+        "fre": "Tendon très fort et élastique. Un\ntissu de la meilleure qualité.",
+        "spa": "Tendón muy fuerte y elástico. Tejido\nde la mejor calidad.",
+        "ger": "Sehr starke, federnde Sehne. Gewebe\nvon bester Güte.",
+        "ita": "Tendine molto forte ed elastico.\nTessuto della migliore qualità.",
+        "chT": "極為強韌且彈性極高的雅翁龍頑腱。\n作為軟組織擁有最高品質。",
+        "chS": "极为强韧且弹性极高的雅翁龙顽腱。\n作为软组织拥有最高品质。"
+      }
+    },
+    {
+      "id": 29640,
+      "rarity": 8,
+      "max_carry": 99,
+      "sell_price": 12000,
+      "icon_type": 13,
+      "icon_color": 1,
+      "name": {
+        "eng": "Inagami Darkmarrow",
+        "fre": "Moelle noire d'Inagami",
+        "spa": "Médula negra de Inagami",
+        "ger": "Inagami-Dunkelmark",
+        "ita": "Inagami: midollo nero",
+        "chT": "雅翁龍的頑髓",
+        "chS": "雅翁龙的顽髓"
+      },
+      "description": {
+        "eng": "Rare dark tissue from inside the\nbones. The hardest part to handle.",
+        "fre": "Tissu sombre et rare venu des os. La\npartie la plus dure à manier.",
+        "spa": "Tejido oscuro y raro de los huesos.\nLa parte más difícil de manejar.",
+        "ger": "Seltenes, dunkles Gewebe aus den\nKnochen. Am schwersten zu\nverarbeiten.",
+        "ita": "Tessuto scuro e raro delle ossa. La\nparte più difficile da trattare.",
+        "chT": "雅翁龍骨骼中偶爾形成的柔軟組織。\n據說是最難處理的素材。",
+        "chS": "雅翁龙骨骼中偶尔形成的柔软组织。\n据说是最难处理的素材。"
+      }
+    },
+    {
+      "id": 29641,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 12,
+      "icon_color": 10,
+      "name": {
+        "eng": "Inagami Pure Scale",
+        "fre": "Écaille pure d'Inagami",
+        "spa": "Escama pura de Inagami",
+        "ger": "Inagami-Reinschuppe",
+        "ita": "Inagami: scaglia pura",
+        "chT": "雅翁龍的仁鱗",
+        "chS": "雅翁龙的仁鳞"
+      },
+      "description": {
+        "eng": "A flawless scale, as beautiful as it\nis hard. A test for any smith.",
+        "fre": "Écaille parfaite, aussi belle que\ndure. Une épreuve pour tout\nforgeron.",
+        "spa": "Escama perfecta, tan bella como\ndura. Un reto para cualquier\nherrero.",
+        "ger": "Makellose Schuppe, so schön wie\nhart. Eine Probe für jeden Schmied.",
+        "ita": "Scaglia perfetta, bella quanto dura.\nUna prova per ogni fabbro.",
+        "chT": "雅翁龍鱗片中擁有最高硬度與美感的仁\n鱗。加工難度也是最高等級。",
+        "chS": "雅翁龙鳞片中拥有最高硬度与美感的仁\n鳞。加工难度也是最高等级。"
+      }
+    },
+    {
+      "id": 29642,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 13,
+      "icon_color": 10,
+      "name": {
+        "eng": "Inagami Lash",
+        "fre": "Fouet d'Inagami",
+        "spa": "Látigo de Inagami",
+        "ger": "Inagami-Peitsche",
+        "ita": "Inagami: frusta",
+        "chT": "雅翁龍的誘引尾",
+        "chS": "雅翁龙的诱引尾"
+      },
+      "description": {
+        "eng": "A long tail like a whip, made only\nto tempt prey. Very springy.",
+        "fre": "Longue queue en fouet, faite pour\nattirer les proies. Très élastique.",
+        "spa": "Cola larga como un látigo, hecha\npara atraer presas. Muy elástica.",
+        "ger": "Langer Schweif wie eine Peitsche,\nder Beute anlockt. Sehr federnd.",
+        "ita": "Lunga coda a frusta, fatta per\nattirare le prede. Molto elastica.",
+        "chT": "專為引誘獵物而演化出的雅翁龍尾巴。\n具有極為優異的伸縮性。",
+        "chS": "专为引诱猎物而演化出的雅翁龙尾巴。\n具有极为优异的伸缩性。"
+      }
+    }
+  ]
+}

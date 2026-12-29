@@ -1,0 +1,212 @@
+{
+  "items": [
+    {
+      "id": 29660,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 12,
+      "icon_color": 0,
+      "name": {
+        "eng": "Toa Origin Ice Scale",
+        "fre": "Écaille glacée de Toa",
+        "spa": "Escama de hielo de Toa",
+        "ger": "Toa-Ureisschuppe",
+        "ita": "Toa: scaglia di ghiaccio",
+        "chT": "凍王龍的始冰鱗",
+        "chS": "冻王龙的始冰鳞"
+      },
+      "description": {
+        "eng": "A scale as clear as ice. It freezes\nwhatever touches it.",
+        "fre": "Écaille claire comme la glace. Elle\ngèle tout ce qui la touche.",
+        "spa": "Escama clara como el hielo. Congela\ntodo lo que la toca.",
+        "ger": "Schuppe, klar wie Eis. Sie lässt\nalles gefrieren, was sie berührt.",
+        "ita": "Scaglia limpida come il ghiaccio.\nCongela tutto ciò che tocca.",
+        "chT": "宛若寒冰般晶瑩的上等龍鱗。\n凡是觸及之物，都會瞬間凍結。",
+        "chS": "宛若寒冰般晶莹的上等龙鳞。\n凡是触及之物，都会瞬间冻结。"
+      }
+    },
+    {
+      "id": 29661,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 50,
+      "icon_color": 0,
+      "name": {
+        "eng": "Toa Origin Shell",
+        "fre": "Carapace origine de Toa",
+        "spa": "Coraza primigenia de Toa",
+        "ger": "Toa-Urpanzer",
+        "ita": "Toa: corazza originaria",
+        "chT": "凍王龍的始殼",
+        "chS": "冻王龙的始壳"
+      },
+      "description": {
+        "eng": "A shell fit for a king. It has\nwithstood countless challengers.",
+        "fre": "Carapace digne d'un roi. Elle a\nrésisté à d'innombrables rivaux.",
+        "spa": "Coraza digna de un rey. Ha resistido\na incontables rivales.",
+        "ger": "Ein Panzer, würdig eines Königs. Er\nhielt zahllosen Gegnern stand.",
+        "ita": "Corazza degna di un re. Ha resistito\na innumerevoli sfidanti.",
+        "chT": "凍王龍的上等甲殼。抵擋過無數強敵，\n至今仍顯王者風範。",
+        "chS": "冻王龙的上等甲壳。抵挡过无数强敌，\n至今仍显王者风范。"
+      }
+    },
+    {
+      "id": 29662,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 11,
+      "icon_color": 0,
+      "name": {
+        "eng": "Toa White Ice Fur",
+        "fre": "Pelage blanc de Toa",
+        "spa": "Pelaje helado de Toa",
+        "ger": "Toa-Weißeisfell",
+        "ita": "Toa: pelo ghiacciato",
+        "chT": "凍王龍的冰白毛",
+        "chS": "冻王龙的冰白毛"
+      },
+      "description": {
+        "eng": "Frozen white fur. It never thaws,\nnot even once it is carved.",
+        "fre": "Fourrure blanche gelée. Elle ne fond\njamais, même une fois dépecée.",
+        "spa": "Pelaje blanco congelado. No se\nderrite nunca, ni después de\nextraerlo.",
+        "ger": "Gefrorenes weißes Fell. Es taut nie,\nnicht einmal nach der Jagd.",
+        "ita": "Pelo bianco gelato. Non si scioglie\nmai, nemmeno dopo la caccia.",
+        "chT": "凍王龍身上結凍的白毛。\n剝取後依然保持原樣，絲毫沒有融化。",
+        "chS": "冻王龙身上结冻的白毛。\n剥取后依然保持原样，丝毫没有融化。"
+      }
+    },
+    {
+      "id": 29663,
+      "rarity": 8,
+      "max_carry": 99,
+      "sell_price": 12000,
+      "icon_type": 28,
+      "icon_color": 10,
+      "name": {
+        "eng": "Toa Ruby",
+        "fre": "Rubis de Toa",
+        "spa": "Rubí de Toa",
+        "ger": "Toa-Rubin",
+        "ita": "Toa: rubino",
+        "chT": "凍王龍的稀寶玉",
+        "chS": "冻王龙的稀宝玉"
+      },
+      "description": {
+        "eng": "A gem that gives you chills. A black\nshadow twists inside it.",
+        "fre": "Une gemme qui donne le frisson. Une\nombre noire s'y tord.",
+        "spa": "Gema que da escalofríos. Una sombra\nnegra se retuerce en su interior.",
+        "ger": "Ein Edelstein zum Frösteln. In ihm\nwindet sich ein schwarzer Schatten.",
+        "ita": "Gemma che mette i brividi. Un'ombra\nnera si contorce al suo interno.",
+        "chT": "寶玉散發著森森寒氣。\n玉中蠕動的黑影，讓人心生恐懼。",
+        "chS": "宝玉散发着森森寒气。\n玉中蠕动的黑影，让人心生恐惧。"
+      }
+    },
+    {
+      "id": 29664,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 10,
+      "icon_color": 6,
+      "name": {
+        "eng": "Toa Pale Sharphorn",
+        "fre": "Corne pâle de Toa",
+        "spa": "Cuerno pálido de Toa",
+        "ger": "Toa-Blasshorn",
+        "ita": "Toa: corno pallido",
+        "chT": "凍王龍的蒼銳角",
+        "chS": "冻王龙的苍锐角"
+      },
+      "description": {
+        "eng": "A sharp horn. Its tip has the blue\ngleam of a jewel.",
+        "fre": "Corne tranchante. Sa pointe a\nl'éclat bleu d'un joyau.",
+        "spa": "Cuerno afilado. Su punta tiene el\nbrillo azul de una joya.",
+        "ger": "Scharfes Horn. Die Spitze schimmert\nblau wie ein Juwel.",
+        "ita": "Corno affilato. La punta ha il\nbagliore azzurro di un gioiello.",
+        "chT": "凍王龍的優質龍角。\n角尖泛著蒼藍光澤，美得如同寶石。",
+        "chS": "冻王龙的优质龙角。\n角尖泛着苍蓝光泽，美得如同宝石。"
+      }
+    },
+    {
+      "id": 29665,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 13,
+      "icon_color": 10,
+      "name": {
+        "eng": "Toa Fellwing",
+        "fre": "Aile funeste de Toa",
+        "spa": "Ala gélida de Toa",
+        "ger": "Toa-Frostschwinge",
+        "ita": "Toa: ala gelida",
+        "chT": "凍王龍的剛翼",
+        "chS": "冻王龙的刚翼"
+      },
+      "description": {
+        "eng": "One look at this frozen wing chills\nyou to the bone.",
+        "fre": "Un regard sur cette aile gelée glace\njusqu'aux os.",
+        "spa": "Basta mirar esta ala helada para\nsentir frío hasta en los huesos.",
+        "ger": "Ein Blick auf diese Eisschwinge\nlässt einen bis ins Mark frieren.",
+        "ita": "Basta guardare quest'ala gelata per\nsentire freddo fin nelle ossa.",
+        "chT": "散發著刺骨寒氣的凍王龍之翼。\n僅看一眼，彷彿就已置身極寒。",
+        "chS": "散发着刺骨寒气的冻王龙之翼。\n仅看一眼，仿佛就已置身极寒。"
+      }
+    },
+    {
+      "id": 29666,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 13,
+      "icon_color": 6,
+      "name": {
+        "eng": "Toa Strong Tail",
+        "fre": "Queue robuste de Toa",
+        "spa": "Cola robusta de Toa",
+        "ger": "Toa-Starkschweif",
+        "ita": "Toa: coda robusta",
+        "chT": "凍王龍的韌尾",
+        "chS": "冻王龙的韧尾"
+      },
+      "description": {
+        "eng": "A very hard tail. Its blue shine is\nhard to look away from.",
+        "fre": "Queue très dure. On a du mal à\nquitter des yeux son éclat bleu.",
+        "spa": "Cola durísima. Cuesta apartar la\nvista de su brillo azul.",
+        "ger": "Sehr harter Schweif. Von seinem\nblauen Glanz löst man sich schwer.",
+        "ita": "Coda durissima. È difficile staccare\ngli occhi dal suo bagliore blu.",
+        "chT": "硬度驚人的上等龍尾，\n通體閃耀著令人著迷的青藍光芒。",
+        "chS": "硬度惊人的上等龙尾，\n通体闪耀着令人着迷的青蓝光芒。"
+      }
+    },
+    {
+      "id": 29667,
+      "rarity": 8,
+      "max_carry": 99,
+      "sell_price": 12000,
+      "icon_type": 28,
+      "icon_color": 0,
+      "name": {
+        "eng": "Abyssal Origin Gem",
+        "fre": "Gemme des abysses",
+        "spa": "Gema del abismo",
+        "ger": "Urabgrund-Juwel",
+        "ita": "Gemma dell'abisso",
+        "chT": "始淵的黎玉",
+        "chS": "始渊的黎玉"
+      },
+      "description": {
+        "eng": "A rare gem from a kind that has\nlived on since ancient times.",
+        "fre": "Gemme rare d'une espèce qui survit\ndepuis les temps anciens.",
+        "spa": "Gema rara de una especie que\nsobrevive desde tiempos remotos.",
+        "ger": "Seltenes Juwel einer Art, die seit\nuralten Zeiten überlebt.",
+        "ita": "Gemma rara di una specie che\nsopravvive da tempi remoti.",
+        "chT": "自遠古時代生息至今的始種體內偶爾形\n成的珍貴玉石。",
+        "chS": "自远古时代生息至今的始种体内偶尔形\n成的珍贵玉石。"
+      }
+    }
+  ]
+}
