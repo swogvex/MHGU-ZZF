@@ -1,0 +1,279 @@
+{
+  "weapon": 1,
+  "equipments": [
+    {
+      "id": 15227,
+      "rarity": 3,
+      "name": {
+        "default": "Graceful Nirvana Sword",
+        "fre": "Épée du nirvana gracieux",
+        "spa": "Espada nirvana grácil",
+        "ger": "Anmutiges Nirwanaschwert",
+        "ita": "Spada nirvana aggraziata",
+        "chT": "雅翁劍【羅漢】",
+        "chS": "雅翁剑【罗汉】"
+      },
+      "details": {
+        "default": "A monk's calm in a hunter's hand.\nIt wishes good night to every foe.",
+        "fre": "Le calme d'un moine en main.\nElle souhaite bonne nuit à tous.",
+        "spa": "La calma de un monje en tu mano.\nDa las buenas noches a cualquiera.",
+        "ger": "Die Ruhe eines Mönchs in der Hand.\nEs wünscht jedem Feind gute Nacht.",
+        "ita": "La calma di un monaco in mano tua.\nAugura la buonanotte a chiunque.",
+        "chT": "獵人手中的僧侶之靜。\n它向每個敵人道晚安。",
+        "chS": "猎人手中的僧侣之静。\n它向每个敌人道晚安。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 8,
+      "sound_request": 33,
+      "sound_material": 0,
+      "archive": "arc\\weapon\\fr420\\one15227",
+      "model": "weapon\\fr420\\one15227",
+      "offhand_model": "weapon\\fr420\\sld15227",
+      "forge_recipe": {
+        "materials": [
+          [40002, 3],
+          [40003, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 0,
+          "element_value": 8,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40000, 4],
+              [40002, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 0,
+          "element_value": 10,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [29632, 2],
+              [40000, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 0,
+          "element_value": 11,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29633, 3],
+              [29634, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 0,
+          "element_value": 13,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29638, 3],
+              [29632, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 250,
+          "affinity": 0,
+          "element_value": 15,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29639, 4],
+              [29641, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 275,
+          "affinity": 0,
+          "element_value": 17,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29642, 2],
+              [29640, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 300,
+          "affinity": 0,
+          "element_value": 18,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    },
+    {
+      "id": 15228,
+      "rarity": 3,
+      "name": {
+        "default": "Negurd Ingness",
+        "fre": "Negurd Ingness",
+        "spa": "Negurd Ingness",
+        "ger": "Negurd Ingness",
+        "ita": "Negurd Ingness",
+        "chT": "雅孔劍【幽眠】",
+        "chS": "雅孔剑【幽眠】"
+      },
+      "details": {
+        "default": "Shadows of bamboo cross the shield.\nLook at them too long and you yawn.",
+        "fre": "Des ombres de bambou sur le bouclier.\nTrop les regarder fait bâiller.",
+        "spa": "Sombras de bambú cruzan el escudo.\nSi las miras mucho, bostezas.",
+        "ger": "Bambusschatten ziehen über den Schild.\nWer lange hinsieht, muss gähnen.",
+        "ita": "Ombre di bambù sullo scudo.\nChi le guarda troppo sbadiglia.",
+        "chT": "竹影在盾面上交錯。\n看久了，就會打起呵欠。",
+        "chS": "竹影在盾面上交错。\n看久了，就会打起呵欠。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 8,
+      "sound_request": 39,
+      "sound_material": 1,
+      "archive": "arc\\weapon\\fr420\\one15228",
+      "model": "weapon\\fr420\\one15228",
+      "offhand_model": "weapon\\fr420\\sld15228",
+      "forge_recipe": {
+        "materials": [
+          [40003, 3],
+          [40000, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 5,
+          "element_value": 11,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40001, 4],
+              [40003, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 130,
+          "affinity": 5,
+          "element_value": 13,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [29633, 2],
+              [40001, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 170,
+          "affinity": 10,
+          "element_value": 15,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29635, 3],
+              [29585, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 185,
+          "affinity": 10,
+          "element_value": 17,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29639, 3],
+              [29633, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 240,
+          "affinity": 10,
+          "element_value": 20,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29641, 4],
+              [29642, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 265,
+          "affinity": 15,
+          "element_value": 22,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29636, 2],
+              [29640, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 290,
+          "affinity": 15,
+          "element_value": 24,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

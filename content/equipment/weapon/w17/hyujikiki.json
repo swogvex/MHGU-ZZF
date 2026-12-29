@@ -1,0 +1,132 @@
+{
+  "weapon": 17,
+  "equipments": [
+    {
+      "id": 15224,
+      "rarity": 3,
+      "name": {
+        "default": "Hedge Bunker",
+        "fre": "Pilon hérisson",
+        "spa": "Tonfa Erizo",
+        "ger": "Igelramme",
+        "ita": "Pestello riccio",
+        "chT": "針纏穿龍棍【重擊】",
+        "chS": "针缠穿龙棍【重击】"
+      },
+      "details": {
+        "default": "Your fists have grown needles.\nPlease shake hands with great care.",
+        "fre": "Vos poings ont des aiguilles.\nSerrez les mains avec prudence.",
+        "spa": "A tus puños les han salido agujas.\nDa la mano con mucho cuidado.",
+        "ger": "Deinen Fäusten wuchsen Nadeln.\nGib nur vorsichtig die Hand.",
+        "ita": "Ai tuoi pugni sono spuntati gli aghi.\nStringi le mani con molta cautela.",
+        "chT": "你的雙拳長出了尖針。\n握手時請格外小心。",
+        "chS": "你的双拳长出了尖针。\n握手时请格外小心。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "archive": "arc\\weapon\\fr420\\tf15224",
+      "model": "weapon\\fr420\\tf15224",
+      "offhand_model": "weapon\\fr420\\tf_off15224",
+      "forge_recipe": {
+        "materials": [
+          [40005, 3],
+          [40006, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 130,
+          "affinity": 5,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40007, 4],
+              [40005, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 145,
+          "affinity": 5,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40010, 2],
+              [40007, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 185,
+          "affinity": 5,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [40008, 3],
+              [40011, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 205,
+          "affinity": 5,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29655, 3],
+              [40010, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 265,
+          "affinity": 10,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29656, 4],
+              [29657, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 295,
+          "affinity": 10,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29658, 2],
+              [29659, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 320,
+          "affinity": 10,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "weapon": 10,
+  "equipments": [
+    {
+      "id": 15231,
+      "rarity": 3,
+      "name": {
+        "default": "Inagami Bow \"Princess\"",
+        "fre": "Arc d'Inagami \"Princesse\"",
+        "spa": "Arco Inagami \"Princesa\"",
+        "ger": "Inagami-Bogen \"Prinzessin\"",
+        "ita": "Arco Inagami \"Principessa\"",
+        "chT": "雅翁弓【姬淡】",
+        "chS": "雅翁弓【姬淡】"
+      },
+      "details": {
+        "default": "Strung with the finest of its hair.\nEven its arrows bow before they land.",
+        "fre": "Sa corde vient du plus beau crin.\nMême ses flèches font la révérence.",
+        "spa": "Su cuerda es del crin más fino.\nHasta sus flechas hacen reverencia.",
+        "ger": "Bespannt mit seinem feinsten Haar.\nSelbst die Pfeile verneigen sich.",
+        "ita": "La corda è del suo crine migliore.\nAnche le frecce fanno un inchino.",
+        "chT": "以最美的鬃毛為弦。\n連箭矢落下前也會行禮。",
+        "chS": "以最美的鬃毛为弦。\n连箭矢落下前也会行礼。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 123,
+      "sound_material": 0,
+      "archive": "arc\\weapon\\fr420\\bow15231",
+      "model": "weapon\\fr420\\bow15231",
+      "offhand_model": "weapon\\fr420\\ya15231",
+      "forge_recipe": {
+        "materials": [
+          [40002, 3],
+          [40003, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 130,
+          "affinity": 0,
+          "defense": 0,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [8, 8, 14, 4],
+          "coatings": [1, 1, 0, 0, 0, 0, 0, 2, 0, 0, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40000, 4],
+              [40002, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 145,
+          "affinity": 0,
+          "defense": 0,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [8, 8, 14, 4],
+          "coatings": [1, 1, 0, 0, 0, 0, 0, 2, 0, 0, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [29631, 2],
+              [40000, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 185,
+          "affinity": 0,
+          "defense": 10,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [8, 8, 14, 4],
+          "coatings": [1, 1, 0, 0, 0, 0, 0, 2, 0, 0, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29632, 3],
+              [29634, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 205,
+          "affinity": 0,
+          "defense": 15,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [8, 8, 14, 4],
+          "coatings": [1, 1, 0, 0, 0, 0, 0, 2, 0, 0, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29636, 3],
+              [29631, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 265,
+          "affinity": 0,
+          "defense": 25,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [8, 8, 14, 4],
+          "coatings": [1, 1, 0, 0, 0, 0, 0, 2, 0, 0, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29637, 4],
+              [29638, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 295,
+          "affinity": 0,
+          "defense": 30,
+          "arc_shot": 0,
+          "charge_levels": 4,
+          "charge_shots": [8, 8, 14, 4],
+          "coatings": [1, 1, 0, 0, 0, 0, 0, 2, 0, 0, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29639, 2],
+              [29640, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 320,
+          "affinity": 0,
+          "defense": 40,
+          "arc_shot": 0,
+          "charge_levels": 4,
+          "charge_shots": [8, 8, 14, 4],
+          "coatings": [1, 1, 0, 0, 0, 0, 0, 2, 0, 0, 1, 1],
+          "slots": 2
+        }
+      ]
+    },
+    {
+      "id": 15232,
+      "rarity": 3,
+      "name": {
+        "default": "Negurd Sparch",
+        "fre": "Negurd Sparch",
+        "spa": "Negurd Sparch",
+        "ger": "Negurd Sparch",
+        "ita": "Negurd Sparch",
+        "chT": "雅孔弓【永眠】",
+        "chS": "雅孔弓【永眠】"
+      },
+      "details": {
+        "default": "You hear the wind and nothing else.\nThen you do not hear the wind.",
+        "fre": "On n'entend que le vent. Puis on\nn'entend plus le vent.",
+        "spa": "Solo se oye el viento.\nLuego ya no se oye el viento.",
+        "ger": "Man hört nur den Wind. Dann hört\nman auch den Wind nicht mehr.",
+        "ita": "Si sente solo il vento.\nPoi non si sente più neanche quello.",
+        "chT": "起初只聽得見風聲。\n接著，連風聲也聽不見了。",
+        "chS": "起初只听得见风声。\n接着，连风声也听不见了。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 123,
+      "sound_material": 0,
+      "archive": "arc\\weapon\\fr420\\bow15232",
+      "model": "weapon\\fr420\\bow15232",
+      "offhand_model": "weapon\\fr420\\ya15232",
+      "forge_recipe": {
+        "materials": [
+          [40003, 3],
+          [40000, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 5,
+          "arc_shot": 1,
+          "charge_levels": 3,
+          "charge_shots": [8, 8, 14, 4],
+          "coatings": [1, 1, 0, 0, 0, 0, 0, 2, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40001, 4],
+              [40003, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 5,
+          "arc_shot": 1,
+          "charge_levels": 3,
+          "charge_shots": [8, 8, 14, 4],
+          "coatings": [1, 1, 0, 0, 0, 0, 0, 2, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [29632, 2],
+              [40001, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 10,
+          "arc_shot": 1,
+          "charge_levels": 3,
+          "charge_shots": [8, 8, 14, 4],
+          "coatings": [1, 1, 0, 0, 0, 0, 0, 2, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29633, 3],
+              [29585, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "affinity": 10,
+          "arc_shot": 1,
+          "charge_levels": 3,
+          "charge_shots": [8, 8, 14, 4],
+          "coatings": [1, 1, 0, 0, 0, 0, 0, 2, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29637, 3],
+              [29632, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 15,
+          "arc_shot": 1,
+          "charge_levels": 3,
+          "charge_shots": [8, 8, 14, 4],
+          "coatings": [1, 1, 0, 0, 0, 0, 0, 2, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29638, 4],
+              [29639, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 280,
+          "affinity": 20,
+          "arc_shot": 1,
+          "charge_levels": 4,
+          "charge_shots": [8, 8, 14, 4],
+          "coatings": [1, 1, 0, 0, 0, 0, 0, 2, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29641, 2],
+              [29640, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "affinity": 20,
+          "arc_shot": 1,
+          "charge_levels": 4,
+          "charge_shots": [8, 8, 14, 4],
+          "coatings": [1, 1, 0, 0, 0, 0, 0, 2, 0, 1, 1, 1],
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

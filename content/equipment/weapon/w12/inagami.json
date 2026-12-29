@@ -1,0 +1,291 @@
+{
+  "weapon": 12,
+  "equipments": [
+    {
+      "id": 15235,
+      "rarity": 3,
+      "name": {
+        "default": "Graceful Redwood Whistle",
+        "fre": "Sifflet de bois rouge",
+        "spa": "Silbato de madera roja",
+        "ger": "Anmutige Rotholzpfeife",
+        "ita": "Fischietto di legno rosso",
+        "chT": "雅翁笛【蘇方】",
+        "chS": "雅翁笛【苏方】"
+      },
+      "details": {
+        "default": "Carved from red wood and patience.\nIt plays the wind of the deep hills.",
+        "fre": "Taillé dans le bois rouge, sans hâte.\nIl joue le vent des collines.",
+        "spa": "Tallado en madera roja y paciencia.\nToca el viento de los montes.",
+        "ger": "Aus rotem Holz und Geduld geschnitzt.\nSie spielt den Wind der Berge.",
+        "ita": "Intagliato nel legno con pazienza.\nSuona il vento delle colline.",
+        "chT": "以紅木與耐心雕成。\n奏出的是深山的風聲。",
+        "chS": "以红木与耐心雕成。\n奏出的是深山的风声。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 8,
+      "sound_request": 122,
+      "sound_material": 0,
+      "archive": "arc\\weapon\\fr420\\hue15235",
+      "model": "weapon\\fr420\\hue15235",
+      "forge_recipe": {
+        "materials": [
+          [40002, 3],
+          [40003, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 0,
+          "element_value": 12,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "music_type": 7,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40000, 4],
+              [40002, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 0,
+          "element_value": 14,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "music_type": 7,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [29630, 2],
+              [40000, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 0,
+          "element_value": 16,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "music_type": 7,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29631, 3],
+              [29634, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "affinity": 0,
+          "element_value": 18,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "music_type": 7,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29641, 3],
+              [29630, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 0,
+          "element_value": 22,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "music_type": 7,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29642, 4],
+              [29636, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 280,
+          "affinity": 0,
+          "element_value": 24,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "music_type": 7,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29637, 2],
+              [29640, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "affinity": 0,
+          "element_value": 26,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "music_type": 7,
+          "slots": 2
+        }
+      ]
+    },
+    {
+      "id": 15236,
+      "rarity": 3,
+      "name": {
+        "default": "Negurd Crokeras",
+        "fre": "Negurd Crokeras",
+        "spa": "Negurd Crokeras",
+        "ger": "Negurd Crokeras",
+        "ita": "Negurd Crokeras",
+        "chT": "雅孔笛【搖籃】",
+        "chS": "雅孔笛【摇篮】"
+      },
+      "details": {
+        "default": "A lullaby for very large children.\nHold it tight or you will sleep too.",
+        "fre": "Une berceuse pour très gros bébés.\nTenez bon ou vous dormirez aussi.",
+        "spa": "Una nana para niños muy grandes.\nSujétala bien o te dormirás tú.",
+        "ger": "Ein Wiegenlied für große Kinder.\nHalt fest, sonst schläfst du auch.",
+        "ita": "Una ninna nanna per bimbi enormi.\nTienila forte o dormirai anche tu.",
+        "chT": "唱給巨大孩子的搖籃曲。\n握緊它，否則你也會睡著。",
+        "chS": "唱给巨大孩子的摇篮曲。\n握紧它，否则你也会睡着。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 8,
+      "sound_request": 140,
+      "sound_material": 1,
+      "archive": "arc\\weapon\\fr420\\hue15236",
+      "model": "weapon\\fr420\\hue15236",
+      "forge_recipe": {
+        "materials": [
+          [40003, 3],
+          [40000, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 5,
+          "element_value": 13,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "music_type": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40001, 4],
+              [40003, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 5,
+          "element_value": 15,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "music_type": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [29631, 2],
+              [40001, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 170,
+          "affinity": 10,
+          "element_value": 18,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "music_type": 3,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29632, 3],
+              [29585, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 10,
+          "element_value": 20,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "music_type": 3,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29642, 3],
+              [29631, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 245,
+          "affinity": 10,
+          "element_value": 25,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "music_type": 3,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29636, 4],
+              [29637, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 270,
+          "affinity": 15,
+          "element_value": 27,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "music_type": 3,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29638, 2],
+              [29640, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 295,
+          "affinity": 15,
+          "element_value": 29,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "music_type": 3,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

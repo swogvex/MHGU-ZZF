@@ -1,0 +1,141 @@
+{
+  "weapon": 0,
+  "equipments": [
+    {
+      "id": 15245,
+      "rarity": 3,
+      "name": {
+        "default": "Frostrain Monarch Blade",
+        "fre": "Lame Monarque pluie",
+        "spa": "Hoja Monarca escarcha",
+        "ger": "Eisregen-Monarchklinge",
+        "ita": "Lama Monarca di brina",
+        "chT": "凍王始大劍【雪晴】",
+        "chS": "冻王始大剑【雪晴】"
+      },
+      "details": {
+        "default": "Rain freezes before it can touch it.\nThe king of the peaks kneels to none.",
+        "fre": "La pluie gèle avant de la toucher.\nLe roi des cimes ne plie devant nul.",
+        "spa": "La lluvia se hiela antes de tocarla.\nEl rey de las cumbres no se arrodilla.",
+        "ger": "Regen gefriert, bevor er sie berührt.\nDer König der Gipfel kniet vor keinem.",
+        "ita": "La pioggia gela prima di toccarla.\nIl re delle vette non si inginocchia.",
+        "chT": "雨滴未及觸碰便已結冰。\n雪峰之王，不向任何人低頭。",
+        "chS": "雨滴未及触碰便已结冰。\n雪峰之王，不向任何人低头。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 5,
+      "sound_request": 111,
+      "sound_material": 1,
+      "archive": "arc\\weapon\\fr420\\two15245",
+      "model": "weapon\\fr420\\two15245",
+      "forge_recipe": {
+        "materials": [
+          [32826, 3],
+          [32827, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 0,
+          "element_value": 24,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [32828, 4],
+              [32826, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 0,
+          "element_value": 28,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40012, 2],
+              [32828, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 0,
+          "element_value": 33,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [32830, 3],
+              [32829, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "affinity": 0,
+          "element_value": 37,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29660, 3],
+              [40012, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 0,
+          "element_value": 45,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29661, 4],
+              [29662, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 280,
+          "affinity": 0,
+          "element_value": 49,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29664, 2],
+              [29663, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "affinity": 0,
+          "element_value": 53,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

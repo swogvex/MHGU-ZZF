@@ -1,0 +1,277 @@
+{
+  "weapon": 0,
+  "equipments": [
+    {
+      "id": 15225,
+      "rarity": 3,
+      "name": {
+        "default": "Graceful Silver Blade",
+        "fre": "Lame d'argent gracieuse",
+        "spa": "Hoja plateada grácil",
+        "ger": "Anmutige Silberklinge",
+        "ita": "Lama argentea aggraziata",
+        "chT": "雅翁大劍【銀明】",
+        "chS": "雅翁大剑【银明】"
+      },
+      "details": {
+        "default": "It smells of old wood and quiet rain.\nThose it cuts dream of a forest.",
+        "fre": "Elle sent le vieux bois et la pluie.\nQui la subit rêve d'une forêt.",
+        "spa": "Huele a madera vieja y a lluvia.\nQuien recibe su corte sueña un bosque.",
+        "ger": "Sie riecht nach altem Holz und Regen.\nWen sie trifft, träumt vom Wald.",
+        "ita": "Profuma di legno antico e di pioggia.\nChi ne è ferito sogna un bosco.",
+        "chT": "帶著古木與細雨的氣味。\n被它所傷者，會夢見森林。",
+        "chS": "带着古木与细雨的气味。\n被它所伤者，会梦见森林。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 8,
+      "sound_request": 153,
+      "sound_material": 0,
+      "archive": "arc\\weapon\\fr420\\two15225",
+      "model": "weapon\\fr420\\two15225",
+      "forge_recipe": {
+        "materials": [
+          [40000, 3],
+          [40001, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 0,
+          "element_value": 13,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40002, 4],
+              [40000, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 0,
+          "element_value": 15,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [29630, 2],
+              [40002, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 0,
+          "element_value": 17,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29631, 3],
+              [29634, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "affinity": 0,
+          "element_value": 20,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29636, 3],
+              [29630, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 0,
+          "element_value": 24,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29637, 4],
+              [29638, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 280,
+          "affinity": 0,
+          "element_value": 26,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29639, 2],
+              [29640, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "affinity": 0,
+          "element_value": 28,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    },
+    {
+      "id": 15226,
+      "rarity": 3,
+      "name": {
+        "default": "Negurd Zuid",
+        "fre": "Negurd Zuid",
+        "spa": "Negurd Zuid",
+        "ger": "Negurd Zuid",
+        "ita": "Negurd Zuid",
+        "chT": "雅孔大劍【長眠】",
+        "chS": "雅孔大剑【长眠】"
+      },
+      "details": {
+        "default": "Like bamboo, it bends and comes back.\nIts prey only does the first.",
+        "fre": "Comme le bambou, il plie et revient.\nSa proie, elle, ne revient pas.",
+        "spa": "Como el bambú, se dobla y vuelve.\nSu presa solo hace lo primero.",
+        "ger": "Wie Bambus biegt es sich und kehrt\nzurück. Die Beute tut das nicht.",
+        "ita": "Come il bambù, si piega e ritorna.\nLa preda, invece, si piega soltanto.",
+        "chT": "如竹一般，彎下後仍會挺立。\n獵物卻只會倒下。",
+        "chS": "如竹一般，弯下后仍会挺立。\n猎物却只会倒下。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 8,
+      "sound_request": 61,
+      "sound_material": 1,
+      "archive": "arc\\weapon\\fr420\\two15226",
+      "model": "weapon\\fr420\\two15226",
+      "forge_recipe": {
+        "materials": [
+          [40001, 3],
+          [40002, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 5,
+          "element_value": 14,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40003, 4],
+              [40001, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 5,
+          "element_value": 16,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [29631, 2],
+              [40003, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 10,
+          "element_value": 19,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29632, 3],
+              [29585, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 10,
+          "element_value": 21,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29637, 3],
+              [29631, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 250,
+          "affinity": 10,
+          "element_value": 26,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29638, 4],
+              [29639, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 275,
+          "affinity": 15,
+          "element_value": 28,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29641, 2],
+              [29640, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 300,
+          "affinity": 15,
+          "element_value": 30,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

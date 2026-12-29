@@ -59,7 +59,8 @@ def test_every_weapon_has_its_own_id_and_text_in_every_language() -> None:
         *(14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300, 24690),
     ]
     varusaburosu = [12922, 12927, 22813, 22818, 22823, 22828, 25072]
-    classes = sorted(voljang + doragyurosu + varusaburosu)
+    block = [*range(15219, 15237), *range(15245, 15253)]  # their pack's numbers, from Inagami on
+    classes = sorted(voljang + doragyurosu + varusaburosu + block)
     assert sorted(ids) == prototypes + classes + tonfas + magnet_spikes + own
 
 
@@ -190,6 +191,36 @@ def test_varusaburosu_weapons_climb_the_three_ranks() -> None:
         assert all(ranks and ranks <= set(G_RANK) for ranks in used[5:]), path
 
 
+NEW_WEAPONS = {  # monster: how many weapons
+    "inagami": 12,
+    "hyujikiki": 6,
+    "toa_tesukatora": 4,
+    "keoaruboru": 4,
+}
+
+
+@pytest.mark.parametrize("monster", NEW_WEAPONS)
+def test_low_rank_weapons_climb_the_three_ranks(monster: str) -> None:
+    high = {5, 6}
+    ranks = [{3}, {3}, {3, *high}, high, {*high, *G_RANK}, set(G_RANK), set(G_RANK)]
+    weapons = [
+        weapon
+        for path in (CONTENT / "equipment" / "weapon").rglob(f"{monster}.json")
+        for weapon in json.loads(path.read_text(encoding="utf-8"))["equipments"]
+    ]
+    assert len(weapons) == NEW_WEAPONS[monster]
+    asked: set[int] = set()
+    for weapon in weapons:
+        assert weapon["rarity"] == LOW_RANK_RARITY
+        recipes = [weapon["forge_recipe"], *(x["upgrade_recipe"] for x in weapon["levels"][:-1])]
+        for recipe, rank in zip(recipes, ranks, strict=True):
+            used = used_ranks([recipe], monster)
+            assert used and used <= rank, weapon["id"]
+            asked |= {item for item, _ in recipe["materials"]}
+    items = json.loads((CONTENT / "item" / f"{monster}.json").read_text(encoding="utf-8"))["items"]
+    assert {item["id"] for item in items} <= asked  # every part has its use
+
+
 def test_rarity_attack_and_price_go_together_as_in_the_game() -> None:
     # rarity: first attack, price; from GU's own 1187 weapons
     bands = {
@@ -205,7 +236,7 @@ def test_rarity_attack_and_price_go_together_as_in_the_game() -> None:
         10: ((250, 320), (52000, 70000)),
     }
     first_high, first_g = 4, 8  # GU's rarity says in which rank a weapon is born
-    monsters = ("voljang", "doragyurosu", "varusaburosu")
+    monsters = ("voljang", "doragyurosu", "varusaburosu", *NEW_WEAPONS)
     for path in sorted((CONTENT / "equipment" / "weapon").rglob("*.json")):
         for weapon in json.loads(path.read_text(encoding="utf-8"))["equipments"]:
             rarity = weapon["rarity"]
@@ -232,7 +263,7 @@ def test_the_step_to_a_new_rank_takes_parts_of_both() -> None:
         order = (LOW_RANK, HIGH_RANK, G_RANK)
         return [i for i, x in enumerate(order) if used_ranks([recipe], monster) & set(x)]
 
-    for monster in ("voljang", "doragyurosu", "varusaburosu"):
+    for monster in ("voljang", "doragyurosu", "varusaburosu", *NEW_WEAPONS):
         for path in sorted((CONTENT / "equipment" / "weapon").rglob("*.json")):
             for weapon in json.loads(path.read_text(encoding="utf-8"))["equipments"]:
                 upgrades = [x["upgrade_recipe"] for x in weapon["levels"][:-1]]

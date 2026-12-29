@@ -1,0 +1,295 @@
+{
+  "weapon": 9,
+  "equipments": [
+    {
+      "id": 15229,
+      "rarity": 3,
+      "name": {
+        "default": "Graceful Speckled GLance",
+        "fre": "Lancecanon tacheté",
+        "spa": "Lanza pistola moteada",
+        "ger": "Gefleckte Gewehrlanze",
+        "ita": "Lancia-fucile screziata",
+        "chT": "雅翁銃槍【斑入黑】",
+        "chS": "雅翁铳枪【斑入黑】"
+      },
+      "details": {
+        "default": "It puts a dragon to sleep, then fires\nright beside its ear.",
+        "fre": "Elle endort le dragon, puis tire\njuste à côté de son oreille.",
+        "spa": "Duerme al dragón y después dispara\njusto al lado de su oreja.",
+        "ger": "Sie wiegt den Drachen in den Schlaf\nund feuert dann neben seinem Ohr.",
+        "ita": "Addormenta il drago e poi spara\nproprio accanto al suo orecchio.",
+        "chT": "先讓龍入睡，\n再在牠耳邊開砲。",
+        "chS": "先让龙入睡，\n再在它耳边开炮。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 8,
+      "sound_request": 22,
+      "sound_material": 1,
+      "shoot_type": 0,
+      "archive": "arc\\weapon\\fr420\\gun15229",
+      "model": "weapon\\fr420\\gun15229",
+      "offhand_model": "weapon\\fr420\\sld15229",
+      "forge_recipe": {
+        "materials": [
+          [40000, 3],
+          [40001, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 0,
+          "element_value": 9,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "shoot_level": 1,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40002, 4],
+              [40000, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 0,
+          "element_value": 11,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "shoot_level": 1,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [29635, 2],
+              [40002, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 0,
+          "element_value": 12,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "shoot_level": 2,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29630, 3],
+              [29634, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 0,
+          "element_value": 14,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "shoot_level": 2,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29641, 3],
+              [29635, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 0,
+          "element_value": 17,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "shoot_level": 3,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29642, 4],
+              [29636, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 285,
+          "affinity": 0,
+          "element_value": 18,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "shoot_level": 3,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29637, 2],
+              [29640, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 0,
+          "element_value": 20,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "shoot_level": 4,
+          "slots": 2
+        }
+      ]
+    },
+    {
+      "id": 15230,
+      "rarity": 3,
+      "name": {
+        "default": "Negurd Bambuk",
+        "fre": "Negurd Bambuk",
+        "spa": "Negurd Bambuk",
+        "ger": "Negurd Bambuk",
+        "ita": "Negurd Bambuk",
+        "chT": "雅孔銃槍【寂靜】",
+        "chS": "雅孔铳枪【寂静】"
+      },
+      "details": {
+        "default": "A bamboo stalk with powder inside.\nThe forest goes quiet when it aims.",
+        "fre": "Une tige de bambou pleine de poudre.\nLa forêt se tait quand elle vise.",
+        "spa": "Una caña de bambú llena de pólvora.\nEl bosque calla cuando apunta.",
+        "ger": "Ein Bambusrohr voller Pulver. Der\nWald verstummt, wenn sie zielt.",
+        "ita": "Una canna di bambù piena di polvere.\nIl bosco tace quando prende la mira.",
+        "chT": "裝滿火藥的竹管。\n瞄準之時，森林也會安靜。",
+        "chS": "装满火药的竹管。\n瞄准之时，森林也会安静。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 8,
+      "sound_request": 166,
+      "sound_material": 1,
+      "shoot_type": 0,
+      "archive": "arc\\weapon\\fr420\\gun15230",
+      "model": "weapon\\fr420\\gun15230",
+      "offhand_model": "weapon\\fr420\\sld15230",
+      "forge_recipe": {
+        "materials": [
+          [40001, 3],
+          [40002, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 5,
+          "element_value": 14,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "shoot_level": 1,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40003, 4],
+              [40001, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 130,
+          "affinity": 5,
+          "element_value": 16,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "shoot_level": 1,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [29630, 2],
+              [40003, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 170,
+          "affinity": 10,
+          "element_value": 19,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "shoot_level": 2,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29631, 3],
+              [29585, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 185,
+          "affinity": 10,
+          "element_value": 22,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "shoot_level": 2,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29642, 3],
+              [29630, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 240,
+          "affinity": 10,
+          "element_value": 26,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "shoot_level": 3,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29636, 4],
+              [29637, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 265,
+          "affinity": 15,
+          "element_value": 29,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "shoot_level": 3,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29638, 2],
+              [29640, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 290,
+          "affinity": 15,
+          "element_value": 31,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "shoot_level": 4,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

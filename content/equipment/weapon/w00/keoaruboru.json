@@ -1,0 +1,141 @@
+{
+  "weapon": 0,
+  "equipments": [
+    {
+      "id": 15249,
+      "rarity": 3,
+      "name": {
+        "default": "Blazing Peak Blade",
+        "fre": "Lame du pic ardent",
+        "spa": "Hoja del Pico Ardiente",
+        "ger": "Klinge des Glutgipfels",
+        "ita": "Lama del picco ardente",
+        "chT": "焰岳大劍",
+        "chS": "焰岳大剑"
+      },
+      "details": {
+        "default": "They say a mountain is missing.\nPart of it now rests on your back.",
+        "fre": "On dit qu'il manque une montagne.\nVous en portez un morceau.",
+        "spa": "Dicen que falta una montaña.\nLlevas un trozo a la espalda.",
+        "ger": "Es heißt, ein Berg sei verschwunden.\nEin Teil davon liegt auf dir.",
+        "ita": "Dicono che manchi una montagna.\nNe porti un pezzo sulla schiena.",
+        "chT": "聽說少了一座山。\n其中一塊，正背在你身上。",
+        "chS": "听说少了一座山。\n其中一块，正背在你身上。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 13,
+      "sound_material": 0,
+      "archive": "arc\\weapon\\fr420\\two15249",
+      "model": "weapon\\fr420\\two15249",
+      "forge_recipe": {
+        "materials": [
+          [40013, 3],
+          [40014, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 0,
+          "element_value": 19,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40015, 4],
+              [40013, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 0,
+          "element_value": 22,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40017, 2],
+              [40015, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 0,
+          "element_value": 26,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [40018, 3],
+              [40020, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 0,
+          "element_value": 29,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29680, 3],
+              [40017, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 0,
+          "element_value": 36,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29681, 4],
+              [29682, 3],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 285,
+          "affinity": 0,
+          "element_value": 39,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29684, 4],
+              [29683, 3],
+              [338, 2]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 0,
+          "element_value": 42,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

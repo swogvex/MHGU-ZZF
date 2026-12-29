@@ -1,0 +1,134 @@
+{
+  "weapon": 11,
+  "equipments": [
+    {
+      "id": 15223,
+      "rarity": 3,
+      "name": {
+        "default": "Acute Edge",
+        "fre": "Tranchant aigu",
+        "spa": "Filo Agudo",
+        "ger": "Spitze Schneiden",
+        "ita": "Filo acuto",
+        "chT": "針纏雙劍【銳鋒】",
+        "chS": "针缠双剑【锐锋】"
+      },
+      "details": {
+        "default": "Two needles that love to work fast.\nPulling them out is your problem.",
+        "fre": "Deux aiguilles pressées d'agir.\nLes retirer, c'est votre affaire.",
+        "spa": "Dos agujas que trabajan muy deprisa.\nSacarlas ya es cosa tuya.",
+        "ger": "Zwei Nadeln, die gern schnell sind.\nHerausziehen musst du sie selbst.",
+        "ita": "Due aghi che lavorano in fretta.\nTirarli fuori spetta a te.",
+        "chT": "一對動作飛快的尖針。\n怎麼拔出來，就是你的事了。",
+        "chS": "一对动作飞快的尖针。\n怎么拔出来，就是你的事了。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 36,
+      "sound_material": 0,
+      "archive": "arc\\weapon\\fr420\\sou_l15223",
+      "model": "weapon\\fr420\\sou_l15223",
+      "offhand_model": "weapon\\fr420\\sou_r15223",
+      "forge_recipe": {
+        "materials": [
+          [40004, 3],
+          [40005, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 130,
+          "affinity": 5,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40006, 4],
+              [40004, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 145,
+          "affinity": 5,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [40009, 2],
+              [40006, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 5,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [40010, 3],
+              [40011, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 210,
+          "affinity": 5,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29654, 3],
+              [40009, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 270,
+          "affinity": 10,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29655, 4],
+              [29656, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 300,
+          "affinity": 10,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29657, 2],
+              [29659, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 325,
+          "affinity": 10,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "weapon": 1,
+  "equipments": [
+    {
+      "id": 15246,
+      "rarity": 3,
+      "name": {
+        "default": "Hail Monarch Saber",
+        "fre": "Sabre du Monarque grêle",
+        "spa": "Sable Monarca granizo",
+        "ger": "Hagelmonarch-Säbel",
+        "ita": "Sciabola Monarca grandine",
+        "chT": "凍王始劍【冰原】",
+        "chS": "冻王始剑【冰原】"
+      },
+      "details": {
+        "default": "Every swing drops a little hail.\nMind where you put your feet.",
+        "fre": "Chaque coup sème un peu de grêle.\nRegardez où vous marchez.",
+        "spa": "Cada golpe suelta un poco de granizo.\nMira bien dónde pisas.",
+        "ger": "Jeder Hieb lässt etwas Hagel fallen.\nAchte darauf, wohin du trittst.",
+        "ita": "Ogni colpo lascia un po' di grandine.\nAttento a dove metti i piedi.",
+        "chT": "每次揮動都會落下冰雹。\n走路時請小心腳下。",
+        "chS": "每次挥动都会落下冰雹。\n走路时请小心脚下。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 5,
+      "sound_request": 10,
+      "sound_material": 1,
+      "archive": "arc\\weapon\\fr420\\one15246",
+      "model": "weapon\\fr420\\one15246",
+      "offhand_model": "weapon\\fr420\\sld15246",
+      "forge_recipe": {
+        "materials": [
+          [32827, 3],
+          [32828, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 0,
+          "element_value": 19,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [32832, 4],
+              [32827, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 0,
+          "element_value": 23,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [32830, 2],
+              [32832, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 0,
+          "element_value": 27,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [32831, 3],
+              [32829, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 0,
+          "element_value": 30,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29661, 3],
+              [32830, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 250,
+          "affinity": 0,
+          "element_value": 37,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29662, 4],
+              [29664, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 275,
+          "affinity": 0,
+          "element_value": 40,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29665, 2],
+              [29667, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 300,
+          "affinity": 0,
+          "element_value": 43,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}
