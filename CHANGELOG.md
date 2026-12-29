@@ -24,6 +24,7 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 
 ### Changed
 
+- **Voljang and Doragyurosu no longer stand still before the fight:** as in Frontier, Voljang looks around and turns on the spot, and Doragyurosu also walks from place to place. Move near them and they turn towards the noise and look for you before they discover you.
 - **Voljang and Doragyurosu make their entrance:** as in Frontier, when they discover you they turn to you and make their own opening move before the first attack, and again if they lose you and find you later.
 - **Hunts of the rank before keep their worth:** the first G Rank level of the weapons made from Voljang, Howling Zinogre, Doragyurosu and Varusaburosu also takes a High Rank part, and the first High Rank level a Low Rank one. As in the game, a weapon's rarity tells the rank it is born in: 1 to 3 Low, 4 to 7 High, 8 and up G; Carp Magnet Spike, Excited Melynx and Lightning Accel Axe go from 4 to 3 and cost less to forge.
 - **The two hunts with Voljang and Howling Zinogre pay for two monsters:** 21,300z and 37,800z, like the game's own.
