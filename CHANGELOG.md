@@ -4,7 +4,9 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 
 ## [Unreleased]
 
-**This version needs new player files.**
+## [0.7.0] - 2026-12-29
+
+Two new monsters, two new maps and the first Low Rank hunts. **This version needs new player files:** put them in a `player-files` folder next to `mhgurecomp.exe` before you update, or the updater stops and changes nothing.
 
 ### Added
 
