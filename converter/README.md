@@ -21,7 +21,7 @@ Each entry is one archive, with one or more parts:
 | `archive` | Name of the `.arc` file |
 | `name` | Name of the model inside the game. Armour: `armor\<piece>\<body>_<number>`, with the piece `head`, `body`, `arm`, `wst` or `leg` and the body `m` or `f` |
 | `file` | The `.glb` file |
-| `kind` | `weapon` (nothing moves: swords, hammers, shields, arrows), `lance`, `gunlance`, `switch-axe`, `accel-axe`, `light-bowgun`, `heavy-bowgun`, `bow`, `hunting-horn`, `magnet-spike`, `tonfa` (one part for each hand) or `armour` |
+| `kind` | `weapon` (nothing moves: swords, hammers, shields, arrows), `lance`, `gunlance`, `switch-axe`, `accel-axe`, `light-bowgun`, `heavy-bowgun`, `bow`, `hunting-horn`, `magnet-spike`, `tonfa` (one part for each hand; these two keep the model's own bones, whose names must have "bone") or `armour` |
 | `meshes` | Which meshes of the file to use, counting from 0. Without it, all |
 | `scale` | Size, 1 by default |
 | `glow` | Which of the meshes used shine and pulse, counting from 0 |
@@ -62,7 +62,7 @@ Cada entrada es un archivo, con una o varias partes:
 | `archive` | Nombre del archivo `.arc` |
 | `name` | Nombre del modelo dentro del juego. Armaduras: `armor\<pieza>\<cuerpo>_<número>`, con la pieza `head`, `body`, `arm`, `wst` o `leg` y el cuerpo `m` o `f` |
 | `file` | El archivo `.glb` |
-| `kind` | `weapon` (nada se mueve: espadas, martillos, escudos, flechas), `lance`, `gunlance`, `switch-axe`, `accel-axe`, `light-bowgun`, `heavy-bowgun`, `bow`, `hunting-horn`, `magnet-spike`, `tonfa` (una parte por mano) o `armour` |
+| `kind` | `weapon` (nada se mueve: espadas, martillos, escudos, flechas), `lance`, `gunlance`, `switch-axe`, `accel-axe`, `light-bowgun`, `heavy-bowgun`, `bow`, `hunting-horn`, `magnet-spike`, `tonfa` (una parte por mano; estas dos conservan los huesos del modelo, cuyos nombres deben llevar "bone") o `armour` |
 | `meshes` | Qué mallas del archivo se usan, contando desde 0. Si no está, todas |
 | `scale` | Tamaño, 1 si no se dice nada |
 | `glow` | Cuáles de las mallas usadas brillan y laten, contando desde 0 |

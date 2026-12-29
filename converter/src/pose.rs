@@ -400,6 +400,7 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
             [nor.len(), uv.len(), tied.len(), weight.len()] == [n; 4],
             "mesh {k}: uneven vertices"
         );
+        ensure!(n > 0, "mesh {k}: no vertices");
         let rows = glb.rows::<1>(&p["indices"])?;
         ensure!(
             rows.len() % 3 == 0 && rows.iter().all(|i| (i[0] as usize) < n.min(0xffff)),
@@ -421,17 +422,10 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
             "mesh {k}: bad joints"
         );
         pos.iter_mut().flatten().for_each(|x| *x *= 100.);
-        let mut joint = vec![0; n];
-        if keeps {
-            if own_bones.is_empty() {
-                (own_bones, own_joints) = own(&nodes, bones[tied[0][0] as usize], scale)?;
-            }
-            for (to, tied) in joint.iter_mut().zip(&tied) {
-                let bone = bones[tied[0] as usize];
-                let at = own_bones.iter().position(|&b| b == bone);
-                *to = at.context("a mesh of the other hand")? as u8;
-            }
+        if keeps && own_bones.is_empty() {
+            (own_bones, own_joints) = own(&nodes, bones[tied[0][0] as usize], scale)?;
         }
+        let mut joint = vec![0; n];
         for (c, &bone) in bones.iter().enumerate() {
             let Some(&(_, to, rest, turn)) =
                 moving.iter().find(|x| nodes.name(bone).ends_with(x.0))
@@ -452,7 +446,16 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
             }
             parts[usize::from(to)].1 = rest.as_vec3();
         }
-        let hunter = if armour {
+        let blended = if keeps {
+            let at = |b| own_bones.iter().position(|o| o == b);
+            let used = tied.iter().zip(&weight);
+            ensure!(
+                used.flat_map(|(t, w)| t.iter().zip(w))
+                    .all(|(&t, &w)| w <= 0. || at(&bones[t as usize]).is_some()),
+                "mesh {k}: a mesh of the other hand"
+            );
+            bones.iter().map(|b| at(b).unwrap_or(0) as u8).collect()
+        } else if armour {
             bones
                 .iter()
                 .map(
@@ -472,12 +475,12 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
                     raise.apply(&mut position);
                 }
                 let (mut ids, mut weights) = ([joint[i], 0, 0, 0], [1., 0., 0., 0.]);
-                if armour {
+                if armour || keeps {
                     let total: f32 = weight[i].iter().sum();
                     weights = weight[i].map(|w| if total > 0. { w / total } else { 0. });
                     ids = std::array::from_fn(|k| {
                         if weights[k] > 0. {
-                            hunter[tied[i][k] as usize]
+                            blended[tied[i][k] as usize]
                         } else {
                             0
                         }
