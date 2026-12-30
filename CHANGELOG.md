@@ -11,6 +11,7 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 - **Autumn Dream Fan**, Inagami's Accel Axe, of ZZF's own design: an open war fan with the Sleep element, from Low Rank to the end of G Rank. `MAKE-PLAYER-FILES.bat` makes it too.
 - **Curled Bristletail**, Hyujikiki's Accel Axe, of ZZF's own design: a curled tail of steel quills with high affinity, from Low Rank to the end of G Rank. `MAKE-PLAYER-FILES.bat` makes it too.
 - **Riven Glacier**, Toa Tesukatora's Accel Axe, of ZZF's own design: a glacier split in two with the Ice element, from Low Rank to the end of G Rank. `MAKE-PLAYER-FILES.bat` makes it too.
+- **Waking Peak**, Keoaruboru's Accel Axe, of ZZF's own design: three hooves of burning rock under a pair of antlers, tied with the sacred rope, with the Fire element, from Low Rank to the end of G Rank. `MAKE-PLAYER-FILES.bat` makes it too.
 
 ### Fixed
 

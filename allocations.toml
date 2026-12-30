@@ -883,5 +883,5 @@ released = true
 space = "sdk_weapon"
 name = "ZZF Accel Axes"
 range = [50400, 50499]
-source = "owner 2026-12-26: ZZF's own designs, one per monster; Voljang 50400, Howling Zinogre 50401, Doragyurosu 50402, Varusaburosu 50403, Inagami 50406, Hyujikiki 50407, Toa Tesukatora 50408; 50404 and 50405: Doragyurosu's G Rank Long Sword and Switch Axe (owner 2026-12-28), whose Frontier model gives one number for both ranks"
+source = "owner 2026-12-26: ZZF's own designs, one per monster; Voljang 50400, Howling Zinogre 50401, Doragyurosu 50402, Varusaburosu 50403, Inagami 50406, Hyujikiki 50407, Toa Tesukatora 50408, Keoaruboru 50409; 50404 and 50405: Doragyurosu's G Rank Long Sword and Switch Axe (owner 2026-12-28), whose Frontier model gives one number for both ranks"
 released = true

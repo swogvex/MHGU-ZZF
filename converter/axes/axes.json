@@ -26,5 +26,9 @@
   {
     "archive": "toa_accel",
     "parts": [{ "name": "weapon\\toa\\accel", "file": "toa_accel.glb", "kind": "accel-axe", "glow": [1] }]
+  },
+  {
+    "archive": "keo_accel",
+    "parts": [{ "name": "weapon\\keo\\accel", "file": "keo_accel.glb", "kind": "accel-axe", "glow": [1] }]
   }
 ]

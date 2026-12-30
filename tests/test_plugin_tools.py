@@ -252,6 +252,7 @@ def test_release_zip_holds_the_plugin_and_title_in_the_install_folder(tmp_path: 
             "zzf-files/MHGU-ZZF/romfs/nativeNX/table/equipment/weapon/w18/doragyurosu.json",
             "zzf-files/MHGU-ZZF/romfs/nativeNX/table/equipment/weapon/w18/hyujikiki.json",
             "zzf-files/MHGU-ZZF/romfs/nativeNX/table/equipment/weapon/w18/inagami.json",
+            "zzf-files/MHGU-ZZF/romfs/nativeNX/table/equipment/weapon/w18/keoaruboru.json",
             "zzf-files/MHGU-ZZF/romfs/nativeNX/table/equipment/weapon/w18/toa_tesukatora.json",
             "zzf-files/MHGU-ZZF/romfs/nativeNX/table/equipment/weapon/w18/varusaburosu.json",
             "zzf-files/MHGU-ZZF/romfs/nativeNX/table/equipment/weapon/w18/voljang.json",
@@ -298,6 +299,7 @@ def test_release_zip_holds_the_plugin_and_title_in_the_install_folder(tmp_path: 
             "converter/axes/ina_accel.glb",
             "converter/axes/hyu_accel.glb",
             "converter/axes/toa_accel.glb",
+            "converter/axes/keo_accel.glb",
         ]
         assert z.read(z.namelist()[4]) == nro.read_bytes()
         assert z.read(z.namelist()[5]) == sdk.read_bytes()
