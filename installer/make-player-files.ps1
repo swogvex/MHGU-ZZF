@@ -65,7 +65,7 @@ try {
     $list = @([IO.File]::ReadAllLines((Join-Path $PSScriptRoot 'player-files.sha256')))
     $made = @(Get-ChildItem -LiteralPath $work -Recurse -File)
     $expected = (Get-Content -LiteralPath (Join-Path $axes 'axes.json') -Raw | ConvertFrom-Json).Count
-    if ($dat) { $expected += 328 }  # files of the maps
+    if ($dat) { $expected += 430 }  # files of the maps
     if ($made.Count -ne $expected) {
         Stop-Make "$($made.Count) files made instead of $expected. Is your game complete?" "se han creado $($made.Count) archivos en vez de $expected. Tu juego esta completo?"
     }

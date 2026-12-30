@@ -14,7 +14,7 @@ ZZF añade al juego y nunca sustituye un archivo del juego base. Va por su cuent
 |---|---|:-:|
 | MHGU | 1.4.0, build `FB08F1D20FD1204FE7070672777F869B` | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | MHGU Recomp | 0.24.2 | ![probado](https://img.shields.io/badge/-test%20bench-f5b93a?style=flat-square) |
-| Archivos del jugador | los 813 archivos que ZZF no puede incluir ([INSTALL.es.md](INSTALL.es.md), apartado 2); SHA-256 en [`player-files.sha256`](installer/player-files.sha256) | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
+| Archivos del jugador | los 915 archivos que ZZF no puede incluir ([INSTALL.es.md](INSTALL.es.md), apartado 2); SHA-256 en [`player-files.sha256`](installer/player-files.sha256) | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | SDK de MHGU | mhgu-mods `bb7437a` con los cambios de ZZF (`sdk/zzf.patch`), en el zip de ZZF | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | Magnet Spike + Tonfa (403JT) | ninguna | ![no compatible](https://img.shields.io/badge/-not%20compatible-555?style=flat-square) |
 | MHGU Definitive Edition | ninguna | ![no compatible](https://img.shields.io/badge/-not%20compatible-555?style=flat-square) |
@@ -47,7 +47,7 @@ ZZF se queda en estas versiones a propósito: solo pasa a una nueva después de 
 | Equipo de Hyujikiki | armas 13784, 13788, 15219, 15220, 15221, 15222, 15223, 15224, 25606 y 26944, y la Accel Axe propia de ZZF, 50407; armaduras 11185 y 11186 |
 | Equipo de Toa Tesukatora | armas 15245, 15246, 15247 y 15248, y la Accel Axe propia de ZZF, 50408; armaduras 11875 y 11876 |
 | Equipo de Keoaruboru | armas 15249, 15250, 15251 y 15252, y la Accel Axe propia de ZZF, 50409; armaduras 11942 y 11943 |
-| Mapas | 70 (Ruinas antiguas), 71 (Ruinas del fuerte), 72 (arena volcánica), 73 (Cima del bosque), 74 (Gran bosque), 77 (Bosque de bambú), 78 (Tierras altas), 79 (Mar polar) y 80 (Base de intercepción) |
+| Mapas | 70 (Ruinas antiguas), 71 (Ruinas del fuerte), 72 (arena volcánica), 73 (Cima del bosque), 74 (Gran bosque), 75 (Torre antigua), 77 (Bosque de bambú), 78 (Tierras altas), 79 (Mar polar) y 80 (Base de intercepción) |
 | Misiones | 11000001 a 11000003, 11000007 a 11000009 y 11000011 a 11000015, y las propias de ZZF, 11020011, 11020013 y 11020016 a 11020024; y 11021101, 11021102, 11021736, 11023318, 11025485, 11025884 y 11026043 |
 | Estilos Extreme | estilos 10 a 15: gran espada, espadas dobles, espada larga, hacha espada, espada y escudo, lanza pistola |
 

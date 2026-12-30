@@ -14,7 +14,7 @@ ZZF adds to the game and never replaces a base-game file. It stands alone: it do
 |---|---|:-:|
 | MHGU | 1.4.0, build `FB08F1D20FD1204FE7070672777F869B` | ![required](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | MHGU Recomp | 0.24.2 | ![tested](https://img.shields.io/badge/-test%20bench-f5b93a?style=flat-square) |
-| Player files | the 813 files that ZZF cannot include ([INSTALL.md](INSTALL.md), section 2); SHA-256 in [`player-files.sha256`](installer/player-files.sha256) | ![required](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
+| Player files | the 915 files that ZZF cannot include ([INSTALL.md](INSTALL.md), section 2); SHA-256 in [`player-files.sha256`](installer/player-files.sha256) | ![required](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | MHGU SDK | mhgu-mods `bb7437a` with ZZF's changes (`sdk/zzf.patch`), in the ZZF zip | ![required](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | Magnet Spike + Tonfa (403JT) | any | ![not compatible](https://img.shields.io/badge/-not%20compatible-555?style=flat-square) |
 | MHGU Definitive Edition | any | ![not compatible](https://img.shields.io/badge/-not%20compatible-555?style=flat-square) |
@@ -47,7 +47,7 @@ ZZF stays on these versions on purpose: it moves to a newer one only after testi
 | Hyujikiki's gear | weapons 13784, 13788, 15219, 15220, 15221, 15222, 15223, 15224, 25606 and 26944, and ZZF's own Accel Axe 50407, armour sets 11185 and 11186 |
 | Toa Tesukatora's gear | weapons 15245, 15246, 15247 and 15248, and ZZF's own Accel Axe 50408, armour sets 11875 and 11876 |
 | Keoaruboru's gear | weapons 15249, 15250, 15251 and 15252, and ZZF's own Accel Axe 50409, armour sets 11942 and 11943 |
-| Maps | 70 (Ancient Ruins), 71 (Fortress Ruins), 72 (volcanic arena), 73 (Great Forest Peak), 74 (Great Forest), 77 (Bamboo Forest), 78 (Highlands), 79 (Polar Sea) and 80 (Interceptor Base) |
+| Maps | 70 (Ancient Ruins), 71 (Fortress Ruins), 72 (volcanic arena), 73 (Great Forest Peak), 74 (Great Forest), 75 (Ancient Tower), 77 (Bamboo Forest), 78 (Highlands), 79 (Polar Sea) and 80 (Interceptor Base) |
 | Quests | 11000001 to 11000003, 11000007 to 11000009 and 11000011 to 11000015, and ZZF's own 11020011, 11020013 and 11020016 to 11020024; and 11021101, 11021102, 11021736, 11023318, 11025485, 11025884 and 11026043 |
 | Extreme styles | styles 10 to 15: Great Sword, Dual Blades, Long Sword, Switch Axe, Sword & Shield, Gunlance |
 
