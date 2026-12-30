@@ -57,7 +57,7 @@ Frontier opens beside the base game and grows with it:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/way-up-dark.svg">
-  <img src="assets/readme/way-up-light.svg" width="100%" alt="The way up. Frontier opens beside the base game: Frontier Low from Hub 3-star, three monsters; Frontier High with High Rank, four monsters at Hub 7-star; Frontier G with G Rank, four monsters at G4; Supremacy and Zenith after G4, planned">
+  <img src="assets/readme/way-up-light.svg" width="100%" alt="The way up. Frontier opens beside the base game: Frontier Low from Hub 3-star, seven monsters; Frontier High with High Rank, eight monsters at Hub 7-star; Frontier G with G Rank, eight monsters at G3 and G4; Supremacy and Zenith after G4, planned">
 </picture>
 
 ## New ways to hunt

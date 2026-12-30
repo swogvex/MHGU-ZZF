@@ -264,7 +264,7 @@ It can be captured. When cornered, its red needles poison, paralyse or put to sl
 
 You can break its back, jaw and claws, and cut its tail.
 
-**Gear:** Frontier's own, ten weapon classes with no element and high affinity. Each weapon goes from Low Rank up to G Rank.
+**Gear:** Frontier's own, ten weapon classes with no element, most with high affinity. Each weapon goes from Low Rank up to G Rank.
 
 | Weapon | Type |
 |---|---|
@@ -343,7 +343,7 @@ A colossal elder dragon with a burning mountain on its back, which marches on th
 
 It cannot be captured.
 
-**The siege:** the fort has its own endurance, and the quest fails if it falls. Load the ballistae and the cannon with the ammunition you find in the fort, use the dragonator, and make it stagger before its great beam hits the wall. Hitting its swollen forelegs and tail cools them down.
+**The siege:** the fort has its own endurance, and the quest fails if it falls. Load the ballistae and the cannons with the ammunition you find in the fort, use the dragonator, and make it stagger before its great beam hits the wall. Hitting its swollen forelegs and tail cools them down.
 
 **Where it lives:** in Frontier's Interceptor Base, a fort with its own camp.
 

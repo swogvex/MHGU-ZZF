@@ -57,7 +57,7 @@ Frontier se abre junto al juego base y crece con él:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/way-up-dark.es.svg">
-  <img src="assets/readme/way-up-light.es.svg" width="100%" alt="El camino. Frontier se abre junto al juego base: Frontier Bajo desde Campamento 3 estrellas, tres monstruos; Frontier Alto con el rango alto, cuatro monstruos en Campamento 7 estrellas; Frontier G con el rango G, cuatro monstruos en G4; Supremacía y Zenith tras G4, previsto">
+  <img src="assets/readme/way-up-light.es.svg" width="100%" alt="El camino. Frontier se abre junto al juego base: Frontier Bajo desde Campamento 3 estrellas, siete monstruos; Frontier Alto con el rango alto, ocho monstruos en Campamento 7 estrellas; Frontier G con el rango G, ocho en G3 y G4; Supremacía y Zenith tras G4, previsto">
 </picture>
 
 ## Nuevas formas de cazar

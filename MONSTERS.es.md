@@ -264,7 +264,7 @@ Se puede capturar. Acorralado, sus púas rojas envenenan, paralizan o duermen.
 
 Puedes romperle el lomo, la mandíbula y las garras, y cortarle la cola.
 
-**Equipo:** el propio de Frontier, diez tipos de arma sin elemento y con mucha afinidad. Cada arma va del rango bajo al rango G.
+**Equipo:** el propio de Frontier, diez tipos de arma sin elemento, casi todos con mucha afinidad. Cada arma va del rango bajo al rango G.
 
 | Arma | Tipo |
 |---|---|
@@ -343,7 +343,7 @@ Un dragón anciano colosal con una montaña ardiente en el lomo, que avanza haci
 
 No se puede capturar.
 
-**El asedio:** el fuerte tiene su propia resistencia, y si cae, la misión fracasa. Carga las balistas y el cañón con la munición que hay en el fuerte, usa el matadragones y hazlo tambalear antes de que su gran rayo alcance el muro. Golpear sus patas delanteras y su cola hinchadas las enfría.
+**El asedio:** el fuerte tiene su propia resistencia, y si cae, la misión fracasa. Carga las balistas y los cañones con la munición que hay en el fuerte, usa el matadragones y hazlo tambalear antes de que su gran rayo alcance el muro. Golpear sus patas delanteras y su cola hinchadas las enfría.
 
 **Dónde vive:** en la Base de intercepción de Frontier, un fuerte con su propio campamento.
 

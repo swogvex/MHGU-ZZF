@@ -79,8 +79,8 @@ TEXT: dict[str, dict[str, Any]] = {
         "INSTALL-ZZF.bat checks them and builds one mod. 3, play. UPDATE-ZZF.bat brings each new "
         "version and never touches your save",
         "way_alt": "The way up. Frontier opens beside the base game: Frontier Low from Hub 3-star,"
-        " three monsters; Frontier High with High Rank, four monsters at Hub 7-star; Frontier G "
-        "with G Rank, four monsters at G4; Supremacy and Zenith after G4, planned",
+        " seven monsters; Frontier High with High Rank, eight monsters at Hub 7-star; Frontier G "
+        "with G Rank, eight monsters at G3 and G4; Supremacy and Zenith after G4, planned",
         "steps": [
             ("Your files", "MHGU 1.4.0 and MHGU Recomp", "+ the player files"),
             ("INSTALL-ZZF.bat", "checks every file, keeps a backup", "and builds one mod"),
@@ -91,9 +91,9 @@ TEXT: dict[str, dict[str, Any]] = {
         "frontier": "Frontier",
         "gates": ("Low Rank", "High Rank", "G Rank", "After G★4"),
         "tiers": (
-            ("Frontier Low", "3 monsters · Hub 3★", True),
-            ("Frontier High", "4 monsters · Hub 7★", True),
-            ("Frontier G", "4 monsters · G★4", True),
+            ("Frontier Low", "7 monsters · Hub 3★", True),
+            ("Frontier High", "8 monsters · Hub 7★", True),
+            ("Frontier G", "8 monsters · G★3-4", True),
             ("Supremacy · Zenith", "planned", False),
         ),
     },
@@ -106,8 +106,8 @@ TEXT: dict[str, dict[str, Any]] = {
         "jugador. 2, INSTALL-ZZF.bat los comprueba y crea un solo mod. 3, a jugar. UPDATE-ZZF.bat "
         "trae cada versión nueva y nunca toca la partida",
         "way_alt": "El camino. Frontier se abre junto al juego base: Frontier Bajo desde "
-        "Campamento 3 estrellas, tres monstruos; Frontier Alto con el rango alto, cuatro "
-        "monstruos en Campamento 7 estrellas; Frontier G con el rango G, cuatro monstruos en G4; "
+        "Campamento 3 estrellas, siete monstruos; Frontier Alto con el rango alto, ocho "
+        "monstruos en Campamento 7 estrellas; Frontier G con el rango G, ocho en G3 y G4; "
         "Supremacía y Zenith tras G4, previsto",
         "steps": [
             ("Tus archivos", "MHGU 1.4.0 y MHGU Recomp", "+ los archivos del jugador"),
@@ -119,9 +119,9 @@ TEXT: dict[str, dict[str, Any]] = {
         "frontier": "Frontier",
         "gates": ("Rango bajo", "Rango alto", "Rango G", "Tras G★4"),
         "tiers": (
-            ("Frontier Bajo", "3 monstruos · Camp. 3★", True),
-            ("Frontier Alto", "4 monstruos · Camp. 7★", True),
-            ("Frontier G", "4 monstruos · Taberna G★4", True),
+            ("Frontier Bajo", "7 monstruos · Camp. 3★", True),
+            ("Frontier Alto", "8 monstruos · Camp. 7★", True),
+            ("Frontier G", "8 monstruos · G★3-4", True),
             ("Supremacía · Zenith", "previsto", False),
         ),
     },
