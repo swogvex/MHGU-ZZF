@@ -43,7 +43,7 @@ ZZF stays on these versions on purpose: it moves to a newer one only after testi
 | Doragyurosu's gear | weapons 10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917, 14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300, 24690, 50404 and 50405, and ZZF's own Accel Axe 50402, armour sets 10634, 10635, 12117 and 12118 |
 | Varusaburosu's gear | weapons 12922, 12927, 22813, 22818, 22823, 22828 and 25072, and ZZF's own Accel Axe 50403, armour sets 11656 and 11657 |
 | Zinogre's gear | Tonfa 50170 and ZZF's own Accel Axe 50401 |
-| Maps | 70 (Ancient Ruins), 71 (Fortress Ruins), 72 (volcanic arena), 73 (Great Forest Peak), 77 (Bamboo Forest), 78 (Highlands), 79 (Polar Sea) and 80 (Fort) |
+| Maps | 70 (Ancient Ruins), 71 (Fortress Ruins), 72 (volcanic arena), 73 (Great Forest Peak), 77 (Bamboo Forest), 78 (Highlands), 79 (Polar Sea) and 80 (Interceptor Base) |
 | Quests | 11000001 to 11000003, 11000007 to 11000009 and 11000011 to 11000015, and ZZF's own 11020011, 11020013 and 11020016 to 11020024; and 11021101, 11021102, 11021736, 11023318, 11025485, 11025884 and 11026043 |
 | Extreme styles | styles 10 to 15: Great Sword, Dual Blades, Long Sword, Switch Axe, Sword & Shield, Gunlance |
 

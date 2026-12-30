@@ -43,7 +43,7 @@ ZZF se queda en estas versiones a propósito: solo pasa a una nueva después de 
 | Equipo de Doragyurosu | armas 10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917, 14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300, 24690, 50404 y 50405, y la Accel Axe propia de ZZF, 50402; armaduras 10634, 10635, 12117 y 12118 |
 | Equipo de Varusaburosu | armas 12922, 12927, 22813, 22818, 22823, 22828 y 25072, y la Accel Axe propia de ZZF, 50403; armaduras 11656 y 11657 |
 | Equipo de Zinogre | Tonfa 50170 y la Accel Axe propia de ZZF, 50401 |
-| Mapas | 70 (Ruinas antiguas), 71 (Ruinas del fuerte), 72 (arena volcánica), 73 (Cima del bosque), 77 (Bosque de bambú), 78 (Tierras altas), 79 (Mar polar) y 80 (Fuerte) |
+| Mapas | 70 (Ruinas antiguas), 71 (Ruinas del fuerte), 72 (arena volcánica), 73 (Cima del bosque), 77 (Bosque de bambú), 78 (Tierras altas), 79 (Mar polar) y 80 (Base de intercepción) |
 | Misiones | 11000001 a 11000003, 11000007 a 11000009 y 11000011 a 11000015, y las propias de ZZF, 11020011, 11020013 y 11020016 a 11020024; y 11021101, 11021102, 11021736, 11023318, 11025485, 11025884 y 11026043 |
 | Estilos Extreme | estilos 10 a 15: gran espada, espadas dobles, espada larga, hacha espada, espada y escudo, lanza pistola |
 

@@ -1107,7 +1107,7 @@ index d1866f2..cc6928b 100644
      fn empty_ips_and_ipl_match_gu_loader_bounds() {
          let ips = empty_item_pop_set(2);
 diff --git a/plugins/frontier-maps/src/lib.rs b/plugins/frontier-maps/src/lib.rs
-index 10626d8..4f7aaae 100644
+index 10626d8..396301a 100644
 --- a/plugins/frontier-maps/src/lib.rs
 +++ b/plugins/frontier-maps/src/lib.rs
 @@ -13,16 +13,114 @@ const MAPS: &[Map] = &[Map {
@@ -1219,15 +1219,15 @@ index 10626d8..4f7aaae 100644
 +    id: MapId(80),
 +    areas: 4,
 +    names: [
-+        Some(c"Fort"),
-+        Some(c"Fort"),
-+        Some(c"Fort"),
-+        Some(c"Fuerte"),
-+        Some(c"Festung"),
-+        Some(c"Forte"),
-+        Some(c"Fort"),
-+        Some(c"要塞"),
-+        Some(c"要塞"),
++        Some(c"Interceptor Base"),
++        Some(c"Interceptor Base"),
++        Some(c"Base d'interception"),
++        Some(c"Base de intercepción"),
++        Some(c"Abfangbasis"),
++        Some(c"Base d'intercettazione"),
++        Some(c"Interceptor Base"),
++        Some(c"迎擊據點"),
++        Some(c"迎击据点"),
 +    ],
  }];
  
@@ -12109,7 +12109,7 @@ index c7b8a93..d6e4934 100644
  mhfz-resource = { path = "../mhfz-resource" }
  mhgu-resource = { path = "../../crates/mhgu-resource" }
 diff --git a/tools/mhfz-stage-port/README.md b/tools/mhfz-stage-port/README.md
-index fbec93a..68435a3 100644
+index fbec93a..32aa5cf 100644
 --- a/tools/mhfz-stage-port/README.md
 +++ b/tools/mhfz-stage-port/README.md
 @@ -1,41 +1,21 @@
@@ -12135,7 +12135,7 @@ index fbec93a..68435a3 100644
 +| 77, Bamboo Forest | `stage/st377.pac` (arena), `stage/st375.pac` (camp), minimap of `map.txb` | Frontier's |
 +| 78, Highlands | `stage/st303.pac` (arena), `stage/st247.pac` (camp) | Frontier's |
 +| 79, Polar Sea | `stage/st349.pac` (arena), `stage/st345.pac` (camp) | Frontier's |
-+| 80, Fort | `stage/st452.pac`, `stage/st454.pac`, `stage/st456.pac` (four areas), `stage/st450.pac` (camp); ballistae, cannons and dragonator of the game's maps 26 and 27 | Frontier's |
++| 80, Interceptor Base | `stage/st452.pac`, `stage/st454.pac`, `stage/st456.pac` (four areas), `stage/st450.pac` (camp); ballistae, cannons and dragonator of the game's maps 26 and 27 | Frontier's |
  
  ```sh
  cargo run --release --manifest-path tools/mhfz-stage-port/Cargo.toml -- \
@@ -12169,7 +12169,7 @@ index fbec93a..68435a3 100644
 -| GU 材质 | `mrl::encode_stage` 写入受光 `MaterialStd`（`0x5fb0ebe4`）、无光照 `MaterialConstant`（`0x23823d1b`）及混合、深度与光栅化状态。`StageUvAnim` 写入 MRL v0x22 的 `CBMaterial`（`0x6c801214`，`target = 0x85008d01`）UV 动画 |
 +The formats are those of [mhfz-resource](../mhfz-resource/README.md) and [mhgu-resource](../../crates/mhgu-resource).
 diff --git a/tools/mhfz-stage-port/src/main.rs b/tools/mhfz-stage-port/src/main.rs
-index 6e35653..a642f67 100644
+index 6e35653..bb272cd 100644
 --- a/tools/mhfz-stage-port/src/main.rs
 +++ b/tools/mhfz-stage-port/src/main.rs
 @@ -1,15 +1,16 @@
@@ -12540,7 +12540,7 @@ index 6e35653..a642f67 100644
 +/// `st247` and `st303`: the Highlands, camp and brown clearing.
 +const HIGHLANDS: Layout = Layout {
 +    shift: [[-7600.0, -600.0, -8000.0], [-10800.0, -3010.0, -11200.0]],
-+    spawn: [([8000.0, 9000.0], 0x4000), ([14700.0, 10900.0], 0xC000)],
++    spawn: [([8000.0, 9000.0], 0x4000), ([14400.0, 10900.0], 0xC000)],
 +    bed: ([9740.0, 9560.0], 0x4000),
 +    supply_box: [9725.0, 8857.0],
 +    delivery_box: [9210.0, 9690.0],
