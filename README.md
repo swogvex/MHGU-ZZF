@@ -36,16 +36,12 @@ Moving from 0.1.0: [Coming from Definitive Edition](INSTALL.md#coming-from-defin
 
 ## Monsters
 
-<table>
-<tr>
-<td align="center" width="160"><a href="MONSTERS.md#voljang"><img src="assets/monsters/voljang.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.md#voljang">Voljang</a></td>
-<td align="center" width="160"><a href="MONSTERS.md#howling-zinogre"><img src="assets/monsters/howling_zinogre.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.md#howling-zinogre">Howling&nbsp;Zinogre</a></td>
-</tr>
-<tr>
-<td align="center" width="160"><a href="MONSTERS.md#doragyurosu"><img src="assets/monsters/doragyurosu.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.md#doragyurosu">Doragyurosu</a></td>
-<td align="center" width="160"><a href="MONSTERS.md#varusaburosu"><img src="assets/monsters/varusaburosu.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.md#varusaburosu">Varusaburosu</a></td>
-</tr>
-</table>
+<p align="center">
+<a href="MONSTERS.md#voljang"><img src="assets/readme/cards/voljang.png" width="94" height="110" alt="Voljang"></a>
+<a href="MONSTERS.md#howling-zinogre"><img src="assets/readme/cards/howling_zinogre.png" width="94" height="110" alt="Howling Zinogre"></a>
+<a href="MONSTERS.md#doragyurosu"><img src="assets/readme/cards/doragyurosu.png" width="94" height="110" alt="Doragyurosu"></a>
+<a href="MONSTERS.md#varusaburosu"><img src="assets/readme/cards/varusaburosu.png" width="94" height="110" alt="Varusaburosu"></a>
+</p>
 
 Each monster comes complete, with its quests, materials, gear and Hunter's Notes. The details are in **[MONSTERS.md](MONSTERS.md)**.
 
