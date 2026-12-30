@@ -13,6 +13,8 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 - **Riven Glacier**, Toa Tesukatora's Accel Axe, of ZZF's own design: a glacier split in two with the Ice element, from Low Rank to the end of G Rank. `MAKE-PLAYER-FILES.bat` makes it too.
 - **Waking Peak**, Keoaruboru's Accel Axe, of ZZF's own design: three hooves of burning rock under a pair of antlers, tied with the sacred rope, with the Fire element, from Low Rank to the end of G Rank. `MAKE-PLAYER-FILES.bat` makes it too.
 - **Hunter's Notes** for the four new monsters, in every language, with their size in centimetres and crowns (Keoaruboru's stays in %: its length is not known). The notices of Keoaruboru's siege are in every language too.
+- **Hyujikiki and Keoaruboru have their Frontier entrance:** when they discover you, they turn to you and play their own animation before the first attack.
+- **Before the fight**, Hyujikiki and Toa Tesukatora walk around, stop, look about and react to the noise you make, as in Frontier.
 
 ### Fixed
 

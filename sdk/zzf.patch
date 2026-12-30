@@ -5745,15 +5745,15 @@ index e7c040e..c8fc399 100644
      forge::install_hook!(base, enemy_dtor);
 diff --git a/plugins/mhgu-sdk-runtime/src/monster/calm.rs b/plugins/mhgu-sdk-runtime/src/monster/calm.rs
 new file mode 100644
-index 0000000..0a60017
+index 0000000..1fa272a
 --- /dev/null
 +++ b/plugins/mhgu-sdk-runtime/src/monster/calm.rs
-@@ -0,0 +1,472 @@
-+//! What Voljang and Doragyurosu do in Frontier before they discover a hunter: Voljang looks around
-+//! and turns on the spot, Doragyurosu also walks, and both turn to a noise and look for its origin.
-+//! Their plugins only stand still. Each animation has an action of its own that the plugins ignore,
-+//! so the other players see it too; its clip, sounds and turns are played here. Numbers from the
-+//! client's scripts.
+@@ -0,0 +1,705 @@
++//! What five monsters do in Frontier before they discover a hunter: Voljang looks around and turns
++//! on the spot, the others also walk (Hyujikiki on his rounds, gesture and rest), and they turn or
++//! walk to a noise. Keoaruboru only stands. Their plugins stand still. Each animation has an action
++//! of its own that the plugins ignore, so the other players see it too; its clip, sounds and turns
++//! are played here. Numbers from the client's scripts.
 +
 +use mhgu_sdk::{
 +    combat::collision::scene_frames,
@@ -5779,19 +5779,31 @@ index 0000000..0a60017
 +    base: Bank,
 +    /// Frontier's four hearing distances.
 +    hearing: [f32; 4],
-+    walks: bool,
++    habit: Habit,
++    /// Below this he turns with the short clip (0: he has none).
++    short: i32,
++}
++
++#[derive(Clone, Copy, PartialEq)]
++enum Habit {
++    Still,
++    Voljang,
++    Doragyurosu,
++    Hyujikiki,
++    Toa,
 +}
 +
 +const QUARTER: i32 = 0x4000;
 +const HALF: i32 = 0x8000;
-+// The same place in both lists.
++// The same place in every list of a monster with calm gestures.
 +const RIGHT: u8 = 0;
 +const LEFT: u8 = 1;
 +const LOOK_A: u8 = 2;
 +const LOOK_B: u8 = 3;
-+const STARE: u8 = 4; // Voljang
-+const SHORT_TURN: u8 = 4; // Doragyurosu
-+const WALK: u8 = 5;
++const STARE: u8 = 4; // Voljang; the rest walk
++const WALK: u8 = 4;
++const SHORT_TURN: u8 = 5;
++const REST: u8 = 6; // Hyujikiki
 +
 +pub static VOLJANG: Calm = Calm {
 +    first: 168,
@@ -5874,7 +5886,8 @@ index 0000000..0a60017
 +    ],
 +    base: Bank::new(c"sound\\se\\em\\em111_00\\base"),
 +    hearing: [600., 1200., 2700., 5000.],
-+    walks: false,
++    habit: Habit::Voljang,
++    short: 0,
 +};
 +
 +pub static DORAGYUROSU: Calm = Calm {
@@ -5905,25 +5918,210 @@ index 0000000..0a60017
 +            sounds: &[(52, 33, 51)],
 +        },
 +        Gesture {
-+            clip: 4,
-+            end: 58.,
-+            turns: &[(0., 58., QUARTER)],
-+            sounds: &[(18, 1, 28), (40, 1, 34)],
-+        },
-+        Gesture {
 +            clip: 3,
 +            end: 108.,
 +            turns: &[],
 +            sounds: &[(28, 1, 28), (80, 1, 34)],
 +        },
++        Gesture {
++            clip: 4,
++            end: 58.,
++            turns: &[(0., 58., QUARTER)],
++            sounds: &[(18, 1, 28), (40, 1, 34)],
++        },
 +    ],
 +    base: Bank::new(c"sound\\se\\em\\em110_09\\base"),
 +    hearing: [1000., 3000., 5000., 8000.],
-+    walks: true,
++    habit: Habit::Doragyurosu,
++    short: TWENTY_DEGREES,
 +};
 +
-+// Frontier turns him with the short clip up to 20 degrees.
-+const SHORT: i32 = 0xe39;
++pub static HYUJIKIKI: Calm = Calm {
++    first: 244,
++    gestures: &[
++        Gesture {
++            clip: 11,
++            end: 100.,
++            turns: &[(0., 70., -QUARTER)],
++            sounds: &[
++                (2, 42, 49),
++                (2, 13, 3),
++                (18, 1, 36),
++                (30, 3, 15),
++                (50, 0, 27),
++                (52, 14, 3),
++                (66, 2, 7),
++                (84, 3, 15),
++                (98, 0, 27),
++            ],
++        },
++        Gesture {
++            clip: 10,
++            end: 100.,
++            turns: &[(0., 70., QUARTER)],
++            sounds: &[
++                (2, 42, 49),
++                (2, 13, 3),
++                (18, 0, 27),
++                (30, 2, 7),
++                (50, 1, 36),
++                (52, 14, 3),
++                (66, 3, 15),
++                (84, 2, 7),
++                (98, 1, 36),
++            ],
++        },
++        Gesture {
++            clip: 3,
++            end: 350.,
++            turns: &[],
++            sounds: &[(2, 58, 49), (20, 59, 49), (38, 64, 49), (158, 44, 49)],
++        },
++        Gesture {
++            clip: 18,
++            end: 300.,
++            turns: &[],
++            sounds: &[
++                (2, 43, 49),
++                (26, 1, 36),
++                (134, 40, 49),
++                (146, 7, 2),
++                (164, 1, 36),
++                (202, 0, 27),
++                (222, 43, 49),
++                (282, 0, 27),
++            ],
++        },
++        Gesture {
++            clip: 6,
++            end: 170.,
++            turns: &[],
++            sounds: &[
++                (2, 40, 49),
++                (14, 0, 27),
++                (40, 2, 7),
++                (52, 0, 27),
++                (54, 7, 2),
++                (96, 2, 7),
++                (112, 0, 27),
++                (160, 2, 7),
++            ],
++        },
++        Gesture {
++            clip: 1,
++            end: 110.,
++            turns: &[(0., 70., QUARTER)],
++            sounds: &[(2, 65, 49)],
++        },
++        Gesture {
++            clip: 1,
++            end: 150.,
++            turns: &[],
++            sounds: &[(2, 65, 49)],
++        },
++    ],
++    base: Bank::new(c"sound\\se\\em\\em210_00\\base"),
++    hearing: [1000., 3000., 5000., 8000.],
++    habit: Habit::Hyujikiki,
++    short: TWENTY_DEGREES,
++};
++
++pub static TOA_TESUKATORA: Calm = Calm {
++    first: 244,
++    gestures: &[
++        Gesture {
++            clip: 5,
++            end: 76.,
++            turns: &[(0., 54., -QUARTER)],
++            sounds: &[
++                (2, 8, 3),
++                (20, 22, 39),
++                (20, 1, 12),
++                (38, 0, 7),
++                (56, 1, 12),
++                (62, 1, 12),
++                (72, 0, 7),
++                (74, 0, 7),
++            ],
++        },
++        Gesture {
++            clip: 6,
++            end: 76.,
++            turns: &[(0., 54., QUARTER)],
++            sounds: &[
++                (2, 8, 3),
++                (14, 0, 7),
++                (20, 22, 39),
++                (44, 1, 12),
++                (56, 0, 7),
++                (66, 1, 12),
++                (74, 0, 7),
++            ],
++        },
++        Gesture {
++            clip: 15,
++            end: 134.,
++            turns: &[],
++            sounds: &[(2, 12, 3), (18, 29, 39), (50, 5, 3)],
++        },
++        Gesture {
++            clip: 34,
++            end: 210.,
++            turns: &[],
++            sounds: &[],
++        },
++        Gesture {
++            clip: 2,
++            end: 196.,
++            turns: &[],
++            sounds: &[
++                (32, 0, 7),
++                (58, 1, 12),
++                (78, 1, 12),
++                (98, 0, 7),
++                (132, 0, 7),
++                (146, 1, 12),
++                (180, 1, 12),
++                (192, 0, 7),
++            ],
++        },
++    ],
++    base: Bank::new(c"sound\\se\\em\\em150_00\\base"),
++    hearing: [540., 1200., 2700., 5000.],
++    habit: Habit::Toa,
++    short: 0,
++};
++
++/// Calm he only stands: this is his entrance, which his plugin lacks.
++pub static KEOARUBORU: Calm = Calm {
++    first: 244,
++    gestures: &[Gesture {
++        clip: 54,
++        end: 442.,
++        turns: &[],
++        sounds: &[
++            (2, 6, 2),
++            (2, 55, 39),
++            (32, 1, 20),
++            (58, 3, 32),
++            (68, 0, 11),
++            (150, 20, 11),
++            (150, 21, 20),
++            (332, 15, 2),
++            (338, 7, 2),
++            (340, 53, 39),
++            (372, 1, 20),
++            (390, 3, 32),
++            (408, 0, 11),
++        ],
++    }],
++    base: Bank::new(c"sound\\se\\em\\em160_00\\base"),
++    hearing: [1600., 3000., 5000., 10000.],
++    habit: Habit::Still,
++    short: 0,
++};
++
++const TWENTY_DEGREES: i32 = 0xe39;
 +// Closer than this he faces it: Frontier's two ticks of a turn.
 +const FACING: i32 = 546;
 +// A walk's course is corrected by 0x40 units each tick of 1/30 s.
@@ -5961,6 +6159,15 @@ index 0000000..0a60017
 +    fn gesture(&self, slot: u8) -> Option<&'static Gesture> {
 +        self.gestures
 +            .get(usize::from(slot.checked_sub(self.first)?))
++    }
++
++    /// Whether he does nothing until he discovers a hunter.
++    pub fn stands(&self) -> bool {
++        self.habit == Habit::Still
++    }
++
++    fn walks(&self) -> bool {
++        !matches!(self.habit, Habit::Still | Habit::Voljang)
 +    }
 +
 +    pub fn owns(&self, slot: u8) -> bool {
@@ -6029,7 +6236,7 @@ index 0000000..0a60017
 +        let Some(gesture) = calm.gesture(slot) else {
 +            return false;
 +        };
-+        let walking = calm.walks && slot == calm.first + WALK;
++        let walking = calm.walks() && slot == calm.first + WALK;
 +        if entering {
 +            ctx.take_action_entry();
 +            ctx.play_clip_blended(gesture.clip, 0, if walking { 6. } else { 4. });
@@ -6067,7 +6274,7 @@ index 0000000..0a60017
 +            // animation does until his next action; send the goal when the online test shows it.
 +            ctx.set_yaw(match self.goal {
 +                Some(goal) => heading.step_toward(goal, step.unsigned_abs() as u16),
-+                None if calm.walks && slot == calm.first + SHORT_TURN => heading,
++                None if calm.walks() && slot == calm.first + SHORT_TURN => heading,
 +                None => heading.offset(step),
 +            });
 +        }
@@ -6087,8 +6294,8 @@ index 0000000..0a60017
 +        self.left <= 0. || self.elapsed > LONGEST_WALK || !clear(ctx, at, heading, 400.)
 +    }
 +
-+    /// What he does next: finishes his turn, then what he turned for, or something new.
-+    pub fn next(&mut self, ctx: &MonsterContext<'_>, calm: &Calm) -> u8 {
++    /// What he does after `ended`: finishes his turn, then what he turned for, or something new.
++    pub fn next(&mut self, ctx: &MonsterContext<'_>, calm: &Calm, ended: Option<u8>) -> u8 {
 +        if let Some(goal) = self.goal {
 +            let off = i32::from(Angle::from_units(ctx.yaw()).delta_to(goal)).abs();
 +            if off > FACING {
@@ -6101,7 +6308,7 @@ index 0000000..0a60017
 +            return calm.first + after;
 +        }
 +        let heading = Angle::from_units(ctx.yaw());
-+        if !calm.walks {
++        if calm.habit == Habit::Voljang {
 +            self.after = Some(match roll() {
 +                0..12 => LOOK_A,
 +                12..22 => LOOK_B,
@@ -6115,8 +6322,16 @@ index 0000000..0a60017
 +            return self.turn(ctx, calm, heading.offset(side));
 +        }
 +        self.point = None;
-+        match roll() {
-+            0..12 => {
++        match (calm.habit, roll()) {
++            // On his rounds: a walk, a gesture, a rest.
++            (Habit::Hyujikiki, roll) => match ended.map(|slot| slot - calm.first) {
++                Some(LOOK_A | LOOK_B) => calm.first + REST,
++                Some(REST) | None if self.choose_point(ctx) => self.walk(ctx, calm),
++                _ => calm.first + if roll < 16 { LOOK_A } else { LOOK_B },
++            },
++            (Habit::Toa, 0..24) if self.choose_point(ctx) => self.walk(ctx, calm),
++            (Habit::Toa, roll) => calm.first + if roll & 7 < 6 { LOOK_A } else { LOOK_B },
++            (_, 0..12) => {
 +                let hunters = ctx.hunters_in_area().into_iter().flatten();
 +                let nearest = hunters
 +                    .map(|at| to(ctx, at))
@@ -6124,22 +6339,26 @@ index 0000000..0a60017
 +                let goal = nearest.map_or(heading, |way| way.yaw);
 +                self.turn(ctx, calm, goal)
 +            }
-+            12..20 if self.choose_point(ctx) => {
-+                self.after = Some(WALK);
-+                let way = self.point.map(|point| to(ctx, point));
-+                self.left = way.map_or(0., |way| way.distance);
-+                self.turn(ctx, calm, way.map_or(heading, |way| way.yaw))
-+            }
-+            12..26 => calm.first + LOOK_A,
++            (_, 12..20) if self.choose_point(ctx) => self.walk(ctx, calm),
++            (_, 12..26) => calm.first + LOOK_A,
 +            _ => calm.first + LOOK_B,
 +        }
++    }
++
++    /// Turns to the point he has chosen, to walk there.
++    fn walk(&mut self, ctx: &MonsterContext<'_>, calm: &Calm) -> u8 {
++        self.after = Some(WALK);
++        let way = self.point.map(|point| to(ctx, point));
++        self.left = way.map_or(0., |way| way.distance);
++        let heading = Angle::from_units(ctx.yaw());
++        self.turn(ctx, calm, way.map_or(heading, |way| way.yaw))
 +    }
 +
 +    fn turn(&mut self, ctx: &MonsterContext<'_>, calm: &Calm, goal: Angle) -> u8 {
 +        self.goal = Some(goal);
 +        let delta = i32::from(Angle::from_units(ctx.yaw()).delta_to(goal));
 +        calm.first
-+            + if calm.walks && delta.abs() <= SHORT {
++            + if delta.abs() < calm.short {
 +                SHORT_TURN
 +            } else if delta < 0 {
 +                RIGHT
@@ -6169,7 +6388,7 @@ index 0000000..0a60017
 +    /// Counts the noise of the hunters. True when he has just noticed one: he turns to look.
 +    pub fn listen(&mut self, ctx: &MonsterContext<'_>, calm: &Calm) -> bool {
 +        let frames = scene_frames();
-+        if frames <= 0. {
++        if frames <= 0. || calm.stands() {
 +            return false;
 +        }
 +        let seen = core::mem::replace(&mut self.seen, ctx.hunters_in_area());
@@ -6196,8 +6415,22 @@ index 0000000..0a60017
 +                self.noticing = true;
 +                self.point = None;
 +                self.goal = Some(bearing.yaw);
-+                let first = roll() < if calm.walks { 22 } else { 16 };
-+                self.after = Some(if first { LOOK_A } else { LOOK_B });
++                let look = |first| Some(if roll() < first { LOOK_A } else { LOOK_B });
++                self.after = match calm.habit {
++                    Habit::Voljang => look(16),
++                    Habit::Doragyurosu => look(22),
++                    Habit::Hyujikiki => {
++                        // He walks to where it came from, turning on the way if he has room.
++                        let heading = Angle::from_units(ctx.yaw());
++                        if clear(ctx, ctx.simulation_position(), heading, 400.) {
++                            self.goal = None;
++                        }
++                        self.point = Some(at);
++                        self.left = bearing.distance;
++                        Some(WALK)
++                    }
++                    Habit::Toa | Habit::Still => None,
++                };
 +                return true;
 +            }
 +        }
@@ -6223,14 +6456,15 @@ index 0000000..0a60017
 +}
 diff --git a/plugins/mhgu-sdk-runtime/src/monster/entrance.rs b/plugins/mhgu-sdk-runtime/src/monster/entrance.rs
 new file mode 100644
-index 0000000..261047d
+index 0000000..a0fc583
 --- /dev/null
 +++ b/plugins/mhgu-sdk-runtime/src/monster/entrance.rs
-@@ -0,0 +1,250 @@
-+//! What Voljang and Doragyurosu do in Frontier when they discover a hunter: turn to them and play
-+//! one animation, before the first attack. Their plugins choose that attack in the same frame in
+@@ -0,0 +1,281 @@
++//! What these monsters do in Frontier when they discover a hunter: turn to them and play one
++//! animation, before the first attack. Their plugins choose that attack in the same frame in
 +//! which they see the hunter, so it is swapped here for the turn, and what follows it for the
-+//! entrance. The player's files give both actions to the plugins (ZZF's tools/add_entrances.py).
++//! entrance. The player's files give Voljang and Doragyurosu both actions (ZZF's
++//! tools/add_entrances.py). Toa Tesukatora's plugin plays its own.
 +//! Until then they do what `calm` says.
 +
 +use super::calm;
@@ -6240,14 +6474,17 @@ index 0000000..261047d
 +    monster::{ActionId, MonsterKind, TransitionMode, context::MonsterContext},
 +};
 +
-+const IDLE: ActionId = ActionId::new(3, 128); // of both plugins
++const IDLE: ActionId = ActionId::new(3, 128); // of every plugin
 +// GU's own action for a monster that arrives in the middle of a hunt: the plugins do not know it
 +// and he would stand still until hit.
 +const ARRIVAL: ActionId = ActionId::new(0, 0);
++// GU's step between an action that ends and the next: what is asked for then is lost.
++const ENDED: ActionId = ActionId::new(0, 1);
 +const REACTIONS: u8 = 10; // GU's groups from here on: hurt, caught, dead
 +
 +pub struct Way {
-+    entrance: ActionId,
++    /// None: the plugin's own is Frontier's.
++    entrance: Option<ActionId>,
 +    turn: Turn,
 +    /// The plugin's actions that cannot wait: his collapse, landing.
 +    urgent: core::ops::RangeInclusive<u8>,
@@ -6262,7 +6499,7 @@ index 0000000..261047d
 +}
 +
 +const VOLJANG: Way = Way {
-+    entrance: ActionId::new(3, 164),
++    entrance: Some(ActionId::new(3, 164)),
 +    turn: Turn::Calm {
 +        left: ActionId::new(3, 144),
 +        right: ActionId::new(3, 153),
@@ -6271,16 +6508,38 @@ index 0000000..261047d
 +    calm: &calm::VOLJANG,
 +};
 +const DORAGYUROSU: Way = Way {
-+    entrance: ActionId::new(3, 145),
++    entrance: Some(ActionId::new(3, 145)),
 +    turn: Turn::Plugin(ActionId::new(3, 129)),
 +    urgent: 240..=243,
 +    calm: &calm::DORAGYUROSU,
++};
++
++const HYUJIKIKI: Way = Way {
++    entrance: Some(ActionId::new(3, 130)),
++    turn: Turn::Plugin(ActionId::new(3, 131)),
++    urgent: 255..=255,
++    calm: &calm::HYUJIKIKI,
++};
++const TOA_TESUKATORA: Way = Way {
++    entrance: None,
++    turn: Turn::Plugin(ActionId::new(3, 133)),
++    urgent: 255..=255,
++    calm: &calm::TOA_TESUKATORA,
++};
++const KEOARUBORU: Way = Way {
++    entrance: Some(ActionId::new(3, 244)), // of `calm`
++    turn: Turn::Plugin(ActionId::new(3, 129)),
++    urgent: 255..=255,
++    calm: &calm::KEOARUBORU,
 +};
 +
 +pub fn of(kind: MonsterKind) -> Option<&'static Way> {
 +    match kind.get() {
 +        0x6f => Some(&VOLJANG),
 +        0x96e => Some(&DORAGYUROSU),
++        0xd2 => Some(&HYUJIKIKI),
++        0x96 => Some(&TOA_TESUKATORA),
++        0xa0 => Some(&KEOARUBORU),
 +        _ => None,
 +    }
 +}
@@ -6348,8 +6607,9 @@ index 0000000..261047d
 +            // A noise cuts what he was doing; a hunter in sight does too, below.
 +            if self.calm.listen(ctx, way.calm) || over || action == IDLE || action == ARRIVAL {
 +                let alone = ctx.hunters_in_area().iter().all(Option::is_none);
-+                if !alone {
-+                    let next = self.calm.next(ctx, way.calm);
++                if !alone && !way.calm.stands() {
++                    let ended = gesture.then_some(before.slot);
++                    let next = self.calm.next(ctx, way.calm, ended);
 +                    request(ctx, ActionId::new(3, next));
 +                } else if action != IDLE {
 +                    request(ctx, IDLE);
@@ -6357,9 +6617,12 @@ index 0000000..261047d
 +            }
 +            return;
 +        }
-+        self.calm.reset();
++        if self.stage != Stage::Entering {
++            self.calm.reset();
++        }
 +        match self.stage {
 +            Stage::None => {}
++            _ if way.entrance.is_none() => self.stage = Stage::None,
 +            // His rage or his awakening go first: he is already fighting.
 +            _ if ctx.is_enraged() || ctx.health().0 == 0 => self.stage = Stage::None,
 +            _ if action.group == 3 && way.urgent.contains(&action.slot) => self.stage = Stage::None,
@@ -6376,22 +6639,23 @@ index 0000000..261047d
 +            }
 +            Stage::Discovered => {}
 +            _ if action.group >= REACTIONS => self.stage = Stage::None,
-+            Stage::Turning if action != IDLE && !way.turns(action) => {
++            Stage::Turning if action != IDLE && action != ENDED && !way.turns(action) => {
 +                let next = if matches!(way.turn, Turn::Calm { .. }) && !self.faces(ctx) {
 +                    self.next_turn(ctx, way)
 +                } else {
 +                    self.stage = Stage::Entering;
-+                    way.entrance
++                    way.entrance.unwrap_or(IDLE)
 +                };
 +                request(ctx, next);
 +            }
-+            Stage::Entering if action != way.entrance => {
++            Stage::Entering if Some(action) != way.entrance => {
 +                // The plugin would go on with the attack that was swapped: let it choose again.
 +                self.stage = Stage::None;
 +                if action != IDLE {
 +                    request(ctx, IDLE);
 +                }
 +            }
++            Stage::Entering if over => self.stage = Stage::None,
 +            _ => {}
 +        }
 +        // A gesture left alone in a fight would last for all of it.
