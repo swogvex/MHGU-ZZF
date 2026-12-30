@@ -110,7 +110,7 @@ Close the game and double-click `UPDATE-ZZF.bat`, which the installer leaves nex
 Read the release notes first: they say if the version needs another Recomp or new player files. New player files go in a `player-files` folder next to `mhgurecomp.exe`; if they are missing or old, the updater stops, lists them and changes nothing. If you make your own player files, keep your copies there for every update.
 
 > [!IMPORTANT]
-> - **From 0.6.1 or older: you need the new player files** (two more maps, Doragyurosu, Varusaburosu, new quests, new Accel Axe models and some changed files). Put the new `player-files` folder in place first, then open `UPDATE-ZZF.bat`.
+> - **From 0.7.0 or older: you need the new player files** (four more maps, four monsters, their quests and gear, and some changed files). Put the new `player-files` folder in place first, then open `UPDATE-ZZF.bat`.
 > - **From 0.6.0 or older**, update MHGU Recomp to the version in [COMPATIBILITY.md](COMPATIBILITY.md) too: `mhgurecomp-updater.exe` does it and keeps your `mods` and `data` folders. If `mhgurecomp.ini` says `Updates = Off`, change it to `Ask` first: with `Off` it only starts the game.
 
 **Was an update cut off halfway** (a power cut, a closed window)? Do not start the game yet: update by hand first, as below.
