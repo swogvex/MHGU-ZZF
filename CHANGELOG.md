@@ -12,9 +12,12 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 - **Curled Bristletail**, Hyujikiki's Accel Axe, of ZZF's own design: a curled tail of steel quills with high affinity, from Low Rank to the end of G Rank. `MAKE-PLAYER-FILES.bat` makes it too.
 - **Riven Glacier**, Toa Tesukatora's Accel Axe, of ZZF's own design: a glacier split in two with the Ice element, from Low Rank to the end of G Rank. `MAKE-PLAYER-FILES.bat` makes it too.
 - **Waking Peak**, Keoaruboru's Accel Axe, of ZZF's own design: three hooves of burning rock under a pair of antlers, tied with the sacred rope, with the Fire element, from Low Rank to the end of G Rank. `MAKE-PLAYER-FILES.bat` makes it too.
+- **Hunter's Notes** for the four new monsters, in every language, with their size in centimetres and crowns (Keoaruboru's stays in %: its length is not known). The notices of Keoaruboru's siege are in every language too.
 
 ### Fixed
 
+- Doragyurosu had no page in the Hunter's Notes. Hunt it once, or have hunted it before, and it is there.
+- The pages of Voljang and Howling Zinogre were in English for players in French, Spanish, German and Italian, and Howling Zinogre's had no danger stars.
 - The music of the volcanic arena repeats where it should.
 
 ## [0.7.0] - 2026-12-29

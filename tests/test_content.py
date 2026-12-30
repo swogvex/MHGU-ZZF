@@ -14,6 +14,8 @@ MAX_ROWS = 9  # rows under a heading on a control page
 MAX_LINE = 38  # the smithy box (CONTRIBUTING.md, "Text and languages")
 MAX_MATERIALS = 4  # the smithy has four rows
 MAX_STYLE_LINE = 39  # the Change Style box
+MAX_NOTE_LINE, MAX_NOTE_LINES = 46, 8  # a page of the Hunter's Notes
+MAX_NOTICE = 54  # a quest notice: the longest one in Keoaruboru's plugin
 # every language MHGU has: English for the rest, so nothing falls back to Chinese
 LANGUAGES = {"default", "fre", "spa", "ger", "ita", "chT", "chS"}
 COLOURS, FULL_BAR = 7, 450  # of a sharpness bar
@@ -435,10 +437,13 @@ def test_every_style_has_text_and_controls_in_every_language() -> None:
         manual = [m for code, m in style["manual"].items() if not code.startswith("ch")]
         keys = [[sorted(re.findall(r"\{\w+\}", line)) for line in m] for m in manual]
         assert all(k == keys[0] for k in keys)
-    assert file["prompts"]  # the Magnet Spike's, by their Chinese text in its plugin
+    # the Magnet Spike's, by their Chinese text in its plugin; Keoaruboru's by their English one
+    assert file["prompts"]
     for source, text in file["prompts"].items():
         assert set(text) == LANGUAGES
-        assert all(0 < len(x) <= MAX_LINE for x in text.values()), source
+        seen = [re.sub(r"</?COL[^>]*>", "", x) for x in text.values()]
+        longest = MAX_NOTICE if source.isascii() else MAX_LINE
+        assert all(0 < len(x) <= longest for x in seen), source
 
 
 ITEM_LANGUAGES = LANGUAGES - {"default"} | {"eng"}  # the SDK's item tables name English
@@ -562,3 +567,19 @@ def test_howling_zinogre_s_breaks_pay_the_materials_of_each_rank() -> None:
             paid = {entry["item"] for entry in group["entries"]}
             assert bool(paid & g_rank) == (row["rank"] == G4)
             assert (paid <= low_rank) == (row["rank"] == 1)
+
+
+def test_every_new_monster_has_its_page_in_every_language() -> None:
+    file = json.loads((CONTENT / "style" / "text.json").read_text(encoding="utf-8"))
+    assert [(n["em"], n.get("variant", 0)) for n in file["notes"]] == [
+        *((111, 0), (57, 11), (110, 9), (129, 0), (150, 0), (160, 0), (210, 0))
+    ]
+    for note in file["notes"]:
+        assert note["family"] in range(15) and note["danger"] in range(1, 9)
+        for text in (note["description"], note["tips"]):
+            assert set(text) == LANGUAGES
+            for language, value in text.items():
+                lines = value.split("\r\n")
+                assert len(lines) <= MAX_NOTE_LINES, value
+                widest = MAX_NOTE_LINE // (2 if language.startswith("ch") else 1)
+                assert all(0 < len(x) <= widest for x in lines), value

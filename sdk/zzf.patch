@@ -5173,7 +5173,7 @@ index 62bbfb1..bef364a 100644
  #[cfg(all(target_arch = "arm", target_endian = "little"))]
  fn install_box_hooks(base: u32) {
 diff --git a/plugins/mhgu-sdk-runtime/src/lib.rs b/plugins/mhgu-sdk-runtime/src/lib.rs
-index 0b8f9f0..127a506 100644
+index 0b8f9f0..2e0310a 100644
 --- a/plugins/mhgu-sdk-runtime/src/lib.rs
 +++ b/plugins/mhgu-sdk-runtime/src/lib.rs
 @@ -2,6 +2,8 @@
@@ -5203,7 +5203,14 @@ index 0b8f9f0..127a506 100644
  #[cfg(any(test, all(target_arch = "arm", target_endian = "little")))]
  mod quest;
  #[cfg(any(test, all(target_arch = "arm", target_endian = "little")))]
-@@ -54,6 +60,8 @@ mod entry {
+@@ -48,12 +54,15 @@ mod entry {
+     fn start() {
+         let base = forge::mem::text_addr();
+         shortcuts::install(base);
++        crate::localization::install(base);
+         if weapon::install(base) {
+             equipment::install_inventory(base);
+         }
          save::install(base);
          world_contact::install(base);
          ground_hold::install(base);
@@ -5214,19 +5221,22 @@ index 0b8f9f0..127a506 100644
          crate::stage::install();
 diff --git a/plugins/mhgu-sdk-runtime/src/localization.rs b/plugins/mhgu-sdk-runtime/src/localization.rs
 new file mode 100644
-index 0000000..74f02c3
+index 0000000..fa9a9e5
 --- /dev/null
 +++ b/plugins/mhgu-sdk-runtime/src/localization.rs
-@@ -0,0 +1,175 @@
-+//! Language of the game and optional texts for registered weapons and styles
+@@ -0,0 +1,241 @@
++//! Language of the game and optional texts for registered weapons, styles and monsters
 +//! (`app:/nativeNX/table/style/text.json`).
 +use crate::{
 +    equipment::{JsonText, LocalizedText},
 +    save::fs,
 +};
 +use alloc::{boxed::Box, collections::BTreeMap, ffi::CString, format, string::String, vec::Vec};
-+use core::{ffi::CStr, ops::Deref};
-+use mhgu_sdk::sync::Shared;
++use core::{
++    ffi::{CStr, c_char},
++    ops::Deref,
++};
++use mhgu_sdk::{monster::MonsterKind, sync::Shared};
 +use serde::Deserialize;
 +
 +const CODES: [&str; 9] = [
@@ -5297,9 +5307,26 @@ index 0000000..74f02c3
 +#[serde(deny_unknown_fields)]
 +struct FileJson {
 +    styles: Vec<StyleJson>,
-+    /// Weapon prompts during a hunt, by the text in the weapon's plugin.
++    /// Prompts during a hunt, by the text in the weapon's or monster's plugin.
 +    #[serde(default)]
 +    prompts: BTreeMap<String, JsonText>,
++    #[serde(default)]
++    notes: Vec<NoteJson>,
++}
++
++/// A monster's page in the Hunter's Notes. It goes before the one in the monster's plugin, if any.
++#[derive(Deserialize)]
++#[serde(deny_unknown_fields)]
++struct NoteJson {
++    em: u8,
++    #[serde(default)]
++    variant: u8,
++    /// GU's monster classification.
++    family: u8,
++    danger: u8,
++    capturable: bool,
++    description: JsonText,
++    tips: JsonText,
 +}
 +
 +#[derive(Default)]
@@ -5312,10 +5339,20 @@ index 0000000..74f02c3
 +    pub color: Option<u32>,
 +}
 +
++#[derive(Clone)]
++pub(crate) struct Note {
++    pub family: u8,
++    pub danger: u8,
++    pub capturable: bool,
++    pub description: LocalizedText,
++    pub tips: LocalizedText,
++}
++
 +#[derive(Default)]
 +struct Texts {
 +    styles: BTreeMap<u32, StyleText>,
 +    prompts: BTreeMap<CString, Text>,
++    notes: BTreeMap<MonsterKind, Note>,
 +}
 +
 +static TEXTS: Shared<Option<Texts>> = Shared::new(None);
@@ -5352,6 +5389,18 @@ index 0000000..74f02c3
 +            texts.prompts.insert(source, t);
 +        }
 +    }
++    for n in file.notes {
++        let kind = MonsterKind::large(n.em, n.variant)
++            .ok_or_else(|| format!("bad monster {} {}", n.em, n.variant))?;
++        let note = Note {
++            family: n.family,
++            danger: n.danger,
++            capturable: n.capturable,
++            description: n.description.compile()?,
++            tips: n.tips.compile()?,
++        };
++        texts.notes.insert(kind, note);
++    }
 +    Ok(texts)
 +}
 +
@@ -5384,9 +5433,33 @@ index 0000000..74f02c3
 +    })
 +}
 +
-+/// The file's text for a weapon prompt, if it has one.
++/// The file's text for a prompt, if it has one.
 +pub(crate) fn prompt(source: &CStr) -> Option<Text> {
 +    TEXTS.with(|texts| texts.get_or_insert_with(load).prompts.get(source).copied())
++}
++
++/// The file's page for a monster, if it has one.
++pub(crate) fn note(kind: MonsterKind) -> Option<Note> {
++    TEXTS.with(|texts| texts.get_or_insert_with(load).notes.get(&kind).cloned())
++}
++
++/// GU's quest notice with an argument. Only (0, 99) shows a text as it is, and only Keoaruboru's
++/// plugin asks for it; in the rest the argument is mostly a number.
++#[forge::hook(offset = 0x65ddc4)]
++unsafe fn notice(kind: u32, row: u32, text: u32, sound: u32) -> u32 {
++    let own = (kind == 0 && row == 99 && text != 0)
++        .then(|| prompt(unsafe { CStr::from_ptr(text as *const c_char) }))
++        .flatten();
++    original!(
++        kind,
++        row,
++        own.map_or(text, |own| own.as_ptr() as u32),
++        sound
++    )
++}
++
++pub(crate) fn install(base: u32) {
++    forge::install_hook!(base, notice);
 +}
 +
 +/// GU's code for its language, as in the file.
@@ -7844,10 +7917,10 @@ index d77c826..d49d8f5 100644
          error!("mhgu-sdk: failed to save new character data slot={slot}: {reason}");
 diff --git a/plugins/mhgu-sdk-runtime/src/species/card.rs b/plugins/mhgu-sdk-runtime/src/species/card.rs
 new file mode 100644
-index 0000000..43659d0
+index 0000000..fbecb01
 --- /dev/null
 +++ b/plugins/mhgu-sdk-runtime/src/species/card.rs
-@@ -0,0 +1,150 @@
+@@ -0,0 +1,157 @@
 +//! Sizes of registered species and their rows in the player's own hunting log (guild card).
 +//! GU then draws both as it does for its own monsters: name, centimetres and crowns.
 +use super::{CHARACTER, DEFINITIONS, MonsterKind, custom::FIRST};
@@ -7856,7 +7929,14 @@ index 0000000..43659d0
 +use mhgu_sdk::sync::Shared;
 +
 +/// Length in cm of a 100% specimen. Voljang: its published small crown, 1276.8 cm, is GU's 90%.
-+const LENGTHS: [(MonsterKind, f32); 1] = [(MonsterKind(111), 1418.67)];
++/// Doragyurosu: Frontier's own size table. The rest: their published small crowns are Frontier's 80%.
++const LENGTHS: [(MonsterKind, f32); 5] = [
++    (MonsterKind(111), 1418.67),
++    (MonsterKind(110 | 9 << 8), 1467.),
++    (MonsterKind(129), 1892.4),
++    (MonsterKind(150), 1751.3),
++    (MonsterKind(210), 1479.1),
++];
 +
 +const PAGE: u32 = 0x418;
 +const ROWS: u32 = 0x424; // u32[87]: heap rows, freed with the card window
@@ -8014,7 +8094,7 @@ index 08c5b8d..9ce78d1 100644
      }
      if group == 3 {
 diff --git a/plugins/mhgu-sdk-runtime/src/species/mod.rs b/plugins/mhgu-sdk-runtime/src/species/mod.rs
-index 8c9aadc..98332e1 100644
+index 8c9aadc..53f41c9 100644
 --- a/plugins/mhgu-sdk-runtime/src/species/mod.rs
 +++ b/plugins/mhgu-sdk-runtime/src/species/mod.rs
 @@ -14,6 +14,7 @@ use mhgu_sdk::{
@@ -8047,28 +8127,185 @@ index 8c9aadc..98332e1 100644
                  any = true;
              }
              if !any {
-@@ -298,6 +308,7 @@ unsafe extern "C" fn register_species(raw: *const SpeciesRegistration) -> i32 {
+@@ -298,8 +308,10 @@ unsafe extern "C" fn register_species(raw: *const SpeciesRegistration) -> i32 {
          let base = forge::mem::text_addr();
          forge::install_hook!(base, index);
          hunt::install(base);
 +        card::install(base);
      }
      if result == 0 {
++        notes::add_own(reg.id);
          crate::monster_rewards::try_activate_pending();
+     }
+     result
 diff --git a/plugins/mhgu-sdk-runtime/src/species/notes.rs b/plugins/mhgu-sdk-runtime/src/species/notes.rs
-index c3be13d..3c1e67f 100644
+index c3be13d..4b28810 100644
 --- a/plugins/mhgu-sdk-runtime/src/species/notes.rs
 +++ b/plugins/mhgu-sdk-runtime/src/species/notes.rs
-@@ -98,7 +98,7 @@ unsafe extern "C" fn register(raw: *const notes::Registration) -> i32 {
+@@ -1,7 +1,8 @@
+ //! GU 1.4 Hunter's Notes: the list stores byte indices, not packed monster IDs.
+ use super::{CHARACTER, DEFINITIONS, MonsterKind, custom};
+ use crate::gu::{gu, read, set};
+-use alloc::{boxed::Box, ffi::CString, vec::Vec};
++use crate::{equipment::LocalizedText, localization};
++use alloc::{boxed::Box, vec::Vec};
+ use core::{
+     ffi::{CStr, c_char},
+     mem, ptr,
+@@ -13,7 +14,6 @@ use mhgu_sdk::{
+ 
+ const RETAIL: usize = 123;
+ const MESSAGE_BASE: u32 = 0x4000;
+-type Text = [Option<CString>; LANGUAGE_SLOTS];
+ 
+ // Layout of GU's 16-byte monster-list record at 162D9F0.
+ #[repr(C)]
+@@ -34,78 +34,99 @@ const _: () = assert!(mem::size_of::<Row>() == 16);
+ struct Note {
+     row: Row,
+     after_hunt: bool,
+-    description: Text,
+-    tips: Text,
++    description: LocalizedText,
++    tips: LocalizedText,
+ }
+ // Boxed rows and text remain at stable addresses across later registrations.
+ static NOTES: Shared<Vec<&'static Note>> = Shared::new(Vec::new());
+ pub(super) static SERVICE: notes::Service = notes::Service { register };
+ 
+-unsafe fn copy_text(raw: &[*const c_char; LANGUAGE_SLOTS]) -> Text {
+-    raw.map(|p| {
++unsafe fn copy_text(raw: &[*const c_char; LANGUAGE_SLOTS]) -> LocalizedText {
++    let langs = raw.map(|p| {
+         if p.is_null() {
+             None
+         } else {
+             let s = unsafe { CStr::from_ptr(p) };
+             (!s.is_empty()).then(|| s.into())
+         }
+-    })
++    });
++    LocalizedText {
++        default: langs[1].clone(),
++        langs,
++    }
+ }
++
++/// ZZF's page for a species just registered; its plugin's own, if it brings one, comes later.
++pub(super) fn add_own(kind: MonsterKind) {
++    if let Some(note) = localization::note(kind)
++        && add(kind, true, note) != 0
++    {
++        forge::log::prelude::warn!("Rejected the Hunter's Notes page of {:#x}", kind.get());
++    }
++}
++
+ unsafe extern "C" fn register(raw: *const notes::Registration) -> i32 {
+     if !mhgu_sdk::service::on_game_thread() || raw.is_null() {
+         return 2;
+     }
+     let def = unsafe { &*raw };
+-    let Some(layout) = DEFINITIONS.with(|defs| defs.get(&def.kind).map(|d| d.layout)) else {
++    if def.capturable > 1 || def.unlock > 1 {
+         return 2;
+-    };
+-    let description = unsafe { copy_text(&def.description) };
+-    let tips = unsafe { copy_text(&def.tips) };
+-    if def.family > 14
+-        || def.danger > 8
+-        || def.capturable > 1
+-        || def.unlock > 1
+-        || description.iter().all(Option::is_none)
++    }
++    if NOTES.with(|book| book.iter().any(|n| n.row.kind == def.kind))
++        && localization::note(def.kind).is_some()
+     {
++        return 0;
++    }
++    let note = localization::Note {
++        family: def.family,
++        danger: def.danger,
++        capturable: def.capturable == 1,
++        description: unsafe { copy_text(&def.description) },
++        tips: unsafe { copy_text(&def.tips) },
++    };
++    add(def.kind, def.unlock == 1, note)
++}
++
++fn add(kind: MonsterKind, after_hunt: bool, note: localization::Note) -> i32 {
++    let Some(layout) = DEFINITIONS.with(|defs| defs.get(&kind).map(|d| d.layout)) else {
++        return 2;
++    };
++    if note.family > 14 || note.danger > 8 || note.description.pick(1).is_none() {
+         return 2;
+     }
+-    let after_hunt = def.unlock == 1;
+     let (status, first) = NOTES.with(|book| {
+-        if let Some(n) = book.iter().find(|n| n.row.kind == def.kind) {
++        if let Some(n) = book.iter().find(|n| n.row.kind == kind) {
+             let same = n.after_hunt == after_hunt
+-                && n.description == description
+-                && n.tips == tips
+-                && n.row.family == def.family
+-                && n.row.danger == def.danger
+-                && n.row.capturable == def.capturable;
++                && n.description == note.description
++                && n.tips == note.tips
++                && n.row.family == note.family
++                && n.row.danger == note.danger
++                && n.row.capturable == u8::from(note.capturable);
+             return (i32::from(!same), false);
+         }
+         if RETAIL + book.len() >= 255 {
+             return (2, false);
+         }
+         let key = (MESSAGE_BASE as usize + 2 * book.len()) as i16;
+-        let pages = if tips.iter().any(Option::is_some) {
+-            3
+-        } else {
+-            2
+-        };
++        let pages = 2 + u8::from(note.tips.pick(1).is_some());
+         let row = Row {
+             name: layout,
+-            kind: def.kind,
+-            family: def.family,
+-            danger: def.danger,
++            kind,
++            family: note.family,
++            danger: note.danger,
+             description: key,
              tips: key + 1,
              pages,
-             capturable: def.capturable,
+-            capturable: def.capturable,
 -            calibrated_size: 0,
-+            calibrated_size: super::card::length(def.kind).is_some().into(),
++            capturable: note.capturable.into(),
++            calibrated_size: super::card::length(kind).is_some().into(),
              reserved: 0,
          };
          book.push(Box::leak(Box::new(Note {
-@@ -268,7 +268,7 @@ unsafe fn draw_list(panel: u32) -> u32 {
+             row,
+             after_hunt,
+-            description,
+-            tips,
++            description: note.description,
++            tips: note.tips,
+         })));
+         (0, book.len() == 1)
+     });
+@@ -129,10 +150,7 @@ pub(super) fn message(key: u32) -> Option<u32> {
+         } else {
+             &note.tips
+         };
+-        text.get(custom::current_language())
+-            .and_then(Option::as_ref)
+-            .or(text[1].as_ref())
+-            .or_else(|| text.iter().flatten().next())
++        text.pick(custom::current_language())
+             .map(|s| s.as_ptr() as u32)
+     })
+ }
+@@ -268,7 +286,7 @@ unsafe fn draw_list(panel: u32) -> u32 {
      }
  }
  
@@ -8077,7 +8314,7 @@ index c3be13d..3c1e67f 100644
  // scale relative to the base specimen without inventing a length or crown.
  #[forge::hook(offset = 0x5b20b0)]
  unsafe fn detail(panel: u32) -> u32 {
-@@ -278,7 +278,10 @@ unsafe fn detail(panel: u32) -> u32 {
+@@ -278,7 +296,10 @@ unsafe fn detail(panel: u32) -> u32 {
          if list == 0 || cursor(panel, 36) != 0 {
              return result;
          }

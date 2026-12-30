@@ -2467,6 +2467,295 @@
       "ita": "Premi ZR: colpo finale del vincolo",
       "chT": "按 ZR 使出磁縛終結",
       "chS": "按 ZR 使出磁缚终结"
+    },
+    "<COL FFFFFFFF>Dragonator </COL><COL FF4848FF>hit</COL><COL FFFFFFFF>!</COL>": {
+      "default": "<COL FFFFFFFF>Dragonator </COL><COL FF4848FF>hit</COL><COL FFFFFFFF>!</COL>",
+      "fre": "<COL FFFFFFFF>L'épieu a </COL><COL FF4848FF>touché</COL><COL FFFFFFFF> !</COL>",
+      "spa": "<COL FFFFFFFF>¡El matadragones ha </COL><COL FF4848FF>acertado</COL><COL FFFFFFFF>!</COL>",
+      "ger": "<COL FFFFFFFF>Drachenspeer </COL><COL FF4848FF>trifft</COL><COL FFFFFFFF>!</COL>",
+      "ita": "<COL FFFFFFFF>Ammazzadraghi </COL><COL FF4848FF>a segno</COL><COL FFFFFFFF>!</COL>",
+      "chT": "<COL FFFFFFFF>擊龍槍</COL><COL FF4848FF>命中</COL><COL FFFFFFFF>！</COL>",
+      "chS": "<COL FFFFFFFF>击龙枪</COL><COL FF4848FF>命中</COL><COL FFFFFFFF>！</COL>"
+    },
+    "<COL FFFFFFFF>Dragonator </COL><COL FF4848FF>missed</COL><COL FFFFFFFF>.</COL>": {
+      "default": "<COL FFFFFFFF>Dragonator </COL><COL FF4848FF>missed</COL><COL FFFFFFFF>.</COL>",
+      "fre": "<COL FFFFFFFF>L'épieu a </COL><COL FF4848FF>raté</COL><COL FFFFFFFF>.</COL>",
+      "spa": "<COL FFFFFFFF>El matadragones ha </COL><COL FF4848FF>fallado</COL><COL FFFFFFFF>.</COL>",
+      "ger": "<COL FFFFFFFF>Drachenspeer </COL><COL FF4848FF>verfehlt</COL><COL FFFFFFFF>.</COL>",
+      "ita": "<COL FFFFFFFF>Ammazzadraghi </COL><COL FF4848FF>a vuoto</COL><COL FFFFFFFF>.</COL>",
+      "chT": "<COL FFFFFFFF>擊龍槍</COL><COL FF4848FF>落空</COL><COL FFFFFFFF>了。</COL>",
+      "chS": "<COL FFFFFFFF>击龙枪</COL><COL FF4848FF>落空</COL><COL FFFFFFFF>了。</COL>"
+    },
+    "<COL FF4848FF>Springboard</COL><COL FFFFFFFF> launching!</COL>": {
+      "default": "<COL FF4848FF>Springboard</COL><COL FFFFFFFF> launching!</COL>",
+      "fre": "<COL FFFFFFFF>Le </COL><COL FF4848FF>tremplin</COL><COL FFFFFFFF> se déclenche !</COL>",
+      "spa": "<COL FFFFFFFF>¡El </COL><COL FF4848FF>trampolín</COL><COL FFFFFFFF> va a saltar!</COL>",
+      "ger": "<COL FFFFFFFF>Das </COL><COL FF4848FF>Sprungbrett</COL><COL FFFFFFFF> löst aus!</COL>",
+      "ita": "<COL FFFFFFFF>La </COL><COL FF4848FF>pedana</COL><COL FFFFFFFF> sta per scattare!</COL>",
+      "chT": "<COL FFFFFFFF>站穩！</COL><COL FF4848FF>跳板</COL><COL FFFFFFFF>即將彈起。</COL>",
+      "chS": "<COL FFFFFFFF>站稳！</COL><COL FF4848FF>跳板</COL><COL FFFFFFFF>即将弹起。</COL>"
+    },
+    "<COL FF4848FF>Heat ray</COL><COL FFFFFFFF> aimed at the fort!</COL>": {
+      "default": "<COL FF4848FF>Heat ray</COL><COL FFFFFFFF> aimed at the fort!</COL>",
+      "fre": "<COL FF4848FF>Rayon ardent</COL><COL FFFFFFFF> droit sur le fort !</COL>",
+      "spa": "<COL FFFFFFFF>¡El </COL><COL FF4848FF>rayo de calor</COL><COL FFFFFFFF> apunta a la base!</COL>",
+      "ger": "<COL FF4848FF>Hitzestrahl</COL><COL FFFFFFFF> zielt auf die Festung!</COL>",
+      "ita": "<COL FF4848FF>Raggio ardente</COL><COL FFFFFFFF> puntato sulla base!</COL>",
+      "chT": "<COL FFFFFFFF>焰岳龍正向城牆噴射</COL><COL FF4848FF>大熱線</COL><COL FFFFFFFF>！</COL>",
+      "chS": "<COL FFFFFFFF>焰岳龙正向城墙喷射</COL><COL FF4848FF>大热线</COL><COL FFFFFFFF>！</COL>"
+    },
+    "<COL FFFFFFFF>Stagger it before the </COL><COL FF4848FF>beam</COL><COL FFFFFFFF> hits!</COL>": {
+      "default": "<COL FFFFFFFF>Stagger it before the </COL><COL FF4848FF>beam</COL><COL FFFFFFFF> hits!</COL>",
+      "fre": "<COL FFFFFFFF>Faites-le chanceler avant le </COL><COL FF4848FF>rayon</COL><COL FFFFFFFF> !</COL>",
+      "spa": "<COL FFFFFFFF>¡Hazlo tambalear antes del </COL><COL FF4848FF>rayo</COL><COL FFFFFFFF>!</COL>",
+      "ger": "<COL FFFFFFFF>Bring ihn vor dem </COL><COL FF4848FF>Strahl</COL><COL FFFFFFFF> ins Wanken!</COL>",
+      "ita": "<COL FFFFFFFF>Fallo barcollare prima del </COL><COL FF4848FF>raggio</COL><COL FFFFFFFF>!</COL>",
+      "chT": "<COL FF4848FF>大熱線</COL><COL FFFFFFFF>即將發射！使焰岳龍失衡！</COL>",
+      "chS": "<COL FF4848FF>大热线</COL><COL FFFFFFFF>即将发射！使焰岳龙失衡！</COL>"
+    },
+    "<COL FFFFFFFF>Heat ray </COL><COL FF4848FF>interrupted</COL><COL FFFFFFFF>!</COL>": {
+      "default": "<COL FFFFFFFF>Heat ray </COL><COL FF4848FF>interrupted</COL><COL FFFFFFFF>!</COL>",
+      "fre": "<COL FFFFFFFF>Rayon ardent </COL><COL FF4848FF>interrompu</COL><COL FFFFFFFF> !</COL>",
+      "spa": "<COL FFFFFFFF>¡Rayo de calor </COL><COL FF4848FF>interrumpido</COL><COL FFFFFFFF>!</COL>",
+      "ger": "<COL FFFFFFFF>Hitzestrahl </COL><COL FF4848FF>unterbrochen</COL><COL FFFFFFFF>!</COL>",
+      "ita": "<COL FFFFFFFF>Raggio ardente </COL><COL FF4848FF>interrotto</COL><COL FFFFFFFF>!</COL>",
+      "chT": "<COL FFFFFFFF>成功</COL><COL FF4848FF>打斷</COL><COL FFFFFFFF>大熱線！</COL>",
+      "chS": "<COL FFFFFFFF>成功</COL><COL FF4848FF>打断</COL><COL FFFFFFFF>大热线！</COL>"
+    },
+    "<COL FFFFFFFF>Heat </COL><COL FF4848FF>suppressed</COL><COL FFFFFFFF>!</COL>": {
+      "default": "<COL FFFFFFFF>Heat </COL><COL FF4848FF>suppressed</COL><COL FFFFFFFF>!</COL>",
+      "fre": "<COL FFFFFFFF>Chaleur </COL><COL FF4848FF>maîtrisée</COL><COL FFFFFFFF> !</COL>",
+      "spa": "<COL FFFFFFFF>¡Calor </COL><COL FF4848FF>contenido</COL><COL FFFFFFFF>!</COL>",
+      "ger": "<COL FFFFFFFF>Hitze </COL><COL FF4848FF>eingedämmt</COL><COL FFFFFFFF>!</COL>",
+      "ita": "<COL FFFFFFFF>Calore </COL><COL FF4848FF>contenuto</COL><COL FFFFFFFF>!</COL>",
+      "chT": "<COL FFFFFFFF>蓄熱已受到</COL><COL FF4848FF>抑制</COL><COL FFFFFFFF>！</COL>",
+      "chS": "<COL FFFFFFFF>蓄热已受到</COL><COL FF4848FF>抑制</COL><COL FFFFFFFF>！</COL>"
+    },
+    "<COL FFFFFFFF>Attack the </COL><COL FF4848FF>swollen parts</COL><COL FFFFFFFF>!</COL>": {
+      "default": "<COL FFFFFFFF>Attack the </COL><COL FF4848FF>swollen parts</COL><COL FFFFFFFF>!</COL>",
+      "fre": "<COL FFFFFFFF>Frappez les </COL><COL FF4848FF>parties gonflées</COL><COL FFFFFFFF> !</COL>",
+      "spa": "<COL FFFFFFFF>¡Golpea las </COL><COL FF4848FF>partes hinchadas</COL><COL FFFFFFFF>!</COL>",
+      "ger": "<COL FFFFFFFF>Greif die </COL><COL FF4848FF>geschwollenen Stellen</COL><COL FFFFFFFF> an!</COL>",
+      "ita": "<COL FFFFFFFF>Colpisci le </COL><COL FF4848FF>parti gonfie</COL><COL FFFFFFFF>!</COL>",
+      "chT": "<COL FFFFFFFF>多處膨脹！攻擊</COL><COL FF4848FF>發亮的部位</COL><COL FFFFFFFF>！</COL>",
+      "chS": "<COL FFFFFFFF>多处膨胀！攻击</COL><COL FF4848FF>发亮的部位</COL><COL FFFFFFFF>！</COL>"
+    },
+    "<COL FFFFFFFF>Cool the swollen </COL><COL FF4848FF>tail</COL><COL FFFFFFFF>!</COL>": {
+      "default": "<COL FFFFFFFF>Cool the swollen </COL><COL FF4848FF>tail</COL><COL FFFFFFFF>!</COL>",
+      "fre": "<COL FF4848FF>Queue</COL><COL FFFFFFFF> gonflée : refroidissez-la !</COL>",
+      "spa": "<COL FFFFFFFF>¡Enfría la </COL><COL FF4848FF>cola</COL><COL FFFFFFFF> hinchada!</COL>",
+      "ger": "<COL FFFFFFFF>Kühl den geschwollenen </COL><COL FF4848FF>Schweif</COL><COL FFFFFFFF>!</COL>",
+      "ita": "<COL FFFFFFFF>Raffredda la </COL><COL FF4848FF>coda</COL><COL FFFFFFFF> gonfia!</COL>",
+      "chT": "<COL FF4848FF>尾巴</COL><COL FFFFFFFF>膨脹！集中攻擊降溫！</COL>",
+      "chS": "<COL FF4848FF>尾巴</COL><COL FFFFFFFF>膨胀！集中攻击降温！</COL>"
+    },
+    "<COL FFFFFFFF>Cool the swollen </COL><COL FF4848FF>right foreleg</COL><COL FFFFFFFF>!</COL>": {
+      "default": "<COL FFFFFFFF>Cool the swollen </COL><COL FF4848FF>right foreleg</COL><COL FFFFFFFF>!</COL>",
+      "fre": "<COL FF4848FF>Patte avant droite</COL><COL FFFFFFFF> : refroidissez-la !</COL>",
+      "spa": "<COL FFFFFFFF>¡Enfría la </COL><COL FF4848FF>pata delantera derecha</COL><COL FFFFFFFF>!</COL>",
+      "ger": "<COL FFFFFFFF>Kühl das </COL><COL FF4848FF>rechte Vorderbein</COL><COL FFFFFFFF>!</COL>",
+      "ita": "<COL FFFFFFFF>Raffredda la </COL><COL FF4848FF>zampa anteriore destra</COL><COL FFFFFFFF>!</COL>",
+      "chT": "<COL FF4848FF>右前腳</COL><COL FFFFFFFF>膨脹！集中攻擊降溫！</COL>",
+      "chS": "<COL FF4848FF>右前脚</COL><COL FFFFFFFF>膨胀！集中攻击降温！</COL>"
+    },
+    "<COL FFFFFFFF>Cool the swollen </COL><COL FF4848FF>left foreleg</COL><COL FFFFFFFF>!</COL>": {
+      "default": "<COL FFFFFFFF>Cool the swollen </COL><COL FF4848FF>left foreleg</COL><COL FFFFFFFF>!</COL>",
+      "fre": "<COL FF4848FF>Patte avant gauche</COL><COL FFFFFFFF> : refroidissez-la !</COL>",
+      "spa": "<COL FFFFFFFF>¡Enfría la </COL><COL FF4848FF>pata delantera izquierda</COL><COL FFFFFFFF>!</COL>",
+      "ger": "<COL FFFFFFFF>Kühl das </COL><COL FF4848FF>linke Vorderbein</COL><COL FFFFFFFF>!</COL>",
+      "ita": "<COL FFFFFFFF>Raffredda la </COL><COL FF4848FF>zampa anteriore sinistra</COL><COL FFFFFFFF>!</COL>",
+      "chT": "<COL FF4848FF>左前腳</COL><COL FFFFFFFF>膨脹！集中攻擊降溫！</COL>",
+      "chS": "<COL FF4848FF>左前脚</COL><COL FFFFFFFF>膨胀！集中攻击降温！</COL>"
+    },
+    "<COL FFFFFFFF>Press </COL><COL FF4848FF>A</COL><COL FFFFFFFF> when the monster is on the Dragonator plate!</COL>": {
+      "default": "<COL FFFFFFFF>Press </COL><COL FF4848FF>A</COL><COL FFFFFFFF> when the monster is on the Dragonator plate!</COL>",
+      "fre": "<COL FFFFFFFF>Appuyez sur </COL><COL FF4848FF>A</COL><COL FFFFFFFF> quand il est sur la plaque de l'épieu !</COL>",
+      "spa": "<COL FFFFFFFF>¡Pulsa </COL><COL FF4848FF>A</COL><COL FFFFFFFF> cuando pise la placa del matadragones!</COL>",
+      "ger": "<COL FFFFFFFF>Drück </COL><COL FF4848FF>A</COL><COL FFFFFFFF>, wenn er auf der Drachenspeer-Platte steht!</COL>",
+      "ita": "<COL FFFFFFFF>Premi </COL><COL FF4848FF>A</COL><COL FFFFFFFF> quando è sulla piastra dell'ammazzadraghi!</COL>",
+      "chT": "<COL FFFFFFFF>等焰岳龍站上槍盤，按 </COL><COL FF4848FF>A</COL><COL FFFFFFFF> 啟動擊龍槍！</COL>",
+      "chS": "<COL FFFFFFFF>等焰岳龙站上枪盘，按 </COL><COL FF4848FF>A</COL><COL FFFFFFFF> 启动击龙枪！</COL>"
+    },
+    "Fire! Stay clear of the flames!": {
+      "default": "Fire! Stay clear of the flames!",
+      "fre": "Au feu ! Éloignez-vous des flammes !",
+      "spa": "¡Fuego! ¡Aléjate de las llamas!",
+      "ger": "Feuer! Weg von den Flammen!",
+      "ita": "Al fuoco! Stai lontano dalle fiamme!",
+      "chT": "前方有火！遠離燃燒區域！",
+      "chS": "前方有火！远离燃烧区域！"
     }
-  }
+  },
+  "notes": [
+    {
+      "em": 111,
+      "family": 5,
+      "danger": 6,
+      "capturable": false,
+      "description": {
+        "default": "An Origin Fanged Beast wreathed in crimson\r\nflames. It strikes the flint stones on its\r\nknuckles to ignite its entire body in rage.",
+        "fre": "Bête à crocs originelle nimbée de\r\nflammes pourpres. Elle frotte les silex\r\nde ses poings et s'embrase tout entière\r\nde rage.",
+        "spa": "Bestia de colmillos primigenia envuelta\r\nen llamas carmesíes. Frota el pedernal\r\nde sus nudillos y, al enfurecerse, arde\r\nentera.",
+        "ger": "Eine urtümliche Reißzahn-Bestie in\r\npurpurnen Flammen. Sie reibt die\r\nFeuersteine ihrer Fäuste und brennt vor\r\nWut am ganzen Körper.",
+        "ita": "Una belva zannuta primigenia avvolta da\r\nfiamme cremisi. Sfrega le selci sulle\r\nnocche e, quando s'infuria, arde tutta.",
+        "chT": "身纏紅蓮業火的始種牙獸種。\r\n會摩擦手背上的著火石，\r\n激怒時將烈焰點燃至全身。",
+        "chS": "身缠红莲业火的始种牙兽种。\r\n会摩擦手背上的着火石，\r\n激怒时将烈焰点燃至全身。"
+      },
+      "tips": {
+        "default": "When enraged its hide softens, yet flames,\r\nlava puddles, and explosions intensify.\r\nTraps, flash bombs and capture won't work.",
+        "fre": "Enragée, sa peau s'attendrit, mais\r\nflammes, lave et explosions redoublent.\r\nPièges, bombes flash et capture sont\r\nsans effet.",
+        "spa": "Furioso, su piel se ablanda, pero hay\r\nmás llamas, charcos de lava y\r\nexplosiones. No sirven las trampas, las\r\nbombas de luz ni la captura.",
+        "ger": "In Rage wird seine Haut weicher, doch\r\nFlammen, Lava und Explosionen nehmen zu.\r\nFallen, Blitzbomben und Fangen wirken\r\nnicht.",
+        "ita": "Infuriato, la sua pelle si ammorbidisce,\r\nma fiamme, lava ed esplosioni aumentano.\r\nTrappole, bombe-lampo e cattura non\r\nfunzionano.",
+        "chT": "怒態下部分肉質會軟化，但火焰追擊與\r\n大範圍爆發更加猛烈。\r\n陷阱、閃光玉與捕獲均無效，務必留心。",
+        "chS": "怒态下部分肉质会软化，但火焰追击与\r\n大范围爆发更加猛烈。\r\n陷阱、闪光玉与捕获均无效，务必留心。"
+      }
+    },
+    {
+      "em": 57,
+      "variant": 11,
+      "family": 12,
+      "danger": 6,
+      "capturable": false,
+      "description": {
+        "default": "A fanged wyvern seen in the Sanctuary.\r\nThunderbugs gather around its body as it\r\ncharges its forelegs with lightning.",
+        "fre": "Wyverne à crocs aperçue au Sanctuaire.\r\nDes foudrinsectes l'entourent tandis\r\nqu'elle charge ses pattes avant\r\nd'électricité.",
+        "spa": "Wyvern de colmillos visto en el\r\nSantuario. Los insectruenos rodean su\r\ncuerpo mientras carga sus patas\r\ndelanteras de rayos.",
+        "ger": "Ein Reißzahn-Wyvern, der im Heiligtum\r\ngesehen wurde. Donnerkäfer umschwirren\r\nihn, während er seine Vorderbeine mit\r\nBlitzen lädt.",
+        "ita": "Wyvern zannuto avvistato nel Santuario.\r\nGli insetti-tuono gli volano attorno\r\nmentre carica di fulmini le zampe\r\nanteriori.",
+        "chT": "現身於古跡的牙龍種。\r\n雷光蟲聚集在牠身邊，\r\n蓄積的雷電會纏繞前肢。",
+        "chS": "出没于古迹的牙龙种。\r\n雷光虫聚集在它身边，\r\n蓄积的雷电会缠绕前肢。"
+      },
+      "tips": {
+        "default": "Watch its forelegs when it charges.\r\nA paw slam can lead straight into another\r\nstrike. Keep moving when thunderbugs\r\ngather nearby.",
+        "fre": "Surveillez ses pattes avant quand elle\r\nse charge. Un coup de patte peut en\r\ncacher un autre. Bougez si les\r\nfoudrinsectes s'approchent.",
+        "spa": "Vigila sus patas delanteras cuando se\r\ncarga. Tras un zarpazo puede venir otro.\r\nNo te pares si se juntan insectruenos\r\ncerca.",
+        "ger": "Achte beim Aufladen auf seine\r\nVorderbeine. Auf einen Prankenhieb kann\r\nsofort der nächste folgen. Bleib in\r\nBewegung, wenn Donnerkäfer nahen.",
+        "ita": "Attento alle zampe anteriori quando si\r\ncarica. A una zampata può seguirne\r\nsubito un'altra. Muoviti se gli\r\ninsetti-tuono si radunano vicino.",
+        "chT": "蓄電時留意牠的前爪。\r\n一次拍擊之後還可能有連擊。\r\n若雷光蟲在身邊聚集，應立即移動。",
+        "chS": "蓄电时留意它的前爪。\r\n一次拍击之后还可能有连击。\r\n若雷光虫在身边聚集，及时移动。"
+      }
+    },
+    {
+      "em": 110,
+      "variant": 9,
+      "family": 11,
+      "danger": 6,
+      "capturable": false,
+      "description": {
+        "default": "A flying wyvern cloaked in black lightning.\r\nIts blasts carry the power of dragons, and\r\nno other of its kind matches its strength.",
+        "fre": "Wyverne volante parée d'éclairs noirs.\r\nSes décharges portent la force des\r\ndragons et nulle autre de son espèce ne\r\nl'égale.",
+        "spa": "Wyvern volador envuelto en rayos negros.\r\nSus descargas llevan el poder draco, y\r\nningún otro de su especie iguala su\r\nfuerza.",
+        "ger": "Ein Flugwyvern in schwarzen Blitzen.\r\nSeine Entladungen tragen die Kraft der\r\nDrachen, und keiner seiner Art ist so\r\nstark.",
+        "ita": "Wyvern volante avvolto da fulmini neri.\r\nLe sue scariche hanno il potere dei\r\ndraghi e nessun altro della sua specie è\r\ncosì forte.",
+        "chT": "身纏漆黑雷電的飛龍。\r\n放出的雷擊帶有龍屬性，\r\n力量遠勝其他同類。",
+        "chS": "身缠漆黑雷电的飞龙。\r\n放出的雷击带有龙属性，\r\n力量远胜其他同类。"
+      },
+      "tips": {
+        "default": "Below 40% health it collapses, then awakens\r\nin a dragon blast: get away. Hits slow its\r\nbuildup. Sever the tail to stop its sparks.",
+        "fre": "Sous 40% de vie, elle s'effondre puis\r\ns'éveille dans une explosion dragon :\r\nfuyez ! Vos coups freinent sa charge.\r\nCoupez la queue pour éteindre ses\r\nétincelles.",
+        "spa": "Con un 40% de vida cae y despierta con\r\nuna explosión draco: aléjate. Tus golpes\r\nfrenan su energía. Corta la cola para\r\napagar sus chispas.",
+        "ger": "Bei 40% Leben bricht er zusammen und\r\nerwacht mit einer Drachenexplosion: weg\r\nda! Treffer bremsen seine Ladung. Ohne\r\nSchweif keine Funken mehr.",
+        "ita": "Al 40% di vita crolla e si risveglia con\r\nun'esplosione drago: allontanati! I\r\ncolpi frenano la sua carica. Taglia la\r\ncoda per spegnerne le scintille.",
+        "chT": "體力降至四成時會倒地，隨後放出\r\n龍屬性爆發並覺醒，請立刻遠離。\r\n持續攻擊可壓低蓄積，斷尾後尾尖不再放電。",
+        "chS": "体力降至四成时会倒地，随后放出\r\n龙属性爆发并觉醒，请立刻远离。\r\n持续攻击可压低蓄积，断尾后尾尖不再放电。"
+      }
+    },
+    {
+      "em": 129,
+      "family": 13,
+      "danger": 6,
+      "capturable": false,
+      "description": {
+        "default": "An Elder Dragon dwelling deep within the\r\nBamboo Forest. It commands bamboo shoots\r\nand hardens its hide with mud and bark.",
+        "fre": "Dragon ancien vivant au plus profond de\r\nla Forêt de bambous. Il fait jaillir des\r\npousses et durcit sa peau avec de la\r\nboue.",
+        "spa": "Dragón anciano que vive en lo más hondo\r\ndel Bosque de bambú. Hace brotar cañas y\r\nendurece su piel con barro.",
+        "ger": "Ein Drachenältester tief im Bambuswald.\r\nEr lässt Bambus aus dem Boden schießen\r\nund härtet seine Haut mit Schlamm.",
+        "ita": "Drago anziano che vive nel cuore della\r\nForesta di bambù. Fa spuntare canne dal\r\nsuolo e indurisce la pelle con il fango.",
+        "chT": "棲息於竹林深處的古龍種。\r\n會操縱竹筍突襲，並以泥巴硬化身體各部位，\r\n展現出極為獨特的生態。",
+        "chS": "栖息于竹林深处的古龙种。\r\n会操纵竹笋突袭，并以泥巴硬化身体各部位，\r\n展现出极为独特的生态。"
+      },
+      "tips": {
+        "default": "Hardened parts resist cuts, yet leave its\r\nhead vulnerable to blunt KO blows.\r\nBeware sleep gas; traps and capture fail.",
+        "fre": "Les parties durcies résistent aux\r\ncoupes, mais sa tête craint les coups\r\ncontondants. Gare au gaz soporifique.\r\nLes pièges sont inutiles.",
+        "spa": "Las partes duras resisten los cortes,\r\npero su cabeza sufre con los golpes.\r\nCuidado con el gas del sueño. No sirven\r\nlas trampas.",
+        "ger": "Harte Stellen trotzen Schnitten, doch am\r\nKopf wirken stumpfe Schläge. Vorsicht\r\nvor dem Schlafgas. Fallen helfen nicht.",
+        "ita": "Le parti indurite resistono ai tagli, ma\r\nla testa soffre i colpi da impatto.\r\nAttento al gas soporifero. Le trappole\r\nnon servono.",
+        "chT": "硬化部位會變得堅硬，但打擊頭部容易\r\n累積氣絕。留意睡眠氣體與竹筍突襲。\r\n身為古龍，陷阱與捕獲均無效。",
+        "chS": "硬化部位会变得坚硬，但打击头部容易\r\n累积气绝。留意睡眠气体与竹笋突袭。\r\n身为古龙，陷阱与捕获均无效。"
+      }
+    },
+    {
+      "em": 150,
+      "family": 13,
+      "danger": 7,
+      "capturable": false,
+      "description": {
+        "default": "An ancient elder dragon of the Polar Sea.\r\nIts frozen breath turns the ground to ice\r\nand sends jagged pillars through the snow.",
+        "fre": "Antique dragon de la Mer polaire. Son\r\nsouffle gèle le sol et dresse des\r\npiliers de glace.",
+        "spa": "Antiguo dragón del Mar polar. Su aliento\r\nhiela el suelo y levanta pilares de\r\nhielo.",
+        "ger": "Ein uralter Drache des Polarmeers. Sein\r\nAtem lässt den Boden gefrieren und\r\nEissäulen emporwachsen.",
+        "ita": "Antico drago del Mare polare. Il suo\r\nsoffio gela il suolo e innalza pilastri\r\ndi ghiaccio.",
+        "chT": "棲息於極海的古龍，人稱凍王龍。\r\n身為始種，牠能隨心駕馭寒冰，\r\n一口吐息便能凍結四周。",
+        "chS": "栖息于极海的古龙，人称冻王龙。\r\n身为始种，它能随心驾驭寒冰，\r\n一口吐息便能冻结四周。"
+      },
+      "tips": {
+        "default": "Keep moving in the blizzard or freeze.\r\nUse fire to topple it and halt the storm.\r\nBreak its horns and wings or cut the tail.",
+        "fre": "Ne vous arrêtez pas dans le blizzard ou\r\nvous gèlerez. Renversez-le par le feu\r\npour le calmer. Brisez cornes et ailes,\r\ncoupez la queue.",
+        "spa": "No te pares en la ventisca o te\r\ncongelarás. Derríbalo con fuego para\r\ncalmarla. Rompe cuernos y alas, y corta\r\nla cola.",
+        "ger": "Bleib im Schneesturm nicht stehen, sonst\r\ngefrierst du. Bring ihn mit Feuer zu\r\nFall, dann legt sich der Sturm. Hörner,\r\nFlügel und Schweif sind verwundbar.",
+        "ita": "Nella bufera non fermarti o congelerai.\r\nAbbattilo col fuoco per placarla. Spezza\r\ncorna e ali e taglia la coda.",
+        "chT": "暴風雪中停步太久會被凍住。\r\n用火屬性攻擊頭部，擊倒牠可平息風雪。\r\n角和翼可破壞，尾巴可切斷。",
+        "chS": "暴风雪中停步太久会被冻住。\r\n用火属性攻击头部，击倒它可平息风雪。\r\n角和翼可破坏，尾巴可切断。"
+      }
+    },
+    {
+      "em": 160,
+      "family": 13,
+      "danger": 6,
+      "capturable": false,
+      "description": {
+        "default": "A colossal Elder Dragon approaching the\r\nInterceptor Base. Heat builds up beneath\r\nits charcoal hide and exposed back plates.",
+        "fre": "Dragon colossal qui marche sur la Base\r\nd'interception. La chaleur s'accumule\r\nsous sa peau de charbon.",
+        "spa": "Dragón colosal que avanza hacia la Base\r\nde intercepción. Acumula calor bajo su\r\npiel de carbón.",
+        "ger": "Ein kolossaler Drache auf dem Weg zur\r\nAbfangbasis. Unter seiner kohlschwarzen\r\nHaut staut sich die Hitze.",
+        "ita": "Drago colossale che avanza verso la Base\r\ndi difesa. Accumula calore sotto la\r\npelle di carbone.",
+        "chT": "逼近迎擊據點的巨大古龍。背部具有\r\n發達的外骨骼，炭黑的厚皮下積蓄著\r\n驚人的熱量，人稱焰岳龍。",
+        "chS": "逼近迎击据点的巨大古龙。背部生有\r\n发达的外骨骼，炭黑的厚皮下积蓄着\r\n惊人的热量，人称焰岳龙。"
+      },
+      "tips": {
+        "default": "Strike swollen forelegs and tail to cool\r\nthem. Stagger it before its beam hits.\r\nIf the fort falls, the quest fails.",
+        "fre": "Frappez les pattes et la queue gonflées\r\npour les refroidir. Faites-le chanceler\r\navant son rayon. Si le fort tombe, c'est\r\nl'échec.",
+        "spa": "Golpea las patas y la cola hinchadas\r\npara enfriarlas. Hazlo tambalear antes\r\ndel rayo. Si cae la base, fracasas.",
+        "ger": "Schlag auf geschwollene Beine und\r\nSchweif, um sie zu kühlen. Bring ihn vor\r\ndem Strahl ins Wanken. Fällt die\r\nFestung, scheiterst du.",
+        "ita": "Colpisci zampe e coda gonfie per\r\nraffreddarle. Fallo barcollare prima del\r\nraggio. Se la base cade, hai fallito.",
+        "chT": "攻擊膨脹的前腳與尾巴可抑制蓄熱。\r\n在大熱線擊中城牆前使牠失衡。\r\n據點耐久耗盡即告失敗，尾巴可切斷。",
+        "chS": "攻击膨胀的前脚和尾巴可抑制蓄热。\r\n在大热线击中城墙前使它失衡。\r\n据点耐久耗尽即告失败，尾巴可切断。"
+      }
+    },
+    {
+      "em": 210,
+      "family": 11,
+      "danger": 6,
+      "capturable": true,
+      "description": {
+        "default": "A Highlands wyvern that sheds sharp bristles\r\nand whips up tornadoes. When cornered, its red\r\nneedles can poison, paralyze or induce sleep.",
+        "fre": "Wyverne des Hautes terres qui lance des\r\npiquants et lève des tornades. Acculée,\r\nses piquants rouges empoisonnent,\r\nparalysent ou endorment.",
+        "spa": "Wyvern de las Tierras altas que lanza\r\npúas y levanta tornados. Acorralado, sus\r\npúas rojas envenenan, paralizan o\r\nduermen.",
+        "ger": "Ein Wyvern des Hochlands, der Stacheln\r\nschießt und Wirbelstürme ruft. In die\r\nEnge getrieben, werden seine Stacheln\r\nrot: Sie vergiften, lähmen oder\r\nschläfern ein.",
+        "ita": "Wyvern delle Terre alte che lancia\r\naculei e solleva tornado. Messo alle\r\nstrette, i suoi aculei rossi avvelenano,\r\nparalizzano o addormentano.",
+        "chT": "棲息於高地的飛龍，會射出硬化的針毛，\r\n也能捲起龍捲風。陷入絕境時針尖轉紅，\r\n被刺中可能會中毒、麻痺或陷入睡眠。",
+        "chS": "栖息于高地的飞龙，会射出硬化的针毛，\r\n也能卷起龙卷风。陷入绝境时针尖转红，\r\n被刺中可能会中毒、麻痹或陷入睡眠。"
+      },
+      "tips": {
+        "default": "Its defensive stance hardens scales but opens\r\na Fire weakness. Watch for embedded needles\r\nand tornadoes; break its back, jaw, and claws.",
+        "fre": "En défense, elle durcit mais craint le\r\nfeu. Attention aux piquants plantés au\r\nsol. Brisez son dos, sa mâchoire et ses\r\ngriffes.",
+        "spa": "Al defenderse se endurece, pero teme al\r\nfuego. Ojo con las púas del suelo. Rompe\r\nsu lomo, mandíbula y garras.",
+        "ger": "In Abwehrhaltung wird er hart, fürchtet\r\naber Feuer. Achte auf Stacheln im Boden.\r\nBrich Rücken, Kiefer und Klauen.",
+        "ita": "In difesa s'indurisce, ma teme il fuoco.\r\nOcchio agli aculei nel terreno. Spezza\r\nschiena, mascella e artigli.",
+        "chT": "防禦態勢期間肉質極硬但畏懼火屬性。\r\n留意插在地上的針刺與龍捲風，\r\n優先破壞背部、下顎、翼爪並切斷尾巴。",
+        "chS": "防御态势期间肉质极硬但畏惧火属性。\r\n留意插在地上的针刺与龙卷风，\r\n优先破坏背部、下颚、翼爪并切断尾巴。"
+      }
+    }
+  ]
 }
