@@ -341,8 +341,8 @@ source = "mhgu-mods bb7437a: sdk::stage takes maps 28..99 and its own is 70, Anc
 [[taken]]
 space = "stage_folder"
 by = "ZZF"
-range = [77, 80]
-source = "77, Bamboo Forest, 78, Highlands, 79, Polar Sea, and 80, Interceptor Base, the numbers the 0.8.0 pack uses for the same places (sdk/zzf.patch, plugins/frontier-maps)"
+range = [74, 80]
+source = "74, Great Forest (plugins/frontier-maps); 75 and 76, kept for the next two maps of 0.8.0; 77, Bamboo Forest, 78, Highlands, 79, Polar Sea, and 80, Interceptor Base, the numbers the 0.8.0 pack uses for the same places and its monster plugins register"
 
 [[taken]]
 space = "ui_icon"
