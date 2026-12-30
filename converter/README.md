@@ -31,7 +31,7 @@ Each entry is one archive, with one or more parts:
 | `dim` | Lowers the light tones of the textures, from 0 to 0.5 (white loses that share; dark tones stay), for models that MHGU's light burns out |
 | `raise` | Curves that lift the edge of a sheath, in centimetres along the blade |
 
-The joints it knows are those of Monster Hunter Frontier's models. `accel-axe` is for own designs, like the six in [`axes`](axes): nodes whose names end in `lever`, `drum`, `lid` and `pistons` move, the rest stays fixed.
+The joints it knows are those of Monster Hunter Frontier's models. `accel-axe` is for own designs, like the seven in [`axes`](axes): nodes whose names end in `lever`, `drum`, `lid` and `pistons` move, the rest stays fixed.
 
 ## Build it
 
@@ -72,4 +72,4 @@ Cada entrada es un archivo, con una o varias partes:
 | `dim` | Baja los tonos claros de las texturas, de 0 a 0.5 (el blanco pierde esa parte; los oscuros se quedan), para modelos que la luz de MHGU quema |
 | `raise` | Curvas que levantan el borde de una funda, en centímetros a lo largo de la hoja |
 
-Conoce las articulaciones de los modelos de Monster Hunter Frontier. `accel-axe` es para diseños propios, como los seis de [`axes`](axes): se mueven los nodos cuyo nombre acaba en `lever`, `drum`, `lid` y `pistons`, y el resto queda fijo.
+Conoce las articulaciones de los modelos de Monster Hunter Frontier. `accel-axe` es para diseños propios, como los siete de [`axes`](axes): se mueven los nodos cuyo nombre acaba en `lever`, `drum`, `lid` y `pistons`, y el resto queda fijo.

@@ -22,5 +22,9 @@
   {
     "archive": "hyu_accel",
     "parts": [{ "name": "weapon\\hyujikiki\\accel", "file": "hyu_accel.glb", "kind": "accel-axe", "glow": [1] }]
+  },
+  {
+    "archive": "toa_accel",
+    "parts": [{ "name": "weapon\\toa\\accel", "file": "toa_accel.glb", "kind": "accel-axe", "glow": [1] }]
   }
 ]

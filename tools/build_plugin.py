@@ -43,6 +43,7 @@ CONVERTER_FILES = (
     "axes/varu_accel.glb",
     "axes/ina_accel.glb",
     "axes/hyu_accel.glb",
+    "axes/toa_accel.glb",
 )
 LICENCES = ("LICENSE", "THIRD_PARTY_NOTICES.md")
 FILES = "zzf-files"  # everything of the zip that the player does not open

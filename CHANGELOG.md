@@ -10,6 +10,7 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 - **Their four maps:** the Bamboo Forest, the Highlands, the Polar Sea and the Interceptor Base, with their camps. In the Interceptor Base, Keoaruboru marches on the wall: you have ballistae, cannons and a dragonator, and the quest fails if the fort falls.
 - **Autumn Dream Fan**, Inagami's Accel Axe, of ZZF's own design: an open war fan with the Sleep element, from Low Rank to the end of G Rank. `MAKE-PLAYER-FILES.bat` makes it too.
 - **Curled Bristletail**, Hyujikiki's Accel Axe, of ZZF's own design: a curled tail of steel quills with high affinity, from Low Rank to the end of G Rank. `MAKE-PLAYER-FILES.bat` makes it too.
+- **Riven Glacier**, Toa Tesukatora's Accel Axe, of ZZF's own design: a glacier split in two with the Ice element, from Low Rank to the end of G Rank. `MAKE-PLAYER-FILES.bat` makes it too.
 
 ### Fixed
 
