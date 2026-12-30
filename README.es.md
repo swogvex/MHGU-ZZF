@@ -36,24 +36,15 @@ Para pasar de la 0.1.0: [Si vienes de Definitive Edition](INSTALL.es.md#si-viene
 
 ## Monstruos
 
-<table>
-<tr>
-<td align="center" width="160"><a href="MONSTERS.es.md#voljang"><img src="assets/monsters/voljang.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.es.md#voljang">Voljang</a></td>
-<td align="center" width="160"><a href="MONSTERS.es.md#howling-zinogre"><img src="assets/monsters/howling_zinogre.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.es.md#howling-zinogre">Howling&nbsp;Zinogre</a></td>
-</tr>
-<tr>
-<td align="center" width="160"><a href="MONSTERS.es.md#doragyurosu"><img src="assets/monsters/doragyurosu.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.es.md#doragyurosu">Doragyurosu</a></td>
-<td align="center" width="160"><a href="MONSTERS.es.md#varusaburosu"><img src="assets/monsters/varusaburosu.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.es.md#varusaburosu">Varusaburosu</a></td>
-</tr>
-<tr>
-<td align="center" width="160"><a href="MONSTERS.es.md#inagami"><img src="assets/monsters/inagami.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.es.md#inagami">Inagami</a></td>
-<td align="center" width="160"><a href="MONSTERS.es.md#hyujikiki"><img src="assets/monsters/hyujikiki.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.es.md#hyujikiki">Hyujikiki</a></td>
-</tr>
-<tr>
-<td align="center" width="160"><a href="MONSTERS.es.md#toa-tesukatora"><img src="assets/monsters/toa_tesukatora.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.es.md#toa-tesukatora">Toa&nbsp;Tesukatora</a></td>
-<td align="center" width="160"><a href="MONSTERS.es.md#keoaruboru"><img src="assets/monsters/keoaruboru.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.es.md#keoaruboru">Keoaruboru</a></td>
-</tr>
-</table>
+<table align="left"><tr><td align="center" width="146"><a href="MONSTERS.es.md#voljang"><img src="assets/monsters/voljang.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.es.md#voljang">Voljang</a></td></tr></table>
+<table align="left"><tr><td align="center" width="146"><a href="MONSTERS.es.md#howling-zinogre"><img src="assets/monsters/howling_zinogre.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.es.md#howling-zinogre">Howling&nbsp;Zinogre</a></td></tr></table>
+<table align="left"><tr><td align="center" width="146"><a href="MONSTERS.es.md#doragyurosu"><img src="assets/monsters/doragyurosu.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.es.md#doragyurosu">Doragyurosu</a></td></tr></table>
+<table align="left"><tr><td align="center" width="146"><a href="MONSTERS.es.md#varusaburosu"><img src="assets/monsters/varusaburosu.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.es.md#varusaburosu">Varusaburosu</a></td></tr></table>
+<table align="left"><tr><td align="center" width="146"><a href="MONSTERS.es.md#inagami"><img src="assets/monsters/inagami.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.es.md#inagami">Inagami</a></td></tr></table>
+<table align="left"><tr><td align="center" width="146"><a href="MONSTERS.es.md#hyujikiki"><img src="assets/monsters/hyujikiki.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.es.md#hyujikiki">Hyujikiki</a></td></tr></table>
+<table align="left"><tr><td align="center" width="146"><a href="MONSTERS.es.md#toa-tesukatora"><img src="assets/monsters/toa_tesukatora.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.es.md#toa-tesukatora">Toa&nbsp;Tesukatora</a></td></tr></table>
+<table align="left"><tr><td align="center" width="146"><a href="MONSTERS.es.md#keoaruboru"><img src="assets/monsters/keoaruboru.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.es.md#keoaruboru">Keoaruboru</a></td></tr></table>
+<br clear="all">
 
 Cada monstruo llega completo, con sus misiones, materiales, equipo y Notas de cazador. Los detalles están en **[MONSTERS.es.md](MONSTERS.es.md)**.
 

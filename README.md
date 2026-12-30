@@ -36,24 +36,15 @@ Moving from 0.1.0: [Coming from Definitive Edition](INSTALL.md#coming-from-defin
 
 ## Monsters
 
-<table>
-<tr>
-<td align="center" width="160"><a href="MONSTERS.md#voljang"><img src="assets/monsters/voljang.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.md#voljang">Voljang</a></td>
-<td align="center" width="160"><a href="MONSTERS.md#howling-zinogre"><img src="assets/monsters/howling_zinogre.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.md#howling-zinogre">Howling&nbsp;Zinogre</a></td>
-</tr>
-<tr>
-<td align="center" width="160"><a href="MONSTERS.md#doragyurosu"><img src="assets/monsters/doragyurosu.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.md#doragyurosu">Doragyurosu</a></td>
-<td align="center" width="160"><a href="MONSTERS.md#varusaburosu"><img src="assets/monsters/varusaburosu.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.md#varusaburosu">Varusaburosu</a></td>
-</tr>
-<tr>
-<td align="center" width="160"><a href="MONSTERS.md#inagami"><img src="assets/monsters/inagami.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.md#inagami">Inagami</a></td>
-<td align="center" width="160"><a href="MONSTERS.md#hyujikiki"><img src="assets/monsters/hyujikiki.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.md#hyujikiki">Hyujikiki</a></td>
-</tr>
-<tr>
-<td align="center" width="160"><a href="MONSTERS.md#toa-tesukatora"><img src="assets/monsters/toa_tesukatora.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.md#toa-tesukatora">Toa&nbsp;Tesukatora</a></td>
-<td align="center" width="160"><a href="MONSTERS.md#keoaruboru"><img src="assets/monsters/keoaruboru.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.md#keoaruboru">Keoaruboru</a></td>
-</tr>
-</table>
+<table align="left"><tr><td align="center" width="146"><a href="MONSTERS.md#voljang"><img src="assets/monsters/voljang.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.md#voljang">Voljang</a></td></tr></table>
+<table align="left"><tr><td align="center" width="146"><a href="MONSTERS.md#howling-zinogre"><img src="assets/monsters/howling_zinogre.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.md#howling-zinogre">Howling&nbsp;Zinogre</a></td></tr></table>
+<table align="left"><tr><td align="center" width="146"><a href="MONSTERS.md#doragyurosu"><img src="assets/monsters/doragyurosu.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.md#doragyurosu">Doragyurosu</a></td></tr></table>
+<table align="left"><tr><td align="center" width="146"><a href="MONSTERS.md#varusaburosu"><img src="assets/monsters/varusaburosu.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.md#varusaburosu">Varusaburosu</a></td></tr></table>
+<table align="left"><tr><td align="center" width="146"><a href="MONSTERS.md#inagami"><img src="assets/monsters/inagami.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.md#inagami">Inagami</a></td></tr></table>
+<table align="left"><tr><td align="center" width="146"><a href="MONSTERS.md#hyujikiki"><img src="assets/monsters/hyujikiki.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.md#hyujikiki">Hyujikiki</a></td></tr></table>
+<table align="left"><tr><td align="center" width="146"><a href="MONSTERS.md#toa-tesukatora"><img src="assets/monsters/toa_tesukatora.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.md#toa-tesukatora">Toa&nbsp;Tesukatora</a></td></tr></table>
+<table align="left"><tr><td align="center" width="146"><a href="MONSTERS.md#keoaruboru"><img src="assets/monsters/keoaruboru.png" width="72" height="72" alt=""></a><br><a href="MONSTERS.md#keoaruboru">Keoaruboru</a></td></tr></table>
+<br clear="all">
 
 Each monster comes complete, with its quests, materials, gear and Hunter's Notes. The details are in **[MONSTERS.md](MONSTERS.md)**.
 
