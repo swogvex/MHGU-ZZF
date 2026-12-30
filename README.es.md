@@ -27,7 +27,7 @@ La 0.1.0 fue un primer paso dentro de otro mod. Ahora ZZF es un mod propio:
 |---|---|---|
 | **Necesita** | Definitive Edition y el Magnet Spike + Tonfa de 403JT | Ninguno de los dos: ZZF funciona sin ellos, nunca a su lado |
 | **Construido sobre** | Definitive Edition | [mhgu-mods](https://github.com/super-wzk/mhgu-mods), con cambios propios de ZZF |
-| **Añade** | Nada todavía, solo una línea en `log.txt` | Cuatro monstruos, cuatro mapas, tres tipos de arma, seis estilos, equipo y misiones |
+| **Añade** | Nada todavía, solo una línea en `log.txt` | Ocho monstruos, ocho mapas, tres tipos de arma, seis estilos, equipo y misiones |
 | **Se instala** | A mano, tercero en el orden de carga | Con `INSTALL-ZZF.bat`, todo en una carpeta |
 | **Se actualiza** | A mano | Con `UPDATE-ZZF.bat` |
 
@@ -42,6 +42,12 @@ Para pasar de la 0.1.0: [Si vienes de Definitive Edition](INSTALL.es.md#si-viene
 <td align="center" valign="top" width="110"><a href="MONSTERS.es.md#howling-zinogre"><img src="assets/monsters/howling_zinogre.png" width="72" alt=""><br>Howling Zinogre</a></td>
 <td align="center" valign="top" width="110"><a href="MONSTERS.es.md#doragyurosu"><img src="assets/monsters/doragyurosu.png" width="72" alt=""><br>Doragyurosu</a></td>
 <td align="center" valign="top" width="110"><a href="MONSTERS.es.md#varusaburosu"><img src="assets/monsters/varusaburosu.png" width="72" alt=""><br>Varusaburosu</a></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="110"><a href="MONSTERS.es.md#inagami"><img src="assets/monsters/inagami.png" width="72" alt=""><br>Inagami</a></td>
+<td align="center" valign="top" width="110"><a href="MONSTERS.es.md#hyujikiki"><img src="assets/monsters/hyujikiki.png" width="72" alt=""><br>Hyujikiki</a></td>
+<td align="center" valign="top" width="110"><a href="MONSTERS.es.md#toa-tesukatora"><img src="assets/monsters/toa_tesukatora.png" width="72" alt=""><br>Toa Tesukatora</a></td>
+<td align="center" valign="top" width="110"><a href="MONSTERS.es.md#keoaruboru"><img src="assets/monsters/keoaruboru.png" width="72" alt=""><br>Keoaruboru</a></td>
 </tr>
 </table>
 
@@ -58,7 +64,7 @@ Frontier se abre junto al juego base y crece con él:
 
 - **Tres tipos de arma:** Magnet Spike, Tonfa y Accel Axe, cada uno con armas para forjar y mejorar hasta el rango G.
 - **Seis estilos Extreme:** gran espada, espadas dobles, espada larga, hacha espada, espada y escudo y lanza pistola.
-- **Cuatro mapas de Frontier:** las Ruinas antiguas, las Ruinas del fuerte y la Cima del bosque, con sus campamentos completos, y la arena volcánica.
+- **Ocho mapas de Frontier:** las Ruinas antiguas, las Ruinas del fuerte, la Cima del bosque, el Bosque de bambú, las Tierras altas y el Mar polar, con sus campamentos; la arena volcánica; y la Base de intercepción, un fuerte que se defiende con balistas, cañones y un matadragones.
 - **Tres camaradas cuando cazas en solitario,** y también en las aldeas: el siguiente de tu lista se une a tus dos y gana experiencia como ellos. Con dos cazadores cada uno lleva uno, y con tres o cuatro no va ninguno, como en el juego.
 - **Beber en marcha:** con cualquier poción, zumo o droga puedes seguir andando o corriendo.
 - **Todos los idiomas de MHGU**, siempre el que tenga puesto el juego.

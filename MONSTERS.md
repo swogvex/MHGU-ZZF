@@ -186,3 +186,186 @@ You can break its horns, and cut its tail once it has 30% of its health or less.
 | Armour set, for both bodies | Rank | Made for |
 |---|---|---|
 | Varusa (Blademaster and Gunner) | High, and up to G | Affinity and Fire attack, with stamina or recoil |
+
+## Inagami
+
+<img src="assets/monsters/inagami.png" width="96" align="right" alt="">
+
+An elder dragon as old as its forest, which makes the bamboo grow at its call and puts hunters to sleep. **In ZZF since 0.8.0.**
+
+**Quests**
+
+| Quest | Where | Goal | Opens |
+|---|---|---|---|
+| **A Yawn in the Bamboo** | Hunters Hub 3★ | Slay an Inagami | With the 3★ Hub quests |
+| **The Name in the Old Books** | Hunters Hub 7★ | Slay an Inagami | At HR 7 |
+| **Where the Dragon Sleeps** | Hunters' Pub G★4 | Slay an Inagami | At HR 12 |
+
+It cannot be captured, and traps do nothing to it. Some of its parts harden during the fight and resist cuts.
+
+**Where it lives:** in Frontier's Bamboo Forest, with its own camp.
+
+**Materials**
+
+| Low Rank | High Rank | G Rank |
+|---|---|---|
+| Inagami Thin Hide, Soft Fur, Small Scale and Bone | Inagami Hide, Fur, Scale, Tendon, Tail, Marrow and Proof | Inagami Piel, Glosshair, Shard, Muscle, Pure Scale, Lash and Darkmarrow |
+
+Breaking its head and legs and cutting its tail give more of them.
+
+**Gear:** Frontier's own, twelve weapon classes besides the Accel Axe. Every melee weapon has the Sleep element; six classes come in Frontier's two looks. Each weapon goes from Low Rank up to G Rank.
+
+| Weapon | Type |
+|---|---|
+| Graceful Silver Blade and Negurd Zuid | Great Sword |
+| Graceful Nirvana Sword and Negurd Ingness | Sword and Shield |
+| Inagami Pike "Chrysanth" | Lance |
+| Inagami Cannon "Planatas" | Heavy Bowgun |
+| Inagami Gun "Roberis" | Light Bowgun |
+| Inagami Edge "Briar" | Long Sword |
+| Graceful Speckled GLance and Negurd Bambuk | Gunlance |
+| Inagami Bow "Princess" and Negurd Sparch | Bow |
+| Graceful Crest Twins and Negurd Ektal | Dual Blades |
+| Graceful Redwood Whistle and Negurd Crokeras | Hunting Horn |
+| Inagami Spike "Frigion" | Magnet Spike |
+| Inagami Tonfa "Zephyr" | Tonfa |
+
+**Autumn Dream Fan** is its Accel Axe, an open war fan, from Low Rank to the end of G Rank. It is ZZF's own design: Frontier has no Accel Axe.
+
+| Armour set, for both bodies | Rank | Made for |
+|---|---|---|
+| Inagami (Blademaster and Gunner) | High, and up to G | Affinity, with guard for Blademasters or attack for Gunners, and items that also help the group |
+| Inagami G (Blademaster and Gunner) | G | Affinity, critical damage and protection from roars |
+
+## Hyujikiki
+
+<img src="assets/monsters/hyujikiki.png" width="96" align="right" alt="">
+
+A flying wyvern covered in needles, which it sheds, throws and drives into the ground, and which raises tornadoes. **In ZZF since 0.8.0.**
+
+**Quests**
+
+| Quest | Where | Goal | Opens |
+|---|---|---|---|
+| **Needles in the Wool** | Hunters Hub 3★ | Hunt a Hyujikiki | With the 3★ Hub quests |
+| **The Bush That Jumps** | Hunters Hub 7★ | Hunt a Hyujikiki | At HR 7 |
+| **The Wyvern Clad in Needles** | Hunters' Pub G★3 | Hunt a Hyujikiki | With the G★3 quests |
+| **Needles Honed by the Storm** | Hunters' Pub G★3 | Hunt a Hyujikiki | With the G★3 quests |
+
+It can be captured. When cornered, its red needles poison, paralyse or put to sleep.
+
+**Where it lives:** in Frontier's Highlands, with its own camp.
+
+**Materials**
+
+| Low Rank | High Rank | G Rank |
+|---|---|---|
+| Hyuji Thin Pelt, Small Fang, Short Spike and Bone | Hyuji Rough Pelt, Keen Fang, Long Spike and Jewel | Hyuji Bristle Pelt, Fang, Thorn Spike, Red Needle, Tail and Horn, Miasma, Immobilizing and Deep Coma Sacs, and GR3 Gem |
+
+You can break its back, jaw and claws, and cut its tail.
+
+**Gear:** Frontier's own, ten weapon classes with no element and high affinity. Each weapon goes from Low Rank up to G Rank.
+
+| Weapon | Type |
+|---|---|
+| Spike Coupe | Great Sword |
+| Punky Crush | Hammer |
+| Hyuhyuji Ruto | Heavy Bowgun |
+| Hyuji Stinger | Light Bowgun |
+| Hyuhyuji Vuxin | Switch Axe |
+| D921 Fimknights Gore | Gunlance |
+| Hyuhyuji Ramina | Bow |
+| Acute Edge | Dual Blades |
+| Hyuhyuji・Pillar | Magnet Spike |
+| Hedge Bunker | Tonfa |
+
+**Curled Bristletail** is its Accel Axe, a curled tail of steel quills, from Low Rank to the end of G Rank. It is ZZF's own design: Frontier has no Accel Axe.
+
+| Armour set, for both bodies | Rank | Made for |
+|---|---|---|
+| Hyuji (Blademaster and Gunner) | G | Attack and critical damage, with guard for Blademasters or rapid fire and reload speed for Gunners |
+
+## Toa Tesukatora
+
+<img src="assets/monsters/toa_tesukatora.png" width="96" align="right" alt="">
+
+An ancient elder dragon of the polar sea, whose breath brings the blizzard and raises pillars of ice. **In ZZF since 0.8.0.**
+
+**Quests**
+
+| Quest | Where | Goal | Opens |
+|---|---|---|---|
+| **The Snowman With Horns** | Hunters Hub 3★ | Slay a Toa Tesukatora | With the 3★ Hub quests |
+| **A Shadow in the Blizzard** | Hunters Hub 7★ | Slay a Toa Tesukatora | At HR 7 |
+| **Heir to the First Ice** | Hunters' Pub G★4 | Slay a Toa Tesukatora | At HR 12 |
+| **The Frozen King Attacks** | Hunters' Pub G★4 | Slay a Toa Tesukatora | At HR 12 |
+
+It cannot be captured. Keep moving in its blizzard or you freeze; hit it with Fire to topple it and calm the storm.
+
+**Where it lives:** in Frontier's Polar Sea, with its own camp.
+
+**Materials**
+
+| Low Rank | High Rank | G Rank |
+|---|---|---|
+| Toa Ice Scale, Shell, Fur and Tail | Toa Hard Ice Scale, Horn, Wing and Gem | Toa Origin Ice Scale, Origin Shell, White Ice Fur, Pale Sharphorn, Fellwing, Strong Tail and Ruby, and Abyssal Origin Gem |
+
+You can break its horns and wings, and cut its tail.
+
+**Gear:** Frontier's own, four weapon classes. The three melee ones have the Ice element. Each weapon goes from Low Rank up to G Rank.
+
+| Weapon | Type |
+|---|---|
+| Frostrain Monarch Blade | Great Sword |
+| Hail Monarch Saber | Sword and Shield |
+| Frostpeak Monarch Hammer | Hammer |
+| Snowcrown Monarch Gun | Light Bowgun |
+
+**Riven Glacier** is its Accel Axe, a glacier split in two, from Low Rank to the end of G Rank. It is ZZF's own design: Frontier has no Accel Axe.
+
+| Armour set, for both bodies | Rank | Made for |
+|---|---|---|
+| Toa (Blademaster and Gunner) | G | Affinity, Ice attack and protection |
+
+## Keoaruboru
+
+<img src="assets/monsters/keoaruboru.png" width="96" align="right" alt="">
+
+A colossal elder dragon with a burning mountain on its back, which marches on the wall of the Interceptor Base. **In ZZF since 0.8.0.**
+
+**Quests**
+
+| Quest | Where | Goal | Opens |
+|---|---|---|---|
+| **The Hill Got Up** | Hunters Hub 3★ | Slay a Keoaruboru | With the 3★ Hub quests |
+| **The Wall Is Getting Warm** | Hunters Hub 7★ | Slay a Keoaruboru | At HR 7 |
+| **The Flaming Peak Marches** | Hunters' Pub G★4 | Slay a Keoaruboru | At HR 12 |
+
+It cannot be captured.
+
+**The siege:** the fort has its own endurance, and the quest fails if it falls. Load the ballistae and the cannon with the ammunition you find in the fort, use the dragonator, and make it stagger before its great beam hits the wall. Hitting its swollen forelegs and tail cools them down.
+
+**Where it lives:** in Frontier's Interceptor Base, a fort with its own camp.
+
+**Materials**
+
+| Low Rank | High Rank | G Rank |
+|---|---|---|
+| Keo Ash Hide, Bone Shard, Warm Fluid and Claw Tip | Keo Scorched Hide, Thick Bone, Claw and Flame Gem | Keo Charcoal Hide, Large Bone, Boiling Fluid, Great Tail, Burning Horn, Large Claw, Back Shell and Large Gem |
+
+You can break its horns, claws and back, and cut its tail.
+
+**Gear:** Frontier's own, four weapon classes with the Fire element. Each weapon goes from Low Rank up to G Rank.
+
+| Weapon | Type |
+|---|---|
+| Blazing Peak Blade | Great Sword |
+| Blazing Peak Mallet | Hammer |
+| Blazing Peak Lance | Lance |
+| Blazing Peak Axe | Switch Axe |
+
+**Waking Peak** is its Accel Axe, three hooves of burning rock under a pair of antlers, from Low Rank to the end of G Rank. It is ZZF's own design: Frontier has no Accel Axe.
+
+| Armour set, for both bodies | Rank | Made for |
+|---|---|---|
+| Keo (Blademaster and Gunner) | G | Attack, and affinity that grows as you chain hits |

@@ -186,3 +186,186 @@ Puedes romperle los cuernos, y cortarle la cola cuando le queda un 30 % de vida 
 | Armadura, para los dos cuerpos | Rango | Pensada para |
 |---|---|---|
 | Varusa (filos y proyectiles) | Alto, y hasta G | Afinidad y ataque de Fuego, con resistencia o retroceso |
+
+## Inagami
+
+<img src="assets/monsters/inagami.png" width="96" align="right" alt="">
+
+Un dragón anciano tan viejo como su bosque, que hace brotar el bambú y duerme a los cazadores. **En ZZF desde la 0.8.0.**
+
+**Misiones**
+
+| Misión | Dónde | Objetivo | Se abre |
+|---|---|---|---|
+| **Un bostezo en el bambú** | Campamento de cazadores 3★ | Abate un Inagami | Junto a las misiones de campamento de 3★ |
+| **El nombre en los libros** | Campamento de cazadores 7★ | Abate un Inagami | Con RC 7 |
+| **Donde duerme el dragón** | Taberna de cazadores G★4 | Abate un Inagami | Con RC 12 |
+
+No se puede capturar, y las trampas no le afectan. Durante la pelea endurece partes del cuerpo, que resisten los cortes.
+
+**Dónde vive:** en el Bosque de bambú de Frontier, con su propio campamento.
+
+**Materiales**
+
+| Rango bajo | Rango alto | Rango G |
+|---|---|---|
+| Pellejo fino, pelaje suave, escama menor y hueso de Inagami | Pellejo, pelaje, escama, tendón, cola, médula y prueba de Inagami | Piel gruesa, crin lustrosa, lasca, músculo, escama pura, látigo y médula negra de Inagami |
+
+Romperle la cabeza y las patas y cortarle la cola da más.
+
+**Equipo:** el propio de Frontier, doce tipos de arma además de la Accel Axe. Todas las de cuerpo a cuerpo tienen elemento Sueño; seis tipos vienen con los dos aspectos de Frontier. Cada arma va del rango bajo al rango G.
+
+| Arma | Tipo |
+|---|---|
+| Hoja plateada grácil y Negurd Zuid | Gran espada |
+| Espada nirvana grácil y Negurd Ingness | Espada y escudo |
+| Pica Inagami "Crisantemo" | Lanza |
+| Cañón Inagami "Gran Árbol" | Ballesta pesada |
+| Arma Inagami "Roberis" | Ballesta ligera |
+| Filo Inagami "Zarza" | Espada larga |
+| Lanza pistola moteada y Negurd Bambuk | Lanza pistola |
+| Arco Inagami "Princesa" y Negurd Sparch | Arco |
+| Gemelas del blasón grácil y Negurd Ektal | Espadas dobles |
+| Silbato de madera roja y Negurd Crokeras | Cornamusa |
+| Púa Inagami "Frigion" | Magnet Spike |
+| Tonfa Inagami "Céfiro" | Tonfa |
+
+**Abanico del Sueño** es su Accel Axe, un abanico de guerra abierto, del rango bajo al final del rango G. Es un diseño propio de ZZF: Frontier no tiene ninguna Accel Axe.
+
+| Armadura, para los dos cuerpos | Rango | Pensada para |
+|---|---|---|
+| Inagami (cuerpo a cuerpo y a distancia) | Alto, y hasta G | Afinidad, con guardia cuerpo a cuerpo o ataque a distancia, y objetos que también ayudan al grupo |
+| Inagami G (cuerpo a cuerpo y a distancia) | G | Afinidad, daño crítico y protección contra rugidos |
+
+## Hyujikiki
+
+<img src="assets/monsters/hyujikiki.png" width="96" align="right" alt="">
+
+Un wyvern volador cubierto de agujas, que suelta, lanza y clava en el suelo, y que levanta tornados. **En ZZF desde la 0.8.0.**
+
+**Misiones**
+
+| Misión | Dónde | Objetivo | Se abre |
+|---|---|---|---|
+| **Agujas en la lana** | Campamento de cazadores 3★ | Caza un Hyujikiki | Junto a las misiones de campamento de 3★ |
+| **El arbusto que salta** | Campamento de cazadores 7★ | Caza un Hyujikiki | Con RC 7 |
+| **El wyvern de agujas** | Taberna de cazadores G★3 | Caza un Hyujikiki | Junto a las misiones de G★3 |
+| **Agujas de tormenta** | Taberna de cazadores G★3 | Caza un Hyujikiki | Junto a las misiones de G★3 |
+
+Se puede capturar. Acorralado, sus púas rojas envenenan, paralizan o duermen.
+
+**Dónde vive:** en las Tierras altas de Frontier, con su propio campamento.
+
+**Materiales**
+
+| Rango bajo | Rango alto | Rango G |
+|---|---|---|
+| Pelaje fino, colmillo menor, espina corta y hueso de Hyuji | Pelaje áspero, colmillo agudo, espina larga y joya de Hyuji | Pelaje erizado, colmillo, espina, aguja roja, cola y cuerno de Hyuji, sacos de miasma, inmovilizador y de coma profundo, y Gema GR3 |
+
+Puedes romperle el lomo, la mandíbula y las garras, y cortarle la cola.
+
+**Equipo:** el propio de Frontier, diez tipos de arma sin elemento y con mucha afinidad. Cada arma va del rango bajo al rango G.
+
+| Arma | Tipo |
+|---|---|
+| Hoja Erizo | Gran espada |
+| Martillo Erizo | Martillo |
+| Hyuhyuji Ruto | Ballesta pesada |
+| Aguijón de Hyuji | Ballesta ligera |
+| Hyuhyuji Vuxin | Hacha espada |
+| Lanza pistola Erizo | Lanza pistola |
+| Hyuhyuji Ramina | Arco |
+| Filo Agudo | Espadas dobles |
+| Hyuhyuji・Pillar | Magnet Spike |
+| Tonfa Erizo | Tonfa |
+
+**Cola Erizada** es su Accel Axe, una cola enroscada de púas de acero, del rango bajo al final del rango G. Es un diseño propio de ZZF: Frontier no tiene ninguna Accel Axe.
+
+| Armadura, para los dos cuerpos | Rango | Pensada para |
+|---|---|---|
+| Hyuji (cuerpo a cuerpo y a distancia) | G | Ataque y daño crítico, con guardia cuerpo a cuerpo o fuego rápido y velocidad de recarga a distancia |
+
+## Toa Tesukatora
+
+<img src="assets/monsters/toa_tesukatora.png" width="96" align="right" alt="">
+
+Un antiguo dragón anciano del mar polar, cuyo aliento trae la ventisca y levanta pilares de hielo. **En ZZF desde la 0.8.0.**
+
+**Misiones**
+
+| Misión | Dónde | Objetivo | Se abre |
+|---|---|---|---|
+| **El muñeco con cuernos** | Campamento de cazadores 3★ | Abate un Toa Tesukatora | Junto a las misiones de campamento de 3★ |
+| **Una sombra en la ventisca** | Campamento de cazadores 7★ | Abate un Toa Tesukatora | Con RC 7 |
+| **Heredero del primer hielo** | Taberna de cazadores G★4 | Abate un Toa Tesukatora | Con RC 12 |
+| **El rey helado ataca** | Taberna de cazadores G★4 | Abate un Toa Tesukatora | Con RC 12 |
+
+No se puede capturar. No te pares en su ventisca o te congelarás; derríbalo con fuego para calmarla.
+
+**Dónde vive:** en el Mar polar de Frontier, con su propio campamento.
+
+**Materiales**
+
+| Rango bajo | Rango alto | Rango G |
+|---|---|---|
+| Escama gélida, caparazón, pelaje y cola de Toa | Escama dura, cuerno, ala y gema de Toa | Escama de hielo, coraza primigenia, pelaje helado, cuerno pálido, ala gélida, cola robusta y rubí de Toa, y Gema del abismo |
+
+Puedes romperle los cuernos y las alas, y cortarle la cola.
+
+**Equipo:** el propio de Frontier, cuatro tipos de arma. Las tres de cuerpo a cuerpo tienen elemento Hielo. Cada arma va del rango bajo al rango G.
+
+| Arma | Tipo |
+|---|---|
+| Hoja Monarca de escarcha | Gran espada |
+| Sable Monarca de granizo | Espada y escudo |
+| Martillo Monarca de cumbre | Martillo |
+| Ballesta Monarca nevada | Ballesta ligera |
+
+**Glaciar Partido** es su Accel Axe, un glaciar partido en dos, del rango bajo al final del rango G. Es un diseño propio de ZZF: Frontier no tiene ninguna Accel Axe.
+
+| Armadura, para los dos cuerpos | Rango | Pensada para |
+|---|---|---|
+| Toa (cuerpo a cuerpo y a distancia) | G | Afinidad, ataque de hielo y protección |
+
+## Keoaruboru
+
+<img src="assets/monsters/keoaruboru.png" width="96" align="right" alt="">
+
+Un dragón anciano colosal con una montaña ardiente en el lomo, que avanza hacia el muro de la Base de intercepción. **En ZZF desde la 0.8.0.**
+
+**Misiones**
+
+| Misión | Dónde | Objetivo | Se abre |
+|---|---|---|---|
+| **La colina se levantó** | Campamento de cazadores 3★ | Abate un Keoaruboru | Junto a las misiones de campamento de 3★ |
+| **El muro está caliente** | Campamento de cazadores 7★ | Abate un Keoaruboru | Con RC 7 |
+| **La cumbre en llamas avanza** | Taberna de cazadores G★4 | Abate un Keoaruboru | Con RC 12 |
+
+No se puede capturar.
+
+**El asedio:** el fuerte tiene su propia resistencia, y si cae, la misión fracasa. Carga las balistas y el cañón con la munición que hay en el fuerte, usa el matadragones y hazlo tambalear antes de que su gran rayo alcance el muro. Golpear sus patas delanteras y su cola hinchadas las enfría.
+
+**Dónde vive:** en la Base de intercepción de Frontier, un fuerte con su propio campamento.
+
+**Materiales**
+
+| Rango bajo | Rango alto | Rango G |
+|---|---|---|
+| Pellejo de ceniza, trozo de hueso, fluido tibio y punta de garra de Keo | Pellejo tostado, hueso grueso, garra y gema de llama de Keo | Pellejo de carbón, hueso grande, fluido ardiente, cola enorme, cuerno ardiente, garra grande, coraza dorsal y gema grande de Keo |
+
+Puedes romperle los cuernos, las garras y el lomo, y cortarle la cola.
+
+**Equipo:** el propio de Frontier, cuatro tipos de arma con elemento Fuego. Cada arma va del rango bajo al rango G.
+
+| Arma | Tipo |
+|---|---|
+| Hoja del Pico Ardiente | Gran espada |
+| Mazo del Pico Ardiente | Martillo |
+| Lanza del Pico Ardiente | Lanza |
+| Hacha del Pico Ardiente | Hacha espada |
+
+**Cumbre Despierta** es su Accel Axe, tres pezuñas de roca ardiente bajo una cornamenta, del rango bajo al final del rango G. Es un diseño propio de ZZF: Frontier no tiene ninguna Accel Axe.
+
+| Armadura, para los dos cuerpos | Rango | Pensada para |
+|---|---|---|
+| Keo (cuerpo a cuerpo y a distancia) | G | Ataque, y afinidad que crece al encadenar golpes |

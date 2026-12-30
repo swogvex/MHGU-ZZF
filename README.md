@@ -27,7 +27,7 @@ Version 0.1.0 was a first step inside another mod. ZZF is now a mod of its own:
 |---|---|---|
 | **Needs** | Definitive Edition and 403JT's Magnet Spike + Tonfa | Neither: ZZF runs without them, never beside them |
 | **Built on** | Definitive Edition | [mhgu-mods](https://github.com/super-wzk/mhgu-mods), with ZZF's own changes |
-| **Adds** | Nothing yet, only a line in `log.txt` | Four monsters, four maps, three weapon types, six styles, gear and quests |
+| **Adds** | Nothing yet, only a line in `log.txt` | Eight monsters, eight maps, three weapon types, six styles, gear and quests |
 | **Installed** | By hand, third in the load order | `INSTALL-ZZF.bat`, everything in one folder |
 | **Updated** | By hand | `UPDATE-ZZF.bat` |
 
@@ -42,6 +42,12 @@ Moving from 0.1.0: [Coming from Definitive Edition](INSTALL.md#coming-from-defin
 <td align="center" valign="top" width="110"><a href="MONSTERS.md#howling-zinogre"><img src="assets/monsters/howling_zinogre.png" width="72" alt=""><br>Howling Zinogre</a></td>
 <td align="center" valign="top" width="110"><a href="MONSTERS.md#doragyurosu"><img src="assets/monsters/doragyurosu.png" width="72" alt=""><br>Doragyurosu</a></td>
 <td align="center" valign="top" width="110"><a href="MONSTERS.md#varusaburosu"><img src="assets/monsters/varusaburosu.png" width="72" alt=""><br>Varusaburosu</a></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="110"><a href="MONSTERS.md#inagami"><img src="assets/monsters/inagami.png" width="72" alt=""><br>Inagami</a></td>
+<td align="center" valign="top" width="110"><a href="MONSTERS.md#hyujikiki"><img src="assets/monsters/hyujikiki.png" width="72" alt=""><br>Hyujikiki</a></td>
+<td align="center" valign="top" width="110"><a href="MONSTERS.md#toa-tesukatora"><img src="assets/monsters/toa_tesukatora.png" width="72" alt=""><br>Toa Tesukatora</a></td>
+<td align="center" valign="top" width="110"><a href="MONSTERS.md#keoaruboru"><img src="assets/monsters/keoaruboru.png" width="72" alt=""><br>Keoaruboru</a></td>
 </tr>
 </table>
 
@@ -58,7 +64,7 @@ Frontier opens beside the base game and grows with it:
 
 - **Three weapon types:** Magnet Spike, Tonfa and Accel Axe, each with weapons to forge and upgrade up to G Rank.
 - **Six Extreme styles:** Great Sword, Dual Blades, Long Sword, Switch Axe, Sword & Shield and Gunlance.
-- **Four Frontier maps:** the Ancient Ruins, the Fortress Ruins and the Great Forest Peak, with their whole camps, and the volcanic arena.
+- **Eight Frontier maps:** the Ancient Ruins, the Fortress Ruins, the Great Forest Peak, the Bamboo Forest, the Highlands and the Polar Sea, with their camps; the volcanic arena; and the Interceptor Base, a fort to defend with ballistae, cannons and a dragonator.
 - **Three Palicos when you hunt alone,** and in the villages: the next one of your list joins your two and earns experience like them. With two hunters each brings one, and with three or four none come, as in the game.
 - **Drink on the move:** every potion, juice and drug lets you keep walking or running.
 - **Every language MHGU has**, always the one the game is set to.

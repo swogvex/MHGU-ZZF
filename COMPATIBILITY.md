@@ -14,7 +14,7 @@ ZZF adds to the game and never replaces a base-game file. It stands alone: it do
 |---|---|:-:|
 | MHGU | 1.4.0, build `FB08F1D20FD1204FE7070672777F869B` | ![required](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | MHGU Recomp | 0.24.2 | ![tested](https://img.shields.io/badge/-test%20bench-f5b93a?style=flat-square) |
-| Player files | the 363 files that ZZF cannot include ([INSTALL.md](INSTALL.md), section 2); SHA-256 in [`player-files.sha256`](installer/player-files.sha256) | ![required](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
+| Player files | the 719 files that ZZF cannot include ([INSTALL.md](INSTALL.md), section 2); SHA-256 in [`player-files.sha256`](installer/player-files.sha256) | ![required](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | MHGU SDK | mhgu-mods `bb7437a` with ZZF's changes (`sdk/zzf.patch`), in the ZZF zip | ![required](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | Magnet Spike + Tonfa (403JT) | any | ![not compatible](https://img.shields.io/badge/-not%20compatible-555?style=flat-square) |
 | MHGU Definitive Edition | any | ![not compatible](https://img.shields.io/badge/-not%20compatible-555?style=flat-square) |
@@ -28,7 +28,7 @@ ZZF stays on these versions on purpose: it moves to a newer one only after testi
 
 **Online.** Everyone in a lobby needs the same Recomp and ZZF versions and the same player files. The maps and hunts new since 0.6.0 have not been played online yet: reports are welcome.
 
-**Health of the monsters.** It is set for MHGU Recomp's default `HubHP = 1.5` (`[Village Quests]` in `mhgurecomp.ini`), which also applies to Fists of Fire, The Lion That Swallowed the Sun, Howling Zinogre's three quests alone, Doragyurosu's three and Varusaburosu's three. The Forge Beneath the Clouds and the hunts with two or three monsters do not depend on it. With another value, the monster has more or less health than intended; in a lobby, the host's value counts.
+**Health of the monsters.** It is set for MHGU Recomp's default `HubHP = 1.5` (`[Village Quests]` in `mhgurecomp.ini`), which also applies to Fists of Fire, The Lion That Swallowed the Sun, Howling Zinogre's three quests alone, Doragyurosu's three and Varusaburosu's three. The Forge Beneath the Clouds, the hunts with two or three monsters and those of Inagami, Hyujikiki, Toa Tesukatora and Keoaruboru do not depend on it. With another value, the monster has more or less health than intended; in a lobby, the host's value counts.
 
 **Language.** The names, descriptions, control lists and hunt prompts of ZZF's weapons and styles are in every language MHGU has, and always follow the language of the save ([INSTALL.md](INSTALL.md)). French, German, Italian and Chinese have not been checked by native speakers yet. ZZF's `log.txt` lines are always English.
 
@@ -43,11 +43,15 @@ ZZF stays on these versions on purpose: it moves to a newer one only after testi
 | Doragyurosu's gear | weapons 10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917, 14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300, 24690, 50404 and 50405, and ZZF's own Accel Axe 50402, armour sets 10634, 10635, 12117 and 12118 |
 | Varusaburosu's gear | weapons 12922, 12927, 22813, 22818, 22823, 22828 and 25072, and ZZF's own Accel Axe 50403, armour sets 11656 and 11657 |
 | Zinogre's gear | Tonfa 50170 and ZZF's own Accel Axe 50401 |
+| Inagami's gear | weapons 13916, 13920, 15225, 15226, 15227, 15228, 15229, 15230, 15231, 15232, 15233, 15234, 15235, 15236, 26104, 26108, 26112 and 26960, and ZZF's own Accel Axe 50406, armour sets 11550, 11551, 11637 and 11638 |
+| Hyujikiki's gear | weapons 13784, 13788, 15219, 15220, 15221, 15222, 15223, 15224, 25606 and 26944, and ZZF's own Accel Axe 50407, armour sets 11185 and 11186 |
+| Toa Tesukatora's gear | weapons 15245, 15246, 15247 and 15248, and ZZF's own Accel Axe 50408, armour sets 11875 and 11876 |
+| Keoaruboru's gear | weapons 15249, 15250, 15251 and 15252, and ZZF's own Accel Axe 50409, armour sets 11942 and 11943 |
 | Maps | 70 (Ancient Ruins), 71 (Fortress Ruins), 72 (volcanic arena), 73 (Great Forest Peak), 77 (Bamboo Forest), 78 (Highlands), 79 (Polar Sea) and 80 (Interceptor Base) |
 | Quests | 11000001 to 11000003, 11000007 to 11000009 and 11000011 to 11000015, and ZZF's own 11020011, 11020013 and 11020016 to 11020024; and 11021101, 11021102, 11021736, 11023318, 11025485, 11025884 and 11026043 |
 | Extreme styles | styles 10 to 15: Great Sword, Dual Blades, Long Sword, Switch Axe, Sword & Shield, Gunlance |
 
-Except for ZZF's own weapons, maps and quests and the gear of Voljang, Doragyurosu and Varusaburosu, these are mhgu-mods' numbers, so its saves and ZZF's agree on them. mhgu-mods alone does not know ZZF's own gear: do not play a save that has it without ZZF. Weapons and items are kept in the save folder in `mhgu-sdk-<slot>.json`, beside the game's save; the armour is in the game's own save, so follow [UNINSTALL.md](UNINSTALL.md) before you remove ZZF.
+Except for ZZF's own weapons, maps and quests and the gear of the monsters, these are mhgu-mods' numbers, so its saves and ZZF's agree on them. mhgu-mods alone does not know ZZF's own gear: do not play a save that has it without ZZF. Weapons and items are kept in the save folder in `mhgu-sdk-<slot>.json`, beside the game's save; the armour is in the game's own save, so follow [UNINSTALL.md](UNINSTALL.md) before you remove ZZF.
 
 ## Not tested
 
