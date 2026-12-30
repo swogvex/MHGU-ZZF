@@ -8,6 +8,7 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 
 - **Four Frontier monsters:** Inagami, Hyujikiki, Toa Tesukatora and Keoaruboru, in 14 hunts of one monster each: one in Low Rank (Hub 3★) and one in High Rank (Hub 7★) for each, and Frontier's six in G Rank (Pub G★3 and G★4). In each rank its quests, carves and breaks give materials of that rank.
 - **Their four maps:** the Bamboo Forest, the Highlands, the Polar Sea and the Interceptor Base, with their camps. In the Interceptor Base, Keoaruboru marches on the wall: you have ballistae, cannons and a dragonator, and the quest fails if the fort falls.
+- **Autumn Dream Fan**, Inagami's Accel Axe, of ZZF's own design: an open war fan with the Sleep element, from Low Rank to the end of G Rank. `MAKE-PLAYER-FILES.bat` makes it too.
 
 ### Fixed
 

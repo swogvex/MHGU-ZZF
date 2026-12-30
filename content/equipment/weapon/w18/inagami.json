@@ -1,0 +1,139 @@
+{
+  "weapon": 18,
+  "archive": "arc\\frontier\\ina_accel",
+  "equipments": [
+    {
+      "id": 50406,
+      "rarity": 3,
+      "name": {
+        "default": "Autumn Dream Fan",
+        "fre": "Éventail d'automne",
+        "spa": "Abanico del Sueño",
+        "ger": "Herbsttraumfächer",
+        "ita": "Ventaglio del sogno",
+        "chT": "雅翁加速斧【秋扇】",
+        "chS": "雅翁加速斧【秋扇】"
+      },
+      "details": {
+        "default": "One wave and the red leaves fall.\nTwo, and whoever watched is asleep.",
+        "fre": "Un geste, et les feuilles tombent.\nDeux, et le curieux s'endort.",
+        "spa": "Un vaivén y caen las hojas rojas.\nDos, y quien miraba ya duerme.",
+        "ger": "Ein Schwung, und rotes Laub fällt.\nZwei, und wer zusah, der schläft.",
+        "ita": "Un cenno e cadono le foglie rosse.\nDue, e chi guardava già dorme.",
+        "chT": "一搧，紅葉紛飛。\n再搧，觀者已入夢鄉。",
+        "chS": "一扇，红叶纷飞。\n再扇，观者已入梦乡。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 8,
+      "model": "weapon\\inagami\\accel",
+      "forge_recipe": {
+        "materials": [
+          [50000, 3],
+          [50003, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 0,
+          "element_value": 12,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50002, 4],
+              [50000, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 0,
+          "element_value": 14,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [29632, 2],
+              [50002, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 0,
+          "element_value": 15,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29631, 3],
+              [29634, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 0,
+          "element_value": 17,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29642, 3],
+              [29632, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 250,
+          "affinity": 0,
+          "element_value": 20,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29641, 4],
+              [29637, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 280,
+          "affinity": 0,
+          "element_value": 23,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29639, 2],
+              [29640, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 0,
+          "element_value": 25,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}
