@@ -126,27 +126,27 @@ d880ec8a69bcd8440936748b2b49533378ef45a6c5ce7227ce62f6adf34cb124  romfs/nativeNX
 907b515f991564628079b7b8f5f0185822b4fe1fe07130eee75f356e8115e9e8  romfs/nativeNX/arc/stage/m72d/m72d.arc
 42113e79af84d51ef1fc3f2ea0bbcd9a12bfaf37f1475c287f6025d2c7e7d513  romfs/nativeNX/chS/arc/stage/map_com/m72_chS.arc
 96bdf06cb208dd81281ae2b8b0b2c92007ac8a73f36b05b4fb6e7c519d4a5f97  romfs/nativeNX/chS/arc/stage/mapUI/m72d/a00_ui_chS.arc
-46b26267bac57ef7693e103159eeab33f0317fc2b9fccbc817ef5c74a9719c0b  romfs/nativeNX/chS/arc/stage/mapUI/m72d/a01_ui_chS.arc
+c724afa65778338d1e46353eb16296db53aa236cfc1422115f3b9bc66606e9f0  romfs/nativeNX/chS/arc/stage/mapUI/m72d/a01_ui_chS.arc
 d2754e50c51964480f4fe0b789ba8c55dfdf1b0c41bf0afad655798f6da73744  romfs/nativeNX/chS/quest/questData/questData_11020013_chS.gmd
 42113e79af84d51ef1fc3f2ea0bbcd9a12bfaf37f1475c287f6025d2c7e7d513  romfs/nativeNX/chT/arc/stage/map_com/m72_chT.arc
 96bdf06cb208dd81281ae2b8b0b2c92007ac8a73f36b05b4fb6e7c519d4a5f97  romfs/nativeNX/chT/arc/stage/mapUI/m72d/a00_ui_chT.arc
-46b26267bac57ef7693e103159eeab33f0317fc2b9fccbc817ef5c74a9719c0b  romfs/nativeNX/chT/arc/stage/mapUI/m72d/a01_ui_chT.arc
+c724afa65778338d1e46353eb16296db53aa236cfc1422115f3b9bc66606e9f0  romfs/nativeNX/chT/arc/stage/mapUI/m72d/a01_ui_chT.arc
 db81ab859ce0e35345da4be7f129e4a2879c45a21ef446d3724ffee6d5157286  romfs/nativeNX/chT/quest/questData/questData_11020013_chT.gmd
 42113e79af84d51ef1fc3f2ea0bbcd9a12bfaf37f1475c287f6025d2c7e7d513  romfs/nativeNX/eng/arc/stage/map_com/m72_eng.arc
 96bdf06cb208dd81281ae2b8b0b2c92007ac8a73f36b05b4fb6e7c519d4a5f97  romfs/nativeNX/eng/arc/stage/mapUI/m72d/a00_ui_eng.arc
-46b26267bac57ef7693e103159eeab33f0317fc2b9fccbc817ef5c74a9719c0b  romfs/nativeNX/eng/arc/stage/mapUI/m72d/a01_ui_eng.arc
+c724afa65778338d1e46353eb16296db53aa236cfc1422115f3b9bc66606e9f0  romfs/nativeNX/eng/arc/stage/mapUI/m72d/a01_ui_eng.arc
 3fc3424ba38cdc669da4ce4d4292147911312f75d843ed365db0e616919f604f  romfs/nativeNX/eng/quest/questData/questData_11020013_eng.gmd
 434f006b059770ff4619839ab8f7454a694195914091bbade5f7715633c6ce84  romfs/nativeNX/fre/arc/stage/map_com/m72_fre.arc
 c06b89c79b61075a88eb92cafc38c6654f2cfefa7748d2f6f36c82f37d4257ab  romfs/nativeNX/fre/arc/stage/mapUI/m72d/a00_ui_fre.arc
-290873f88efc315332cf1ae0efd87fa2b187cd385f68aa2f54edf00f69891ee2  romfs/nativeNX/fre/arc/stage/mapUI/m72d/a01_ui_fre.arc
+ce897929f67835363397b3ea8f38cdf8ef70751f1b07c256745cf8e4a4f2596e  romfs/nativeNX/fre/arc/stage/mapUI/m72d/a01_ui_fre.arc
 de9d20a8aa2bb6ea3f229c76723b83c67c827369a14e32bee79c2ac69ef07e8a  romfs/nativeNX/fre/quest/questData/questData_11020013_fre.gmd
 43472b885f971c99351839daade765f3a455028f85c2cc976469509531bb7308  romfs/nativeNX/ger/arc/stage/map_com/m72_ger.arc
 f5032b47a3b661996fb5767bc777dd91b8c55774dc34f27457cac0e691a0e393  romfs/nativeNX/ger/arc/stage/mapUI/m72d/a00_ui_ger.arc
-3ef18b870e7ca8b71e95df521c56aa0c981def02e38d5f3f97e7c96c9d5f7bcd  romfs/nativeNX/ger/arc/stage/mapUI/m72d/a01_ui_ger.arc
+f546e03e73d7f6e0b1cf62e05d3acde9aedccc5a458b5b97b52aea9a7698d649  romfs/nativeNX/ger/arc/stage/mapUI/m72d/a01_ui_ger.arc
 601fa41ac6e6707782f7cfe04ff0cd3da8d643f7cc9a9ff6abf1076a203ed63d  romfs/nativeNX/ger/quest/questData/questData_11020013_ger.gmd
 f6fc912a44e05cb1874bba7f4765accb9caa5a4c582e650ab7b253d8a70d648b  romfs/nativeNX/ita/arc/stage/map_com/m72_ita.arc
 f1f639ec0c102e045d401fb02a6435416b89c92fc6f5685765949cf243825701  romfs/nativeNX/ita/arc/stage/mapUI/m72d/a00_ui_ita.arc
-14a020aa1004b0f37318e55b74a8489cdd02fad2d8517d6bdecf4c526facb2b8  romfs/nativeNX/ita/arc/stage/mapUI/m72d/a01_ui_ita.arc
+bfa370b3040113a6db54bf16e21e52d7a51d650bd1057e6d07a4fb6a79cf5971  romfs/nativeNX/ita/arc/stage/mapUI/m72d/a01_ui_ita.arc
 a3e33dd5fed3978164d3045b13a2882ca82279fea98099cd2297916fba5602b5  romfs/nativeNX/ita/quest/questData/questData_11020013_ita.gmd
 c426359fc23e69ff9097f60f318f2497339bf557e86317aad48e235a4623f335  romfs/nativeNX/loc/arc/quest/q11020013.arc
 e81cfd09b06017fb8a14396a4411547c4c8879f8547c40edfaf8b3a65a1609ac  romfs/nativeNX/loc/arc/stage/map_com/m72.arc
@@ -156,7 +156,7 @@ e3297d53e553b0850b576195308eb66d105b6ba80f2c295496a424f254a677cf  romfs/nativeNX
 b9d5ac005df1508296d10cb9481f0b683db6bed8b35cd4c77cac970cb0d752de  romfs/nativeNX/sound/bgm/map/m72d/wav/m72a01d.opus
 3017bbc89b544c3ccd07e45f9600c1785bf14fa06abe22a62f7404eacdf350a9  romfs/nativeNX/spa/arc/stage/map_com/m72_spa.arc
 24c8640b59d9bc210ba79a4bc551303bbfc9fbddaec0c3e3b35c14771088f9e2  romfs/nativeNX/spa/arc/stage/mapUI/m72d/a00_ui_spa.arc
-fa9a5ea8c0403e268d299bde6cfd1186e00c188337b6aadc6c7cca02ed8f53e2  romfs/nativeNX/spa/arc/stage/mapUI/m72d/a01_ui_spa.arc
+a9f90c0ec5c4baf5cce1d9429e6adfa0d35d076cb7c19c51494712a8b52127ef  romfs/nativeNX/spa/arc/stage/mapUI/m72d/a01_ui_spa.arc
 dbe86ac24da384d9e5aafaa84f60ee44d74f5680bba3a05dc34c9f86836af328  romfs/nativeNX/spa/quest/questData/questData_11020013_spa.gmd
 f31a012a0bda8d60bb89c7ff467fec4884fde10de18740a291954a5f93f841ac  romfs/nativeNX/chS/quest/questData/questData_11000001_chS.gmd
 ddf0ae30111a1c49f3becdba4857e553865b7cd11c2f245acacc0d53c0e95b94  romfs/nativeNX/chS/quest/questData/questData_11000002_chS.gmd
@@ -188,28 +188,28 @@ af474539e91349b1a88cdaf10294e9e3885494867c871e227bcb73767c9aa7d1  romfs/nativeNX
 e98938e31e4c1b7ec1cfc5bccd155eb92f0caba45c9496bea283d9eb1940b921  romfs/nativeNX/arc/stage/m70d/a00.arc
 a7b09fb9c7c99707028af47f6c213abb2d3ae3ed62a2aacf3d65b3f01c817f38  romfs/nativeNX/arc/stage/m70d/a01.arc
 37399ece966470def005b0d907c7cf9e5ec7992460522a75cf887a6ec67347bf  romfs/nativeNX/arc/stage/m70d/m70d.arc
-065a28b0da3dcec86ebe9c0cf20002070fc2bd31c825c8960a2c07527d2b404d  romfs/nativeNX/chS/arc/stage/mapUI/m70d/a00_ui_chS.arc
+12b0d45b82af677cec26ba3c863b8a34c042af3ccb63458dc1ef6a691a98480c  romfs/nativeNX/chS/arc/stage/mapUI/m70d/a00_ui_chS.arc
 c482ec1de34b0f1d1349ccbe93142957def255d37da318dd2e9889ee4d370629  romfs/nativeNX/chS/arc/stage/mapUI/m70d/a01_ui_chS.arc
 f204575d39e47e77c56ea912a9779be35d920a82473cedb80b6c92d06de5fd00  romfs/nativeNX/chS/arc/stage/map_com/m70_chS.arc
-065a28b0da3dcec86ebe9c0cf20002070fc2bd31c825c8960a2c07527d2b404d  romfs/nativeNX/chT/arc/stage/mapUI/m70d/a00_ui_chT.arc
+12b0d45b82af677cec26ba3c863b8a34c042af3ccb63458dc1ef6a691a98480c  romfs/nativeNX/chT/arc/stage/mapUI/m70d/a00_ui_chT.arc
 c482ec1de34b0f1d1349ccbe93142957def255d37da318dd2e9889ee4d370629  romfs/nativeNX/chT/arc/stage/mapUI/m70d/a01_ui_chT.arc
 f204575d39e47e77c56ea912a9779be35d920a82473cedb80b6c92d06de5fd00  romfs/nativeNX/chT/arc/stage/map_com/m70_chT.arc
-065a28b0da3dcec86ebe9c0cf20002070fc2bd31c825c8960a2c07527d2b404d  romfs/nativeNX/eng/arc/stage/mapUI/m70d/a00_ui_eng.arc
+12b0d45b82af677cec26ba3c863b8a34c042af3ccb63458dc1ef6a691a98480c  romfs/nativeNX/eng/arc/stage/mapUI/m70d/a00_ui_eng.arc
 c482ec1de34b0f1d1349ccbe93142957def255d37da318dd2e9889ee4d370629  romfs/nativeNX/eng/arc/stage/mapUI/m70d/a01_ui_eng.arc
 f204575d39e47e77c56ea912a9779be35d920a82473cedb80b6c92d06de5fd00  romfs/nativeNX/eng/arc/stage/map_com/m70_eng.arc
-3a7854d56f305a6b0d422bf540b7b2374bc1f2e1a5dc0acf884c76883f1c662b  romfs/nativeNX/fre/arc/stage/mapUI/m70d/a00_ui_fre.arc
+c2f25019cb36a303bccbb65650cc2f531942d26059536c60dd450e5fae307073  romfs/nativeNX/fre/arc/stage/mapUI/m70d/a00_ui_fre.arc
 c589f55fbc8ba8e103b4720eac58e8b3ac36154aa883968dfd30e76eb42b6b43  romfs/nativeNX/fre/arc/stage/mapUI/m70d/a01_ui_fre.arc
 d3c0da227bc51440ff213124f0229b2812d0549fdfb0d5b297b9adb1d26bab82  romfs/nativeNX/fre/arc/stage/map_com/m70_fre.arc
-3f1fd473b7afd1024d9f7b0d9837bae3de243f6d5d25f37755ba5e50d282d348  romfs/nativeNX/ger/arc/stage/mapUI/m70d/a00_ui_ger.arc
+bac4ce82053b09d5fdff94ff1de897e2ef512b22de3ff0e070ed8a5317322f2e  romfs/nativeNX/ger/arc/stage/mapUI/m70d/a00_ui_ger.arc
 dc266dd4c91d04dbef695ef9039e93b29e3ee9c07c3e95a9f478868b98a87d0a  romfs/nativeNX/ger/arc/stage/mapUI/m70d/a01_ui_ger.arc
 63ef49d8bf7ffd17df18046b3342428b8a3acb5c771576b8d49b36c666848543  romfs/nativeNX/ger/arc/stage/map_com/m70_ger.arc
-b2dc622c1b1595d3d82f9a769c349e2734dc391f52263601ff8fc2bc8bfe8c4a  romfs/nativeNX/ita/arc/stage/mapUI/m70d/a00_ui_ita.arc
+97580f2cf4c96cdbe2783cc66a4d660a43fd60b18bf8d23d8362fd4cff7ecace  romfs/nativeNX/ita/arc/stage/mapUI/m70d/a00_ui_ita.arc
 8d2531bcebb5d751db970d5a111e670bd6e5b7ecff0f3a524986f3bfdf0c97a0  romfs/nativeNX/ita/arc/stage/mapUI/m70d/a01_ui_ita.arc
 c84aba8530fbb9385a5056bb3fab921fe89f86e9109dd7139f3aba25042a079b  romfs/nativeNX/ita/arc/stage/map_com/m70_ita.arc
 64f2fc37c67eaa9e97a689d4a94ec533ab7744041802c853d90b882ba8b445e0  romfs/nativeNX/loc/arc/stage/map_com/m70.arc
 d084ae73ba3a42982628cc2825f773226ec6b13fe2a0d8357c50e83d1eab86ba  romfs/nativeNX/sound/bgm/map/m70d/wav/m70a00d.opus
 0818eb0b22fa4777a5c789a49b251741d38e3c1d5dd2ea86ea761db911ed5e08  romfs/nativeNX/sound/bgm/map/m70d/wav/m70a01d.opus
-766704f0b44704e5aa789e5109929ce2dbeea3c71a66c7c9022ff34e0df0c3bb  romfs/nativeNX/spa/arc/stage/mapUI/m70d/a00_ui_spa.arc
+bfe3699ec47ea0b17ef50fbc4b29bf234adf7111ebb3dda992f58eacf360827f  romfs/nativeNX/spa/arc/stage/mapUI/m70d/a00_ui_spa.arc
 4b01a18c62b6540cbe413bb5d9a748afa0ea7358a7585697edf2382a2e893d91  romfs/nativeNX/spa/arc/stage/mapUI/m70d/a01_ui_spa.arc
 05f649620f55a48e9158d9aadc9f4d413d60791ec1fc2a7ed678f033d8171e89  romfs/nativeNX/spa/arc/stage/map_com/m70_spa.arc
 ca53c5d8ea25893089ae9ebd4f618860bb385e9c65778efb1852cc4971a954bf  romfs/nativeNX/loc/quest/questLink/questLink_11000001.qdl
@@ -443,10 +443,10 @@ a3e2d1aaddf85678487330ce925ce9010af8230df53ba246d8e4626b5d6cce4e  romfs/nativeNX
 9753ca1c86bf04ca796a98a265a1cc64ac860aeed1b70be61e9719e773005004  romfs/nativeNX/chS/arc/stage/mapUI/m77d/a00_ui_chS.arc
 90151eb7afb623ec1e86f1032c2bccbcd1caf4d4a1925ad1850784868912c5cf  romfs/nativeNX/chS/arc/stage/mapUI/m77d/a01_ui_chS.arc
 636b5120e95cdf97217bbf367ab75b026d8cb941c6b01f760cb7b7a561d50906  romfs/nativeNX/chS/arc/stage/mapUI/m78d/a00_ui_chS.arc
-14f015f022cc3d72243f5792b8408a849a912c6b16ebca9d8ed164d9289b3350  romfs/nativeNX/chS/arc/stage/mapUI/m78d/a01_ui_chS.arc
+5bab1d2516d2d0d027abd933cb6d1b81437339cf487b27bf3f74b22dfd67af2c  romfs/nativeNX/chS/arc/stage/mapUI/m78d/a01_ui_chS.arc
 511f1c1f047787573d36b7a6fa59237835e6a0cf942584e6e1c4c15f55c2b03d  romfs/nativeNX/chS/arc/stage/mapUI/m79d/a00_ui_chS.arc
-98855d78ae3804ca696cdc7ad3bd6e5191ab6a93bb6e732cb6222e37d74ecc12  romfs/nativeNX/chS/arc/stage/mapUI/m79d/a01_ui_chS.arc
-7c782684531132c1b65944365c0c64aa9718599399915737503691bcec3c453f  romfs/nativeNX/chS/arc/stage/mapUI/m80d/a00_ui_chS.arc
+64e84e5bb14155df6ed3fe754d024cdecc4fe21d634af1bce6dadb4fb540bc31  romfs/nativeNX/chS/arc/stage/mapUI/m79d/a01_ui_chS.arc
+b1aaeaec9997a03e71a9e672b829816973daa81df1ce555ee56bfe20388cb08b  romfs/nativeNX/chS/arc/stage/mapUI/m80d/a00_ui_chS.arc
 185531ca8fc6c9dfb76f883afc4422f006ad9e472f4132be4bac4bb1e5251059  romfs/nativeNX/chS/arc/stage/mapUI/m80d/a01_ui_chS.arc
 f9d539583b7a63d76e16352072184f88ea215c9c87a4cc5c3d844eab68b06767  romfs/nativeNX/chS/arc/stage/mapUI/m80d/a02_ui_chS.arc
 bf6bd06e07fea84e0a6e62594e659449f8c7b4e79a8985e83bb83252fe484daa  romfs/nativeNX/chS/arc/stage/mapUI/m80d/a03_ui_chS.arc
@@ -471,10 +471,10 @@ f5353bbda36cb016a0f58e9e25eb6f4a8ade46606eb39fb178cd26bcaa30167d  romfs/nativeNX
 9753ca1c86bf04ca796a98a265a1cc64ac860aeed1b70be61e9719e773005004  romfs/nativeNX/chT/arc/stage/mapUI/m77d/a00_ui_chT.arc
 90151eb7afb623ec1e86f1032c2bccbcd1caf4d4a1925ad1850784868912c5cf  romfs/nativeNX/chT/arc/stage/mapUI/m77d/a01_ui_chT.arc
 636b5120e95cdf97217bbf367ab75b026d8cb941c6b01f760cb7b7a561d50906  romfs/nativeNX/chT/arc/stage/mapUI/m78d/a00_ui_chT.arc
-14f015f022cc3d72243f5792b8408a849a912c6b16ebca9d8ed164d9289b3350  romfs/nativeNX/chT/arc/stage/mapUI/m78d/a01_ui_chT.arc
+5bab1d2516d2d0d027abd933cb6d1b81437339cf487b27bf3f74b22dfd67af2c  romfs/nativeNX/chT/arc/stage/mapUI/m78d/a01_ui_chT.arc
 511f1c1f047787573d36b7a6fa59237835e6a0cf942584e6e1c4c15f55c2b03d  romfs/nativeNX/chT/arc/stage/mapUI/m79d/a00_ui_chT.arc
-98855d78ae3804ca696cdc7ad3bd6e5191ab6a93bb6e732cb6222e37d74ecc12  romfs/nativeNX/chT/arc/stage/mapUI/m79d/a01_ui_chT.arc
-7c782684531132c1b65944365c0c64aa9718599399915737503691bcec3c453f  romfs/nativeNX/chT/arc/stage/mapUI/m80d/a00_ui_chT.arc
+64e84e5bb14155df6ed3fe754d024cdecc4fe21d634af1bce6dadb4fb540bc31  romfs/nativeNX/chT/arc/stage/mapUI/m79d/a01_ui_chT.arc
+b1aaeaec9997a03e71a9e672b829816973daa81df1ce555ee56bfe20388cb08b  romfs/nativeNX/chT/arc/stage/mapUI/m80d/a00_ui_chT.arc
 185531ca8fc6c9dfb76f883afc4422f006ad9e472f4132be4bac4bb1e5251059  romfs/nativeNX/chT/arc/stage/mapUI/m80d/a01_ui_chT.arc
 f9d539583b7a63d76e16352072184f88ea215c9c87a4cc5c3d844eab68b06767  romfs/nativeNX/chT/arc/stage/mapUI/m80d/a02_ui_chT.arc
 bf6bd06e07fea84e0a6e62594e659449f8c7b4e79a8985e83bb83252fe484daa  romfs/nativeNX/chT/arc/stage/mapUI/m80d/a03_ui_chT.arc
@@ -503,10 +503,10 @@ af1e4f8333ec0e1db8b57f0a8c1eead1c26e107f8beb64acc37af9e97bc22d43  romfs/nativeNX
 9753ca1c86bf04ca796a98a265a1cc64ac860aeed1b70be61e9719e773005004  romfs/nativeNX/eng/arc/stage/mapUI/m77d/a00_ui_eng.arc
 90151eb7afb623ec1e86f1032c2bccbcd1caf4d4a1925ad1850784868912c5cf  romfs/nativeNX/eng/arc/stage/mapUI/m77d/a01_ui_eng.arc
 636b5120e95cdf97217bbf367ab75b026d8cb941c6b01f760cb7b7a561d50906  romfs/nativeNX/eng/arc/stage/mapUI/m78d/a00_ui_eng.arc
-14f015f022cc3d72243f5792b8408a849a912c6b16ebca9d8ed164d9289b3350  romfs/nativeNX/eng/arc/stage/mapUI/m78d/a01_ui_eng.arc
+5bab1d2516d2d0d027abd933cb6d1b81437339cf487b27bf3f74b22dfd67af2c  romfs/nativeNX/eng/arc/stage/mapUI/m78d/a01_ui_eng.arc
 511f1c1f047787573d36b7a6fa59237835e6a0cf942584e6e1c4c15f55c2b03d  romfs/nativeNX/eng/arc/stage/mapUI/m79d/a00_ui_eng.arc
-98855d78ae3804ca696cdc7ad3bd6e5191ab6a93bb6e732cb6222e37d74ecc12  romfs/nativeNX/eng/arc/stage/mapUI/m79d/a01_ui_eng.arc
-7c782684531132c1b65944365c0c64aa9718599399915737503691bcec3c453f  romfs/nativeNX/eng/arc/stage/mapUI/m80d/a00_ui_eng.arc
+64e84e5bb14155df6ed3fe754d024cdecc4fe21d634af1bce6dadb4fb540bc31  romfs/nativeNX/eng/arc/stage/mapUI/m79d/a01_ui_eng.arc
+b1aaeaec9997a03e71a9e672b829816973daa81df1ce555ee56bfe20388cb08b  romfs/nativeNX/eng/arc/stage/mapUI/m80d/a00_ui_eng.arc
 185531ca8fc6c9dfb76f883afc4422f006ad9e472f4132be4bac4bb1e5251059  romfs/nativeNX/eng/arc/stage/mapUI/m80d/a01_ui_eng.arc
 f9d539583b7a63d76e16352072184f88ea215c9c87a4cc5c3d844eab68b06767  romfs/nativeNX/eng/arc/stage/mapUI/m80d/a02_ui_eng.arc
 bf6bd06e07fea84e0a6e62594e659449f8c7b4e79a8985e83bb83252fe484daa  romfs/nativeNX/eng/arc/stage/mapUI/m80d/a03_ui_eng.arc
@@ -531,10 +531,10 @@ fa3a1ade3de878e3cd3fd29a2a9ac303ebadbefdb7f6f8997061d7f04f6883fb  romfs/nativeNX
 ae77a853db2432ff81c907fd7805bd4fbbe3204a5cd55195934da4b9d38d2b36  romfs/nativeNX/fre/arc/stage/mapUI/m77d/a00_ui_fre.arc
 f89e8da0a36d7eccfa80cf87f0b6d569f184bf389cd470caf91a7734ac8eff91  romfs/nativeNX/fre/arc/stage/mapUI/m77d/a01_ui_fre.arc
 a7b97ebad9545ee7bbd2fb3e900495ebf7717c659b5633cb7dd9ec41d8311c91  romfs/nativeNX/fre/arc/stage/mapUI/m78d/a00_ui_fre.arc
-ba72f87923d12451cfcddf43d837232aa1c097f2c58040c38eee84c2445d93de  romfs/nativeNX/fre/arc/stage/mapUI/m78d/a01_ui_fre.arc
+641248fdfebd221db3eeae3c7e0cb7dd9b68ff761444fa724124ccb95bf62f03  romfs/nativeNX/fre/arc/stage/mapUI/m78d/a01_ui_fre.arc
 ef80751e387bdd397b74941fe5124179329f0ad14303eeedc8b3834b5aeec464  romfs/nativeNX/fre/arc/stage/mapUI/m79d/a00_ui_fre.arc
-b9a4a66610e120776723c2ad433e9978a0ae6d5e6ca118cfe7af3d295c03e74c  romfs/nativeNX/fre/arc/stage/mapUI/m79d/a01_ui_fre.arc
-5ab7d17835d2e2335358eae6f3082e3a777424bc2281740cbd12e4fc54cefe63  romfs/nativeNX/fre/arc/stage/mapUI/m80d/a00_ui_fre.arc
+02c6116138cffb1d246f6b91640285862ffcfdc89b21b019fc8699ecbe6691a8  romfs/nativeNX/fre/arc/stage/mapUI/m79d/a01_ui_fre.arc
+8d5e43d2d572ae208499082169f0b6f1a74321c61a8c53ed68132316c9c6a88c  romfs/nativeNX/fre/arc/stage/mapUI/m80d/a00_ui_fre.arc
 a2b2c27a987fa6b93bd9a2d12b16c314a0eeb9156d31a62a14a99440536037d4  romfs/nativeNX/fre/arc/stage/mapUI/m80d/a01_ui_fre.arc
 f9ca2b28f269576bf64657ee4c5d18dfdd3bb165e38c2982643c5a682e5743a6  romfs/nativeNX/fre/arc/stage/mapUI/m80d/a02_ui_fre.arc
 54430903d8706ccd8621a0d4cedcb5814d5d17b1be32814e319ec6cd6b198cc6  romfs/nativeNX/fre/arc/stage/mapUI/m80d/a03_ui_fre.arc
@@ -559,10 +559,10 @@ c771e80adb471f643d97d2d76a65b698b125c8f487be359dd9c816832dfdf1c9  romfs/nativeNX
 123b31c07614b6d844d1507292331834dfc9c7c9d679a0deb8a790581975c89b  romfs/nativeNX/ger/arc/stage/mapUI/m77d/a00_ui_ger.arc
 746ff6bffa66ebee273de89e0aa480da3fc4d1bc7e64cce48f75bd9e4b94f0e1  romfs/nativeNX/ger/arc/stage/mapUI/m77d/a01_ui_ger.arc
 665e12a9a24bef8e8761150f308dd6b8764a51cb4f77930f57297f076f0a5da5  romfs/nativeNX/ger/arc/stage/mapUI/m78d/a00_ui_ger.arc
-e8c3b5643a677a0d2b6c26300022c7b68230db9dc616448b944270df3c21a4b5  romfs/nativeNX/ger/arc/stage/mapUI/m78d/a01_ui_ger.arc
+d498f675a748b0b5568dab2be1a632cdc27918e228ee6906fefc3bc5fe35e3b4  romfs/nativeNX/ger/arc/stage/mapUI/m78d/a01_ui_ger.arc
 2cf00de320e7eb94a924e36ffcfba985f6973d2239d2b66ecc996eb52a407eb4  romfs/nativeNX/ger/arc/stage/mapUI/m79d/a00_ui_ger.arc
-f9530044d22a5b56980aeae5dee0b80705143acfd26d2fcaad63ac81060add36  romfs/nativeNX/ger/arc/stage/mapUI/m79d/a01_ui_ger.arc
-146b949fc1c321f149a68b23ad8852ba4b23e968ca9ffdc26e261e8a8c4fcb52  romfs/nativeNX/ger/arc/stage/mapUI/m80d/a00_ui_ger.arc
+33feacff040852db106691496d011659dc7d0235f707686dbf14d9543ea7054d  romfs/nativeNX/ger/arc/stage/mapUI/m79d/a01_ui_ger.arc
+16b7d719311a7b2c4e1f5d99ee88f6377cabfca01586d2aaf4adc28599f36476  romfs/nativeNX/ger/arc/stage/mapUI/m80d/a00_ui_ger.arc
 fec3d325c64688757eaabd1d0ae26b879641994c1b527812325a3385afc7e397  romfs/nativeNX/ger/arc/stage/mapUI/m80d/a01_ui_ger.arc
 77d9891d3b512e0ce5953f09a9edd4e0f1f2fa52efea6242c4ee3a55fe6fab81  romfs/nativeNX/ger/arc/stage/mapUI/m80d/a02_ui_ger.arc
 63263fdd89759e32f99994431325dbdea1ecfd043b1d3159fa10974123ecde6a  romfs/nativeNX/ger/arc/stage/mapUI/m80d/a03_ui_ger.arc
@@ -587,10 +587,10 @@ e6e1e6be38de1ea6b42d9bdaabfcdf8e306f61bc928be59bd9e336f9c594427d  romfs/nativeNX
 ecbcabcae0a6bd679a7f9c72d808afd3b592d8a0c41fd5e2eb1981b0aaa01f52  romfs/nativeNX/ita/arc/stage/mapUI/m77d/a00_ui_ita.arc
 358378c0baa9f7a2ae734f6f88b67d1ce8e15901bc5e28a646ce9961a626b8bc  romfs/nativeNX/ita/arc/stage/mapUI/m77d/a01_ui_ita.arc
 e1831207085fecbfcbd8fcaf2d4ae2205a96113c6ae7eaa7ff0c9c282dcb5049  romfs/nativeNX/ita/arc/stage/mapUI/m78d/a00_ui_ita.arc
-3df357a5d155008344b174e6691085cb3b00ae0a06d6eecef70545a4b98bf995  romfs/nativeNX/ita/arc/stage/mapUI/m78d/a01_ui_ita.arc
+23439a3399881f4d12a62e7e30cc5be7e79a9fce3b30607bed7931129ee6ce51  romfs/nativeNX/ita/arc/stage/mapUI/m78d/a01_ui_ita.arc
 69eaf7c53041c0391964944dff9360822aac9d10fb12fc159022ef7ccefc8352  romfs/nativeNX/ita/arc/stage/mapUI/m79d/a00_ui_ita.arc
-b63f8577993a63d779c8a4879ae73f834e22a0cbf3e2c398ccf2dcc33278f948  romfs/nativeNX/ita/arc/stage/mapUI/m79d/a01_ui_ita.arc
-d6b51696df4107887e0a825fd1c4530695569a1b95f6d2aceb7aa27bf3c41946  romfs/nativeNX/ita/arc/stage/mapUI/m80d/a00_ui_ita.arc
+fe180103fea36158dfaad6103c79d2b6779818c66981649e536745d430fa8d00  romfs/nativeNX/ita/arc/stage/mapUI/m79d/a01_ui_ita.arc
+120fa3b6f3b652b3347d814310ad1db88028116eb9ec0cc68fbcf844665a0ea7  romfs/nativeNX/ita/arc/stage/mapUI/m80d/a00_ui_ita.arc
 37fe137ee780bdae1ef99e98cc06afc3aa8e1d823899861929404c61c2fbab6a  romfs/nativeNX/ita/arc/stage/mapUI/m80d/a01_ui_ita.arc
 4c113cd0b6a27a65696cb5f80d82cad945d1dbc3f38a5f2f3ddb788da00ee2ba  romfs/nativeNX/ita/arc/stage/mapUI/m80d/a02_ui_ita.arc
 179f957a90bef1bee1d10b11e0d451aeb85f6eeb201f2d5ce737bc547840ce99  romfs/nativeNX/ita/arc/stage/mapUI/m80d/a03_ui_ita.arc
@@ -692,10 +692,10 @@ e882c38188fde8608ac8c6c069431cdf83bdb5b020a219ea1241c16fd472cf8d  romfs/nativeNX
 4b584d254d13ff8ceb2eb5a20332bcda6b2767e0b6e2f7963e548660141f4874  romfs/nativeNX/spa/arc/stage/mapUI/m77d/a00_ui_spa.arc
 f2a9875754fd08fb8e2c9f07aafb27e1ed792f3d3ccad698a7770b9c6563f03a  romfs/nativeNX/spa/arc/stage/mapUI/m77d/a01_ui_spa.arc
 ea2c78a01fc8784b3f25470a86fadb8b5dbf91d7dabbebc772ecdbc3d89cd389  romfs/nativeNX/spa/arc/stage/mapUI/m78d/a00_ui_spa.arc
-9e717621ec1bbd438beeb7b79a9dac4abdbb811f96fda878234366ceb2260253  romfs/nativeNX/spa/arc/stage/mapUI/m78d/a01_ui_spa.arc
+014e89140038264327727d51cd5a82053dcf89aa88f521e8b3f299578017f638  romfs/nativeNX/spa/arc/stage/mapUI/m78d/a01_ui_spa.arc
 28ca5eacbbeab3b0e588c74091dd2e2febd20ebb0242eab859167cb1869492a0  romfs/nativeNX/spa/arc/stage/mapUI/m79d/a00_ui_spa.arc
-42d06b00ae8081ba25153eba176bba20e085d3032050491527c49fd9e049cf9e  romfs/nativeNX/spa/arc/stage/mapUI/m79d/a01_ui_spa.arc
-abd597814772ab0dfc4f3f24017a3f3c1de130cd7b45c081458334424a813174  romfs/nativeNX/spa/arc/stage/mapUI/m80d/a00_ui_spa.arc
+0d7acdbd398807d1619f035bcb3c4d8ae266ed117e4d110e4c36999542841a74  romfs/nativeNX/spa/arc/stage/mapUI/m79d/a01_ui_spa.arc
+1ae19182573ba927e46d72de9c19ce17dcfa3866c66187ddfe9cd66edb15aff8  romfs/nativeNX/spa/arc/stage/mapUI/m80d/a00_ui_spa.arc
 c2d1298fb1a27c4262e97c1ed4c098fc6a037bc464127a1c8319815c7dd1ebda  romfs/nativeNX/spa/arc/stage/mapUI/m80d/a01_ui_spa.arc
 55ec877b5988f615ad0265f09cd1010546d00d4d7c65d48f8c204f31f2d44764  romfs/nativeNX/spa/arc/stage/mapUI/m80d/a02_ui_spa.arc
 e6736fa8540f239462785cab451fc4ac989d3dd55bab7bb648bad989e876613e  romfs/nativeNX/spa/arc/stage/mapUI/m80d/a03_ui_spa.arc
@@ -744,3 +744,17 @@ ba77005858c264033548eff369709e2ee759abc24b22ad2831209a4acf6e4a56  romfs/nativeNX
 #old 38018d73bb70cfbc379fc35cc9281331c64cc0b72d9dc3b492f7a57025566b7e  romfs/nativeNX/plugins/em111_voljang.nro
 #old 3386e50b1ef28d51d0d75941b3f017a844a3e5e8dc2f7d5f7f663b1c4b2eaadc  romfs/nativeNX/plugins/long_sword_extreme.nro
 #old 3338575bce7ae1ebce050a2a425221adc492274892a3cc06492f200f3e2bf24d  romfs/nativeNX/arc/stage/m72d/m72d.arc
+#old 065a28b0da3dcec86ebe9c0cf20002070fc2bd31c825c8960a2c07527d2b404d  romfs/nativeNX/chS/arc/stage/mapUI/m70d/a00_ui_chS.arc
+#old 46b26267bac57ef7693e103159eeab33f0317fc2b9fccbc817ef5c74a9719c0b  romfs/nativeNX/chS/arc/stage/mapUI/m72d/a01_ui_chS.arc
+#old 065a28b0da3dcec86ebe9c0cf20002070fc2bd31c825c8960a2c07527d2b404d  romfs/nativeNX/chT/arc/stage/mapUI/m70d/a00_ui_chT.arc
+#old 46b26267bac57ef7693e103159eeab33f0317fc2b9fccbc817ef5c74a9719c0b  romfs/nativeNX/chT/arc/stage/mapUI/m72d/a01_ui_chT.arc
+#old 065a28b0da3dcec86ebe9c0cf20002070fc2bd31c825c8960a2c07527d2b404d  romfs/nativeNX/eng/arc/stage/mapUI/m70d/a00_ui_eng.arc
+#old 46b26267bac57ef7693e103159eeab33f0317fc2b9fccbc817ef5c74a9719c0b  romfs/nativeNX/eng/arc/stage/mapUI/m72d/a01_ui_eng.arc
+#old 3a7854d56f305a6b0d422bf540b7b2374bc1f2e1a5dc0acf884c76883f1c662b  romfs/nativeNX/fre/arc/stage/mapUI/m70d/a00_ui_fre.arc
+#old 290873f88efc315332cf1ae0efd87fa2b187cd385f68aa2f54edf00f69891ee2  romfs/nativeNX/fre/arc/stage/mapUI/m72d/a01_ui_fre.arc
+#old 3f1fd473b7afd1024d9f7b0d9837bae3de243f6d5d25f37755ba5e50d282d348  romfs/nativeNX/ger/arc/stage/mapUI/m70d/a00_ui_ger.arc
+#old 3ef18b870e7ca8b71e95df521c56aa0c981def02e38d5f3f97e7c96c9d5f7bcd  romfs/nativeNX/ger/arc/stage/mapUI/m72d/a01_ui_ger.arc
+#old b2dc622c1b1595d3d82f9a769c349e2734dc391f52263601ff8fc2bc8bfe8c4a  romfs/nativeNX/ita/arc/stage/mapUI/m70d/a00_ui_ita.arc
+#old 14a020aa1004b0f37318e55b74a8489cdd02fad2d8517d6bdecf4c526facb2b8  romfs/nativeNX/ita/arc/stage/mapUI/m72d/a01_ui_ita.arc
+#old 766704f0b44704e5aa789e5109929ce2dbeea3c71a66c7c9022ff34e0df0c3bb  romfs/nativeNX/spa/arc/stage/mapUI/m70d/a00_ui_spa.arc
+#old fa9a5ea8c0403e268d299bde6cfd1186e00c188337b6aadc6c7cca02ed8f53e2  romfs/nativeNX/spa/arc/stage/mapUI/m72d/a01_ui_spa.arc
