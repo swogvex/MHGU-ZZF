@@ -339,6 +339,12 @@ range = [70, 73]
 source = "mhgu-mods bb7437a: sdk::stage takes maps 28..99 and its own is 70, Ancient Ruins, which ZZF makes too; ZZF's are 71, Fortress Ruins, 72, the volcanic arena, and 73, Great Forest Peak (sdk/zzf.patch, plugins/frontier-maps)"
 
 [[taken]]
+space = "stage_folder"
+by = "ZZF"
+range = [77, 80]
+source = "77, Bamboo Forest, 78, Highlands, 79, Polar Sea, and 80, Fort, the numbers the 0.8.0 pack uses for the same places (sdk/zzf.patch, plugins/frontier-maps)"
+
+[[taken]]
 space = "ui_icon"
 by = "GU"
 range = [0, 195]
