@@ -18,5 +18,9 @@
   {
     "archive": "ina_accel",
     "parts": [{ "name": "weapon\\inagami\\accel", "file": "ina_accel.glb", "kind": "accel-axe", "glow": [1] }]
+  },
+  {
+    "archive": "hyu_accel",
+    "parts": [{ "name": "weapon\\hyujikiki\\accel", "file": "hyu_accel.glb", "kind": "accel-axe", "glow": [1] }]
   }
 ]

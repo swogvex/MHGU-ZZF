@@ -53,7 +53,7 @@ def test_every_weapon_has_its_own_id_and_text_in_every_language() -> None:
     magnet_spikes = [50300 + model for model in (2, 3, 5, 8, 19, 26, 37, 38, 39)]
     # game classes: 10000 + Frontier's number (Heavy Bowgun, Dual Blades, Long Sword, Horn, Axe)
     voljang = [13530, 24735, 24741, 24750, 24756]
-    own = [*range(50400, 50407)]  # ZZF's numbers: an Accel Axe per monster, two of Doragyurosu's
+    own = [*range(50400, 50408)]  # ZZF's numbers: an Accel Axe per monster, two of Doragyurosu's
     doragyurosu = [
         *(10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917),
         *(14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300, 24690),
@@ -194,7 +194,7 @@ def test_varusaburosu_weapons_climb_the_three_ranks() -> None:
 
 NEW_WEAPONS = {  # monster: how many weapons
     "inagami": 19,
-    "hyujikiki": 10,
+    "hyujikiki": 11,
     "toa_tesukatora": 4,
     "keoaruboru": 4,
 }
