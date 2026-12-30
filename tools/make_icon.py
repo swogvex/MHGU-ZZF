@@ -4,6 +4,7 @@ usage: python make_icon.py <picture> assets/monsters/<monster>.png
 
 Any size: the picture is cut to what it shows, its black background becomes transparent (a dark
 outline stays around the drawing) and it is saved at 256 x 256, without the picture's metadata.
+The README's card, the icon over its name, is written too, in assets/readme/cards/.
 tools/build_plugin.py turns that file into the game's texture with tex_rgba.
 """
 
@@ -13,7 +14,7 @@ from pathlib import Path
 
 import numpy as np
 from make_title import block_height, swizzle
-from PIL import Image, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 SIZE = 256
 GAME_SIZE = 128  # as the game's own monster icons
@@ -21,6 +22,9 @@ BLACK = 40  # shortcut: only black backgrounds, other colours need their own key
 OPAQUE = 255
 OUTLINE = 90  # the outline is 1/90 of the picture
 RGBA8 = 0x07  # MHGU TEX format byte
+CARDS = Path(__file__).resolve().parent.parent / "assets" / "readme" / "cards"
+CARD = (282, 330)  # shown at a third, 94 x 110: three fit in a row on a phone
+CARD_FONT = "seguisb.ttf"  # shortcut: Segoe UI, so cards are made on Windows
 
 
 def icon(picture: Image.Image) -> Image.Image:
@@ -42,6 +46,18 @@ def icon(picture: Image.Image) -> Image.Image:
     return square.resize((SIZE, SIZE), Image.Resampling.LANCZOS)
 
 
+def card(picture: Image.Image, name: str) -> Image.Image:
+    """The icon over its name, on its own background: it reads on a light and on a dark page."""
+    image = Image.new("RGBA", CARD)
+    draw = ImageDraw.Draw(image)
+    draw.rounded_rectangle((1, 1, CARD[0] - 2, CARD[1] - 2), 24, "#151b23", "#3d444d", 3)
+    drawing = picture.resize((222, 222), Image.Resampling.LANCZOS)
+    image.alpha_composite(drawing, ((CARD[0] - 222) // 2, 21))
+    font = ImageFont.truetype(CARD_FONT, 34)
+    draw.text((CARD[0] // 2, 282), name, "#e6edf3", font, "mm")
+    return image
+
+
 def tex_rgba(picture: Image.Image) -> bytes:
     """MHGU TEX: GAME_SIZE x GAME_SIZE, RGBA8, one mip."""
     size = (GAME_SIZE, GAME_SIZE)
@@ -60,7 +76,10 @@ def main() -> int:
         print(__doc__)
         return 2
     with Image.open(source) as picture:
-        icon(picture).save(target, optimize=True)
+        drawing = icon(picture)
+    drawing.save(target, optimize=True)
+    CARDS.mkdir(exist_ok=True)
+    card(drawing, target.stem.replace("_", " ").title()).save(CARDS / target.name, optimize=True)
     print(f"{target}: {target.stat().st_size} bytes")
     return 0
 
