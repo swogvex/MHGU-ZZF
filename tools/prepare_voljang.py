@@ -224,13 +224,14 @@ def pack(files: dict[str, tuple[int, bytes]]) -> bytes:
     return head.ljust(start, b"\0") + bytes(body)
 
 
-def reward_breaks(data: bytes) -> bytes:
+def reward_breaks(data: bytes, breaks: dict[tuple[int, int], int]) -> bytes:
+    """The parts table with the reward slot of each part and its hits."""
     rows = [ROWS + 4 * i for i in range(data[8])] if data[:4] == b"DTP\0" else []
-    if {(data[at], data[at + 1]) for at in rows} != set(BREAKS):
-        raise ValueError("not Voljang's parts table")
+    if {(data[at], data[at + 1]) for at in rows} != set(breaks):
+        raise ValueError("not the parts table of Voljang or Inagami")
     out = bytearray(data)
     for at in rows:
-        out[at + 3] = BREAKS[data[at], data[at + 1]]
+        out[at + 3] = breaks[data[at], data[at + 1]]
     return bytes(out)
 
 
@@ -242,6 +243,8 @@ def quest_text(data: bytes, text: dict[str, str]) -> bytes:
         raise ValueError("not a quest text")
     fields[0], fields[1], fields[4] = text["title"], text["client"], text["objective"]
     fields[2] = text["description"].replace("\n", "\r\n")
+    if "failure" in text:  # else the game's own line stays
+        fields[5] = text["failure"].replace("\n", "\r\n")
     body = "\0".join(fields).encode("utf-8")
     out = bytearray(data[:start]) + body
     struct.pack_into("<I", out, 32, len(body))
@@ -487,7 +490,7 @@ def stony(texture: bytes) -> bytes:
 
 def change(name: str, kind: int, data: bytes) -> bytes:
     if kind == PARTS and not any(x in name for x in HAVE_SLOTS):
-        return reward_breaks(data)
+        return reward_breaks(data, BREAKS)
     if kind == TEXTURE:
         if name == ROCK:
             data = stony(data)

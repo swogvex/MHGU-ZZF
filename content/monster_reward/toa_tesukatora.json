@@ -1,0 +1,137 @@
+{
+  "rewards": [
+    {
+      "species": 150,
+      "rank": 1,
+      "groups": [
+        {
+          "condition": "part_break_1",
+          "entries": [
+            {
+              "item": 32827,
+              "quantity": 2,
+              "weight": 60
+            },
+            {
+              "item": 32826,
+              "quantity": 1,
+              "weight": 40
+            }
+          ]
+        },
+        {
+          "condition": "part_break_2",
+          "entries": [
+            {
+              "item": 32828,
+              "quantity": 2,
+              "weight": 60
+            },
+            {
+              "item": 32826,
+              "quantity": 1,
+              "weight": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "species": 150,
+      "rank": 2,
+      "groups": [
+        {
+          "condition": "part_break_1",
+          "entries": [
+            {
+              "item": 32830,
+              "quantity": 1,
+              "weight": 78
+            },
+            {
+              "item": 50012,
+              "quantity": 1,
+              "weight": 18
+            },
+            {
+              "item": 32829,
+              "quantity": 1,
+              "weight": 4
+            }
+          ]
+        },
+        {
+          "condition": "part_break_2",
+          "entries": [
+            {
+              "item": 32831,
+              "quantity": 1,
+              "weight": 78
+            },
+            {
+              "item": 50012,
+              "quantity": 1,
+              "weight": 19
+            },
+            {
+              "item": 32829,
+              "quantity": 1,
+              "weight": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "species": 150,
+      "rank": 4,
+      "groups": [
+        {
+          "condition": "part_break_1",
+          "entries": [
+            {
+              "item": 29664,
+              "quantity": 1,
+              "weight": 78
+            },
+            {
+              "item": 29661,
+              "quantity": 1,
+              "weight": 16
+            },
+            {
+              "item": 29662,
+              "quantity": 1,
+              "weight": 4
+            },
+            {
+              "item": 29663,
+              "quantity": 1,
+              "weight": 2
+            }
+          ]
+        },
+        {
+          "condition": "part_break_2",
+          "entries": [
+            {
+              "item": 29665,
+              "quantity": 1,
+              "weight": 80
+            },
+            {
+              "item": 29660,
+              "quantity": 1,
+              "weight": 10
+            },
+            {
+              "item": 29661,
+              "quantity": 1,
+              "weight": 10
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

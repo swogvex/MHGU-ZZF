@@ -389,7 +389,17 @@ def test_hanging_armour_has_the_same_pieces_in_the_converter_and_the_tables() ->
     assert hangs == chains
 
 
-@pytest.mark.parametrize(("monster", "parts"), [("doragyurosu", "12345"), ("varusaburosu", "1")])
+@pytest.mark.parametrize(
+    ("monster", "parts"),
+    [
+        ("doragyurosu", "12345"),
+        ("varusaburosu", "1"),
+        ("inagami", "123"),
+        ("hyujikiki", "e123"),  # e: "capture"
+        ("toa_tesukatora", "12"),
+        ("keoaruboru", "123"),
+    ],
+)
 def test_breaks_pay_the_materials_of_each_rank(monster: str, parts: str) -> None:
     def table(name: str) -> Any:
         return json.loads((CONTENT / name / f"{monster}.json").read_text(encoding="utf-8"))
@@ -483,6 +493,22 @@ def test_materials_fit_the_game(monster: str, numbers: list[int], ranks: tuple[i
                 assert len(rows) <= lines, value
                 limit = chinese if language[:2] == "ch" else latin
                 assert all(0 < len(row) <= limit for row in rows), value
+
+
+@pytest.mark.parametrize("monster", ["inagami", "hyujikiki", "toa_tesukatora", "keoaruboru"])
+def test_quests_of_the_four_monsters_fit_the_game(monster: str) -> None:
+    def table(name: str) -> Any:
+        return json.loads((CONTENT / name / f"{monster}.json").read_text(encoding="utf-8"))
+
+    stars = [quest["star"] for quest in table("quest")["quests"]]
+    assert stars[:2] == [3, 7] and set(stars[2:]) <= {13, 14}
+    for texts in table("quest_text").values():
+        assert set(texts) == ITEM_LANGUAGES
+        for language, text in texts.items():
+            rows = text["description"].split("\n")
+            assert len(rows) <= MAX_QUEST_LINES and all(
+                len(x) <= (17 if language[:2] == "ch" else 40) for x in rows
+            )
 
 
 def test_voljang_quests_and_rewards_fit_the_game() -> None:

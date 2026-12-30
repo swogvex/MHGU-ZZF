@@ -1,0 +1,134 @@
+{
+  "11020018": {
+    "eng": {
+      "title": "A Yawn in the Bamboo",
+      "client": "Sleepy Basket Weaver",
+      "objective": "Slay an Inagami",
+      "description": "I went to the Bamboo Forest to cut\ncanes for my baskets and woke up three\ndays later. A lantern swayed in front\nof my nose, and at the other end of it\nwas an Inagami! Slay it, hunter, but\ndon't look at its tail for too long."
+    },
+    "fre": {
+      "title": "Un bâillement au bois",
+      "client": "Vannière endormie",
+      "objective": "Tuer 1 Inagami",
+      "description": "J'étais dans la Forêt de bambous à\ncouper des tiges, et je me suis\nréveillée trois jours après. Une\nlanterne se balançait devant mon nez.\nAu bout, un Inagami ! Tuez-le, mais ne\nfixez pas trop sa queue."
+    },
+    "spa": {
+      "title": "Un bostezo en el bambú",
+      "client": "Cestera con sueño",
+      "objective": "Abate un Inagami",
+      "description": "Fui al Bosque de bambú a por cañas para\nmis cestas y me desperté tres días\ndespués. Un farolillo se mecía delante\nde mi nariz, y al otro lado había un\nInagami. Abátelo, pero no mires mucho\nrato su cola."
+    },
+    "ger": {
+      "title": "Ein Gähnen im Bambus",
+      "client": "Müde Korbflechterin",
+      "objective": "Erlege einen Inagami.",
+      "description": "Ich wollte im Bambuswald Rohre\nschneiden und wachte drei Tage später\nauf. Vor meiner Nase schaukelte eine\nLaterne, und an ihr hing ein Inagami!\nErlege ihn, aber sieh nicht zu lange\nauf seinen Schweif."
+    },
+    "ita": {
+      "title": "Uno sbadiglio nel bambù",
+      "client": "Cestaia assonnata",
+      "objective": "Uccidi un Inagami",
+      "description": "Ero nella Foresta di bambù a tagliare\ncanne e mi sono svegliata tre giorni\ndopo. Una lanterna dondolava davanti al\nmio naso, e in fondo c'era un Inagami!\nUccidilo, ma non fissare troppo la sua\ncoda."
+    },
+    "chT": {
+      "title": "竹林裡的哈欠",
+      "client": "想睡的編籃匠",
+      "objective": "討伐1頭雅翁龍",
+      "description": "我到竹林砍竹子來編籃子，\n醒來時已經過了三天。\n有燈籠在我鼻子前搖來搖去，\n燈的另一頭竟是雅翁龍！\n獵人，請幫我討伐牠。\n記得別一直盯著牠的尾巴看。"
+    },
+    "chS": {
+      "title": "竹林里的哈欠",
+      "client": "想睡的编篮匠",
+      "objective": "讨伐1头雅翁龙",
+      "description": "我到竹林砍竹子来编篮子，\n醒来时已经过了三天。\n有灯笼在我鼻子前摇来摇去，\n灯的另一头竟是雅翁龙！\n猎人，请帮我讨伐它。\n记得别一直盯着它的尾巴看。"
+    }
+  },
+  "11021736": {
+    "eng": {
+      "title": "The Name in the Old Books",
+      "client": "Hunter's Guild",
+      "objective": "Slay an Inagami",
+      "description": "Something unknown was seen deep in the\nBamboo Forest. The old books of the\nregion call it Inagami, and it may well\nbe an elder dragon. If so, this survey\nis a dangerous one. Prepare for\neverything before you set out."
+    },
+    "fre": {
+      "title": "Le nom des vieux livres",
+      "client": "Guilde des chasseurs",
+      "objective": "Tuer 1 Inagami",
+      "description": "Une créature inconnue a été vue au fond\nde la Forêt de bambous. Les vieux\nlivres de la région l'appellent\nInagami, sans doute un dragon ancien.\nL'enquête sera dangereuse. Préparez-\nvous bien avant de partir."
+    },
+    "spa": {
+      "title": "El nombre en los libros",
+      "client": "Gremio de cazadores",
+      "objective": "Abate un Inagami",
+      "description": "En lo más hondo del Bosque de bambú se\nha visto algo desconocido. Los libros\nantiguos de la zona lo llaman Inagami,\ny puede que sea un dragón anciano. Si\nes así, será peligroso. Prepárate bien\nantes de salir."
+    },
+    "ger": {
+      "title": "Der Name im alten Buch",
+      "client": "Jägergilde",
+      "objective": "Erlege einen Inagami.",
+      "description": "Tief im Bambuswald wurde etwas\nUnbekanntes gesehen. Alte Bücher der\nGegend nennen es Inagami, wohl ein\nDrachenältester. Dann ist diese\nUntersuchung gefährlich. Bereite dich\ngut vor, ehe du aufbrichst."
+    },
+    "ita": {
+      "title": "Il nome nei vecchi libri",
+      "client": "Gilda dei cacciatori",
+      "objective": "Uccidi un Inagami",
+      "description": "Qualcosa di ignoto è stato visto nel\ncuore della Foresta di bambù. I vecchi\nlibri del posto lo chiamano Inagami:\nforse è un drago anziano. Se è così,\nsarà pericoloso. Preparati bene prima\ndi partire."
+    },
+    "chT": {
+      "title": "古書中的名字",
+      "client": "獵人公會",
+      "objective": "討伐1頭雅翁龍",
+      "description": "竹林深處出現了未知的怪物。\n從當地留下的古書來看，\n牠很可能就是名為雅翁龍的\n古龍。若真是如此，\n這次調查將會十分危險。\n請做好萬全的準備再出發。"
+    },
+    "chS": {
+      "title": "古书中的名字",
+      "client": "猎人公会",
+      "objective": "讨伐1头雅翁龙",
+      "description": "竹林深处出现了未知的怪物。\n从当地留下的古书来看，\n它很可能就是名为雅翁龙的\n古龙。若真是如此，\n这次调查将会十分危险。\n请做好万全的准备再出发。"
+    }
+  },
+  "11023318": {
+    "eng": {
+      "title": "Where the Dragon Sleeps",
+      "client": "Hunter's Guild",
+      "objective": "Slay an Inagami",
+      "description": "Little by little, we are learning about\nInagami. It is very clever, and it has\nmade the bamboo its own. Many reports\nspeak of its tail, so be careful with\nit. Help us go on with our survey of\nthe Bamboo Forest."
+    },
+    "fre": {
+      "title": "Là où dort le dragon",
+      "client": "Guilde des chasseurs",
+      "objective": "Tuer 1 Inagami",
+      "description": "Peu à peu, nous apprenons à connaître\nl'Inagami. Très rusé, il a fait sien le\nbambou. Beaucoup de rapports parlent de\nsa queue : méfiez-vous-en. Aidez-nous à\npoursuivre l'enquête dans la Forêt de\nbambous."
+    },
+    "spa": {
+      "title": "Donde duerme el dragón",
+      "client": "Gremio de cazadores",
+      "objective": "Abate un Inagami",
+      "description": "Poco a poco vamos conociendo a Inagami.\nEs muy listo y ha hecho suyo el bambú.\nMuchos informes hablan de su cola, así\nque ten cuidado con ella. Ayúdanos a\nseguir con el estudio del Bosque de\nbambú."
+    },
+    "ger": {
+      "title": "Wo der Drache schläft",
+      "client": "Jägergilde",
+      "objective": "Erlege einen Inagami.",
+      "description": "Nach und nach lernen wir Inagami\nkennen. Er ist sehr klug und hat sich\nden Bambus zu eigen gemacht. Viele\nBerichte warnen vor seinem Schweif.\nHilf uns, den Bambuswald weiter zu\nuntersuchen."
+    },
+    "ita": {
+      "title": "Dove dorme il drago",
+      "client": "Gilda dei cacciatori",
+      "objective": "Uccidi un Inagami",
+      "description": "A poco a poco stiamo conoscendo\nl'Inagami. È molto astuto e ha fatto\nsuo il bambù. Molti rapporti parlano\ndella sua coda: fai attenzione. Aiutaci\na proseguire lo studio della Foresta di\nbambù."
+    },
+    "chT": {
+      "title": "龍眠的竹林深處",
+      "client": "獵人公會",
+      "objective": "討伐1頭雅翁龍",
+      "description": "我們對雅翁龍的了解越來越多。\n牠非常聰明，\n已經完全適應了竹林的環境。\n許多報告都提到牠的尾巴，\n請特別留意。\n為了繼續調查，請助我們一臂之力。"
+    },
+    "chS": {
+      "title": "龙眠的竹林深处",
+      "client": "猎人公会",
+      "objective": "讨伐1头雅翁龙",
+      "description": "我们对雅翁龙的了解越来越多。\n它非常聪明，\n已经完全适应了竹林的环境。\n许多报告都提到它的尾巴，\n请特别留意。\n为了继续调查，请助我们一臂之力。"
+    }
+  }
+}

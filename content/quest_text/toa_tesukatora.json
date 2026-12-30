@@ -1,0 +1,178 @@
+{
+  "11020021": {
+    "eng": {
+      "title": "The Snowman With Horns",
+      "client": "Frozen Fisherman",
+      "objective": "Slay a Toa Tesukatora",
+      "description": "I was fishing on the Polar Sea when the\nice began to sing. I looked up and saw\na snowman with horns and wings: a Toa\nTesukatora! My line froze, my fish\nfroze and so did my beard. Slay it\nbefore my tea freezes too."
+    },
+    "fre": {
+      "title": "Le bonhomme cornu",
+      "client": "Pêcheur gelé",
+      "objective": "Tuer 1 Toa Tesukatora",
+      "description": "Je pêchais sur la Mer polaire quand la\nglace s'est mise à chanter. J'ai vu un\nbonhomme de neige cornu et ailé : un\nToa Tesukatora ! Ma ligne, mes\npoissons, ma barbe, tout a gelé. Tuez-\nle avant que mon thé gèle."
+    },
+    "spa": {
+      "title": "El muñeco con cuernos",
+      "client": "Pescador congelado",
+      "objective": "Abate un Toa Tesukatora",
+      "description": "Pescaba en el Mar polar cuando el hielo\nse puso a cantar. Alcé la vista y vi un\nmuñeco de nieve con cuernos y alas: ¡un\nToa Tesukatora! Se me heló el sedal, el\npescado y la barba. Abátelo antes de\nque se hiele el té."
+    },
+    "ger": {
+      "title": "Der gehörnte Schneemann",
+      "client": "Frierender Fischer",
+      "objective": "Erlege einen Toa Tesukatora.",
+      "description": "Ich fischte auf dem Polarmeer, da\nbegann das Eis zu singen. Vor mir stand\nein Schneemann mit Hörnern und Flügeln:\nein Toa Tesukatora! Leine, Fische,\nBart, alles gefror. Erlege ihn, ehe\nauch mein Tee gefriert."
+    },
+    "ita": {
+      "title": "Il pupazzo con le corna",
+      "client": "Pescatore congelato",
+      "objective": "Uccidi un Toa Tesukatora",
+      "description": "Pescavo sul Mare polare quando il\nghiaccio si è messo a cantare. Ho visto\nun pupazzo di neve con corna e ali: un\nToa Tesukatora! Lenza, pesci e barba:\ntutto gelato. Uccidilo prima che si\ngeli anche il tè."
+    },
+    "chT": {
+      "title": "長角的雪人",
+      "client": "凍僵的漁夫",
+      "objective": "討伐1頭凍王龍",
+      "description": "我在極海釣魚時，冰唱起歌來。\n抬頭一看，\n有個長著角和翅膀的雪人。\n那是凍王龍！\n釣線、魚和鬍子全結冰了。\n請在我的茶也結冰之前討伐牠。"
+    },
+    "chS": {
+      "title": "长角的雪人",
+      "client": "冻僵的渔夫",
+      "objective": "讨伐1头冻王龙",
+      "description": "我在极海钓鱼时，冰唱起歌来。\n抬头一看，\n有个长着角和翅膀的雪人。\n那是冻王龙！\n钓线、鱼和胡子全结冰了。\n请在我的茶也结冰之前讨伐它。"
+    }
+  },
+  "11020022": {
+    "eng": {
+      "title": "A Shadow in the Blizzard",
+      "client": "Hunter's Guild",
+      "objective": "Slay a Toa Tesukatora",
+      "description": "The weather over the Polar Sea has\nturned very strange. Many reports tell\nof a great shadow that walks calmly\nthrough the blizzard. Could that\nmonster be what brings the storm? The\nGuild asks its hunters to find out."
+    },
+    "fre": {
+      "title": "Une ombre dans le blizzard",
+      "client": "Guilde des chasseurs",
+      "objective": "Tuer 1 Toa Tesukatora",
+      "description": "Le temps est devenu étrange sur la Mer\npolaire. De nombreux rapports parlent\nd'une grande ombre qui marche,\ntranquille, dans le blizzard. Est-elle\nla cause de la tempête ? La Guilde vous\ndemande d'enquêter."
+    },
+    "spa": {
+      "title": "Una sombra en la ventisca",
+      "client": "Gremio de cazadores",
+      "objective": "Abate un Toa Tesukatora",
+      "description": "El tiempo se ha vuelto muy raro en el\nMar polar. Muchos informes hablan de\nuna sombra enorme que camina tranquila\nentre la ventisca. ¿Será ese monstruo\nel que trae la tormenta? El Gremio te\npide que lo averigües."
+    },
+    "ger": {
+      "title": "Schatten im Schneesturm",
+      "client": "Jägergilde",
+      "objective": "Erlege einen Toa Tesukatora.",
+      "description": "Das Wetter über dem Polarmeer spielt\nverrückt. Viele Berichte erzählen von\neinem großen Schatten, der ruhig durch\nden Schneesturm geht. Bringt dieses\nMonster den Sturm? Die Gilde bittet\ndich, das zu klären."
+    },
+    "ita": {
+      "title": "Un'ombra nella bufera",
+      "client": "Gilda dei cacciatori",
+      "objective": "Uccidi un Toa Tesukatora",
+      "description": "Il tempo sul Mare polare è diventato\nmolto strano. Molti rapporti parlano di\nuna grande ombra che cammina calma\nnella bufera. È quel mostro a portare\nla tempesta? La Gilda ti chiede di\nscoprirlo."
+    },
+    "chT": {
+      "title": "暴風雪中的身影",
+      "client": "獵人公會",
+      "objective": "討伐1頭凍王龍",
+      "description": "極海的天氣變得十分異常。\n我們收到了許多報告，\n說有個巨大的身影\n在暴風雪中悠然行走。\n這場風雪會是那頭怪物造成的嗎？\n公會委託各位獵人前去調查。"
+    },
+    "chS": {
+      "title": "暴风雪中的身影",
+      "client": "猎人公会",
+      "objective": "讨伐1头冻王龙",
+      "description": "极海的天气变得十分异常。\n我们收到了许多报告，\n说有个巨大的身影\n在暴风雪中悠然行走。\n这场风雪会是那头怪物造成的吗？\n公会委托各位猎人前去调查。"
+    }
+  },
+  "11025485": {
+    "eng": {
+      "title": "Heir to the First Ice",
+      "client": "Hunter's Guild",
+      "objective": "Slay a Toa Tesukatora",
+      "description": "An unknown monster was found on the\nPolar Sea. The Guild has named it Toa\nTesukatora and counts it among the\norigin species. A blizzard always\nsurrounds it, so capture is out of the\nquestion. Take care, and slay it."
+    },
+    "fre": {
+      "title": "L'héritier des glaces",
+      "client": "Guilde des chasseurs",
+      "objective": "Tuer 1 Toa Tesukatora",
+      "description": "Un monstre inconnu a été trouvé sur la\nMer polaire. La Guilde l'a nommé Toa\nTesukatora et le classe parmi les\nespèces originelles. Un blizzard\nl'entoure toujours : impossible de le\ncapturer. Soyez prudent et tuez-le."
+    },
+    "spa": {
+      "title": "Heredero del primer hielo",
+      "client": "Gremio de cazadores",
+      "objective": "Abate un Toa Tesukatora",
+      "description": "En el Mar polar ha aparecido un\nmonstruo desconocido. El Gremio lo ha\nllamado Toa Tesukatora y lo cuenta\nentre las especies originarias. Siempre\nlo rodea una ventisca: no se puede\ncapturar. Ten cuidado y abátelo."
+    },
+    "ger": {
+      "title": "Erbe des ersten Eises",
+      "client": "Jägergilde",
+      "objective": "Erlege einen Toa Tesukatora.",
+      "description": "Auf dem Polarmeer wurde ein unbekanntes\nMonster entdeckt. Die Gilde nennt es\nToa Tesukatora und zählt es zu den\nUrspezies. Stets umgibt es ein\nSchneesturm, Fangen ist unmöglich. Sei\nvorsichtig und erlege es."
+    },
+    "ita": {
+      "title": "L'erede del primo ghiaccio",
+      "client": "Gilda dei cacciatori",
+      "objective": "Uccidi un Toa Tesukatora",
+      "description": "Un mostro sconosciuto è stato trovato\nsul Mare polare. La Gilda lo ha\nchiamato Toa Tesukatora e lo conta tra\nle specie originarie. Una bufera lo\ncirconda sempre: catturarlo è\nimpossibile. Fai attenzione e uccidilo."
+    },
+    "chT": {
+      "title": "知曉原始極海者",
+      "client": "獵人公會",
+      "objective": "討伐1頭凍王龍",
+      "description": "極海發現了未知的怪物。\n公會將牠命名為凍王龍，\n並歸類為始種。\n牠的周圍總是颳著暴風雪，\n因此無法捕獲。\n請小心行事，務必將牠討伐。"
+    },
+    "chS": {
+      "title": "知晓原始极海者",
+      "client": "猎人公会",
+      "objective": "讨伐1头冻王龙",
+      "description": "极海发现了未知的怪物。\n公会将它命名为冻王龙，\n并归类为始种。\n它的周围总是刮着暴风雪，\n因此无法捕获。\n请小心行事，务必将它讨伐。"
+    }
+  },
+  "11025884": {
+    "eng": {
+      "title": "The Frozen King Attacks",
+      "client": "Hunter's Guild",
+      "objective": "Slay a Toa Tesukatora",
+      "description": "Bad news! Toa Tesukatora, an origin\nspecies, has come to the Polar Sea, and\nthere is no time to call for hunters as\nusual. This time the Guild pays with\nmore materials. If you are ready, leave\nat once!"
+    },
+    "fre": {
+      "title": "L'assaut du roi gelé",
+      "client": "Guilde des chasseurs",
+      "objective": "Tuer 1 Toa Tesukatora",
+      "description": "Mauvaise nouvelle ! Le Toa Tesukatora,\nune espèce originelle, est apparu sur\nla Mer polaire. Pas le temps d'appeler\nles chasseurs comme d'habitude. La\nGuilde donnera plus de matériaux. Si\nvous êtes prêt, partez !"
+    },
+    "spa": {
+      "title": "El rey helado ataca",
+      "client": "Gremio de cazadores",
+      "objective": "Abate un Toa Tesukatora",
+      "description": "¡Malas noticias! Toa Tesukatora, una\nespecie originaria, ha aparecido en el\nMar polar y no hay tiempo de reunir\ncazadores como siempre. Esta vez el\nGremio paga con más materiales. ¡Si\nestás a punto, sal ya!"
+    },
+    "ger": {
+      "title": "Der Frostkönig greift an",
+      "client": "Jägergilde",
+      "objective": "Erlege einen Toa Tesukatora.",
+      "description": "Schlechte Nachrichten! Toa Tesukatora,\neine Urspezies, ist auf dem Polarmeer\nerschienen, und es bleibt keine Zeit,\nwie sonst Jäger zu rufen. Diesmal zahlt\ndie Gilde mehr Materialien. Bist du\nbereit, brich sofort auf!"
+    },
+    "ita": {
+      "title": "L'assalto del re gelato",
+      "client": "Gilda dei cacciatori",
+      "objective": "Uccidi un Toa Tesukatora",
+      "description": "Brutte notizie! Il Toa Tesukatora, una\nspecie originaria, è apparso sul Mare\npolare e non c'è tempo di radunare i\ncacciatori come al solito. Stavolta la\nGilda darà più materiali. Se sei\npronto, parti subito!"
+    },
+    "chT": {
+      "title": "冰襲！凍王龍",
+      "client": "獵人公會",
+      "objective": "討伐1頭凍王龍",
+      "description": "大事不好了！\n始種凍王龍出現在極海，\n已經來不及照常召集獵人了。\n這次公會會多付一些素材\n作為報酬。\n準備好的獵人請立刻出發！"
+    },
+    "chS": {
+      "title": "冰袭！冻王龙",
+      "client": "猎人公会",
+      "objective": "讨伐1头冻王龙",
+      "description": "大事不好了！\n始种冻王龙出现在极海，\n已经来不及照常召集猎人了。\n这次公会会多付一些素材\n作为报酬。\n准备好的猎人请立刻出发！"
+    }
+  }
+}
