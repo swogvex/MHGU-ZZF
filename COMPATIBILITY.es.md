@@ -14,7 +14,7 @@ ZZF añade al juego y nunca sustituye un archivo del juego base. Va por su cuent
 |---|---|:-:|
 | MHGU | 1.4.0, build `FB08F1D20FD1204FE7070672777F869B` | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | MHGU Recomp | 0.24.2 | ![probado](https://img.shields.io/badge/-test%20bench-f5b93a?style=flat-square) |
-| Archivos del jugador | los 915 archivos que ZZF no puede incluir ([INSTALL.es.md](INSTALL.es.md), apartado 2); SHA-256 en [`player-files.sha256`](installer/player-files.sha256) | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
+| Archivos del jugador | los 1133 archivos que ZZF no puede incluir ([INSTALL.es.md](INSTALL.es.md), apartado 2); SHA-256 en [`player-files.sha256`](installer/player-files.sha256) | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | SDK de MHGU | mhgu-mods `bb7437a` con los cambios de ZZF (`sdk/zzf.patch`), en el zip de ZZF | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | Magnet Spike + Tonfa (403JT) | ninguna | ![no compatible](https://img.shields.io/badge/-not%20compatible-555?style=flat-square) |
 | MHGU Definitive Edition | ninguna | ![no compatible](https://img.shields.io/badge/-not%20compatible-555?style=flat-square) |
@@ -47,6 +47,9 @@ ZZF se queda en estas versiones a propósito: solo pasa a una nueva después de 
 | Equipo de Hyujikiki | armas 13784, 13788, 15219, 15220, 15221, 15222, 15223, 15224, 25606 y 26944, y la Accel Axe propia de ZZF, 50407; armaduras 11185 y 11186 |
 | Equipo de Toa Tesukatora | armas 15245, 15246, 15247 y 15248, y la Accel Axe propia de ZZF, 50408; armaduras 11875 y 11876 |
 | Equipo de Keoaruboru | armas 15249, 15250, 15251 y 15252, y la Accel Axe propia de ZZF, 50409; armaduras 11942 y 11943 |
+| Equipo de Espinas | armas 10188, 10191, 10194, 10852, 10855, 10858, 10861, 10864, 10867, 10870, 10873, 41501, 41502, 41503, 41504, 41505, 41506, 41507, 41508, 41509, 41510, 41511, 41512, 41513, 41514 y 50410, y la Accel Axe propia de ZZF, 50413; armaduras 10403, 10404, 10405, 10406, 10407, 10408, 41601, 41602, 41603, 41604 y 41605 |
+| Equipo de Espinas naranja | armas 10241, 10248, 10975, 10987, 10998, 11006, 11043, 11050, 11058, 11066, 41515, 41516, 41517, 41518, 41519, 41520, 41521, 41522, 41523, 41524, 41525, 41526, 41527, 41528, 41529 y 50411, y la Accel Axe propia de ZZF, 50414; armaduras 41606, 41607, 41608, 41609 y 41610 |
+| Equipo de Espinas blanco | armas 10758, 10760, 10762, 14085, 14088, 14091, 14094, 14097, 14100, 14103, 14106, 41530, 41531, 41532, 41533, 41534, 41535, 41536, 41537, 41538, 41539, 41540, 41541, 41542, 41543 y 50412, y la Accel Axe propia de ZZF, 50415; armaduras 41611, 41612, 41613, 41614 y 41615 |
 | Mapas | 70 (Ruinas antiguas), 71 (Ruinas del fuerte), 72 (arena volcánica), 73 (Cima del bosque), 74 (Gran bosque), 75 (Torre antigua), 77 (Bosque de bambú), 78 (Tierras altas), 79 (Mar polar) y 80 (Base de intercepción) |
 | Misiones | 11000001 a 11000003, 11000007 a 11000009 y 11000011 a 11000015, y las propias de ZZF, 11020011, 11020013 y 11020016 a 11020036; y 11021101, 11021102, 11021736, 11023318, 11025485, 11025884 y 11026043 |
 | Estilos Extreme | estilos 10 a 15: gran espada, espadas dobles, espada larga, hacha espada, espada y escudo, lanza pistola |

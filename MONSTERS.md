@@ -415,6 +415,8 @@ You can break its head, wings, back and body, and cut its tail.
 | Rosen Bogen → Rosen Sichel | Bow |
 | Rosen Dreusa | Tonfa |
 
+**Rosen Dorn** is its Accel Axe, a giant rose thorn of crystal hung from a spiked tail, with Poison, from Low Rank to the end of G Rank. It is ZZF's own design: Frontier has no Accel Axe.
+
 | Armour, for both bodies | Rank | Made for |
 |---|---|---|
 | Espinas (Blademaster and Gunner) | High, and up to G | More strength when your health is low for Blademasters, affinity and reload for Gunners, and no poison |
@@ -466,6 +468,8 @@ You can break its head, wings, back and body, and cut its tail.
 | Kaktus Bogen → Kaktus Sichel | Bow |
 | Kaktus Dreng | Tonfa |
 
+**Kaktus Dorn** is its Accel Axe, the thorn of the green one in its own colours and with three horns: Fire and high affinity, from Low Rank to the end of G Rank. It is ZZF's own design: Frontier has no Accel Axe.
+
 | Armour, for both bodies | Rank | Made for |
 |---|---|---|
 | Espinas U (Blademaster and Gunner) | High, and up to G | Strength with low health or affinity, and no poison; weak to sleep |
@@ -514,6 +518,8 @@ You can break its head, wings, back and body, and cut its tail.
 | Perlengewehr → Perlen Sieg | Light Bowgun |
 | Perlenkugel → Perle Prima | Heavy Bowgun |
 | Perlenbogen → Perlen Sichel | Bow |
+
+**Perle Dorn** is its Accel Axe, the same thorn in white and with two horns: Fire and the highest attack of the three, from Low Rank to the end of G Rank. It is ZZF's own design: Frontier has no Accel Axe.
 
 | Armour, for both bodies | Rank | Made for |
 |---|---|---|

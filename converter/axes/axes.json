@@ -30,5 +30,17 @@
   {
     "archive": "keo_accel",
     "parts": [{ "name": "weapon\\keo\\accel", "file": "keo_accel.glb", "kind": "accel-axe", "glow": [1] }]
+  },
+  {
+    "archive": "esp_accel",
+    "parts": [{ "name": "weapon\\esp\\accel", "file": "esp_accel.glb", "kind": "accel-axe", "glow": [1] }]
+  },
+  {
+    "archive": "ora_accel",
+    "parts": [{ "name": "weapon\\ora\\accel", "file": "ora_accel.glb", "kind": "accel-axe", "glow": [1] }]
+  },
+  {
+    "archive": "wei_accel",
+    "parts": [{ "name": "weapon\\wei\\accel", "file": "wei_accel.glb", "kind": "accel-axe", "glow": [1] }]
   }
 ]

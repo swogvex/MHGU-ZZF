@@ -415,6 +415,8 @@ Puedes romperle la cabeza, las alas, el lomo y el cuerpo, y cortarle la cola.
 | Rosen Bogen → Rosen Sichel | Arco |
 | Rosen Dreusa | Tonfa |
 
+**Rosen Dorn** es su Accel Axe, una espina de rosal gigante de cristal, colgada de una cola con púas, con Veneno, del rango bajo al final del rango G. Es un diseño propio de ZZF: Frontier no tiene ninguna Accel Axe.
+
 | Armadura, para los dos cuerpos | Rango | Pensada para |
 |---|---|---|
 | Espinas (cuerpo a cuerpo y a distancia) | Alto, y hasta G | Más fuerza con poca salud cuerpo a cuerpo, afinidad y recarga a distancia, y sin veneno |
@@ -466,6 +468,8 @@ Puedes romperle la cabeza, las alas, el lomo y el cuerpo, y cortarle la cola.
 | Kaktus Bogen → Kaktus Sichel | Arco |
 | Kaktus Dreng | Tonfa |
 
+**Kaktus Dorn** es su Accel Axe, la espina del verde con sus propios colores y tres cuernos: Fuego y mucha afinidad, del rango bajo al final del rango G. Es un diseño propio de ZZF: Frontier no tiene ninguna Accel Axe.
+
 | Armadura, para los dos cuerpos | Rango | Pensada para |
 |---|---|---|
 | Espinas U (cuerpo a cuerpo y a distancia) | Alto, y hasta G | Fuerza con poca salud o afinidad, y sin veneno; débil al sueño |
@@ -514,6 +518,8 @@ Puedes romperle la cabeza, las alas, el lomo y el cuerpo, y cortarle la cola.
 | Perlengewehr → Perlen Sieg | Ballesta ligera |
 | Perlenkugel → Perle Prima | Ballesta pesada |
 | Perlenbogen → Perlen Sichel | Arco |
+
+**Perle Dorn** es su Accel Axe, la misma espina en blanco y con dos cuernos: Fuego y el ataque más alto de los tres, del rango bajo al final del rango G. Es un diseño propio de ZZF: Frontier no tiene ninguna Accel Axe.
 
 | Armadura, para los dos cuerpos | Rango | Pensada para |
 |---|---|---|
