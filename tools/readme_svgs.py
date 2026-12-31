@@ -80,7 +80,7 @@ TEXT: dict[str, dict[str, Any]] = {
         "version and never touches your save",
         "way_alt": "The way up. Frontier opens beside the base game: Frontier Low from Hub 3-star,"
         " ten monsters; Frontier High with High Rank, eleven monsters at Hub 7-star; Frontier G "
-        "with G Rank, eleven monsters at G3 and G4; Supremacy and Zenith after G4, planned",
+        "with G Rank, thirteen monsters from G1 to G4; Supremacy and Zenith after G4, planned",
         "steps": [
             ("Your files", "MHGU 1.4.0 and MHGU Recomp", "+ the player files"),
             ("INSTALL-ZZF.bat", "checks every file, keeps a backup", "and builds one mod"),
@@ -93,7 +93,7 @@ TEXT: dict[str, dict[str, Any]] = {
         "tiers": (
             ("Frontier Low", "10 monsters · Hub 3★", True),
             ("Frontier High", "11 monsters · Hub 7★", True),
-            ("Frontier G", "11 monsters · G★3-4", True),
+            ("Frontier G", "13 monsters · G★1-4", True),
             ("Supremacy · Zenith", "planned", False),
         ),
     },
@@ -107,7 +107,7 @@ TEXT: dict[str, dict[str, Any]] = {
         "trae cada versión nueva y nunca toca la partida",
         "way_alt": "El camino. Frontier se abre junto al juego base: Frontier Bajo desde "
         "Campamento 3 estrellas, diez monstruos; Frontier Alto con el rango alto, once "
-        "monstruos en Campamento 7 estrellas; Frontier G con el rango G, once en G3 y G4; "
+        "monstruos en Campamento 7 estrellas; Frontier G con el rango G, trece de G1 a G4; "
         "Supremacía y Zenith tras G4, previsto",
         "steps": [
             ("Tus archivos", "MHGU 1.4.0 y MHGU Recomp", "+ los archivos del jugador"),
@@ -121,7 +121,7 @@ TEXT: dict[str, dict[str, Any]] = {
         "tiers": (
             ("Frontier Bajo", "10 monstruos · Camp. 3★", True),
             ("Frontier Alto", "11 monstruos · Camp. 7★", True),
-            ("Frontier G", "11 monstruos · G★3-4", True),
+            ("Frontier G", "13 monstruos · G★1-4", True),
             ("Supremacía · Zenith", "previsto", False),
         ),
     },

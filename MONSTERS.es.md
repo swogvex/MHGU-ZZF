@@ -526,3 +526,86 @@ Puedes romperle la cabeza, las alas, el lomo y el cuerpo, y cortarle la cola.
 | Weiss (cuerpo a cuerpo y a distancia) | Alto, y hasta G | Protección contra plagas y recuperación, o más munición cargada; cada una con una habilidad mala |
 | Weiss G (cuerpo a cuerpo y a distancia) | G | Poder cuando te hieren o te cansas, y daño crítico |
 | Máscara Espi blanca | Alto, y hasta G | Protección contra los estados en una sola pieza, y 5 puntos de resistencia al Rayo |
+
+## Elzelion
+
+<img src="assets/monsters/elzelion.png" width="96" align="right" alt="">
+
+Un dragón anciano blanco que arde por un lado y se hiela por el otro. **En ZZF desde la 0.8.0.**
+
+**Misiones**
+
+| Misión | Dónde | Objetivo | Se abre |
+|---|---|---|---|
+| **Reto del día: Elzelion** | Taberna de cazadores G★1 | Abate un Elzelion | Junto a las misiones de G★1 |
+| **Danza de hielo y fuego** | Taberna de cazadores G★4 | Abate un Elzelion | Con RC 12 |
+| **Dragón del cero ardiente** | Taberna de cazadores G★4 | Abate un Elzelion mucho más fuerte | Con RC 12 |
+
+No se puede capturar. Como en Frontier, solo está en rango G.
+
+**Dónde vive:** en lo alto de la Torre antigua de Frontier, con su propio campamento.
+
+**Materiales**
+
+| Rango G |
+|---|
+| Gran alma de Elzelion, Escama afilada de Elz., Melena de Elzelion, Saco doble de Elzelion, Gema de Elzelion, Garra ardiente de Elz., Garra cero de Elzelion, Cuerno ígneo de Elzelion, Cuerno gélido de Elzelion, Cola de Elzelion |
+
+Puedes romperle la cabeza, los cuernos y las dos garras delanteras, y cortarle la cola.
+
+**Equipo:** el propio de Frontier, seis tipos de arma con elemento Hielo; sus espadas dobles añaden Fuego. Todo es de rango G.
+
+| Arma | Tipo |
+|---|---|
+| Cuerno Dragón Cero Ígneo | Espada y escudo |
+| Ken Dragón Cero Ígneo | Espada larga |
+| Hacha Dragón Cero Ígneo | Hacha espada |
+| Cañón Dragón Cero Ígneo | Lanza pistola |
+| Arco Dragón Cero Ígneo | Arco |
+| Dúo Dragón Cero Ígneo | Espadas dobles |
+
+| Armadura, para los dos cuerpos | Rango | Pensada para |
+|---|---|---|
+| Elzelion (cuerpo a cuerpo y a distancia) | G | Afinidad que crece al encadenar golpes, con daño crítico cuerpo a cuerpo, y ataque y elementos a distancia |
+
+## Disufiroa
+
+<img src="assets/monsters/disufiroa.png" width="96" align="right" alt="">
+
+El dragón de la llama helada. Cuando despierta de verdad, la luna se vuelve roja. **En ZZF desde la 0.8.0.**
+
+**Misiones**
+
+| Misión | Dónde | Objetivo | Se abre |
+|---|---|---|---|
+| **Brasas de la luna carmesí** | Taberna de cazadores G★4 | Abate un Disufiroa | Con RC 12 |
+| **El fin de la luna carmesí** | Taberna de cazadores G★4 | Abate un Disufiroa mucho más fuerte | Con RC 12 |
+
+No se puede capturar. Como en Frontier, solo está en rango G.
+
+**Cuando el cielo se llena de calor,** se levantan muros de hielo a su alrededor: quédate entre el hielo y su cuerpo, o detrás de él, hasta que acabe el fuego.
+
+**Dónde vive:** en el Fin del mundo, con su propio campamento.
+
+**Materiales**
+
+| Rango G |
+|---|
+| Escama ardiente de Disu, Escama helada de Disu, Garra ardiente de Disu, Cuerno helado de Disu, Joya doble de Disu |
+
+Puedes romperle la cabeza y las alas, y cortarle la cola.
+
+**Equipo:** el propio de Frontier, seis tipos de arma con elemento Fuego. Todo es de rango G.
+
+| Arma | Tipo |
+|---|---|
+| Lanza Destino Helado | Lanza |
+| Filo Flor de Escarcha | Espada larga |
+| Cañón Tiempo Helado | Lanza pistola |
+| Arco Calamidad Helada | Arco |
+| Melodía Alma Helada | Cornamusa |
+| Tonfa Culpa Helada | Tonfa |
+
+| Armadura, para los dos cuerpos | Rango | Pensada para |
+|---|---|---|
+| Disu (cuerpo a cuerpo y a distancia) | G | Afinidad y daño crítico, con protección cuerpo a cuerpo y evasiones más largas a distancia |

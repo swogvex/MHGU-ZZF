@@ -27,7 +27,7 @@ Version 0.1.0 was a first step inside another mod. ZZF is now a mod of its own:
 |---|---|---|
 | **Needs** | Definitive Edition and 403JT's Magnet Spike + Tonfa | Neither: ZZF runs without them, never beside them |
 | **Built on** | Definitive Edition | [mhgu-mods](https://github.com/super-wzk/mhgu-mods), with ZZF's own changes |
-| **Adds** | Nothing yet, only a line in `log.txt` | Eleven monsters, ten maps, three weapon types, six styles, gear and quests |
+| **Adds** | Nothing yet, only a line in `log.txt` | Thirteen monsters, twelve maps, three weapon types, six styles, gear and quests |
 | **Installed** | By hand, third in the load order | `INSTALL-ZZF.bat`, everything in one folder |
 | **Updated** | By hand | `UPDATE-ZZF.bat` |
 
@@ -48,6 +48,8 @@ Moving from 0.1.0: [Coming from Definitive Edition](INSTALL.md#coming-from-defin
 <a href="MONSTERS.md#espinas"><img src="assets/readme/cards/espinas.png" width="94" height="110" alt="Espinas"></a>
 <a href="MONSTERS.md#orange-espinas"><img src="assets/readme/cards/orange_espinas.png" width="94" height="110" alt="Orange Espinas"></a>
 <a href="MONSTERS.md#white-espinas"><img src="assets/readme/cards/white_espinas.png" width="94" height="110" alt="White Espinas"></a>
+<a href="MONSTERS.md#elzelion"><img src="assets/readme/cards/elzelion.png" width="94" height="110" alt="Elzelion"></a>
+<a href="MONSTERS.md#disufiroa"><img src="assets/readme/cards/disufiroa.png" width="94" height="110" alt="Disufiroa"></a>
 </p>
 
 Each monster comes complete, with its quests, materials, gear and Hunter's Notes. The details are in **[MONSTERS.md](MONSTERS.md)**.
@@ -56,14 +58,14 @@ Frontier opens beside the base game and grows with it:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/way-up-dark.svg">
-  <img src="assets/readme/way-up-light.svg" width="100%" alt="The way up. Frontier opens beside the base game: Frontier Low from Hub 3-star, ten monsters; Frontier High with High Rank, eleven monsters at Hub 7-star; Frontier G with G Rank, eleven monsters at G3 and G4; Supremacy and Zenith after G4, planned">
+  <img src="assets/readme/way-up-light.svg" width="100%" alt="The way up. Frontier opens beside the base game: Frontier Low from Hub 3-star, ten monsters; Frontier High with High Rank, eleven monsters at Hub 7-star; Frontier G with G Rank, thirteen monsters from G1 to G4; Supremacy and Zenith after G4, planned">
 </picture>
 
 ## New ways to hunt
 
 - **Three weapon types:** Magnet Spike, Tonfa and Accel Axe, each with weapons to forge and upgrade up to G Rank.
 - **Six Extreme styles:** Great Sword, Dual Blades, Long Sword, Switch Axe, Sword & Shield and Gunlance.
-- **Ten Frontier maps:** the Ancient Ruins, the Fortress Ruins, the Great Forest, its Peak, the Ancient Tower, the Bamboo Forest, the Highlands and the Polar Sea, with their camps; the volcanic arena; and the Interceptor Base, a fort to defend with ballistae, cannons and a dragonator.
+- **Twelve Frontier maps:** the Ancient Ruins, the Fortress Ruins, the Great Forest, its Peak, the Ancient Tower and its top, World's End, the Bamboo Forest, the Highlands and the Polar Sea, with their camps; the volcanic arena; and the Interceptor Base, a fort to defend with ballistae, cannons and a dragonator.
 - **Three Palicos when you hunt alone,** and in the villages: the next one of your list joins your two and earns experience like them. With two hunters each brings one, and with three or four none come, as in the game.
 - **Drink on the move:** every potion, juice and drug lets you keep walking or running.
 - **Every language MHGU has**, always the one the game is set to.

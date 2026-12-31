@@ -526,3 +526,86 @@ You can break its head, wings, back and body, and cut its tail.
 | Weiss (Blademaster and Gunner) | High, and up to G | Protection from blights and faster recovery, or more shots loaded; each has one bad skill |
 | Weiss G (Blademaster and Gunner) | G | Power when you are hit or tired, and critical damage |
 | White Espi Mask | High, and up to G | Protection from ailments on one piece, and 5 points towards Thunder resistance |
+
+## Elzelion
+
+<img src="assets/monsters/elzelion.png" width="96" align="right" alt="">
+
+A white elder dragon that burns on one side and freezes on the other. **In ZZF since 0.8.0.**
+
+**Quests**
+
+| Quest | Where | Goal | Opens |
+|---|---|---|---|
+| **Today's Task: Elzelion** | Hunters' Pub G★1 | Slay an Elzelion | With the G★1 quests |
+| **Dance of Ice and Fire** | Hunters' Pub G★4 | Slay an Elzelion | At HR 12 |
+| **Dragon of Scorching Zero** | Hunters' Pub G★4 | Slay a much stronger Elzelion | At HR 12 |
+
+It cannot be captured. As in Frontier, it is only in G Rank.
+
+**Where it lives:** on top of Frontier's Ancient Tower, with its own camp.
+
+**Materials**
+
+| G Rank |
+|---|
+| Elzelion Great Soul, Elzelion Sharp Scale, Elzelion Mane, Elzelion Twin Sac, Elzelion Gem, Elzelion Burning Claw, Elzelion Zero Claw, Elzelion Fuel Horn, Elzelion Frozen Horn, Elzelion Tail |
+
+You can break its head, its horns and both front claws, and cut its tail.
+
+**Gear:** Frontier's own, six weapon classes with the Ice element; its dual blades add Fire. All of it is G Rank.
+
+| Weapon | Type |
+|---|---|
+| Burning Zero Dragon Horn | Sword and Shield |
+| Burning Zero Dragon Ken | Long Sword |
+| Burning Zero Dragon Axe | Switch Axe |
+| Burning Zero Dragon Gun | Gunlance |
+| Burning Zero Dragon Bow | Bow |
+| Burning Zero Dragon Duo | Dual Blades |
+
+| Armour set, for both bodies | Rank | Made for |
+|---|---|---|
+| Elzelion (Blademaster and Gunner) | G | Affinity that grows as you chain hits, with critical damage for Blademasters, and attack and elements for Gunners |
+
+## Disufiroa
+
+<img src="assets/monsters/disufiroa.png" width="96" align="right" alt="">
+
+The dragon of frozen flame. When it wakes up in earnest, the moon turns red. **In ZZF since 0.8.0.**
+
+**Quests**
+
+| Quest | Where | Goal | Opens |
+|---|---|---|---|
+| **Embers of the Crimson Moon** | Hunters' Pub G★4 | Slay a Disufiroa | At HR 12 |
+| **End of the Crimson Moon** | Hunters' Pub G★4 | Slay a much stronger Disufiroa | At HR 12 |
+
+It cannot be captured. As in Frontier, it is only in G Rank.
+
+**When the sky fills with heat,** walls of ice rise around it: stay between the ice and its body, or behind it, until the fire ends.
+
+**Where it lives:** in World's End, with its own camp.
+
+**Materials**
+
+| G Rank |
+|---|
+| Disu Flame Scale, Disu Ice Scale, Disu Flame Claw, Disu Ice Horn, Disu Twin Jewel |
+
+You can break its head and wings, and cut its tail.
+
+**Gear:** Frontier's own, six weapon classes with the Fire element. All of it is G Rank.
+
+| Weapon | Type |
+|---|---|
+| Frozen Fate Lance | Lance |
+| Frostbloom Blade | Long Sword |
+| Time-Frozen Lance | Gunlance |
+| Frozen Calamity Bow | Bow |
+| Frozen Soul Melody | Hunting Horn |
+| Frozen Guilt Tonfa | Tonfa |
+
+| Armour set, for both bodies | Rank | Made for |
+|---|---|---|
+| Disu (Blademaster and Gunner) | G | Affinity and critical damage, with protection for Blademasters and longer evades for Gunners |
