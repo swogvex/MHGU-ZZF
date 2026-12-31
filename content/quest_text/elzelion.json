@@ -1,0 +1,134 @@
+{
+  "11020037": {
+    "eng": {
+      "title": "Today's Task: Elzelion",
+      "client": "Tireless Instructor",
+      "objective": "Slay an Elzelion",
+      "description": "A hundred swings before breakfast, a\nhundred more after it. And today, an\nElzelion! It lives on top of the\nAncient Tower, and half its body burns\nwhile the other half freezes. Dress for\nboth and show me what you have learnt!"
+    },
+    "fre": {
+      "title": "Défi du jour : Elzelion",
+      "client": "Instructeur infatigable",
+      "objective": "Tuer 1 Elzelion",
+      "description": "Cent coups d'épée avant le\npetit-déjeuner, cent après. Et\naujourd'hui, un Elzelion ! Il vit au\nsommet de la Tour ancienne ; une moitié\nde son corps brûle, l'autre gèle.\nHabillez-vous pour les deux et montrez\nvos progrès !"
+    },
+    "spa": {
+      "title": "Reto del día: Elzelion",
+      "client": "Instructor incansable",
+      "objective": "Abate un Elzelion",
+      "description": "Cien golpes antes del desayuno y cien\ndespués. ¡Y hoy, un Elzelion! Vive en\nlo alto de la Torre antigua; medio\ncuerpo le arde y el otro medio se le\nhiela. ¡Abrígate para las dos cosas y\nenséñame lo que sabes!"
+    },
+    "ger": {
+      "title": "Tagesziel: Elzelion",
+      "client": "Rastloser Ausbilder",
+      "objective": "Erlege einen Elzelion.",
+      "description": "Hundert Hiebe vor dem Frühstück,\nhundert danach. Und heute ein Elzelion!\nEs haust auf dem Alten Turm; die eine\nHälfte brennt, die andere friert. Zieh\ndich für beides an und zeig, was du\nkannst!"
+    },
+    "ita": {
+      "title": "Sfida del giorno: Elzelion",
+      "client": "Istruttore instancabile",
+      "objective": "Uccidi un Elzelion",
+      "description": "Cento colpi prima di colazione e cento\ndopo. E oggi, un Elzelion! Vive in cima\nalla Torre antica: metà del corpo\nbrucia, l'altra metà gela. Vestiti per\nentrambe le cose e mostrami che cosa\nsai fare!"
+    },
+    "chT": {
+      "title": "每日挑戰灼零龍！",
+      "client": "不知疲倦的教官",
+      "objective": "討伐1頭灼零龍",
+      "description": "早飯前揮劍一百下，\n早飯後再揮一百下。\n今天的功課是灼零龍！\n牠住在古塔的頂端，\n半身燃燒，半身結冰。\n兩種準備都要做好，\n讓我看看你的實力！"
+    },
+    "chS": {
+      "title": "每日挑战灼零龙！",
+      "client": "不知疲倦的教官",
+      "objective": "讨伐1头灼零龙",
+      "description": "早饭前挥剑一百下，\n早饭后再挥一百下。\n今天的功课是灼零龙！\n它住在古塔的顶端，\n半身燃烧，半身结冰。\n两种准备都要做好，\n让我看看你的实力！"
+    }
+  },
+  "11020038": {
+    "eng": {
+      "title": "Dance of Ice and Fire",
+      "client": "Tower Dancer",
+      "objective": "Slay an Elzelion",
+      "description": "I climbed the Ancient Tower to practise\nin peace, and found a dancer far better\nthan me. An Elzelion! One step sets the\nfloor on fire, the next one freezes it.\nLearn its rhythm, or it will lead you.\nBring it down!"
+    },
+    "fre": {
+      "title": "Ronde de glace et de feu",
+      "client": "Danseuse de la tour",
+      "objective": "Tuer 1 Elzelion",
+      "description": "Je suis montée à la Tour ancienne pour\nrépéter en paix, et j'y ai trouvé bien\nmeilleur danseur que moi. Un Elzelion !\nUn pas embrase le sol, le suivant le\ngèle. Apprenez son rythme, ou c'est lui\nqui mènera."
+    },
+    "spa": {
+      "title": "Danza de hielo y fuego",
+      "client": "Bailarina de la torre",
+      "objective": "Abate un Elzelion",
+      "description": "Subí a la Torre antigua para ensayar\ntranquila y encontré a alguien que\nbaila mucho mejor que yo. ¡Un Elzelion!\nUn paso prende fuego al suelo y el\nsiguiente lo hiela. Aprende su ritmo o\nte llevará él a ti."
+    },
+    "ger": {
+      "title": "Reigen aus Eis und Feuer",
+      "client": "Tänzerin vom Turm",
+      "objective": "Erlege einen Elzelion.",
+      "description": "Ich stieg auf den Alten Turm, um in\nRuhe zu üben, und fand einen weit\nbesseren Tänzer. Ein Elzelion! Ein\nSchritt setzt den Boden in Brand, der\nnächste lässt ihn gefrieren. Lerne\nseinen Takt!"
+    },
+    "ita": {
+      "title": "Danza di ghiaccio e fuoco",
+      "client": "Ballerina della torre",
+      "objective": "Uccidi un Elzelion",
+      "description": "Sono salita sulla Torre antica per\nprovare in pace e ho trovato chi balla\nmolto meglio di me. Un Elzelion! Un\npasso incendia il suolo, quello dopo lo\ngela. Impara il suo ritmo, o sarà lui a\nguidarti."
+    },
+    "chT": {
+      "title": "冰與炎的輪舞",
+      "client": "古塔的舞者",
+      "objective": "討伐1頭灼零龍",
+      "description": "我到古塔上靜心練舞，\n卻遇到了更出色的舞者。\n那是一頭灼零龍！\n牠一步讓地面燃燒，\n下一步又讓地面結冰。\n請看穿牠的節奏，\n將牠討伐！"
+    },
+    "chS": {
+      "title": "冰与炎的轮舞",
+      "client": "古塔的舞者",
+      "objective": "讨伐1头灼零龙",
+      "description": "我到古塔上静心练舞，\n却遇到了更出色的舞者。\n那是一头灼零龙！\n它一步让地面燃烧，\n下一步又让地面结冰。\n请看穿它的节奏，\n将它讨伐！"
+    }
+  },
+  "11020039": {
+    "eng": {
+      "title": "Dragon of Scorching Zero",
+      "client": "Hunter's Guild",
+      "objective": "Slay an Elzelion",
+      "description": "The Elzelion on the Ancient Tower has\nreached the height of its power. Its\nblack body commands scorching heat and\nabsolute zero as one. The teams we sent\ncame back without weapons. Only the\nvery best may go up."
+    },
+    "fre": {
+      "title": "Le dragon du zéro ardent",
+      "client": "Guilde des chasseurs",
+      "objective": "Tuer 1 Elzelion",
+      "description": "L'Elzelion de la Tour ancienne est au\nsommet de sa puissance. Son corps noir\ncommande la fournaise et le zéro absolu\nd'un même geste. Nos équipes sont\nrevenues sans leurs armes. Réservé à\nl'élite."
+    },
+    "spa": {
+      "title": "Dragón del cero ardiente",
+      "client": "Gremio de cazadores",
+      "objective": "Abate un Elzelion",
+      "description": "El Elzelion de la Torre antigua está en\nlo más alto de su poder. Su cuerpo\nnegro manda a la vez sobre el calor\nabrasador y el cero absoluto. Los\nequipos enviados volvieron sin armas.\nSolo para los mejores."
+    },
+    "ger": {
+      "title": "Drache der glühenden Null",
+      "client": "Jägergilde",
+      "objective": "Erlege einen Elzelion.",
+      "description": "Der Elzelion auf dem Alten Turm steht\nauf dem Gipfel seiner Macht. Sein\nschwarzer Leib gebietet über Gluthitze\nund absolute Kälte zugleich. Unsere\nTrupps kamen ohne Waffen zurück. Nur\nfür die Besten."
+    },
+    "ita": {
+      "title": "Drago dello zero ardente",
+      "client": "Gilda dei cacciatori",
+      "objective": "Uccidi un Elzelion",
+      "description": "L'Elzelion della Torre antica è al\nculmine del suo potere. Il suo corpo\nnero comanda insieme l'arsura e lo zero\nassoluto. Le squadre inviate sono\ntornate senza armi. Solo i migliori\npossono salire."
+    },
+    "chT": {
+      "title": "統御灼零的黑龍",
+      "client": "獵人公會",
+      "objective": "討伐1頭灼零龍",
+      "description": "古塔的灼零龍\n已達到力量的頂點。\n漆黑的身軀同時統御\n灼熱與絕對零度。\n派出的隊伍回來時，\n連武器都不剩了。\n只有最強的獵人才能前往。"
+    },
+    "chS": {
+      "title": "统御灼零的黑龙",
+      "client": "猎人公会",
+      "objective": "讨伐1头灼零龙",
+      "description": "古塔的灼零龙\n已达到力量的顶点。\n漆黑的身躯同时统御\n灼热与绝对零度。\n派出的队伍回来时，\n连武器都不剩了。\n只有最强的猎人才能前往。"
+    }
+  }
+}

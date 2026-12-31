@@ -1,0 +1,264 @@
+{
+  "items": [
+    {
+      "id": 34355,
+      "rarity": 8,
+      "max_carry": 99,
+      "sell_price": 12000,
+      "icon_type": 28,
+      "icon_color": 1,
+      "name": {
+        "eng": "Elzelion Great Soul",
+        "fre": "Grande âme d'Elzelion",
+        "spa": "Gran alma de Elzelion",
+        "ger": "Große Elzelion-Seele",
+        "ita": "Elzelion: grande anima",
+        "chT": "灼零龍的大靈魂",
+        "chS": "灼零龙的大灵魂"
+      },
+      "description": {
+        "eng": "The soul of a dragon that rules both\nheat and cold.",
+        "fre": "L'âme d'un dragon qui règne sur le\nchaud et le froid.",
+        "spa": "El alma de un dragón que gobierna el\ncalor y el frío.",
+        "ger": "Die Seele eines Drachen, der über\nHitze und Kälte herrscht.",
+        "ita": "L'anima di un drago che domina il\ncaldo e il freddo.",
+        "chT": "支配灼熱與嚴寒之龍的靈魂。",
+        "chS": "支配灼热与严寒之龙的灵魂。"
+      }
+    },
+    {
+      "id": 34356,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 12,
+      "icon_color": 1,
+      "name": {
+        "eng": "Elzelion Sharp Scale",
+        "fre": "Écaille vive d'Elzelion",
+        "spa": "Escama afilada de Elz.",
+        "ger": "Scharfe Elzelion-Schuppe",
+        "ita": "Elzelion: scaglia acuta",
+        "chT": "灼零龍的銳鱗",
+        "chS": "灼零龙的锐鳞"
+      },
+      "description": {
+        "eng": "A sharp scale, as hard and as bright\nas metal.",
+        "fre": "Écaille tranchante, dure et\nbrillante comme le métal.",
+        "spa": "Escama cortante, dura y brillante\ncomo el metal.",
+        "ger": "Eine scharfe Schuppe, hart und blank\nwie Metall.",
+        "ita": "Scaglia tagliente, dura e lucida\ncome il metallo.",
+        "chT": "銳利的鱗片。如金屬般堅硬閃亮。",
+        "chS": "锐利的鳞片。如金属般坚硬闪亮。"
+      }
+    },
+    {
+      "id": 34357,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 11,
+      "icon_color": 1,
+      "name": {
+        "eng": "Elzelion Mane",
+        "fre": "Crinière d'Elzelion",
+        "spa": "Melena de Elzelion",
+        "ger": "Elzelion-Mähne",
+        "ita": "Elzelion: criniera",
+        "chT": "灼零龍的鬃毛",
+        "chS": "灼零龙的鬃毛"
+      },
+      "description": {
+        "eng": "Hair that changes colour with the\nheat. Blades slip on it.",
+        "fre": "Crin qui change de couleur avec la\nchaleur. Les lames y glissent.",
+        "spa": "Pelo que cambia de color con el\ncalor. Las hojas resbalan en él.",
+        "ger": "Haar, das mit der Hitze die Farbe\nwechselt. Klingen gleiten ab.",
+        "ita": "Pelo che cambia colore con il\ncalore. Le lame ci scivolano sopra.",
+        "chT": "顏色隨熱度變化的毛髮。\n刀刃會從上面滑開。",
+        "chS": "颜色随热度变化的毛发。\n刀刃会从上面滑开。"
+      }
+    },
+    {
+      "id": 34358,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 29,
+      "icon_color": 5,
+      "name": {
+        "eng": "Elzelion Twin Sac",
+        "fre": "Sac double d'Elzelion",
+        "spa": "Saco doble de Elzelion",
+        "ger": "Elzelion-Doppelbeutel",
+        "ita": "Elzelion: sacca doppia",
+        "chT": "灼零龍的雙韌袋",
+        "chS": "灼零龙的双韧袋"
+      },
+      "description": {
+        "eng": "Two tough sacs in one: the first\nholds fire, the other ice.",
+        "fre": "Deux sacs solides en un : l'un garde\nle feu, l'autre la glace.",
+        "spa": "Dos sacos fuertes en uno: el primero\nguarda fuego y el otro, hielo.",
+        "ger": "Zwei zähe Beutel in einem: der eine\nhält Feuer, der andere Eis.",
+        "ita": "Due sacche robuste in una: la prima\ntiene fuoco, l'altra ghiaccio.",
+        "chT": "兩個相連的強韌袋囊。\n一邊是火，一邊是冰。",
+        "chS": "两个相连的强韧袋囊。\n一边是火，一边是冰。"
+      }
+    },
+    {
+      "id": 34359,
+      "rarity": 8,
+      "max_carry": 99,
+      "sell_price": 12000,
+      "icon_type": 28,
+      "icon_color": 5,
+      "name": {
+        "eng": "Elzelion Gem",
+        "fre": "Gemme d'Elzelion",
+        "spa": "Gema de Elzelion",
+        "ger": "Elzelion-Juwel",
+        "ita": "Elzelion: gemma",
+        "chT": "灼零玉",
+        "chS": "灼零玉"
+      },
+      "description": {
+        "eng": "The source of its power. Its colour\nand heat keep changing.",
+        "fre": "La source de son pouvoir. Sa couleur\net sa chaleur varient sans cesse.",
+        "spa": "La fuente de su poder. Su color y su\ncalor cambian sin parar.",
+        "ger": "Die Quelle seiner Macht. Farbe und\nWärme wandeln sich ständig.",
+        "ita": "La fonte del suo potere. Colore e\ncalore cambiano di continuo.",
+        "chT": "力量的源頭。顏色與溫度不斷變化。",
+        "chS": "力量的源头。颜色与温度不断变化。"
+      }
+    },
+    {
+      "id": 34360,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 10,
+      "icon_color": 1,
+      "name": {
+        "eng": "Elzelion Burning Claw",
+        "fre": "Griffe ardente d'Elzelion",
+        "spa": "Garra ardiente de Elz.",
+        "ger": "Elzelion-Glutklaue",
+        "ita": "Elzelion: artiglio caldo",
+        "chT": "灼零龍的灼爪",
+        "chS": "灼零龙的灼爪"
+      },
+      "description": {
+        "eng": "A claw with enough heat inside to\nmelt iron.",
+        "fre": "Griffe assez chaude pour faire\nfondre le fer.",
+        "spa": "Garra con calor suficiente para\nfundir el hierro.",
+        "ger": "Eine Klaue, heiß genug, um Eisen zu\nschmelzen.",
+        "ita": "Artiglio tanto caldo da fondere il\nferro.",
+        "chT": "蘊含足以熔化鋼鐵的高熱之爪。",
+        "chS": "蕴含足以熔化钢铁的高热之爪。"
+      }
+    },
+    {
+      "id": 34361,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 10,
+      "icon_color": 0,
+      "name": {
+        "eng": "Elzelion Zero Claw",
+        "fre": "Griffe zéro d'Elzelion",
+        "spa": "Garra cero de Elzelion",
+        "ger": "Elzelion-Nullklaue",
+        "ita": "Elzelion: artiglio zero",
+        "chT": "灼零龍的零爪",
+        "chS": "灼零龙的零爪"
+      },
+      "description": {
+        "eng": "A claw so cold that even breath\nfreezes near it.",
+        "fre": "Griffe si froide que même le souffle\ngèle à côté.",
+        "spa": "Garra tan fría que hasta el aliento\nse congela cerca de ella.",
+        "ger": "So kalt, dass neben dieser Klaue\nsogar der Atem gefriert.",
+        "ita": "Artiglio così freddo che vicino gela\nanche il respiro.",
+        "chT": "極寒之爪。連靠近的氣息都會凍結。",
+        "chS": "极寒之爪。连靠近的气息都会冻结。"
+      }
+    },
+    {
+      "id": 34362,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 10,
+      "icon_color": 1,
+      "name": {
+        "eng": "Elzelion Fuel Horn",
+        "fre": "Corne de feu d'Elzelion",
+        "spa": "Cuerno ígneo de Elzelion",
+        "ger": "Elzelion-Brandhorn",
+        "ita": "Elzelion: corno di fuoco",
+        "chT": "灼零龍的燃角",
+        "chS": "灼零龙的燃角"
+      },
+      "description": {
+        "eng": "A horn that keeps fire inside. Never\ntouch it with bare hands.",
+        "fre": "Corne qui garde le feu. À ne jamais\ntoucher à mains nues.",
+        "spa": "Cuerno que guarda fuego dentro.\nNunca lo toques sin guantes.",
+        "ger": "Ein Horn voller Feuer. Niemals mit\nbloßen Händen anfassen.",
+        "ita": "Corno che custodisce il fuoco. Mai\ntoccarlo a mani nude.",
+        "chT": "蘊藏火焰的角。絕不可徒手觸摸。",
+        "chS": "蕴藏火焰的角。绝不可徒手触摸。"
+      }
+    },
+    {
+      "id": 34363,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 10,
+      "icon_color": 5,
+      "name": {
+        "eng": "Elzelion Frozen Horn",
+        "fre": "Corne gelée d'Elzelion",
+        "spa": "Cuerno gélido de Elzelion",
+        "ger": "Elzelion-Frosthorn",
+        "ita": "Elzelion: corno gelato",
+        "chT": "灼零龍的凍角",
+        "chS": "灼零龙的冻角"
+      },
+      "description": {
+        "eng": "A horn filled with ice. Few things\nare as hard.",
+        "fre": "Corne remplie de glace. Peu de\nchoses sont aussi dures.",
+        "spa": "Cuerno lleno de hielo. Pocas cosas\nson tan duras.",
+        "ger": "Ein Horn voller Eis. Kaum etwas ist\nso hart.",
+        "ita": "Corno pieno di ghiaccio. Poche cose\nsono così dure.",
+        "chT": "充滿寒冰的角。堅硬無比。",
+        "chS": "充满寒冰的角。坚硬无比。"
+      }
+    },
+    {
+      "id": 34364,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 13,
+      "icon_color": 1,
+      "name": {
+        "eng": "Elzelion Tail",
+        "fre": "Queue d'Elzelion",
+        "spa": "Cola de Elzelion",
+        "ger": "Elzelion-Schweif",
+        "ita": "Elzelion: coda",
+        "chT": "灼零龍的尾巴",
+        "chS": "灼零龙的尾巴"
+      },
+      "description": {
+        "eng": "A tail of pure muscle. It is hard\nwork to carve.",
+        "fre": "Une queue toute en muscles. La\ndépecer demande des efforts.",
+        "spa": "Una cola de puro músculo. Cuesta\nmucho cortarla.",
+        "ger": "Ein Schweif aus reinem Muskel. Ihn\nzu zerlegen ist harte Arbeit.",
+        "ita": "Una coda di puro muscolo. Scuoiarla\nè una faticaccia.",
+        "chT": "滿是肌肉的尾巴。\n要費很大力氣才能剝取。",
+        "chS": "满是肌肉的尾巴。\n要费很大力气才能剥取。"
+      }
+    }
+  ]
+}

@@ -2,17 +2,20 @@
 
 usage: python prepare_four.py <a pack's nativeNX folder> <player-files nativeNX folder> <output>
 
-Run it once for each of the two packs: the one of Inagami, Hyujikiki, Toa Tesukatora and
-Keoaruboru, and the one of the three Espinas. Only the quests of that pack are made. The first one
-has seven quests, High and G Rank only, with Chinese texts. ZZF adds seven: each monster in Low
-Rank and the last three in High Rank. The second folder is ZZF's own player files: from
-Varusaburosu's quests come the texts the game writes in each language and what the blue box holds.
+Run it once for each of the three packs: the one of Inagami, Hyujikiki, Toa Tesukatora and
+Keoaruboru, the one of the three Espinas and Disufiroa's. Only the quests of that pack are made.
+The first one has seven quests, High and G Rank only, with Chinese texts. ZZF adds seven:
+each monster in Low Rank and the last three in High Rank. The second folder is ZZF's own player
+files: from Varusaburosu's quests come the texts the game writes in each language and what the blue
+box holds.
 Each rank pays its own materials (content/item), in the quest, the carves and the breaks
 (Inagami's paid nothing). The quests at night are played by day, and Keoaruboru waits in area 1 of
 the fort, where the siege weapons are. The pack of the Espinas has six quests, G Rank only, on
 maps numbered as two of ZZF's: they go to ZZF's Great Forest, Ancient Tower and Great Forest Peak,
 in every rank. Its monsters never leave the area they start in: their plugins, which come closed,
-have no such thing.
+have no such thing. Disufiroa's pack has one quest, G Rank as in Frontier, which has none in the
+other ranks for it nor for Elzelion: from that quest come the two of Disufiroa and, as Elzelion
+has no pack of quests, its three.
 The files are the player's own: no folder belongs in this repository.
 """
 
@@ -75,7 +78,7 @@ NIGHT = 100  # a map's number at night is this much higher
 AMMO = struct.pack("<2H", 1730, 10)  # Ballista Ammo, one row for each hunter
 HUNTERS = 4
 OTHERS = 41500000  # the quests of the Espinas' pack are above this number
-FOREST, TOWER = 74, 75
+FOREST, TOWER, WORLDS_END, TOWER_TOP = 74, 75, 76, 81
 SUBQUEST = b"rem_530034", b"rem_000000"  # these quests have none, so its table goes
 
 Pay = tuple[int, int, int, int]  # fee, reward, Wycademy points and HR points
@@ -89,10 +92,13 @@ class Quest(NamedTuple):
     attack: int = 0
     parts: int = 0
     pay: Pay | None = None
+    star: int = 0  # 0: as the pack has it
     sure: int = 1  # how many of the first thing it pays it always gives
 
 
 G3_PAY = (2200, 21600, 1730, 1010)  # as Hyujikiki's; the Espinas' pack paid as in G-star 4
+G1_PAY = (1100, 10800, 870, 450)  # as the game's elder dragons of G-star 1
+HARD_PAY = (3800, 37800, 3030, 2400)  # as the game's hardest hunts of G-star 4
 # Health: Low about 4320 and High about 10800, as ZZF's other monsters. Attack: the rows of the
 # game's own elder dragons (22 and 82) and, for Hyujikiki, of its 7-star Rajang (72). Parts: x0.4
 # and x0.85 of what they take in G Rank. They pay as the game's elder dragons of the same star,
@@ -124,6 +130,11 @@ QUESTS = {
     11020034: Quest(41500006, "white_espinas", HIGH, 57, 72, 1, (1600, 15600, 1560, 800)),
     11020035: Quest(41500006, "white_espinas", G, pay=G3_PAY),
     11020036: Quest(41500003, "white_espinas", G),
+    11020037: Quest(11023602, "elzelion", G, 60, 81, 84, G1_PAY, 11),
+    11020038: Quest(11023602, "elzelion", G, 107, 108, 97),
+    11020039: Quest(11023602, "elzelion", G, 132, 117, 95, HARD_PAY),
+    11020040: Quest(11023602, "disufiroa", G),
+    11020041: Quest(11023602, "disufiroa", G, 90, 124, 120, HARD_PAY),
 }
 ARCHIVES = {
     "inagami": "em129_00",
@@ -133,12 +144,20 @@ ARCHIVES = {
     "espinas": "em180_15",
     "orange_espinas": "em181_15",
     "white_espinas": "em190_15",
+    "disufiroa": "em107_00",
+    "elzelion": "em166_00",
 }
-# Where the Espinas sleep: map, area and position. Frontier's area of the tower is not known
+NO_PACK = "elzelion"  # its archive comes from its own converter, and its quests from Disufiroa's
+G1, G1_REWARDS = 11, bytes((60, 75, 34))  # G-star 1, and what its quests say at 165
+SPECIES = 32, BOSSES  # where a quest's data names its monster
+# Where they wait: map, area and position. Frontier's area of the tower for the orange Espinas is
+# not known
 PLACES = {
     "espinas": (FOREST, 7, (-1738.0, 0.0, -38.0)),
     "orange_espinas": (TOWER, 4, (605.0, 20.0, 33.0)),
     "white_espinas": (PEAK, 1, PEAK_SPOT),
+    "disufiroa": (WORLDS_END, 1, (0.0, -17.0, 0.0)),
+    "elzelion": (TOWER_TOP, 1, (-123.0, 0.0, -1179.0)),
 }
 Row = tuple[int, int, int]  # item, how many, chance
 
@@ -220,6 +239,24 @@ PAID: dict[tuple[str, int], tuple[Row, ...]] = {
     ),
     ("keoaruboru", LOW): ((50013, 1, 30), (50014, 1, 28), (50015, 1, 24), (50016, 1, 18)),
     ("keoaruboru", HIGH): ((50017, 1, 36), (50018, 1, 34), (50019, 1, 26), (50020, 1, 4)),
+    ("disufiroa", G): (
+        (26780, 1, 28),
+        (26781, 1, 28),
+        (26782, 1, 20),
+        (26783, 1, 20),
+        (26784, 1, 4),
+    ),
+    ("elzelion", G): (
+        (34356, 1, 22),
+        (34357, 1, 22),
+        (34358, 1, 14),
+        (34360, 1, 9),
+        (34361, 1, 9),
+        (34362, 1, 9),
+        (34363, 1, 9),
+        (34359, 1, 3),
+        (34355, 1, 3),
+    ),
     ("keoaruboru", G): ((29680, 1, 40), (29681, 1, 40), (29682, 1, 17), (29683, 1, 3)),
     **{
         (monster, rank): tuple(
@@ -321,6 +358,19 @@ def by_number(files: list[tuple[str, int, bytes]]) -> list[tuple[str, int, bytes
     ]
 
 
+def of_elzelion(files: list[tuple[str, int, bytes]]) -> list[tuple[str, int, bytes]]:
+    """Disufiroa's quest with the other monster in its place."""
+    old, new = ARCHIVES["disufiroa"], ARCHIVES[NO_PACK]
+    return [
+        (
+            name.replace(old, new),
+            kind,
+            data.replace(old.encode(), new.encode()) if kind == LINK else data,
+        )
+        for name, kind, data in files
+    ]
+
+
 def rewards(table: bytes, rows: tuple[Row, ...], how: int) -> bytes:
     """A table of the same size that gives those rows: how 1 rolls them, ALWAYS gives them."""
     if sum(chance for *_, chance in rows) != FULL:
@@ -351,6 +401,11 @@ def quest_data(data: bytes, number: int, model: bytes) -> bytes:
         for at, size in RANK_BYTES:
             out[at : at + size] = model[at : at + size]
         out[BOSSES + 12] = model[BOSSES + 12]  # and the monster's own row
+    if quest.star == G1:
+        out[18], out[165:168] = G1, G1_REWARDS
+    if quest.monster == NO_PACK:
+        for at in SPECIES:
+            struct.pack_into("<H", out, at, int(ARCHIVES[NO_PACK][2:5]))
     if quest.health:
         out[HEALTH], out[ATTACK], out[PARTS_RANK] = quest.health, quest.attack, quest.parts
     if quest.pay:
@@ -371,6 +426,7 @@ def quest_archive(
     """What the archive of one of ZZF's quests holds, by name."""
     quest = QUESTS[number]
     texts = json.loads((TEXTS / f"{quest.monster}.json").read_text(encoding="utf-8"))[str(number)]
+    source = of_elzelion(source) if quest.monster == NO_PACK else source
     old, new, game = str(quest.source), str(number), str(MODEL[quest.rank]).encode()
     data = one(source, QUEST)
     if struct.unpack_from("<I", data, QUEST_ID)[0] != quest.source:
@@ -413,7 +469,7 @@ def quest_archive(
 def change(monster: str, name: str, kind: int, data: bytes) -> bytes:
     if kind == PARTS and monster == "inagami":
         return reward_breaks(data, INAGAMI_BREAKS)
-    if kind != CARVES:
+    if kind != CARVES or (monster, LOW) not in CARVED:
         return data
     known = CARVED[monster, LOW].keys() | CARVED.get((monster, G), {}).values() | {0}
     if any(item not in known for _, item in struct.iter_unpack("<2H", data[FIRST_CARVE:])):
@@ -455,6 +511,8 @@ def main() -> int:
             if kind in LOOSE:
                 done[name.replace("\\", "/") + LOOSE[kind]] = data
     for monster in dict.fromkeys(quest.monster for quest in quests.values()):
+        if monster == NO_PACK:
+            continue
         name = ARCHIVES[monster]
         file = f"arc/enemy/{name}.arc"
         data = (theirs / file).read_bytes()

@@ -1,0 +1,134 @@
+{
+  "items": [
+    {
+      "id": 26780,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 12,
+      "icon_color": 1,
+      "name": {
+        "eng": "Disu Flame Scale",
+        "fre": "Écaille ardente de Disu",
+        "spa": "Escama ardiente de Disu",
+        "ger": "Disu-Flammenschuppe",
+        "ita": "Disu: scaglia ardente",
+        "chT": "熾凍龍的炎鱗",
+        "chS": "炽冻龙的炎鳞"
+      },
+      "description": {
+        "eng": "A burning scale. The air around it\nis too hot to come near.",
+        "fre": "Écaille brûlante. L'air autour est\ntrop chaud pour s'en approcher.",
+        "spa": "Escama que quema. El aire a su\nalrededor no deja ni acercarse.",
+        "ger": "Glühende Schuppe. Die Luft um sie\nist zu heiß, um nahe zu kommen.",
+        "ita": "Scaglia rovente. L'aria intorno è\ncosì calda che non ci si avvicina.",
+        "chT": "熾熱的鱗片。周圍熱得難以靠近。",
+        "chS": "炽热的鳞片。周围热得难以靠近。"
+      }
+    },
+    {
+      "id": 26781,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 12,
+      "icon_color": 5,
+      "name": {
+        "eng": "Disu Ice Scale",
+        "fre": "Écaille glacée de Disu",
+        "spa": "Escama helada de Disu",
+        "ger": "Disu-Eisschuppe",
+        "ita": "Disu: scaglia gelida",
+        "chT": "熾凍龍的冰鱗",
+        "chS": "炽冻龙的冰鳞"
+      },
+      "description": {
+        "eng": "A freezing scale. Frost grows on\nanything left beside it.",
+        "fre": "Écaille glaciale. Le givre pousse\nsur tout ce qui l'approche.",
+        "spa": "Escama gélida. La escarcha cubre\ntodo lo que se deja a su lado.",
+        "ger": "Eiskalte Schuppe. Was neben ihr\nliegt, überzieht sich mit Reif.",
+        "ita": "Scaglia gelida. La brina copre tutto\nciò che le sta accanto.",
+        "chT": "極寒的鱗片。\n放在旁邊的東西都會結霜。",
+        "chS": "极寒的鳞片。\n放在旁边的东西都会结霜。"
+      }
+    },
+    {
+      "id": 26782,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 10,
+      "icon_color": 1,
+      "name": {
+        "eng": "Disu Flame Claw",
+        "fre": "Griffe ardente de Disu",
+        "spa": "Garra ardiente de Disu",
+        "ger": "Disu-Flammenklaue",
+        "ita": "Disu: artiglio ardente",
+        "chT": "熾凍龍的炎爪",
+        "chS": "炽冻龙的炎爪"
+      },
+      "description": {
+        "eng": "A red-hot claw. It melts whatever it\ntears.",
+        "fre": "Griffe chauffée au rouge. Elle fait\nfondre tout ce qu'elle déchire.",
+        "spa": "Garra al rojo vivo. Derrite todo lo\nque desgarra.",
+        "ger": "Rotglühende Klaue. Sie schmilzt\nalles, was sie zerreißt.",
+        "ita": "Artiglio rovente. Fonde tutto ciò\nche lacera.",
+        "chT": "灼熱的利爪。撕裂之物都會熔化。",
+        "chS": "灼热的利爪。撕裂之物都会熔化。"
+      }
+    },
+    {
+      "id": 26783,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 10,
+      "icon_color": 5,
+      "name": {
+        "eng": "Disu Ice Horn",
+        "fre": "Corne glacée de Disu",
+        "spa": "Cuerno helado de Disu",
+        "ger": "Disu-Eishorn",
+        "ita": "Disu: corno gelido",
+        "chT": "熾凍龍的冰角",
+        "chS": "炽冻龙的冰角"
+      },
+      "description": {
+        "eng": "A horn of utter cold. It calls up\npillars of ice.",
+        "fre": "Corne au froid absolu. Elle fait\nsurgir des piliers de glace.",
+        "spa": "Cuerno de frío absoluto. Hace brotar\npilares de hielo.",
+        "ger": "Ein Horn aus reiner Kälte. Es lässt\nSäulen aus Eis wachsen.",
+        "ita": "Corno di freddo assoluto. Fa sorgere\npilastri di ghiaccio.",
+        "chT": "極寒的角。能喚起一根根冰柱。",
+        "chS": "极寒的角。能唤起一根根冰柱。"
+      }
+    },
+    {
+      "id": 26784,
+      "rarity": 8,
+      "max_carry": 99,
+      "sell_price": 12000,
+      "icon_type": 28,
+      "icon_color": 6,
+      "name": {
+        "eng": "Disu Twin Jewel",
+        "fre": "Joyau double de Disu",
+        "spa": "Joya doble de Disu",
+        "ger": "Disu-Zwillingsjuwel",
+        "ita": "Disu: gioiello doppio",
+        "chT": "熾凍龍的對玉",
+        "chS": "炽冻龙的对玉"
+      },
+      "description": {
+        "eng": "Fire and ice live in it side by\nside. It is never still.",
+        "fre": "Feu et glace y vivent côte à côte.\nIl ne s'apaise jamais.",
+        "spa": "El fuego y el hielo viven dentro,\nuno junto al otro. Nunca descansa.",
+        "ger": "Feuer und Eis wohnen darin Seite an\nSeite. Es kommt nie zur Ruhe.",
+        "ita": "Fuoco e ghiaccio vi abitano fianco a\nfianco. Non ha mai pace.",
+        "chT": "火與冰並存於其中。永遠不會平靜。",
+        "chS": "火与冰并存于其中。永远不会平静。"
+      }
+    }
+  ]
+}

@@ -100,6 +100,8 @@ ICONS = {
     "hyujikiki.png": "romfs/nativeNX/GUI/frontier/species/em210_00.tex",
     "toa_tesukatora.png": "romfs/nativeNX/GUI/frontier/species/em150_00.tex",
     "keoaruboru.png": "romfs/nativeNX/GUI/frontier/species/em160_00.tex",
+    "disufiroa.png": "romfs/nativeNX/GUI/frontier/species/em107_00.tex",
+    "elzelion.png": "romfs/nativeNX/GUI/frontier/species/em166_00.tex",
     "espinas.png": "romfs/nativeNX/GUI/frontier/species/em180_15.tex",
     "orange_espinas.png": "romfs/nativeNX/GUI/frontier/species/em181_15.tex",
     "white_espinas.png": "romfs/nativeNX/GUI/frontier/species/em190_15.tex",

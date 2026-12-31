@@ -11,12 +11,15 @@ from prepare_four import (
     AREA,
     CARVED,
     FORT_AREA,
+    G1,
+    G1_REWARDS,
     HIGH,
     HUNTERS,
     LOW,
     PAID,
     PLACES,
     QUESTS,
+    SPECIES,
     TEXTS,
     G,
     by_number,
@@ -203,3 +206,19 @@ def test_a_g_rank_quest_keeps_its_star_under_another_number() -> None:
     files = quest_archive(source(41500004, "em180_15", 71), 11020027, model(11000015, 13, 4))
     g3 = files["loc\\quest\\questData\\questData_11020027"][1]
     assert (g3[18], struct.unpack_from("<I", g3, MONEY)[0]) == (14, 2200)  # the made-up source's
+
+
+def test_elzelion_s_quests_come_from_disufiroa_s() -> None:
+    files = source(11023602, "em107_00", 72)
+    links = f"loc\\quest\\questLink\\questLink_{11023602}"
+    files = [(n, k, d + b"b_m72em107_00" if n == links else d) for n, k, d in files]
+    number = 11020037
+    made = quest_archive(files, number, model(11000015, 13, 4))
+    data = made[f"loc\\quest\\questData\\questData_{number}"][1]
+    assert [struct.unpack_from("<H", data, at)[0] for at in SPECIES] == [166, 166]
+    assert (data[18], data[20], data[165:168]) == (G1, PLACES["elzelion"][0], G1_REWARDS)
+    assert made[f"loc\\quest\\questLink\\questLink_{number}"][1].endswith(b"b_m72em166_00")
+    assert struct.unpack_from("<I", made["quest\\boss\\setEmMain\\b_m80em166_00"][1], AREA) == (1,)
+    own = quest_archive(files, 11020040, model(11000015, 13, 4))
+    data = own["loc\\quest\\questData\\questData_11020040"][1]
+    assert (data[18], data[20]) == (14, PLACES["disufiroa"][0])
