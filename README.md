@@ -27,7 +27,7 @@ Version 0.1.0 was a first step inside another mod. ZZF is now a mod of its own:
 |---|---|---|
 | **Needs** | Definitive Edition and 403JT's Magnet Spike + Tonfa | Neither: ZZF runs without them, never beside them |
 | **Built on** | Definitive Edition | [mhgu-mods](https://github.com/super-wzk/mhgu-mods), with ZZF's own changes |
-| **Adds** | Nothing yet, only a line in `log.txt` | Eight monsters, ten maps, three weapon types, six styles, gear and quests |
+| **Adds** | Nothing yet, only a line in `log.txt` | Eleven monsters, ten maps, three weapon types, six styles, gear and quests |
 | **Installed** | By hand, third in the load order | `INSTALL-ZZF.bat`, everything in one folder |
 | **Updated** | By hand | `UPDATE-ZZF.bat` |
 
@@ -45,6 +45,9 @@ Moving from 0.1.0: [Coming from Definitive Edition](INSTALL.md#coming-from-defin
 <a href="MONSTERS.md#hyujikiki"><img src="assets/readme/cards/hyujikiki.png" width="94" height="110" alt="Hyujikiki"></a>
 <a href="MONSTERS.md#toa-tesukatora"><img src="assets/readme/cards/toa_tesukatora.png" width="94" height="110" alt="Toa Tesukatora"></a>
 <a href="MONSTERS.md#keoaruboru"><img src="assets/readme/cards/keoaruboru.png" width="94" height="110" alt="Keoaruboru"></a>
+<a href="MONSTERS.md#espinas"><img src="assets/readme/cards/espinas.png" width="94" height="110" alt="Espinas"></a>
+<a href="MONSTERS.md#orange-espinas"><img src="assets/readme/cards/orange_espinas.png" width="94" height="110" alt="Orange Espinas"></a>
+<a href="MONSTERS.md#white-espinas"><img src="assets/readme/cards/white_espinas.png" width="94" height="110" alt="White Espinas"></a>
 </p>
 
 Each monster comes complete, with its quests, materials, gear and Hunter's Notes. The details are in **[MONSTERS.md](MONSTERS.md)**.
@@ -53,7 +56,7 @@ Frontier opens beside the base game and grows with it:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/way-up-dark.svg">
-  <img src="assets/readme/way-up-light.svg" width="100%" alt="The way up. Frontier opens beside the base game: Frontier Low from Hub 3-star, seven monsters; Frontier High with High Rank, eight monsters at Hub 7-star; Frontier G with G Rank, eight monsters at G3 and G4; Supremacy and Zenith after G4, planned">
+  <img src="assets/readme/way-up-light.svg" width="100%" alt="The way up. Frontier opens beside the base game: Frontier Low from Hub 3-star, ten monsters; Frontier High with High Rank, eleven monsters at Hub 7-star; Frontier G with G Rank, eleven monsters at G3 and G4; Supremacy and Zenith after G4, planned">
 </picture>
 
 ## New ways to hunt
