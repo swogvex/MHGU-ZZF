@@ -13114,11 +13114,174 @@ index fbec93a..a987624 100644
 -| GU 模型与贴图 | `model::static_stage_colored` 使用含顶点色的 `IANonSkinBC` 24 字节顶点。图集用 `tex::rgba8_mip_limit` 限制 mip 层数 |
 -| GU 材质 | `mrl::encode_stage` 写入受光 `MaterialStd`（`0x5fb0ebe4`）、无光照 `MaterialConstant`（`0x23823d1b`）及混合、深度与光栅化状态。`StageUvAnim` 写入 MRL v0x22 的 `CBMaterial`（`0x6c801214`，`target = 0x85008d01`）UV 动画 |
 +The formats are those of [mhfz-resource](../mhfz-resource/README.md) and [mhgu-resource](../../crates/mhgu-resource).
+diff --git a/tools/mhfz-stage-port/src/light.rs b/tools/mhfz-stage-port/src/light.rs
+new file mode 100644
+index 0000000..22c2936
+--- /dev/null
++++ b/tools/mhfz-stage-port/src/light.rs
+@@ -0,0 +1,157 @@
++//! Give a borrowed light file (`-f`, a scene draw list) the light of Frontier's own map.
++//! The numbers for the tower top are those of upstream's Elzelion port (MIT, Ghostyy115): `st124`'s two lights,
++//! ambient and fog, fitted to how the game draws light. Without them white fur burns out.
++use anyhow::{Context, Result, ensure};
++
++type Rgb = [f32; 3];
++const KEY: Rgb = [0.707, 0.707, 0.0];
++const TOP: Rgb = [0.287, 0.958, 0.0];
++const MAIN: Rgb = [0.95, 1.03, 1.25];
++const SECOND: Rgb = [0.6, 0.65, 0.7];
++const SKY: Rgb = [0.25, 0.265, 0.28];
++const GROUND: Rgb = [0.16, 0.17, 0.18];
++
++const fn scaled(color: Rgb, by: f32) -> Rgb {
++    [color[0] * by, color[1] * by, color[2] * by]
++}
++
++/// Unit, property and value. A colour or direction has kind 8, a number kind 9.
++pub const TOWER_TOP: &[(&str, &str, &[f32])] = &[
++    ("PL01-InfiniteLight", "mColor", &scaled(MAIN, 0.8)),
++    ("PL01-InfiniteLight", "mDir", &KEY),
++    ("EM01-InfiniteLight", "mColor", &MAIN),
++    ("EM01-InfiniteLight", "mDir", &KEY),
++    ("PL02-InfiniteLight", "mColor", &SECOND),
++    ("PL02-InfiniteLight", "mDir", &TOP),
++    ("EM02-InfiniteLight", "mColor", &SECOND),
++    ("EM02-InfiniteLight", "mDir", &TOP),
++    ("PL03-HemiSphereLight", "mColor", &SKY),
++    ("PL03-HemiSphereLight", "mRevColor", &GROUND),
++    ("PL03-HemiSphereLight", "mDir", &TOP),
++    ("EM03-HemiSphereLight", "mColor", &SKY),
++    ("EM03-HemiSphereLight", "mRevColor", &GROUND),
++    ("EM03-HemiSphereLight", "mDir", &TOP),
++    ("StageDataSet", "light1-inf1-Color", &MAIN),
++    ("StageDataSet", "light1-inf2-Color", &SECOND),
++    ("StageDataSet", "light1-hemi-Color", &SKY),
++    ("StageDataSet", "light1-hemi-RevColor", &GROUND),
++    ("StageDataSet", "light2-inf1-Color", &scaled(MAIN, 0.62)),
++    ("StageDataSet", "light2-inf2-Color", &scaled(SECOND, 0.62)),
++    ("StageDataSet", "light2-hemi-Color", &scaled(SKY, 0.62)),
++    (
++        "StageDataSet",
++        "light2-hemi-RevColor",
++        &scaled(GROUND, 0.62),
++    ),
++    ("s2-InfiniteLight", "mColor", &[0.52, 0.47, 0.53]),
++    ("s2-InfiniteLight", "mDir", &KEY),
++    ("AmbientLight", "mColor", &[0.55, 0.5, 0.56]),
++    ("BloomFilter", "mBloomColor", &[0.22, 0.22, 0.23]),
++    (
++        "ColorFog",
++        "mColor",
++        &[80.0 / 255.0, 83.0 / 255.0, 91.0 / 255.0],
++    ),
++    ("ColorFog", "mDensity", &[0.3]),
++    ("ColorFog", "mStart", &[1000.0]),
++    ("ColorFog", "mEnd", &[8200.0]),
++];
++
++fn word(data: &[u8], at: usize) -> Result<usize> {
++    let bytes = data.get(at..at + 4).context("cut light file")?;
++    Ok(u32::from_le_bytes(bytes.try_into()?) as usize)
++}
++
++fn text(data: &[u8], at: usize) -> Result<&str> {
++    let rest = data.get(at..).context("light name outside the file")?;
++    let end = rest.iter().position(|&b| b == 0).context("open name")?;
++    Ok(std::str::from_utf8(&rest[..end])?)
++}
++
++/// Write `values` over the file's own, every key frame alike, and turn the tinted screen filter grey.
++pub fn apply(data: &mut [u8], values: &[(&str, &str, &[f32])]) -> Result<()> {
++    let records = u16::from_le_bytes(data.get(6..8).context("cut light file")?.try_into()?);
++    let names = word(data, 0x14)?;
++    let mut unit = String::new();
++    let mut set = 0;
++    for record in 0..usize::from(records) {
++        let at = 0x18 + 0x20 * record;
++        let name = text(data, names + word(data, at + 8)?)?.to_owned();
++        let value = word(data, at + 28)?;
++        if value == 0 {
++            unit = name;
++            continue;
++        }
++        let kind = data[at];
++        let filter = unit == "MhFilter" || unit == "MhFilter_top";
++        if filter && kind == 8 && (name.starts_with("Top") || name.starts_with("Btm")) {
++            let mut mean = 0.0;
++            for i in 0..3 {
++                mean += f32::from_bits(u32::try_from(word(data, value + 4 * i)?)?) / 3.0;
++            }
++            write(data, value, &[0.97 * mean, mean, 1.03 * mean])?;
++            continue;
++        }
++        let Some((.., new)) = values.iter().find(|v| v.0 == unit && v.1 == name) else {
++            continue;
++        };
++        let (wanted, stride) = if new.len() == 3 { (8, 16) } else { (9, 4) };
++        ensure!(kind == wanted, "{unit} {name} has kind {kind}");
++        let frames = u16::from_le_bytes([data[at + 2], data[at + 3]]);
++        for frame in 0..usize::from(frames) {
++            write(data, value + stride * frame, new)?;
++        }
++        set += 1;
++    }
++    ensure!(
++        set == values.len(),
++        "{set} of {} light values found",
++        values.len()
++    );
++    Ok(())
++}
++
++fn write(data: &mut [u8], at: usize, values: &[f32]) -> Result<()> {
++    let end = at + 4 * values.len();
++    let room = data.get_mut(at..end).context("light value outside")?;
++    for (slot, value) in room.chunks_exact_mut(4).zip(values) {
++        slot.copy_from_slice(&value.to_le_bytes());
++    }
++    Ok(())
++}
++
++#[cfg(test)]
++mod tests {
++    use super::*;
++
++    /// One unit, `ColorFog`, with a colour of two key frames.
++    fn file() -> Vec<u8> {
++        let mut d = vec![0; 0x18 + 0x40 + 32];
++        d[6] = 2;
++        let names = d.len() as u32;
++        d[0x14..0x18].copy_from_slice(&names.to_le_bytes());
++        d[0x38] = 8;
++        d[0x3a] = 2;
++        d[0x40..0x44].copy_from_slice(&9u32.to_le_bytes());
++        d[0x54..0x58].copy_from_slice(&0x58u32.to_le_bytes());
++        d.extend(b"ColorFog\0mColor\0");
++        d
++    }
++
++    #[test]
++    fn every_key_frame_takes_the_new_colour() {
++        let mut d = file();
++        apply(&mut d, &[("ColorFog", "mColor", &[1.0, 2.0, 3.0])]).unwrap();
++        for at in [0x58, 0x68] {
++            assert_eq!(d[at + 8..at + 12], 3f32.to_le_bytes());
++        }
++    }
++
++    #[test]
++    fn a_value_the_file_lacks_or_a_cut_file_is_refused() {
++        assert!(apply(&mut file(), &[("ColorFog", "mEnd", &[1.0])]).is_err());
++        let mut d = file();
++        d.truncate(0x60);
++        assert!(apply(&mut d, &[("ColorFog", "mColor", &[1.0, 2.0, 3.0])]).is_err());
++    }
++}
 diff --git a/tools/mhfz-stage-port/src/main.rs b/tools/mhfz-stage-port/src/main.rs
-index 6e35653..a5d4974 100644
+index 6e35653..cdfecb6 100644
 --- a/tools/mhfz-stage-port/src/main.rs
 +++ b/tools/mhfz-stage-port/src/main.rs
-@@ -1,15 +1,18 @@
+@@ -1,15 +1,20 @@
 -//! Convert MHF-Z Ancient Ruins (`st460` camp + `st461` boss arena) into an
 -//! independent MHGU 1.4 custom stage (`m70` by default) on top of typed
 -//! `mhfz-resource` and `mhgu-resource` codecs.
@@ -13128,6 +13291,8 @@ index 6e35653..a5d4974 100644
 +//! game's own volcano camp) as map 72 and the Great Forest Peak (`st245` and `st246`) as map 73. The
 +//! rest follow in `main`: World's End (`st359` and `st360`) is map 76 and the top of the Ancient Tower
 +//! (`st121` and `st124`) map 81.
++
++mod light;
 +
  use anyhow::{Context, Result, bail, ensure};
 -use clap::Parser;
@@ -13143,7 +13308,7 @@ index 6e35653..a5d4974 100644
      image as mhf_image,
      stage::{NsoArchive, NsoMeta, NsoPlacement, NsoSubObject, StagePac, read_map_txb_png},
  };
-@@ -18,15 +21,17 @@ use mhgu_resource::{
+@@ -18,15 +23,17 @@ use mhgu_resource::{
      model::{self, StageMeshGroup, StageVertex},
      mrl::{self, StageBlendMode, StageMaterial, StageUvAnim},
      sbc::{
@@ -13167,7 +13332,7 @@ index 6e35653..a5d4974 100644
      },
      tex,
  };
-@@ -39,51 +44,595 @@ use std::{
+@@ -39,51 +46,595 @@ use std::{
  
  const LANGUAGES: [&str; 7] = ["eng", "fre", "ger", "ita", "spa", "chS", "chT"];
  
@@ -13800,7 +13965,7 @@ index 6e35653..a5d4974 100644
  #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
  struct MatKey {
      nso_id: u32,
-@@ -147,9 +696,21 @@ fn sub_object_transform(
+@@ -147,9 +698,21 @@ fn sub_object_transform(
      area_shift: [f32; 3],
  ) -> (Mat4, Mat3) {
      let scl = Vec3::new(
@@ -13825,7 +13990,7 @@ index 6e35653..a5d4974 100644
      );
      let rot = Mat4::from_euler(
          EulerRot::ZYX,
-@@ -161,9 +722,21 @@ fn sub_object_transform(
+@@ -161,9 +724,21 @@ fn sub_object_transform(
  
      let inst = if let Some(p) = placement {
          let iscl = Vec3::new(
@@ -13850,7 +14015,7 @@ index 6e35653..a5d4974 100644
          );
          Mat4::from_translation(Vec3::from_array(p.pos)) * Mat4::from_scale(iscl)
      } else {
-@@ -190,8 +763,7 @@ fn classify_blend_and_lighting(
+@@ -190,8 +765,7 @@ fn classify_blend_and_lighting(
          return (StageBlendMode::Opaque, true, true, false);
      }
      let is_additive = sub.is_additive_override()
@@ -13860,7 +14025,7 @@ index 6e35653..a5d4974 100644
      let blend = if is_additive {
          StageBlendMode::Additive
      } else if is_water_scroll
-@@ -353,8 +925,16 @@ fn extrude_hull_outward_walls(hull: &[[f32; 2]], y_bot: f32, y_top: f32) -> Vec<
+@@ -353,8 +927,16 @@ fn extrude_hull_outward_walls(hull: &[[f32; 2]], y_bot: f32, y_top: f32) -> Vec<
          } else {
              (p0, p1)
          };
@@ -13879,7 +14044,7 @@ index 6e35653..a5d4974 100644
      }
      walls
  }
-@@ -438,9 +1018,7 @@ fn patch_koware_sdl_template(
+@@ -438,9 +1020,7 @@ fn patch_koware_sdl_template(
      write_u32s(&mut data, 2592, &[u32::from(area_idx), u32::from(area_idx)]); // mSdlSeReqArea
  
      let short_name = format!("m{map_id:02}a{area_idx:02}d-k{k:02}m01");
@@ -13890,7 +14055,7 @@ index 6e35653..a5d4974 100644
      data = retarget_fixed_ascii(
          data,
          &[
-@@ -532,6 +1110,10 @@ fn extract_nso_destructible_obstacles(
+@@ -532,6 +1112,10 @@ fn extract_nso_destructible_obstacles(
          }
          let cx = 0.5 * (nso_min_x + nso_max_x);
          let cz = 0.5 * (nso_min_z + nso_max_z);
@@ -13901,7 +14066,7 @@ index 6e35653..a5d4974 100644
          let radius = 0.5 * (nso_max_x - nso_min_x).hypot(nso_max_z - nso_min_z);
          let group_id = (obstacles.len() + 1) as u32;
          obstacles.push(DestructibleObstacle {
-@@ -565,10 +1147,98 @@ fn non_degenerate(v: &[[f32; 3]; 3]) -> bool {
+@@ -565,10 +1149,98 @@ fn non_degenerate(v: &[[f32; 3]; 3]) -> bool {
      e1.cross(e2).length_squared() >= 1e-3
  }
  
@@ -14001,7 +14166,7 @@ index 6e35653..a5d4974 100644
  ) -> Result<(AreaCollisions, PlayableGrid)> {
      let ground_rows = [
          GROUND_STAGE_STONE,
-@@ -600,13 +1270,27 @@ fn build_area_collisions(
+@@ -600,13 +1272,27 @@ fn build_area_collisions(
          raw_walkable.push(v);
          raw_ground.push((v, stage_index));
      }
@@ -14031,7 +14196,7 @@ index 6e35653..a5d4974 100644
              continue;
          }
          let v = [
-@@ -617,9 +1301,31 @@ fn build_area_collisions(
+@@ -617,9 +1303,31 @@ fn build_area_collisions(
          if !non_degenerate(&v) {
              continue;
          }
@@ -14063,7 +14228,7 @@ index 6e35653..a5d4974 100644
          wall_tris.push(StageCollisionTriangle {
              v,
              stage_index: 0,
-@@ -631,12 +1337,19 @@ fn build_area_collisions(
+@@ -631,12 +1339,19 @@ fn build_area_collisions(
              surface_attr: CAMERA_SURFACE_ATTR,
          });
      }
@@ -14085,7 +14250,7 @@ index 6e35653..a5d4974 100644
  
      let mut ground_tris = Vec::new();
      let mut shell_ground_tris = Vec::new();
-@@ -667,8 +1380,10 @@ fn build_area_collisions(
+@@ -667,8 +1382,10 @@ fn build_area_collisions(
      );
      cam_tris.extend(cam_wall_tris);
  
@@ -14098,7 +14263,7 @@ index 6e35653..a5d4974 100644
      for obs in &destructibles {
          let mut ow = Vec::new();
          let mut oc = Vec::new();
-@@ -697,17 +1412,27 @@ fn build_area_collisions(
+@@ -697,17 +1414,27 @@ fn build_area_collisions(
          }
      }
  
@@ -14137,7 +14302,7 @@ index 6e35653..a5d4974 100644
  
      let mut cam_groups = Vec::with_capacity(1 + obs_cam_sets.len());
      cam_groups.push(SbcObjectGroup {
-@@ -724,9 +1449,9 @@ fn build_area_collisions(
+@@ -724,9 +1451,9 @@ fn build_area_collisions(
      Ok((
          AreaCollisions {
              ground_sbc: sbc::build_sbc_multi(&ground_tris, &ground_rows)?,
@@ -14149,7 +14314,7 @@ index 6e35653..a5d4974 100644
              cam_sbc: sbc::build_sbc_groups(&cam_groups, &[CAMERA_STAGE])?,
          },
          playable_grid,
-@@ -778,12 +1503,6 @@ fn snap_ground_y(hits: &Hits, raw_x: f32, raw_z: f32, label: &str) -> Result<f32
+@@ -778,12 +1505,6 @@ fn snap_ground_y(hits: &Hits, raw_x: f32, raw_z: f32, label: &str) -> Result<f32
      snap_ground_y_below(hits, raw_x, raw_z, f32::INFINITY, label)
  }
  
@@ -14162,7 +14327,7 @@ index 6e35653..a5d4974 100644
  struct StageTexCache {
      prefix: String,
      tex_stem: String,
-@@ -967,11 +1686,7 @@ fn resolve_cloud_dome_scroll_strips<'a>(
+@@ -967,11 +1688,7 @@ fn resolve_cloud_dome_scroll_strips<'a>(
                  dphi += std::f32::consts::TAU;
              }
              let du = uv1[0] - uv0[0];
@@ -14175,7 +14340,7 @@ index 6e35653..a5d4974 100644
                  continue;
              }
              let slope = du / dphi;
-@@ -1068,11 +1783,43 @@ impl StageTexCache {
+@@ -1068,11 +1785,43 @@ impl StageTexCache {
      }
  }
  
@@ -14219,7 +14384,7 @@ index 6e35653..a5d4974 100644
      mrl_templates: &[&[u8]],
  ) -> Result<Vec<Asset>> {
      let prefix = format!("stage\\m{map_id:02}d\\m{map_id:02}a{area_idx:02}d");
-@@ -1084,6 +1831,7 @@ fn convert_stage_area_visuals(
+@@ -1084,6 +1833,7 @@ fn convert_stage_area_visuals(
          &stem,
          &stem,
          shift,
@@ -14227,7 +14392,7 @@ index 6e35653..a5d4974 100644
          mrl_templates,
          |_, nso| !nso.has_chunk_type(13),
      )
-@@ -1108,7 +1856,11 @@ fn convert_stage_area_destructibles(
+@@ -1108,7 +1858,11 @@ fn convert_stage_area_destructibles(
          let tex_stem = format!("m{map_id:02}a{area_idx:02}d-k{k:02}");
          // Author the breakable prop MOD in local coordinates around its XZ center so `uKowareModel`
          // places it at `mPos[0] = [cx, 0, cz]` and drops it to `[cx, -2000, cz]` on break.
@@ -14240,7 +14405,7 @@ index 6e35653..a5d4974 100644
          let prop_assets = convert_nso_visual_subset(
              pac,
              area_idx,
-@@ -1116,6 +1868,7 @@ fn convert_stage_area_destructibles(
+@@ -1116,6 +1870,7 @@ fn convert_stage_area_destructibles(
              &model_stem,
              &tex_stem,
              local_shift,
@@ -14248,7 +14413,7 @@ index 6e35653..a5d4974 100644
              mrl_templates,
              |nso_id, _| nso_id == obs.nso_id,
          )?;
-@@ -1144,12 +1897,25 @@ fn convert_nso_visual_subset<F>(
+@@ -1144,12 +1899,25 @@ fn convert_nso_visual_subset<F>(
      model_stem: &str,
      tex_stem: &str,
      shift: [f32; 3],
@@ -14274,7 +14439,7 @@ index 6e35653..a5d4974 100644
      let bundle = pac
          .nso_bundle
          .as_ref()
-@@ -1201,16 +1967,20 @@ where
+@@ -1201,16 +1969,20 @@ where
              {
                  continue;
              }
@@ -14299,7 +14464,7 @@ index 6e35653..a5d4974 100644
              let Some(&obj) = fmod_objs.get(sub.mesh_index as usize) else {
                  continue;
              };
-@@ -1281,7 +2051,7 @@ where
+@@ -1281,7 +2053,7 @@ where
                          .map(|&c| [c[0] / 255.0, c[1] / 255.0, c[2] / 255.0, c[3] / 255.0])
                          .unwrap_or([1.0; 4])
                  };
@@ -14308,7 +14473,7 @@ index 6e35653..a5d4974 100644
                      raw_rgba[0] * tint_f[0],
                      raw_rgba[1] * tint_f[1],
                      raw_rgba[2] * tint_f[2],
-@@ -1291,6 +2061,9 @@ where
+@@ -1291,6 +2063,9 @@ where
                  if faded {
                      verts_have_alpha_fade = true;
                  } else {
@@ -14318,7 +14483,7 @@ index 6e35653..a5d4974 100644
                      opaque_verts += 1;
                  }
                  vert_faded.push(faded);
-@@ -1308,8 +2081,7 @@ where
+@@ -1308,8 +2083,7 @@ where
              if sub.is_uv_flipbook() && sub.has_transform_track() {
                  continue;
              }
@@ -14328,7 +14493,7 @@ index 6e35653..a5d4974 100644
              {
                  continue;
              }
-@@ -1329,9 +2101,7 @@ where
+@@ -1329,9 +2103,7 @@ where
                      bmax = bmax.max(wp);
                      let wn = normals
                          .and_then(|ns| ns.get(vi))
@@ -14339,7 +14504,7 @@ index 6e35653..a5d4974 100644
                          .unwrap_or(Vec3::Y);
                      let src = &vertices[vi];
                      vertices.push(StageVertex {
-@@ -1350,8 +2120,8 @@ where
+@@ -1350,8 +2122,8 @@ where
              } else {
                  0.0
              };
@@ -14350,7 +14515,7 @@ index 6e35653..a5d4974 100644
              let is_base_sky_dome = !is_near_ground_or_prop
                  && max_span_xz > 50000.0
                  && !verts_have_alpha_fade
-@@ -1424,6 +2194,8 @@ where
+@@ -1424,6 +2196,8 @@ where
              let mut opaque_unlit = false;
              let mut trans_strips: BTreeMap<u32, Vec<u16>> = BTreeMap::new();
              let mut trans_unlit = false;
@@ -14359,7 +14524,7 @@ index 6e35653..a5d4974 100644
              let mut ordinal = 0usize;
  
              for g in &faces.groups {
-@@ -1443,6 +2215,33 @@ where
+@@ -1443,6 +2217,33 @@ where
                      if strip.indices.len() < 3 {
                          continue;
                      }
@@ -14393,7 +14558,7 @@ index 6e35653..a5d4974 100644
  
                      let (albedo_slot, has_cutout, has_soft, has_soft_foam) = match fmod_mats
                          .get(fmod_mat as usize)
-@@ -1577,9 +2376,15 @@ where
+@@ -1577,9 +2378,15 @@ where
          }
      }
  
@@ -14411,7 +14576,7 @@ index 6e35653..a5d4974 100644
  
      let mut tex_paths = tex_cache.tex_paths;
      let mut assets = tex_cache.assets;
-@@ -1611,52 +2416,47 @@ where
+@@ -1611,52 +2418,47 @@ where
      Ok(assets)
  }
  
@@ -14487,7 +14652,7 @@ index 6e35653..a5d4974 100644
  
      let sis_a00 = StageInfoSet {
          default_spawn: SiSpawn {
-@@ -1667,21 +2467,21 @@ fn build_ancient_ruins_sis(
+@@ -1667,21 +2469,21 @@ fn build_ancient_ruins_sis(
          acts: vec![
              SiActCylinder::new(
                  ActKind::Bed,
@@ -14513,7 +14678,7 @@ index 6e35653..a5d4974 100644
                  0x0000,
                  280.0,
                  300.0,
-@@ -1695,12 +2495,22 @@ fn build_ancient_ruins_sis(
+@@ -1695,12 +2497,22 @@ fn build_ancient_ruins_sis(
          sun_shades: Vec::new(),
      };
  
@@ -14542,7 +14707,7 @@ index 6e35653..a5d4974 100644
  
      let sis_a01 = StageInfoSet {
          default_spawn: SiSpawn {
-@@ -1709,7 +2519,7 @@ fn build_ancient_ruins_sis(
+@@ -1709,7 +2521,7 @@ fn build_ancient_ruins_sis(
              angle: arena_yaw,
          },
          acts: Vec::new(),
@@ -14551,7 +14716,7 @@ index 6e35653..a5d4974 100644
          area_appears: vec![
              SiAreaAppear::new(0, arena_entry_pos, arena_yaw),
              SiAreaAppear::new(0xff, arena_entry_pos, arena_yaw),
-@@ -1720,6 +2530,69 @@ fn build_ancient_ruins_sis(
+@@ -1720,6 +2532,69 @@ fn build_ancient_ruins_sis(
      Ok((sis_a00, sis_a01))
  }
  
@@ -14621,7 +14786,7 @@ index 6e35653..a5d4974 100644
  const PLAYABLE_GRID_RES: usize = 512;
  const PLAYABLE_GRID_HALF_SPAN: f32 = 10000.0;
  
-@@ -1731,10 +2604,7 @@ impl PlayableGrid {
+@@ -1731,10 +2606,7 @@ impl PlayableGrid {
      fn contains_world(&self, wx: f32, wz: f32) -> bool {
          let gx = ((wx / PLAYABLE_GRID_HALF_SPAN) * 0.5 + 0.5) * (PLAYABLE_GRID_RES as f32);
          let gz = ((wz / PLAYABLE_GRID_HALF_SPAN) * 0.5 + 0.5) * (PLAYABLE_GRID_RES as f32);
@@ -14633,7 +14798,7 @@ index 6e35653..a5d4974 100644
          {
              return false;
          }
-@@ -1786,12 +2656,10 @@ impl PlayableGrid {
+@@ -1786,12 +2658,10 @@ impl PlayableGrid {
              ],
          ];
          samples.into_iter().any(|p| {
@@ -14650,7 +14815,7 @@ index 6e35653..a5d4974 100644
              for dz in -2isize..=2 {
                  for dx in -2isize..=2 {
                      let nx = gx + dx;
-@@ -1811,11 +2679,13 @@ impl PlayableGrid {
+@@ -1811,11 +2681,13 @@ impl PlayableGrid {
  
  /// Isolate the true enclosed playable interior from MHF-Z's `20040x20040` outer ground plane
  /// by rasterizing walkable floor triangles + waist-height wall barriers and BFS flood-filling
@@ -14666,7 +14831,7 @@ index 6e35653..a5d4974 100644
  ) -> Result<PlayableGrid> {
      const G: usize = PLAYABLE_GRID_RES;
      let to_grid = |wx: f32, wz: f32| -> (f32, f32) {
-@@ -1825,6 +2695,15 @@ fn build_playable_floor_grid(
+@@ -1825,6 +2697,15 @@ fn build_playable_floor_grid(
          )
      };
  
@@ -14682,7 +14847,7 @@ index 6e35653..a5d4974 100644
      let mut walkable = vec![0u8; G * G];
      let mut floor_y = vec![f32::NEG_INFINITY; G * G];
  
-@@ -1851,7 +2730,7 @@ fn build_playable_floor_grid(
+@@ -1851,7 +2732,7 @@ fn build_playable_floor_grid(
                      let idx = gy * G + gx;
                      walkable[idx] = 1;
                      let y = w0 * tri[0][1] + w1 * tri[1][1] + w2 * tri[2][1];
@@ -14691,7 +14856,7 @@ index 6e35653..a5d4974 100644
                  }
              }
          }
-@@ -1866,7 +2745,7 @@ fn build_playable_floor_grid(
+@@ -1866,7 +2747,7 @@ fn build_playable_floor_grid(
                  if nx >= 0 && ny >= 0 && nx < G as isize && ny < G as isize {
                      let fy = floor_y[(ny as usize) * G + (nx as usize)];
                      if fy.is_finite() {
@@ -14700,7 +14865,7 @@ index 6e35653..a5d4974 100644
                      }
                  }
              }
-@@ -1913,30 +2792,39 @@ fn build_playable_floor_grid(
+@@ -1913,30 +2794,39 @@ fn build_playable_floor_grid(
          mark_wall_seg(tri[2], tri[0], tri_min_y, tri_max_y);
      }
  
@@ -14757,7 +14922,7 @@ index 6e35653..a5d4974 100644
  
      while let Some((cx, cy)) = queue.pop_front() {
          for (dx, dy) in [(-1isize, 0isize), (1, 0), (0, -1), (0, 1)] {
-@@ -1977,7 +2865,7 @@ fn build_playable_floor_grid(
+@@ -1977,7 +2867,7 @@ fn build_playable_floor_grid(
      Ok(PlayableGrid { mask })
  }
  
@@ -14766,7 +14931,7 @@ index 6e35653..a5d4974 100644
  #[derive(Clone, Copy, Debug)]
  struct PixelBounds {
      min_x: f32,
-@@ -1994,16 +2882,20 @@ impl PixelBounds {
+@@ -1994,16 +2884,20 @@ impl PixelBounds {
          (self.max_y - self.min_y).max(1.0)
      }
      fn center(self) -> (f32, f32) {
@@ -14790,7 +14955,7 @@ index 6e35653..a5d4974 100644
          img.width,
          img.height
      );
-@@ -2019,19 +2911,22 @@ fn extract_ancient_ruins_map_regions(
+@@ -2019,19 +2913,22 @@ fn extract_ancient_ruins_map_regions(
      for y in 0..img.height {
          for x in 0..img.width {
              let i = ((y * img.width + x) * 4) as usize;
@@ -14818,7 +14983,7 @@ index 6e35653..a5d4974 100644
                  a0_min_x = a0_min_x.min(x);
                  a0_max_x = a0_max_x.max(x);
                  a0_min_y = a0_min_y.min(y);
-@@ -2041,7 +2936,7 @@ fn extract_ancient_ruins_map_regions(
+@@ -2041,7 +2938,7 @@ fn extract_ancient_ruins_map_regions(
      }
      ensure!(
          a1_min_x <= a1_max_x && a0_min_x <= a0_max_x,
@@ -14827,7 +14992,7 @@ index 6e35653..a5d4974 100644
      );
      Ok((
          PixelBounds {
-@@ -2184,7 +3079,10 @@ fn hide_sanctuary_gui_highlight(gui: &mut [u8], expected_size: [f32; 2]) -> Resu
+@@ -2184,7 +3081,10 @@ fn hide_sanctuary_gui_highlight(gui: &mut [u8], expected_size: [f32; 2]) -> Resu
      );
      let sbase = u32::from_le_bytes(gui[0x104..0x108].try_into()?) as usize;
      let p_vec = u32::from_le_bytes(gui[0x114..0x118].try_into()?) as usize;
@@ -14839,7 +15004,7 @@ index 6e35653..a5d4974 100644
  
      let mut pattern = [0u8; 32];
      for (i, f) in [
-@@ -2254,20 +3152,1182 @@ fn write_arc(path: &Path, assets: &[Asset]) -> Result<()> {
+@@ -2254,19 +3154,1181 @@ fn write_arc(path: &Path, assets: &[Asset]) -> Result<()> {
      Ok(())
  }
  
@@ -14878,7 +15043,6 @@ index 6e35653..a5d4974 100644
 -    // Load retail stage MRL templates providing both lit `MaterialStd` (`0x5fb0ebe4`, opaque + cutout)
 -    // and unlit `MaterialConstant` (`0x23823d1b`) permutations for `IANonSkinBC`.
 -    let m16_a00_arc = read_arc(&native.join("arc/stage/m16d/a00.arc"))?;
--    let m02_a00_arc = read_arc(&native.join("arc/stage/m02d/a00.arc"))?;
 +fn stage_pac(dat: &Path, name: &str) -> Result<StagePac> {
 +    let path = dat.join(format!("stage/{name}.pac"));
 +    let data = fs::read(&path).with_context(|| format!("read {}", path.display()))?;
@@ -16031,11 +16195,10 @@ index 6e35653..a5d4974 100644
 +
 +fn write_stage(mut stage: Stage, map_id: u8, native: &Path, output: &Path) -> Result<()> {
 +    let m16_a00_arc = read_arc(&native.join("arc/stage/m16d/a00.arc"))?;
-+    let m02_a00_arc = read_arc(&native.join("arc/stage/m02d/a00.arc"))?;
+     let m02_a00_arc = read_arc(&native.join("arc/stage/m02d/a00.arc"))?;
      let m16_mrl = m16_a00_arc
          .iter()
-         .find(|a| a.kind == MATERIAL && a.name.ends_with("m16a00d"))
-@@ -2282,54 +4342,42 @@ fn main() -> Result<()> {
+@@ -2282,54 +4344,45 @@ fn main() -> Result<()> {
          .clone();
      let mrl_templates: [&[u8]; 2] = [&m16_mrl, &m02_mrl];
  
@@ -16084,6 +16247,9 @@ index 6e35653..a5d4974 100644
 +                    .replace("a01d", &area_tag);
 +                a.data =
 +                    retarget_fixed_ascii(a.data, &[(stage.light, &m_tag), ("a01d", &area_tag)])?;
++                if (map_id, *area_idx) == (81, 1) {
++                    light::apply(&mut a.data, light::TOWER_TOP).context("tower top light")?;
++                }
                  out_assets.push(a);
              }
          }
@@ -16108,7 +16274,7 @@ index 6e35653..a5d4974 100644
              &out_assets,
          )?;
      }
-@@ -2345,25 +4393,33 @@ fn main() -> Result<()> {
+@@ -2345,25 +4398,33 @@ fn main() -> Result<()> {
              .map(|a| a.data.clone())
              .context("m16d.arc missing m16a01d-k01 SDL template")?;
  
@@ -16146,7 +16312,7 @@ index 6e35653..a5d4974 100644
                  &mrl_templates,
                  &koware_sdl_template,
                  sync_start,
-@@ -2373,105 +4429,78 @@ fn main() -> Result<()> {
+@@ -2373,105 +4434,78 @@ fn main() -> Result<()> {
          }
  
          write_arc(
@@ -16304,7 +16470,7 @@ index 6e35653..a5d4974 100644
          let mut out_assets = Vec::with_capacity(base_assets.len());
          for mut a in base_assets {
              // Omit Sanctuary camp camera rail (`0x6b41a2f9`) and replace `0x02dd067f` below.
-@@ -2479,29 +4508,22 @@ fn main() -> Result<()> {
+@@ -2479,29 +4513,22 @@ fn main() -> Result<()> {
                  continue;
              }
              let new_path = rename_stage_path(&a.name, map_id);
@@ -16344,7 +16510,7 @@ index 6e35653..a5d4974 100644
                      };
                  }
                  AREA_INFO => {
-@@ -2517,10 +4539,18 @@ fn main() -> Result<()> {
+@@ -2517,10 +4544,18 @@ fn main() -> Result<()> {
                      a.data = empty_way_point();
                  }
                  ITEM_POP_LIST => {
@@ -16365,7 +16531,7 @@ index 6e35653..a5d4974 100644
                  }
                  0x5a52_5c16 => {
                      // Replace Sanctuary particle emitters (`m16_000` / `m16_100`) with empty PEL headers.
-@@ -2531,6 +4561,20 @@ fn main() -> Result<()> {
+@@ -2531,6 +4566,20 @@ fn main() -> Result<()> {
              a.name = new_path;
              out_assets.push(a);
          }
@@ -16386,7 +16552,7 @@ index 6e35653..a5d4974 100644
          if !koware_entries.is_empty() {
              out_assets.push(Asset {
                  name: format!("table\\stage\\kowareObjData\\m{map_id:02}d"),
-@@ -2539,93 +4583,20 @@ fn main() -> Result<()> {
+@@ -2539,93 +4588,20 @@ fn main() -> Result<()> {
              });
          }
          write_arc(
@@ -16484,7 +16650,7 @@ index 6e35653..a5d4974 100644
                  } else if a.kind == GUI_RESOURCE && a.name.contains("map16dn") {
                      let mut gui = retarget_fixed_ascii(
                          std::mem::take(&mut a.data),
-@@ -2641,17 +4612,18 @@ fn main() -> Result<()> {
+@@ -2641,17 +4617,18 @@ fn main() -> Result<()> {
                  a.name = rename_stage_path(&a.name, map_id);
              }
              write_arc(
@@ -16507,7 +16673,7 @@ index 6e35653..a5d4974 100644
                  let target_area_tag = format!("m{map_id:02}a{area_idx:02}dn");
                  let mut assets: Vec<Asset> = template_assets
                      .iter()
-@@ -2682,7 +4654,7 @@ fn main() -> Result<()> {
+@@ -2682,7 +4659,7 @@ fn main() -> Result<()> {
                      }
                  }
                  write_arc(
@@ -16516,7 +16682,7 @@ index 6e35653..a5d4974 100644
                          "{lang}/arc/stage/mapUI/m{map_id:02}d/a{area_idx:02}_ui_{lang}.arc"
                      )),
                      &assets,
-@@ -2691,9 +4663,62 @@ fn main() -> Result<()> {
+@@ -2691,9 +4668,62 @@ fn main() -> Result<()> {
          }
      }
  
@@ -16581,7 +16747,7 @@ index 6e35653..a5d4974 100644
      Ok(())
  }
  
-@@ -2701,12 +4726,30 @@ fn main() -> Result<()> {
+@@ -2701,12 +4731,30 @@ fn main() -> Result<()> {
  mod tests {
      use super::*;
  
@@ -16614,7 +16780,7 @@ index 6e35653..a5d4974 100644
          ];
          let wall_seg = |x0: f32, z0: f32, x1: f32, z1: f32| -> [[[f32; 3]; 3]; 2] {
              [
-@@ -2720,11 +4763,14 @@ mod tests {
+@@ -2720,11 +4768,14 @@ mod tests {
          walls.extend_from_slice(&wall_seg(2000.0, 2000.0, -2000.0, 2000.0));
          walls.extend_from_slice(&wall_seg(-2000.0, 2000.0, -2000.0, -2000.0));
  
@@ -16631,7 +16797,7 @@ index 6e35653..a5d4974 100644
          assert!(grid.overlaps_ground_triangle(&[
              [-100.0, 0.0, -100.0],
              [100.0, 0.0, -100.0],
-@@ -2746,15 +4792,15 @@ mod tests {
+@@ -2746,15 +4797,15 @@ mod tests {
              [0.0, -2000.0, 100.0],
          ]));
  
@@ -16652,7 +16818,7 @@ index 6e35653..a5d4974 100644
                  }
              }
          }
-@@ -2763,28 +4809,26 @@ mod tests {
+@@ -2763,28 +4814,26 @@ mod tests {
              height: 256,
              rgba,
          };
@@ -16695,7 +16861,7 @@ index 6e35653..a5d4974 100644
              (0.0, 0.0),
              2,
              [74, 168, 244, 255],
-@@ -2825,9 +4869,13 @@ mod tests {
+@@ -2825,9 +4874,13 @@ mod tests {
              let e1 = Vec3::from_array(v[1]) - Vec3::from_array(v[0]);
              let e2 = Vec3::from_array(v[2]) - Vec3::from_array(v[0]);
              let n = e1.cross(e2);
@@ -16711,7 +16877,7 @@ index 6e35653..a5d4974 100644
          }
  
          let dummy_sub = |flags: u32, alpha_ref: u8| NsoSubObject {
-@@ -2855,24 +4903,64 @@ mod tests {
+@@ -2855,24 +4908,64 @@ mod tests {
  
          // Base vertex-colored sky dome stays opaque unlit with depth write enabled.
          assert_eq!(
@@ -16780,7 +16946,7 @@ index 6e35653..a5d4974 100644
              (StageBlendMode::Cutout, false, true, true)
          );
          // Additive render state (`src_blend == 1 && dest_blend == 1 && blend_op == 0`) encodes Additive.
-@@ -2880,7 +4968,17 @@ mod tests {
+@@ -2880,7 +4973,17 @@ mod tests {
          add_rw.src_blend = 1;
          add_rw.dest_blend = 1;
          assert_eq!(
@@ -16799,7 +16965,7 @@ index 6e35653..a5d4974 100644
              (StageBlendMode::Additive, true, true, true)
          );
      }
-@@ -3075,4 +5173,19 @@ mod tests {
+@@ -3075,4 +5178,19 @@ mod tests {
          };
          assert_ne!(k0, k1);
      }
