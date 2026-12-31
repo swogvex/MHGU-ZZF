@@ -564,6 +564,8 @@ You can break its head, its horns and both front claws, and cut its tail.
 | Burning Zero Dragon Bow | Bow |
 | Burning Zero Dragon Duo | Dual Blades |
 
+**Horns of Zero** is its Accel Axe: its two horns, the burning one and the freezing one, curled into two blades of bone held by black claws, with Ice, from G Rank. It is ZZF's own design: Frontier has no Accel Axe.
+
 | Armour set, for both bodies | Rank | Made for |
 |---|---|---|
 | Elzelion (Blademaster and Gunner) | G | Affinity that grows as you chain hits, with critical damage for Blademasters, and attack and elements for Gunners |
@@ -605,6 +607,8 @@ You can break its head and wings, and cut its tail.
 | Frozen Calamity Bow | Bow |
 | Frozen Soul Melody | Hunting Horn |
 | Frozen Guilt Tonfa | Tonfa |
+
+**Frozen Pyre** is its Accel Axe: a great horn of carved ice rising over a cascade of black scales burning with blue flame, with Fire, from G Rank. It is ZZF's own design: Frontier has no Accel Axe.
 
 | Armour set, for both bodies | Rank | Made for |
 |---|---|---|

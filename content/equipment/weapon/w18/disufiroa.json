@@ -1,0 +1,79 @@
+{
+  "weapon": 18,
+  "archive": "arc\\frontier\\disu_accel",
+  "equipments": [
+    {
+      "id": 50416,
+      "rarity": 10,
+      "name": {
+        "default": "Frozen Pyre",
+        "fre": "Bûcher Gelé",
+        "spa": "Pira Helada",
+        "ger": "Frostpyre",
+        "ita": "Pira Gelata",
+        "chT": "凍焰加速斧【葬】",
+        "chS": "冻焰加速斧【葬】"
+      },
+      "details": {
+        "default": "Ice above, fire below, and neither\none ever gives in.",
+        "fre": "Glace en haut, feu en bas, et aucun\ndes deux ne cède jamais.",
+        "spa": "Hielo arriba y fuego abajo, y\nninguno de los dos cede jamás.",
+        "ger": "Oben Eis, unten Feuer, und keins\nvon beiden gibt je nach.",
+        "ita": "Ghiaccio sopra, fuoco sotto, e\nnessuno dei due cede mai.",
+        "chT": "上為冰，下為火，\n誰也不肯退讓。",
+        "chS": "上为冰，下为火，\n谁也不肯退让。"
+      },
+      "price": 60000,
+      "element": 1,
+      "model": "weapon\\disu\\accel",
+      "forge_recipe": {
+        "materials": [
+          [26780, 4],
+          [26782, 3],
+          [26783, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 300,
+          "affinity": 0,
+          "element_value": 26,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [26782, 3],
+              [26783, 3],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 315,
+          "affinity": 0,
+          "element_value": 30,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [26784, 1],
+              [26781, 4],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 335,
+          "affinity": 5,
+          "element_value": 34,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

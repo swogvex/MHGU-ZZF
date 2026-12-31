@@ -26,6 +26,7 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 - **Hunter's Notes** for both, in every language, with what hurts each part and Disufiroa's size in centimetres and crowns (Elzelion's stays in %: its length is not known).
 - **Two maps for them:** World's End and the top of the Ancient Tower, with their camps.
 - **Their gear, from Frontier:** twelve weapons and four armour sets, all G Rank. Elzelion's have the Ice element, and its dual blades Fire too; Disufiroa's have Fire.
+- **Horns of Zero and Frozen Pyre**, the Accel Axes of Elzelion and Disufiroa, of ZZF's own design: two curled horn blades, one burning and one freezing, with Ice; and a great horn of carved ice over black scales that burn with blue flame, with Fire. `MAKE-PLAYER-FILES.bat` makes them too.
 
 ### Fixed
 

@@ -1,0 +1,81 @@
+{
+  "weapon": 18,
+  "archive": "arc\\frontier\\elz_accel",
+  "equipments": [
+    {
+      "id": 50417,
+      "rarity": 10,
+      "name": {
+        "default": "Horns of Zero",
+        "fre": "Cornes du Zéro",
+        "spa": "Cuernos del Cero",
+        "ger": "Hörner der Null",
+        "ita": "Corna dello Zero",
+        "chT": "雙角加速斧【零】",
+        "chS": "双角加速斧【零】"
+      },
+      "details": {
+        "default": "One horn burns and one freezes. The\nedge between them is yours.",
+        "fre": "Une corne brûle, l'autre gèle. Le\ntranchant entre les deux est à toi.",
+        "spa": "Un cuerno arde y el otro hiela. El\nfilo que hay entre ellos es tuyo.",
+        "ger": "Ein Horn brennt, eins gefriert. Die\nSchneide dazwischen gehört dir.",
+        "ita": "Un corno brucia e uno gela. Il filo\nche sta tra i due è tuo.",
+        "chT": "一角燃燒，一角冰封，\n其間的利刃屬於你。",
+        "chS": "一角燃烧，一角冰封，\n其间的利刃属于你。"
+      },
+      "price": 60000,
+      "element": 5,
+      "model": "weapon\\elz\\accel",
+      "forge_recipe": {
+        "materials": [
+          [34356, 4],
+          [34357, 3],
+          [34361, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 285,
+          "affinity": 0,
+          "element_value": 32,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [34361, 3],
+              [34363, 3],
+              [34358, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 300,
+          "affinity": 0,
+          "element_value": 37,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [34359, 1],
+              [34355, 1],
+              [34357, 4],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 315,
+          "affinity": 0,
+          "element_value": 42,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

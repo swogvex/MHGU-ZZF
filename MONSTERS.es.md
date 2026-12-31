@@ -564,6 +564,8 @@ Puedes romperle la cabeza, los cuernos y las dos garras delanteras, y cortarle l
 | Arco Dragón Cero Ígneo | Arco |
 | Dúo Dragón Cero Ígneo | Espadas dobles |
 
+**Cuernos del Cero** es su Accel Axe: sus dos cuernos, el que arde y el que hiela, curvados en dos hojas de hueso que sujetan unas garras negras, con Hielo, del rango G. Es un diseño propio de ZZF: Frontier no tiene ninguna Accel Axe.
+
 | Armadura, para los dos cuerpos | Rango | Pensada para |
 |---|---|---|
 | Elzelion (cuerpo a cuerpo y a distancia) | G | Afinidad que crece al encadenar golpes, con daño crítico cuerpo a cuerpo, y ataque y elementos a distancia |
@@ -605,6 +607,8 @@ Puedes romperle la cabeza y las alas, y cortarle la cola.
 | Arco Calamidad Helada | Arco |
 | Melodía Alma Helada | Cornamusa |
 | Tonfa Culpa Helada | Tonfa |
+
+**Pira Helada** es su Accel Axe: un gran cuerno de hielo tallado que se alza sobre una cascada de escamas negras que arden con llama azul, con Fuego, del rango G. Es un diseño propio de ZZF: Frontier no tiene ninguna Accel Axe.
 
 | Armadura, para los dos cuerpos | Rango | Pensada para |
 |---|---|---|

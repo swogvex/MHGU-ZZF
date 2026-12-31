@@ -322,7 +322,9 @@ def test_release_zip_holds_the_plugin_and_title_in_the_install_folder(tmp_path: 
             "zzf-files/MHGU-ZZF/romfs/nativeNX/table/equipment/weapon/w17/orange_espinas.json",
             "zzf-files/MHGU-ZZF/romfs/nativeNX/table/equipment/weapon/w17/tonfa.json",
             "zzf-files/MHGU-ZZF/romfs/nativeNX/table/equipment/weapon/w18/accel_axe.json",
+            "zzf-files/MHGU-ZZF/romfs/nativeNX/table/equipment/weapon/w18/disufiroa.json",
             "zzf-files/MHGU-ZZF/romfs/nativeNX/table/equipment/weapon/w18/doragyurosu.json",
+            "zzf-files/MHGU-ZZF/romfs/nativeNX/table/equipment/weapon/w18/elzelion.json",
             "zzf-files/MHGU-ZZF/romfs/nativeNX/table/equipment/weapon/w18/espinas.json",
             "zzf-files/MHGU-ZZF/romfs/nativeNX/table/equipment/weapon/w18/hyujikiki.json",
             "zzf-files/MHGU-ZZF/romfs/nativeNX/table/equipment/weapon/w18/inagami.json",
@@ -393,6 +395,8 @@ def test_release_zip_holds_the_plugin_and_title_in_the_install_folder(tmp_path: 
             "converter/axes/esp_accel.glb",
             "converter/axes/ora_accel.glb",
             "converter/axes/wei_accel.glb",
+            "converter/axes/disu_accel.glb",
+            "converter/axes/elz_accel.glb",
         ]
         assert z.read(z.namelist()[4]) == nro.read_bytes()
         assert z.read(z.namelist()[5]) == sdk.read_bytes()

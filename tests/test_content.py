@@ -57,7 +57,7 @@ def test_every_weapon_has_its_own_id_and_text_in_every_language() -> None:
     # game classes: 10000 + Frontier's number (Heavy Bowgun, Dual Blades, Long Sword, Horn, Axe)
     voljang = [13530, 24735, 24741, 24750, 24756]
     # ZZF's numbers: an Accel Axe per monster, two of Doragyurosu's, three thorn long swords
-    own = [*range(50400, 50416)]
+    own = [*range(50400, 50418)]
     doragyurosu = [
         *(10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917),
         *(14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300, 24690),
@@ -209,7 +209,7 @@ NEW_WEAPONS = {  # monster: how many weapons
     "toa_tesukatora": 5,
     "keoaruboru": 5,
 }
-G_WEAPONS = {"disufiroa": 6, "elzelion": 6}  # monsters met only in G Rank
+G_WEAPONS = {"disufiroa": 7, "elzelion": 7}  # monsters met only in G Rank
 ESPINAS_WEAPONS = {  # lines with two looks and weapons with one, for each Espinas
     "espinas": (12, 3),
     "orange_espinas": (11, 5),

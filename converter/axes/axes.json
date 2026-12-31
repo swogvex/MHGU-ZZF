@@ -42,5 +42,13 @@
   {
     "archive": "wei_accel",
     "parts": [{ "name": "weapon\\wei\\accel", "file": "wei_accel.glb", "kind": "accel-axe", "glow": [1] }]
+  },
+  {
+    "archive": "disu_accel",
+    "parts": [{ "name": "weapon\\disu\\accel", "file": "disu_accel.glb", "kind": "accel-axe", "glow": [1] }]
+  },
+  {
+    "archive": "elz_accel",
+    "parts": [{ "name": "weapon\\elz\\accel", "file": "elz_accel.glb", "kind": "accel-axe", "glow": [1] }]
   }
 ]

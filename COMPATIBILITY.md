@@ -50,8 +50,8 @@ ZZF stays on these versions on purpose: it moves to a newer one only after testi
 | Espinas's gear | weapons 10188, 10191, 10194, 10852, 10855, 10858, 10861, 10864, 10867, 10870, 10873, 41501, 41502, 41503, 41504, 41505, 41506, 41507, 41508, 41509, 41510, 41511, 41512, 41513, 41514 and 50410, and ZZF's own Accel Axe 50413, armour sets 10403, 10404, 10405, 10406, 10407, 10408, 41601, 41602, 41603, 41604 and 41605 |
 | Orange Espinas's gear | weapons 10241, 10248, 10975, 10987, 10998, 11006, 11043, 11050, 11058, 11066, 41515, 41516, 41517, 41518, 41519, 41520, 41521, 41522, 41523, 41524, 41525, 41526, 41527, 41528, 41529 and 50411, and ZZF's own Accel Axe 50414, armour sets 41606, 41607, 41608, 41609 and 41610 |
 | White Espinas's gear | weapons 10758, 10760, 10762, 14085, 14088, 14091, 14094, 14097, 14100, 14103, 14106, 41530, 41531, 41532, 41533, 41534, 41535, 41536, 41537, 41538, 41539, 41540, 41541, 41542, 41543 and 50412, and ZZF's own Accel Axe 50415, armour sets 41611, 41612, 41613, 41614 and 41615 |
-| Elzelion's gear | weapons 13859, 25872, 25873, 25874, 25875 and 25876, armour sets 22084 and 22087 |
-| Disufiroa's gear | weapons 11905, 19021, 19046, 19072, 21599 and 22840, armour sets 14227 and 14230 |
+| Elzelion's gear | weapons 13859, 25872, 25873, 25874, 25875 and 25876, and ZZF's own Accel Axe 50417, armour sets 22084 and 22087 |
+| Disufiroa's gear | weapons 11905, 19021, 19046, 19072, 21599 and 22840, and ZZF's own Accel Axe 50416, armour sets 14227 and 14230 |
 | Maps | 70 (Ancient Ruins), 71 (Fortress Ruins), 72 (volcanic arena), 73 (Great Forest Peak), 74 (Great Forest), 75 (Ancient Tower), 76 (World's End), 77 (Bamboo Forest), 78 (Highlands), 79 (Polar Sea), 80 (Interceptor Base) and 81 (top of the Ancient Tower) |
 | Quests | 11000001 to 11000003, 11000007 to 11000009 and 11000011 to 11000015, and ZZF's own 11020011, 11020013 and 11020016 to 11020041; and 11021101, 11021102, 11021736, 11023318, 11025485, 11025884 and 11026043 |
 | Extreme styles | styles 10 to 15: Great Sword, Dual Blades, Long Sword, Switch Axe, Sword & Shield, Gunlance |
