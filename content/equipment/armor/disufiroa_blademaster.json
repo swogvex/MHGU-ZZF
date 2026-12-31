@@ -1,0 +1,543 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\disu_14227_m",
+    "female": "arc\\frontier\\disu_14227_f"
+  },
+  "equipments": [
+    {
+      "id": 14227,
+      "part": 0,
+      "sort_id": 14227,
+      "symbol_color": 10,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Disu Helm",
+        "fre": "Heaume Disu",
+        "spa": "Casco de Disu",
+        "ger": "Disu-Helm",
+        "ita": "Elmo Disu",
+        "chT": "凍熾頭盔",
+        "chS": "冻炽头盔"
+      },
+      "details": {
+        "default": "Ice on the shoulders, fire at the\nbelt. The wearer stays lukewarm.",
+        "fre": "Glace aux épaules, feu à la ceinture.\nLe porteur reste tiède.",
+        "spa": "Hielo en los hombros y fuego en la\ncintura. Quien la lleva va templado.",
+        "ger": "Eis auf den Schultern, Glut am Gurt.\nDer Träger bleibt lauwarm.",
+        "ita": "Ghiaccio sulle spalle, fuoco in vita.\nChi la porta resta tiepido.",
+        "chT": "肩上是冰，腰間是火。\n穿的人剛好不冷不熱。",
+        "chS": "肩上是冰，腰间是火。\n穿的人刚好不冷不热。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [3, -2, -2, 5, -3],
+      "slots": 1,
+      "skills": [
+        [70, 3],
+        [75, 2],
+        [115, 2]
+      ],
+      "model": {
+        "male": "armor\\head\\m_14227",
+        "female": "armor\\head\\f_14227"
+      },
+      "chain": {
+        "male": "armor\\head\\m_14227",
+        "female": "armor\\head\\f_14227"
+      },
+      "forge_recipe": {
+        "materials": [
+          [26780, 3],
+          [26781, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 132,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 139,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 153,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 160,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [26782, 1]
+            ]
+          }
+        },
+        {
+          "defense": 167,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [26784, 1]
+            ]
+          }
+        },
+        {
+          "defense": 174,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 14227,
+      "part": 1,
+      "sort_id": 14227,
+      "symbol_color": 10,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Disu Mail",
+        "fre": "Cotte Disu",
+        "spa": "Malla de Disu",
+        "ger": "Disu-Harnisch",
+        "ita": "Cotta Disu",
+        "chT": "凍熾鎧甲",
+        "chS": "冻炽铠甲"
+      },
+      "details": {
+        "default": "Ice on the shoulders, fire at the\nbelt. The wearer stays lukewarm.",
+        "fre": "Glace aux épaules, feu à la ceinture.\nLe porteur reste tiède.",
+        "spa": "Hielo en los hombros y fuego en la\ncintura. Quien la lleva va templado.",
+        "ger": "Eis auf den Schultern, Glut am Gurt.\nDer Träger bleibt lauwarm.",
+        "ita": "Ghiaccio sulle spalle, fuoco in vita.\nChi la porta resta tiepido.",
+        "chT": "肩上是冰，腰間是火。\n穿的人剛好不冷不熱。",
+        "chS": "肩上是冰，腰间是火。\n穿的人刚好不冷不热。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [3, -2, -2, 5, -3],
+      "slots": 1,
+      "skills": [
+        [70, 3],
+        [75, 2],
+        [115, 2]
+      ],
+      "model": {
+        "male": "armor\\body\\m_14227",
+        "female": "armor\\body\\f_14227"
+      },
+      "forge_recipe": {
+        "materials": [
+          [26781, 3],
+          [26782, 2],
+          [26784, 1],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 132,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 139,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 153,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 160,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [26782, 1]
+            ]
+          }
+        },
+        {
+          "defense": 167,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [26784, 1]
+            ]
+          }
+        },
+        {
+          "defense": 174,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 14227,
+      "part": 2,
+      "sort_id": 14227,
+      "symbol_color": 10,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Disu Arms",
+        "fre": "Avant-bras Disu",
+        "spa": "Brazales de Disu",
+        "ger": "Disu-Armschienen",
+        "ita": "Parabraccia Disu",
+        "chT": "凍熾腕甲",
+        "chS": "冻炽腕甲"
+      },
+      "details": {
+        "default": "Ice on the shoulders, fire at the\nbelt. The wearer stays lukewarm.",
+        "fre": "Glace aux épaules, feu à la ceinture.\nLe porteur reste tiède.",
+        "spa": "Hielo en los hombros y fuego en la\ncintura. Quien la lleva va templado.",
+        "ger": "Eis auf den Schultern, Glut am Gurt.\nDer Träger bleibt lauwarm.",
+        "ita": "Ghiaccio sulle spalle, fuoco in vita.\nChi la porta resta tiepido.",
+        "chT": "肩上是冰，腰間是火。\n穿的人剛好不冷不熱。",
+        "chS": "肩上是冰，腰间是火。\n穿的人刚好不冷不热。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [3, -2, -2, 5, -3],
+      "slots": 1,
+      "skills": [
+        [70, 3],
+        [75, 2],
+        [115, 2]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_14227",
+        "female": "armor\\arm\\f_14227"
+      },
+      "forge_recipe": {
+        "materials": [
+          [26782, 3],
+          [26783, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 132,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 139,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 153,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 160,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [26782, 1]
+            ]
+          }
+        },
+        {
+          "defense": 167,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [26784, 1]
+            ]
+          }
+        },
+        {
+          "defense": 174,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 14227,
+      "part": 3,
+      "sort_id": 14227,
+      "symbol_color": 10,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Disu Coil",
+        "fre": "Tassette Disu",
+        "spa": "Muslera de Disu",
+        "ger": "Disu-Beinzeug",
+        "ita": "Falda Disu",
+        "chT": "凍熾護裙",
+        "chS": "冻炽护裙"
+      },
+      "details": {
+        "default": "Ice on the shoulders, fire at the\nbelt. The wearer stays lukewarm.",
+        "fre": "Glace aux épaules, feu à la ceinture.\nLe porteur reste tiède.",
+        "spa": "Hielo en los hombros y fuego en la\ncintura. Quien la lleva va templado.",
+        "ger": "Eis auf den Schultern, Glut am Gurt.\nDer Träger bleibt lauwarm.",
+        "ita": "Ghiaccio sulle spalle, fuoco in vita.\nChi la porta resta tiepido.",
+        "chT": "肩上是冰，腰間是火。\n穿的人剛好不冷不熱。",
+        "chS": "肩上是冰，腰间是火。\n穿的人刚好不冷不热。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [3, -2, -2, 5, -3],
+      "slots": 1,
+      "skills": [
+        [70, 3],
+        [75, 2],
+        [115, 2]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_14227",
+        "female": "armor\\wst\\f_14227"
+      },
+      "chain": {
+        "male": "armor\\wst\\m_14227",
+        "female": "armor\\wst\\f_14227"
+      },
+      "forge_recipe": {
+        "materials": [
+          [26783, 3],
+          [26780, 2],
+          [26784, 1],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 132,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 139,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 153,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 160,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [26782, 1]
+            ]
+          }
+        },
+        {
+          "defense": 167,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [26784, 1]
+            ]
+          }
+        },
+        {
+          "defense": 174,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 14227,
+      "part": 4,
+      "sort_id": 14227,
+      "symbol_color": 10,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Disu Greaves",
+        "fre": "Grèves Disu",
+        "spa": "Grebas de Disu",
+        "ger": "Disu-Beinschienen",
+        "ita": "Schinieri Disu",
+        "chT": "凍熾護腿",
+        "chS": "冻炽护腿"
+      },
+      "details": {
+        "default": "Ice on the shoulders, fire at the\nbelt. The wearer stays lukewarm.",
+        "fre": "Glace aux épaules, feu à la ceinture.\nLe porteur reste tiède.",
+        "spa": "Hielo en los hombros y fuego en la\ncintura. Quien la lleva va templado.",
+        "ger": "Eis auf den Schultern, Glut am Gurt.\nDer Träger bleibt lauwarm.",
+        "ita": "Ghiaccio sulle spalle, fuoco in vita.\nChi la porta resta tiepido.",
+        "chT": "肩上是冰，腰間是火。\n穿的人剛好不冷不熱。",
+        "chS": "肩上是冰，腰间是火。\n穿的人刚好不冷不热。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [3, -2, -2, 5, -3],
+      "slots": 1,
+      "skills": [
+        [70, 3],
+        [75, 2],
+        [115, 2]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_14227",
+        "female": "armor\\leg\\f_14227"
+      },
+      "forge_recipe": {
+        "materials": [
+          [26780, 3],
+          [26781, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 132,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 139,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 153,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 160,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [26782, 1]
+            ]
+          }
+        },
+        {
+          "defense": 167,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [26784, 1]
+            ]
+          }
+        },
+        {
+          "defense": 174,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

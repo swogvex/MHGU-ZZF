@@ -1,0 +1,85 @@
+{
+  "weapon": 9,
+  "equipments": [
+    {
+      "id": 25875,
+      "rarity": 10,
+      "name": {
+        "default": "Burning Zero Dragon Gun",
+        "fre": "Canon Dragon Zéro ardent",
+        "spa": "Cañón Dragón Cero Ígneo",
+        "ger": "Glutnulldrachen-Kanone",
+        "ita": "Cannone Drago Zero",
+        "chT": "灼零龍銃",
+        "chS": "灼零龙铳"
+      },
+      "details": {
+        "default": "The barrel is always frozen. That is\nwhy it never overheats.",
+        "fre": "Le canon est toujours gelé. Voilà\npourquoi il ne chauffe jamais.",
+        "spa": "El cañón siempre está helado. Por eso\nnunca se calienta demasiado.",
+        "ger": "Das Rohr ist immer gefroren. Darum\nwird es niemals zu heiß.",
+        "ita": "La canna è sempre gelata. Per questo\nnon si surriscalda mai.",
+        "chT": "砲管永遠結著冰，\n所以從來不會過熱。",
+        "chS": "炮管永远结着冰，\n所以从来不会过热。"
+      },
+      "price": 60000,
+      "element": 5,
+      "sound_request": 97,
+      "sound_material": 0,
+      "shoot_type": 1,
+      "archive": "arc\\frontier\\elz_gl",
+      "model": "weapon\\elz\\wk158",
+      "offhand_model": "weapon\\elz\\wk158_off",
+      "forge_recipe": {
+        "materials": [
+          [34357, 4],
+          [34356, 3],
+          [34360, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 290,
+          "element_value": 27,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "shoot_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [34360, 3],
+              [34362, 3],
+              [34358, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "element_value": 29,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "shoot_level": 4,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [34359, 1],
+              [34355, 1],
+              [34357, 4],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 320,
+          "element_value": 32,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "shoot_level": 4,
+          "slots": 1
+        }
+      ]
+    }
+  ]
+}

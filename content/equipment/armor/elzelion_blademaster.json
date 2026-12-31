@@ -1,0 +1,545 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\elz_22084_m",
+    "female": "arc\\frontier\\elz_22084_f"
+  },
+  "equipments": [
+    {
+      "id": 22084,
+      "part": 0,
+      "sort_id": 22084,
+      "symbol_color": 0,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Elzelion Helm",
+        "fre": "Heaume Elzelion",
+        "spa": "Casco de Elz.",
+        "ger": "Elzelion-Helm",
+        "ita": "Elmo Elzelion",
+        "chT": "灼零頭盔",
+        "chS": "灼零头盔"
+      },
+      "details": {
+        "default": "Blue fur, red fur and a coat of white\nscales. Brush it once a day.",
+        "fre": "Poil bleu, poil rouge et écailles\nblanches. À brosser chaque jour.",
+        "spa": "Pelo azul, pelo rojo y escamas\nblancas. Cepíllala una vez al día.",
+        "ger": "Blaues Fell, rotes Fell und weiße\nSchuppen. Täglich zu bürsten.",
+        "ita": "Pelo blu, pelo rosso e scaglie\nbianche. Da spazzolare ogni giorno.",
+        "chT": "藍毛、紅毛與白色鱗片。\n請每天刷一次毛。",
+        "chS": "蓝毛、红毛与白色鳞片。\n请每天刷一次毛。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-2, 0, 0, -2, 3],
+      "slots": 1,
+      "skills": [
+        [72, 2],
+        [70, 3],
+        [75, 2]
+      ],
+      "model": {
+        "male": "armor\\head\\m_22084",
+        "female": "armor\\head\\f_22084"
+      },
+      "chain": {
+        "female": "armor\\head\\f_22084"
+      },
+      "forge_recipe": {
+        "materials": [
+          [34356, 3],
+          [34357, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 132,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 139,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 153,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 160,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [34358, 1]
+            ]
+          }
+        },
+        {
+          "defense": 167,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [34359, 1]
+            ]
+          }
+        },
+        {
+          "defense": 174,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 22084,
+      "part": 1,
+      "sort_id": 22084,
+      "symbol_color": 0,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Elzelion Mail",
+        "fre": "Cotte Elzelion",
+        "spa": "Malla de Elz.",
+        "ger": "Elzelion-Harnisch",
+        "ita": "Cotta Elzelion",
+        "chT": "灼零鎧甲",
+        "chS": "灼零铠甲"
+      },
+      "details": {
+        "default": "Blue fur, red fur and a coat of white\nscales. Brush it once a day.",
+        "fre": "Poil bleu, poil rouge et écailles\nblanches. À brosser chaque jour.",
+        "spa": "Pelo azul, pelo rojo y escamas\nblancas. Cepíllala una vez al día.",
+        "ger": "Blaues Fell, rotes Fell und weiße\nSchuppen. Täglich zu bürsten.",
+        "ita": "Pelo blu, pelo rosso e scaglie\nbianche. Da spazzolare ogni giorno.",
+        "chT": "藍毛、紅毛與白色鱗片。\n請每天刷一次毛。",
+        "chS": "蓝毛、红毛与白色鳞片。\n请每天刷一次毛。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-2, 0, 0, -2, 3],
+      "slots": 1,
+      "skills": [
+        [72, 2],
+        [70, 3],
+        [75, 2]
+      ],
+      "model": {
+        "male": "armor\\body\\m_22084",
+        "female": "armor\\body\\f_22084"
+      },
+      "chain": {
+        "male": "armor\\body\\m_22084"
+      },
+      "forge_recipe": {
+        "materials": [
+          [34357, 3],
+          [34358, 2],
+          [34359, 1],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 132,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 139,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 153,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 160,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [34358, 1]
+            ]
+          }
+        },
+        {
+          "defense": 167,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [34359, 1]
+            ]
+          }
+        },
+        {
+          "defense": 174,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 22084,
+      "part": 2,
+      "sort_id": 22084,
+      "symbol_color": 0,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Elzelion Arms",
+        "fre": "Avant-bras Elzelion",
+        "spa": "Brazales de Elz.",
+        "ger": "Elzelion-Armschienen",
+        "ita": "Parabraccia Elzelion",
+        "chT": "灼零腕甲",
+        "chS": "灼零腕甲"
+      },
+      "details": {
+        "default": "Blue fur, red fur and a coat of white\nscales. Brush it once a day.",
+        "fre": "Poil bleu, poil rouge et écailles\nblanches. À brosser chaque jour.",
+        "spa": "Pelo azul, pelo rojo y escamas\nblancas. Cepíllala una vez al día.",
+        "ger": "Blaues Fell, rotes Fell und weiße\nSchuppen. Täglich zu bürsten.",
+        "ita": "Pelo blu, pelo rosso e scaglie\nbianche. Da spazzolare ogni giorno.",
+        "chT": "藍毛、紅毛與白色鱗片。\n請每天刷一次毛。",
+        "chS": "蓝毛、红毛与白色鳞片。\n请每天刷一次毛。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-2, 0, 0, -2, 3],
+      "slots": 1,
+      "skills": [
+        [72, 2],
+        [70, 3],
+        [75, 2]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_22084",
+        "female": "armor\\arm\\f_22084"
+      },
+      "forge_recipe": {
+        "materials": [
+          [34358, 3],
+          [34360, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 132,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 139,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 153,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 160,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [34358, 1]
+            ]
+          }
+        },
+        {
+          "defense": 167,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [34359, 1]
+            ]
+          }
+        },
+        {
+          "defense": 174,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 22084,
+      "part": 3,
+      "sort_id": 22084,
+      "symbol_color": 0,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Elzelion Coil",
+        "fre": "Tassette Elzelion",
+        "spa": "Muslera de Elz.",
+        "ger": "Elzelion-Beinzeug",
+        "ita": "Falda Elzelion",
+        "chT": "灼零護裙",
+        "chS": "灼零护裙"
+      },
+      "details": {
+        "default": "Blue fur, red fur and a coat of white\nscales. Brush it once a day.",
+        "fre": "Poil bleu, poil rouge et écailles\nblanches. À brosser chaque jour.",
+        "spa": "Pelo azul, pelo rojo y escamas\nblancas. Cepíllala una vez al día.",
+        "ger": "Blaues Fell, rotes Fell und weiße\nSchuppen. Täglich zu bürsten.",
+        "ita": "Pelo blu, pelo rosso e scaglie\nbianche. Da spazzolare ogni giorno.",
+        "chT": "藍毛、紅毛與白色鱗片。\n請每天刷一次毛。",
+        "chS": "蓝毛、红毛与白色鳞片。\n请每天刷一次毛。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-2, 0, 0, -2, 3],
+      "slots": 1,
+      "skills": [
+        [72, 2],
+        [70, 3],
+        [75, 2]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_22084",
+        "female": "armor\\wst\\f_22084"
+      },
+      "chain": {
+        "male": "armor\\wst\\m_22084",
+        "female": "armor\\wst\\f_22084"
+      },
+      "forge_recipe": {
+        "materials": [
+          [34360, 3],
+          [34361, 2],
+          [34355, 1],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 132,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 139,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 153,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 160,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [34358, 1]
+            ]
+          }
+        },
+        {
+          "defense": 167,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [34359, 1]
+            ]
+          }
+        },
+        {
+          "defense": 174,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 22084,
+      "part": 4,
+      "sort_id": 22084,
+      "symbol_color": 0,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Elzelion Greaves",
+        "fre": "Grèves Elzelion",
+        "spa": "Grebas de Elz.",
+        "ger": "Elzelion-Beinschienen",
+        "ita": "Schinieri Elzelion",
+        "chT": "灼零護腿",
+        "chS": "灼零护腿"
+      },
+      "details": {
+        "default": "Blue fur, red fur and a coat of white\nscales. Brush it once a day.",
+        "fre": "Poil bleu, poil rouge et écailles\nblanches. À brosser chaque jour.",
+        "spa": "Pelo azul, pelo rojo y escamas\nblancas. Cepíllala una vez al día.",
+        "ger": "Blaues Fell, rotes Fell und weiße\nSchuppen. Täglich zu bürsten.",
+        "ita": "Pelo blu, pelo rosso e scaglie\nbianche. Da spazzolare ogni giorno.",
+        "chT": "藍毛、紅毛與白色鱗片。\n請每天刷一次毛。",
+        "chS": "蓝毛、红毛与白色鳞片。\n请每天刷一次毛。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-2, 0, 0, -2, 3],
+      "slots": 1,
+      "skills": [
+        [72, 2],
+        [70, 3],
+        [75, 2]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_22084",
+        "female": "armor\\leg\\f_22084"
+      },
+      "forge_recipe": {
+        "materials": [
+          [34361, 3],
+          [34362, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 132,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 139,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 153,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 160,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [34358, 1]
+            ]
+          }
+        },
+        {
+          "defense": 167,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [34359, 1]
+            ]
+          }
+        },
+        {
+          "defense": 174,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

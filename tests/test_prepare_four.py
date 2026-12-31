@@ -9,7 +9,9 @@ from prepare_four import (
     AMMO,
     ARCHIVES,
     AREA,
+    BREAK_COUNT,
     CARVED,
+    CORPSE_SPOT,
     FORT_AREA,
     G1,
     G1_REWARDS,
@@ -20,6 +22,7 @@ from prepare_four import (
     PLACES,
     QUESTS,
     SPECIES,
+    TAIL_SPOT,
     TEXTS,
     G,
     by_number,
@@ -186,6 +189,15 @@ def test_each_part_of_inagami_gets_its_reward_slot() -> None:
     assert change("keoaruboru", "em160_00_dtbparts", PARTS, before) == before
     with pytest.raises(ValueError, match="parts table"):
         change("inagami", "em129_00_dtbparts", PARTS, parts((0, 2)))
+
+
+def test_the_head_and_the_wings_of_disufiroa_pay_their_break() -> None:
+    theirs = b"DTP\0".ljust(ROWS, b"\0") + TAIL_SPOT + CORPSE_SPOT + bytes(24)
+    made = change("disufiroa", "em107_00_dtbparts", PARTS, theirs)
+    assert made[ROWS:].startswith(bytes((0, 2, 2, 1, 1, 2, 2, 2)) + TAIL_SPOT)
+    assert (made[BREAK_COUNT], len(made)) == (2, len(theirs) + 8)
+    with pytest.raises(ValueError, match="parts table"):
+        change("disufiroa", "em107_00_dtbparts", PARTS, made)
 
 
 def test_a_full_blue_box_gets_no_ammunition() -> None:

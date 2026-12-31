@@ -1563,5 +1563,165 @@
     "parts": [
       {"name": "armor\\head\\f_41615", "file": "masW_f_head.glb", "kind": "armour", "dim": 0.3}
     ]
+  },
+  {
+    "archive": "disu_ls",
+    "parts": [
+      {"name": "weapon\\disu\\wg681", "file": "wg681.glb", "kind": "weapon", "meshes": [0, 1], "scale": 0.76, "glow": [1]}
+    ]
+  },
+  {
+    "archive": "disu_lance",
+    "parts": [
+      {"name": "weapon\\disu\\wi271", "file": "wi271.glb", "kind": "lance", "meshes": [0, 1], "scale": 0.8, "glow": [1]},
+      {"name": "weapon\\disu\\wi271_off", "file": "wi271.glb", "kind": "weapon", "meshes": [2, 3], "glow": [1]}
+    ]
+  },
+  {
+    "archive": "disu_gl",
+    "parts": [
+      {"name": "weapon\\disu\\wg685", "file": "wg685.glb", "kind": "gunlance", "meshes": [1, 2, 3, 4, 6], "glow": [4]},
+      {"name": "weapon\\disu\\wg685_off", "file": "wg685.glb", "kind": "weapon", "meshes": [0, 5], "glow": [1]}
+    ]
+  },
+  {
+    "archive": "disu_horn",
+    "parts": [
+      {"name": "weapon\\disu\\wg683", "file": "wg683.glb", "kind": "hunting-horn", "meshes": [0, 1, 2, 3], "glow": [1, 2, 3]}
+    ]
+  },
+  {
+    "archive": "disu_tonfa",
+    "parts": [
+      {"name": "weapon\\disu\\wh673", "file": "wh673.glb", "kind": "tonfa", "meshes": [0, 1], "glow": [1]},
+      {"name": "weapon\\disu\\wh673_off", "file": "wh673.glb", "kind": "tonfa", "meshes": [2, 3], "glow": [1]}
+    ]
+  },
+  {
+    "archive": "disu_bow",
+    "parts": [
+      {"name": "weapon\\disu\\wg687", "file": "wg687.glb", "kind": "bow", "meshes": [1, 2, 3, 5, 6], "glow": [3, 4]},
+      {"name": "weapon\\disu\\wg687_off", "file": "wg687.glb", "kind": "weapon", "meshes": [0, 4], "glow": [1]}
+    ]
+  },
+  {
+    "archive": "elz_sns",
+    "parts": [
+      {"name": "weapon\\elz\\wk155", "file": "wk155.glb", "kind": "weapon", "meshes": [0, 1], "scale": 0.72, "glow": [1]},
+      {"name": "weapon\\elz\\wk155_off", "file": "wk155.glb", "kind": "weapon", "meshes": [2, 3], "scale": 0.72, "glow": [1]}
+    ]
+  },
+  {
+    "archive": "elz_db",
+    "parts": [
+      {"name": "weapon\\elz\\wk156", "file": "wk156.glb", "kind": "weapon", "meshes": [0, 1], "scale": 0.78, "glow": [1]},
+      {"name": "weapon\\elz\\wk156_off", "file": "wk156.glb", "kind": "weapon", "meshes": [2, 3], "scale": 0.78, "glow": [1]}
+    ]
+  },
+  {
+    "archive": "elz_ls",
+    "parts": [
+      {"name": "weapon\\elz\\wk157", "file": "wk157.glb", "kind": "weapon", "meshes": [0, 1, 2], "scale": 0.76, "glow": [2]}
+    ]
+  },
+  {
+    "archive": "elz_gl",
+    "parts": [
+      {"name": "weapon\\elz\\wk158", "file": "wk158.glb", "kind": "gunlance", "meshes": [1, 2, 5, 10], "glow": [2, 3]},
+      {"name": "weapon\\elz\\wk158_off", "file": "wk158.glb", "kind": "weapon", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "elz_sa",
+    "parts": [
+      {"name": "weapon\\elz\\wk160", "file": "wk160.glb", "kind": "switch-axe", "meshes": [0, 1], "glow": [1]}
+    ]
+  },
+  {
+    "archive": "elz_bow",
+    "parts": [
+      {"name": "weapon\\elz\\wk159", "file": "wk159.glb", "kind": "bow", "meshes": [3, 4, 9, 14], "glow": [2, 3]},
+      {"name": "weapon\\elz\\wk159_off", "file": "wk159.glb", "kind": "weapon", "meshes": [0, 5], "glow": [1]}
+    ]
+  },
+  {
+    "archive": "disu_14227_m",
+    "parts": [
+      {"name": "armor\\head\\m_14227", "file": "dis_m_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\m_14227", "file": "dis_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_14227", "file": "dis_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_14227", "file": "dis_m_waist.glb", "kind": "armour", "hang": ["bone10"]},
+      {"name": "armor\\leg\\m_14227", "file": "dis_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "disu_14227_f",
+    "parts": [
+      {"name": "armor\\head\\f_14227", "file": "dis_f_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\f_14227", "file": "dis_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_14227", "file": "dis_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_14227", "file": "dis_f_waist.glb", "kind": "armour", "hang": ["bone10"]},
+      {"name": "armor\\leg\\f_14227", "file": "dis_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "disu_14230_m",
+    "parts": [
+      {"name": "armor\\head\\m_14230", "file": "dis-g_m_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\m_14230", "file": "dis-g_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_14230", "file": "dis-g_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_14230", "file": "dis-g_m_waist.glb", "kind": "armour", "hang": ["bone10"]},
+      {"name": "armor\\leg\\m_14230", "file": "dis-g_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "disu_14230_f",
+    "parts": [
+      {"name": "armor\\head\\f_14230", "file": "dis-g_f_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\f_14230", "file": "dis-g_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_14230", "file": "dis-g_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_14230", "file": "dis-g_f_waist.glb", "kind": "armour", "hang": ["bone10"]},
+      {"name": "armor\\leg\\f_14230", "file": "dis-g_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "elz_22084_m",
+    "parts": [
+      {"name": "armor\\head\\m_22084", "file": "elz_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_22084", "file": "elz_m_chest.glb", "kind": "armour", "hang": ["bone10"]},
+      {"name": "armor\\arm\\m_22084", "file": "elz_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_22084", "file": "elz_m_waist.glb", "kind": "armour", "hang": ["bone10"]},
+      {"name": "armor\\leg\\m_22084", "file": "elz_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "elz_22084_f",
+    "parts": [
+      {"name": "armor\\head\\f_22084", "file": "elz_f_head.glb", "kind": "armour", "hang": ["bone04", "bone06", "bone08", "bone10"]},
+      {"name": "armor\\body\\f_22084", "file": "elz_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_22084", "file": "elz_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_22084", "file": "elz_f_waist.glb", "kind": "armour", "hang": ["bone10"]},
+      {"name": "armor\\leg\\f_22084", "file": "elz_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "elz_22087_m",
+    "parts": [
+      {"name": "armor\\head\\m_22087", "file": "elz-g_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_22087", "file": "elz-g_m_chest.glb", "kind": "armour", "hang": ["bone10"]},
+      {"name": "armor\\arm\\m_22087", "file": "elz-g_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_22087", "file": "elz-g_m_waist.glb", "kind": "armour", "hang": ["bone10"]},
+      {"name": "armor\\leg\\m_22087", "file": "elz-g_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "elz_22087_f",
+    "parts": [
+      {"name": "armor\\head\\f_22087", "file": "elz-g_f_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\f_22087", "file": "elz-g_f_chest.glb", "kind": "armour", "hang": ["bone10"]},
+      {"name": "armor\\arm\\f_22087", "file": "elz-g_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_22087", "file": "elz-g_f_waist.glb", "kind": "armour", "hang": ["bone10"]},
+      {"name": "armor\\leg\\f_22087", "file": "elz-g_f_legs.glb", "kind": "armour"}
+    ]
   }
 ]

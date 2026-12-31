@@ -1,0 +1,84 @@
+{
+  "weapon": 12,
+  "equipments": [
+    {
+      "id": 19046,
+      "rarity": 10,
+      "name": {
+        "default": "Frozen Soul Melody",
+        "fre": "Mélodie Âme gelée",
+        "spa": "Melodía Alma Helada",
+        "ger": "Melodie der Frostseele",
+        "ita": "Melodia Anima gelata",
+        "chT": "凍結之魂的演奏",
+        "chS": "冻结之魂的演奏"
+      },
+      "details": {
+        "default": "A warm song for a cold soul. The\nfirst note always cracks some ice.",
+        "fre": "Un chant tiède pour une âme froide.\nLa première note fend la glace.",
+        "spa": "Una canción cálida para un alma fría.\nLa primera nota siempre rompe hielo.",
+        "ger": "Ein warmes Lied für eine kalte Seele.\nDer erste Ton bricht das Eis.",
+        "ita": "Un canto caldo per un'anima fredda.\nLa prima nota rompe il ghiaccio.",
+        "chT": "獻給冰冷靈魂的暖曲。\n第一個音總會敲裂冰。",
+        "chS": "献给冰冷灵魂的暖曲。\n第一个音总会敲裂冰。"
+      },
+      "price": 60000,
+      "element": 1,
+      "sound_request": 145,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\disu_horn",
+      "model": "weapon\\disu\\wg683",
+      "forge_recipe": {
+        "materials": [
+          [26781, 4],
+          [26780, 3],
+          [26783, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 300,
+          "affinity": 0,
+          "element_value": 17,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "music_type": 47,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [26783, 3],
+              [26782, 3],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 320,
+          "affinity": 5,
+          "element_value": 18,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "music_type": 47,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [26784, 1],
+              [26780, 4],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 335,
+          "affinity": 5,
+          "element_value": 20,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "music_type": 47,
+          "slots": 1
+        }
+      ]
+    }
+  ]
+}

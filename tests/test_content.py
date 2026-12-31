@@ -70,7 +70,9 @@ def test_every_weapon_has_its_own_id_and_text_in_every_language() -> None:
     first_looks += [(4085, 4088, 4091, 4094, 4097, 4100, 4103, 4106), (758, 760, 762)]  # white
     espinas = [10000 + number for group in first_looks for number in group]
     espinas += range(41501, 41544)  # their pack's numbers
-    classes = sorted(voljang + doragyurosu + varusaburosu + block + espinas)
+    disufiroa = [11905, 19021, 19046, 19072, 21599, 22840]
+    elzelion = [13859, *range(25872, 25877)]
+    classes = sorted(voljang + doragyurosu + varusaburosu + block + espinas + disufiroa + elzelion)
     assert sorted(ids) == prototypes + classes + tonfas + magnet_spikes + own
 
 
@@ -207,6 +209,7 @@ NEW_WEAPONS = {  # monster: how many weapons
     "toa_tesukatora": 5,
     "keoaruboru": 5,
 }
+G_WEAPONS = {"disufiroa": 6, "elzelion": 6}  # monsters met only in G Rank
 ESPINAS_WEAPONS = {  # lines with two looks and weapons with one, for each Espinas
     "espinas": (12, 3),
     "orange_espinas": (11, 5),
@@ -234,6 +237,25 @@ def test_low_rank_weapons_climb_the_three_ranks(monster: str) -> None:
             asked |= {item for item, _ in recipe["materials"]}
     items = json.loads((CONTENT / "item" / f"{monster}.json").read_text(encoding="utf-8"))["items"]
     assert {item["id"] for item in items} <= asked  # every part has its use
+
+
+@pytest.mark.parametrize("monster", G_WEAPONS)
+def test_g_rank_weapons_use_every_part_of_their_monster(monster: str) -> None:
+    weapons = [
+        weapon
+        for path in (CONTENT / "equipment" / "weapon").rglob(f"{monster}.json")
+        for weapon in json.loads(path.read_text(encoding="utf-8"))["equipments"]
+    ]
+    assert len(weapons) == G_WEAPONS[monster]
+    asked: set[int] = set()
+    for weapon in weapons:
+        assert (weapon["rarity"], len(weapon["levels"])) == (10, 3)
+        recipes = [weapon["forge_recipe"], *(x["upgrade_recipe"] for x in weapon["levels"][:-1])]
+        for recipe in recipes:
+            assert used_ranks([recipe], monster), weapon["id"]
+            asked |= {item for item, _ in recipe["materials"]}
+    items = json.loads((CONTENT / "item" / f"{monster}.json").read_text(encoding="utf-8"))["items"]
+    assert {item["id"] for item in items} <= asked
 
 
 @pytest.mark.parametrize("monster", ESPINAS_WEAPONS)
@@ -287,7 +309,7 @@ def test_rarity_attack_and_price_go_together_as_in_the_game() -> None:
         10: ((250, 320), (52000, 70000)),
     }
     first_high, first_g = 4, 8  # GU's rarity says in which rank a weapon is born
-    monsters = ("voljang", "doragyurosu", "varusaburosu", *NEW_WEAPONS, *ESPINAS)
+    monsters = ("voljang", "doragyurosu", "varusaburosu", *NEW_WEAPONS, *ESPINAS, *G_WEAPONS)
     for path in sorted((CONTENT / "equipment" / "weapon").rglob("*.json")):
         for weapon in json.loads(path.read_text(encoding="utf-8"))["equipments"]:
             rarity = weapon["rarity"]
@@ -385,6 +407,10 @@ def test_frontier_armour_has_whole_sets_of_its_ranks() -> None:
         ("toa_tesukatora_gunner", 11876, True, [10, 10, 10, 15], 5),
         ("keoaruboru_blademaster", 11942, False, [10, 10, 15], 5),
         ("keoaruboru_gunner", 11943, True, [10] * 4, 5),
+        ("disufiroa_blademaster", 14227, False, [10, 10, 15], 5),
+        ("disufiroa_gunner", 14230, True, [10, 10, 15], 5),
+        ("elzelion_blademaster", 22084, False, [10, 10, 15], 5),
+        ("elzelion_gunner", 22087, True, [10, 10, 15], 5),
     )
     born_in_high = ("veldora", "inagami_blademaster", "inagami_gunner")
     for name, number, gunner, skills, limit in sets:
@@ -410,7 +436,8 @@ def test_frontier_armour_has_whole_sets_of_its_ranks() -> None:
             assert "upgrade_recipe" not in levels[-1]
             varusa = name.startswith("varusaburosu")
             monster = next(
-                (x for x in ("varusaburosu", *NEW_WEAPONS) if name.startswith(x)), "doragyurosu"
+                (x for x in ("varusaburosu", *NEW_WEAPONS, *G_WEAPONS) if name.startswith(x)),
+                "doragyurosu",
             )
             used = used_ranks([part["forge_recipe"]], monster)
             if varusa:  # its High Rank also gives the Low Rank ones

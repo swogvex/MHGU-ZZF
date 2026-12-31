@@ -8,14 +8,14 @@ The first one has seven quests, High and G Rank only, with Chinese texts. ZZF ad
 each monster in Low Rank and the last three in High Rank. The second folder is ZZF's own player
 files: from Varusaburosu's quests come the texts the game writes in each language and what the blue
 box holds.
-Each rank pays its own materials (content/item), in the quest, the carves and the breaks
-(Inagami's paid nothing). The quests at night are played by day, and Keoaruboru waits in area 1 of
-the fort, where the siege weapons are. The pack of the Espinas has six quests, G Rank only, on
+Each rank pays its own materials (content/item), in the quest, the carves and the breaks (Inagami's
+and Disufiroa's paid nothing). The quests at night are played by day, and Keoaruboru waits in area 1
+of the fort, where the siege weapons are. The pack of the Espinas has six quests, G Rank only, on
 maps numbered as two of ZZF's: they go to ZZF's Great Forest, Ancient Tower and Great Forest Peak,
 in every rank. Its monsters never leave the area they start in: their plugins, which come closed,
 have no such thing. Disufiroa's pack has one quest, G Rank as in Frontier, which has none in the
-other ranks for it nor for Elzelion: from that quest come the two of Disufiroa and, as Elzelion
-has no pack of quests, its three.
+other ranks for it nor for Elzelion: from that quest come the two of Disufiroa and, as Elzelion has
+no pack of quests, its three.
 The files are the player's own: no folder belongs in this repository.
 """
 
@@ -50,6 +50,7 @@ from prepare_voljang import (
     QUEST_ID,
     REWARDS,
     ROLLS,
+    ROWS,
     SECOND_LANE,
     SPOT,
     SUPPLIES,
@@ -72,6 +73,7 @@ RANK_BYTES = (  # where a quest's data says its rank: star, group, what is gathe
     (165, 3),
 )
 PARTS_RANK = 107  # the first row's rank for the health of the parts
+BREAK_COUNT = 8  # in a parts table
 AREA = 12  # in a place: its area
 FORT, FORT_AREA = 80, 1
 NIGHT = 100  # a map's number at night is this much higher
@@ -331,6 +333,13 @@ INAGAMI_BREAKS = {(6, 2): 1, (0, 2): 2, (2, 2): 3, (3, 2): 3, (4, 2): 3, (5, 2):
 CARVE_RANKS = {"_s0_": LOW, "_s1_": LOW, "_s2_": HIGH}  # the game's other tables are G Rank
 
 
+# Disufiroa's pack has no row at all: the head and the wings, which its model shows broken, get one
+DISUFIROA_BREAKS = bytes((0, 2, 2, 1, 1, 2, 2, 2))  # part, hits, hits, reward slot
+TAIL_SPOT = struct.pack("<BBxxfxBxx", 1, 2, 160, 255)
+CORPSE_SPOT = struct.pack("<BBxxfxBxx", 0, 4, 400, 2)
+CORPSE_WIDE = struct.pack("<BBxxfxBxx", 0, 4, 760, 18)  # its author's later build_carve01.py
+
+
 def one(files: list[tuple[str, int, bytes]], kind: int, part: str = "") -> bytes:
     found = [data for name, its, data in files if its == kind and part in name]
     if len(found) != 1:
@@ -466,9 +475,20 @@ def quest_archive(
     return out
 
 
+def disufiroa_parts(data: bytes) -> bytes:
+    spots = TAIL_SPOT + CORPSE_SPOT
+    if data[BREAK_COUNT] or not data.startswith(spots, ROWS):
+        raise ValueError("not the parts table of Disufiroa ZZF knows")
+    out = bytearray(data[:ROWS] + DISUFIROA_BREAKS + TAIL_SPOT + CORPSE_WIDE)
+    out[BREAK_COUNT] = len(DISUFIROA_BREAKS) // 4
+    return bytes(out) + data[ROWS + len(spots) :]
+
+
 def change(monster: str, name: str, kind: int, data: bytes) -> bytes:
     if kind == PARTS and monster == "inagami":
         return reward_breaks(data, INAGAMI_BREAKS)
+    if kind == PARTS and monster == "disufiroa":
+        return disufiroa_parts(data)
     if kind != CARVES or (monster, LOW) not in CARVED:
         return data
     known = CARVED[monster, LOW].keys() | CARVED.get((monster, G), {}).values() | {0}

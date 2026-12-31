@@ -288,25 +288,31 @@ source = "mhgu-mods bb7437a, docs/content-ids.md: 40000 + MH4U's item ID; ZZF us
 space = "sdk_quest"
 by = "mhgu-mods"
 range = [11000000, 11999999]
-source = "mhgu-mods bb7437a, docs/content-ids.md: its Frontier quests; Howling Zinogre 11000001-11000003, Doragyurosu 11000007-11000009, Voljang 11000010-11000012 and Varusaburosu 11000013-11000015, ZZF uses all but 11000010; ZZF's own 11020011, 11020013, 11020016 and 11020017, outside the numbers MHGU Recomp counts as village quests (content/quest/voljang.json); Inagami, Hyujikiki, Toa Tesukatora and Keoaruboru 11021101, 11021102, 11021736, 11023318, 11025485, 11025884 and 11026043 as their pack has them, and ZZF's own 11020018-11020024 (owner D151 2026-12-30); the three Espinas, ZZF's own 11020025-11020036 (owner D164 2026-12-30), made from their pack's 41500001-41500006"
+source = "mhgu-mods bb7437a, docs/content-ids.md: its Frontier quests; Howling Zinogre 11000001-11000003, Doragyurosu 11000007-11000009, Voljang 11000010-11000012 and Varusaburosu 11000013-11000015, ZZF uses all but 11000010; ZZF's own 11020011, 11020013, 11020016 and 11020017, outside the numbers MHGU Recomp counts as village quests (content/quest/voljang.json); Inagami, Hyujikiki, Toa Tesukatora and Keoaruboru 11021101, 11021102, 11021736, 11023318, 11025485, 11025884 and 11026043 as their pack has them, and ZZF's own 11020018-11020024 (owner D151 2026-12-30); the three Espinas, ZZF's own 11020025-11020036 (owner D164 2026-12-30), made from their pack's 41500001-41500006; Elzelion and Disufiroa, ZZF's own 11020037-11020041 (owner D175 2026-12-31)"
 
 [[taken]]
 space = "sdk_weapon"
 by = "mhgu-mods"
 range = [0, 49999]
-source = "mhgu-mods bb7437a, tools/weapon_ids.py: below 256 GU's own; 4097-4867 its prototypes; 10000-49999 its ranges, partly used. ZZF follows its rule 10000 + Frontier's number for Voljang's weapons: 13530, 24735, 24741, 24750, 24756, and Doragyurosu's: 10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917, 14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300, 24690, and Varusaburosu's: 12922, 12927, 22813, 22818, 22823, 22828, 25072, and the 0.8.0 pack's own 15219-15236 and 15245-15252, with Frontier's rest of those lines: 13784, 13788, 13916, 13920, 25606, 26104, 26108, 26112, 26944, 26960, and the three Espinas' (owner D169 2026-12-31): their pack's own 41501-41543 and first looks 10188, 10191, 10194, 10241, 10248, 10758, 10760, 10762, 10852, 10855, 10858, 10861, 10864, 10867, 10870, 10873, 10975, 10987, 10998, 11006, 11043, 11050, 11058, 11066, 14085, 14088, 14091, 14094, 14097, 14100, 14103, 14106 (content/equipment/weapon/)"
+source = "mhgu-mods bb7437a, tools/weapon_ids.py: below 256 GU's own; 4097-4867 its prototypes; 10000-49999 its ranges, partly used. ZZF follows its rule 10000 + Frontier's number for Voljang's weapons: 13530, 24735, 24741, 24750, 24756, and Doragyurosu's: 10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917, 14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300, 24690, and Varusaburosu's: 12922, 12927, 22813, 22818, 22823, 22828, 25072, and the 0.8.0 pack's own 15219-15236 and 15245-15252, with Frontier's rest of those lines: 13784, 13788, 13916, 13920, 25606, 26104, 26108, 26112, 26944, 26960, and the three Espinas' (owner D169 2026-12-31): their pack's own 41501-41543 and first looks 10188, 10191, 10194, 10241, 10248, 10758, 10760, 10762, 10852, 10855, 10858, 10861, 10864, 10867, 10870, 10873, 10975, 10987, 10998, 11006, 11043, 11050, 11058, 11066, 14085, 14088, 14091, 14094, 14097, 14100, 14103, 14106, and Disufiroa's 11905, 19021, 19046, 19072, 21599, 22840 and Elzelion's 13859, 25872-25876 (owner D176 2026-12-31) (content/equipment/weapon/)"
 
 [[taken]]
 space = "sdk_armor"
 by = "mhgu-mods"
 range = [0, 19999]
-source = "mhgu-mods bb7437a, docs/content-ids.md: below 1287 GU's own; 10000 + Frontier's armour number up to 19999; ZZF follows it for Voljang's sets: 11877, 11878, and Doragyurosu's: 10634, 10635, 12117, 12118, and Varusaburosu's: 11656, 11657 (content/equipment/armor/); the ten sets of block 1 of 0.8.0 likewise: Hyujikiki 11185, 11186; Inagami 11550, 11551, 11637, 11638; Toa Tesukatora 11875, 11876; Keoaruboru 11942, 11943 (content/equipment/armor/)"
+source = "mhgu-mods bb7437a, docs/content-ids.md: below 1287 GU's own; 10000 + Frontier's armour number up to 19999; ZZF follows it for Voljang's sets: 11877, 11878, and Doragyurosu's: 10634, 10635, 12117, 12118, and Varusaburosu's: 11656, 11657 (content/equipment/armor/); the ten sets of block 1 of 0.8.0 likewise: Hyujikiki 11185, 11186; Inagami 11550, 11551, 11637, 11638; Toa Tesukatora 11875, 11876; Keoaruboru 11942, 11943; Disufiroa 14227, 14230 (owner D176 2026-12-31) (content/equipment/armor/)"
 
 [[taken]]
 space = "sdk_armor"
 by = "mhgu-mods"
 range = [40000, 49999]
 source = "mhgu-mods bb7437a, its Espinas pack: 41601-41615, which ZZF uses for the three Espinas' sets and masks (owner D169 2026-12-31); their three SP colours are 10403-10408, outside this range and no longer free for Frontier's armour 403-408 (content/equipment/armor/)"
+
+[[taken]]
+space = "sdk_armor"
+by = "ZZF"
+range = [22084, 22087]
+source = "Elzelion's sets 22084 and 22087 (owner D176 2026-12-31): the same rule, 10000 + Frontier's armour number, which mhgu-mods stops at 19999 (content/equipment/armor/)"
 
 [[taken]]
 space = "registry_index"

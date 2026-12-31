@@ -1,0 +1,543 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\elz_22087_m",
+    "female": "arc\\frontier\\elz_22087_f"
+  },
+  "equipments": [
+    {
+      "id": 22087,
+      "part": 0,
+      "sort_id": 22087,
+      "symbol_color": 0,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Elzelion Cap",
+        "fre": "Calot Elzelion",
+        "spa": "Gorro de Elz.",
+        "ger": "Elzelion-Kappe",
+        "ita": "Cappello Elzelion",
+        "chT": "灼零帽",
+        "chS": "灼零帽"
+      },
+      "details": {
+        "default": "Light enough to run on fresh snow.\nThe prey only hears the shot.",
+        "fre": "Assez légère pour courir sur la neige.\nLa proie n'entend que le tir.",
+        "spa": "Tan ligera que corre sobre la nieve.\nLa presa solo oye el disparo.",
+        "ger": "Leicht genug für frischen Schnee. Die\nBeute hört nur den Schuss.",
+        "ita": "Leggera anche sulla neve fresca. La\npreda sente solo lo sparo.",
+        "chT": "輕得能在新雪上奔跑。\n獵物只聽得見槍聲。",
+        "chS": "轻得能在新雪上奔跑。\n猎物只听得见枪声。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-2, 0, 0, -2, 3],
+      "slots": 1,
+      "skills": [
+        [72, 2],
+        [18, 3],
+        [32, 2]
+      ],
+      "model": {
+        "male": "armor\\head\\m_22087",
+        "female": "armor\\head\\f_22087"
+      },
+      "forge_recipe": {
+        "materials": [
+          [34358, 3],
+          [34360, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 79,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 83,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 87,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 91,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 95,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [34360, 1]
+            ]
+          }
+        },
+        {
+          "defense": 99,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [34359, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 22087,
+      "part": 1,
+      "sort_id": 22087,
+      "symbol_color": 0,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Elzelion Vest",
+        "fre": "Tunique Elzelion",
+        "spa": "Chaleco de Elz.",
+        "ger": "Elzelion-Weste",
+        "ita": "Pettorina Elzelion",
+        "chT": "灼零輕甲",
+        "chS": "灼零轻甲"
+      },
+      "details": {
+        "default": "Light enough to run on fresh snow.\nThe prey only hears the shot.",
+        "fre": "Assez légère pour courir sur la neige.\nLa proie n'entend que le tir.",
+        "spa": "Tan ligera que corre sobre la nieve.\nLa presa solo oye el disparo.",
+        "ger": "Leicht genug für frischen Schnee. Die\nBeute hört nur den Schuss.",
+        "ita": "Leggera anche sulla neve fresca. La\npreda sente solo lo sparo.",
+        "chT": "輕得能在新雪上奔跑。\n獵物只聽得見槍聲。",
+        "chS": "轻得能在新雪上奔跑。\n猎物只听得见枪声。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-2, 0, 0, -2, 3],
+      "slots": 1,
+      "skills": [
+        [72, 2],
+        [18, 3],
+        [32, 2]
+      ],
+      "model": {
+        "male": "armor\\body\\m_22087",
+        "female": "armor\\body\\f_22087"
+      },
+      "chain": {
+        "male": "armor\\body\\m_22087",
+        "female": "armor\\body\\f_22087"
+      },
+      "forge_recipe": {
+        "materials": [
+          [34360, 3],
+          [34361, 2],
+          [34359, 1],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 79,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 83,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 87,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 91,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 95,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [34360, 1]
+            ]
+          }
+        },
+        {
+          "defense": 99,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [34359, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 22087,
+      "part": 2,
+      "sort_id": 22087,
+      "symbol_color": 0,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Elzelion Guard",
+        "fre": "Gardes Elzelion",
+        "spa": "Guardabr. de Elz.",
+        "ger": "Elzelion-Armschutz",
+        "ita": "Protezioni Elzelion",
+        "chT": "灼零手甲",
+        "chS": "灼零手甲"
+      },
+      "details": {
+        "default": "Light enough to run on fresh snow.\nThe prey only hears the shot.",
+        "fre": "Assez légère pour courir sur la neige.\nLa proie n'entend que le tir.",
+        "spa": "Tan ligera que corre sobre la nieve.\nLa presa solo oye el disparo.",
+        "ger": "Leicht genug für frischen Schnee. Die\nBeute hört nur den Schuss.",
+        "ita": "Leggera anche sulla neve fresca. La\npreda sente solo lo sparo.",
+        "chT": "輕得能在新雪上奔跑。\n獵物只聽得見槍聲。",
+        "chS": "轻得能在新雪上奔跑。\n猎物只听得见枪声。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-2, 0, 0, -2, 3],
+      "slots": 1,
+      "skills": [
+        [72, 2],
+        [18, 3],
+        [32, 2]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_22087",
+        "female": "armor\\arm\\f_22087"
+      },
+      "forge_recipe": {
+        "materials": [
+          [34361, 3],
+          [34362, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 79,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 83,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 87,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 91,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 95,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [34360, 1]
+            ]
+          }
+        },
+        {
+          "defense": 99,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [34359, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 22087,
+      "part": 3,
+      "sort_id": 22087,
+      "symbol_color": 0,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Elzelion Coat",
+        "fre": "Taille Elzelion",
+        "spa": "Cota de Elz.",
+        "ger": "Elzelion-Waffenrock",
+        "ita": "Fiancale Elzelion",
+        "chT": "灼零護腰",
+        "chS": "灼零护腰"
+      },
+      "details": {
+        "default": "Light enough to run on fresh snow.\nThe prey only hears the shot.",
+        "fre": "Assez légère pour courir sur la neige.\nLa proie n'entend que le tir.",
+        "spa": "Tan ligera que corre sobre la nieve.\nLa presa solo oye el disparo.",
+        "ger": "Leicht genug für frischen Schnee. Die\nBeute hört nur den Schuss.",
+        "ita": "Leggera anche sulla neve fresca. La\npreda sente solo lo sparo.",
+        "chT": "輕得能在新雪上奔跑。\n獵物只聽得見槍聲。",
+        "chS": "轻得能在新雪上奔跑。\n猎物只听得见枪声。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-2, 0, 0, -2, 3],
+      "slots": 1,
+      "skills": [
+        [72, 2],
+        [18, 3],
+        [32, 2]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_22087",
+        "female": "armor\\wst\\f_22087"
+      },
+      "chain": {
+        "male": "armor\\wst\\m_22087",
+        "female": "armor\\wst\\f_22087"
+      },
+      "forge_recipe": {
+        "materials": [
+          [34362, 3],
+          [34363, 2],
+          [34355, 1],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 79,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 83,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 87,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 91,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 95,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [34360, 1]
+            ]
+          }
+        },
+        {
+          "defense": 99,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [34359, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 22087,
+      "part": 4,
+      "sort_id": 22087,
+      "symbol_color": 0,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Elzelion Leggings",
+        "fre": "Cuissard Elzelion",
+        "spa": "Calzas de Elz.",
+        "ger": "Elzelion-Gamaschen",
+        "ita": "Gambali Elzelion",
+        "chT": "灼零脛甲",
+        "chS": "灼零胫甲"
+      },
+      "details": {
+        "default": "Light enough to run on fresh snow.\nThe prey only hears the shot.",
+        "fre": "Assez légère pour courir sur la neige.\nLa proie n'entend que le tir.",
+        "spa": "Tan ligera que corre sobre la nieve.\nLa presa solo oye el disparo.",
+        "ger": "Leicht genug für frischen Schnee. Die\nBeute hört nur den Schuss.",
+        "ita": "Leggera anche sulla neve fresca. La\npreda sente solo lo sparo.",
+        "chT": "輕得能在新雪上奔跑。\n獵物只聽得見槍聲。",
+        "chS": "轻得能在新雪上奔跑。\n猎物只听得见枪声。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-2, 0, 0, -2, 3],
+      "slots": 1,
+      "skills": [
+        [72, 2],
+        [18, 3],
+        [32, 2]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_22087",
+        "female": "armor\\leg\\f_22087"
+      },
+      "forge_recipe": {
+        "materials": [
+          [34363, 3],
+          [34356, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 79,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 83,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 87,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 91,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 95,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [34360, 1]
+            ]
+          }
+        },
+        {
+          "defense": 99,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [34359, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

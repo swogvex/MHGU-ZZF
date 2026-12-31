@@ -1,0 +1,79 @@
+{
+  "weapon": 3,
+  "equipments": [
+    {
+      "id": 22840,
+      "rarity": 10,
+      "name": {
+        "default": "Frozen Fate Lance",
+        "fre": "Lance Destin gelé",
+        "spa": "Lanza Destino Helado",
+        "ger": "Frostschicksal-Lanze",
+        "ita": "Lancia Destino gelido",
+        "chT": "凍結命運之槍",
+        "chS": "冻结命运之枪"
+      },
+      "details": {
+        "default": "Fate froze halfway here. The tip\nstill burns to finish the road.",
+        "fre": "Le destin a gelé en chemin. La pointe\nbrûle encore d'arriver au bout.",
+        "spa": "El destino se heló a medio camino.\nLa punta aún arde por llegar.",
+        "ger": "Das Schicksal gefror auf halbem Weg.\nDie Spitze brennt noch darauf.",
+        "ita": "Il destino gelò a metà strada. La\npunta arde ancora per arrivare.",
+        "chT": "命運在半路結了冰。\n槍尖仍燃燒著想走到最後。",
+        "chS": "命运在半路结了冰。\n枪尖仍燃烧着想走到最后。"
+      },
+      "price": 60000,
+      "element": 1,
+      "sound_request": 154,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\disu_lance",
+      "model": "weapon\\disu\\wi271",
+      "offhand_model": "weapon\\disu\\wi271_off",
+      "forge_recipe": {
+        "materials": [
+          [26781, 4],
+          [26780, 3],
+          [26782, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 300,
+          "element_value": 15,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [26782, 3],
+              [26783, 3],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 320,
+          "element_value": 17,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [26784, 1],
+              [26780, 4],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 340,
+          "element_value": 18,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1
+        }
+      ]
+    }
+  ]
+}
