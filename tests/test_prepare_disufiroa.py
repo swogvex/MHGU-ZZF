@@ -4,7 +4,19 @@ import struct
 
 import pytest
 from fix_weapon_models import MODEL, stored
-from prepare_disufiroa import MAP_AT, NEW_MAP, OLD_MAP, SCORE, arena, patched, score
+from prepare_disufiroa import (
+    ENGAGE,
+    ENGAGE_AT,
+    MAP_AT,
+    NEW_MAP,
+    OLD_MAP,
+    ROAR,
+    ROAR_AT,
+    SCORE,
+    arena,
+    patched,
+    score,
+)
 from prepare_voljang import entries
 
 
@@ -20,15 +32,28 @@ def archive(*files: tuple[str, int, bytes]) -> bytes:
     return (struct.pack("<4sHHI", b"ARC\0", 17, len(files), 0) + table).ljust(start, b"\0") + body
 
 
-def test_the_plugin_gets_its_new_map_in_both_places() -> None:
-    old = bytearray(0x400)
+def target(code: bytes, at: int, base: int) -> int:
+    """Where the branch at this place goes."""
+    words = int.from_bytes(code[at : at + 3], "little", signed=True)
+    return base + at + 8 + 4 * words
+
+
+def test_the_plugin_gets_its_new_map_and_the_roar() -> None:
+    old = bytearray(0x46000)
     for at in MAP_AT:
         old[at : at + 4] = OLD_MAP
+    old[ENGAGE_AT : ENGAGE_AT + 4] = ENGAGE
     made = patched(bytes(old))
     assert [made[at : at + 4] for at in MAP_AT] == [NEW_MAP] * 2
     assert len(made) == len(old)
+    assert target(made, ENGAGE_AT, 0) == ROAR_AT
+    assert made[ROAR_AT : ROAR_AT + len(ROAR)] == ROAR
+    assert [target(ROAR, at, ROAR_AT) for at in (0xC, 0x1C, 0x38)] == [0x8D18, 0x7D70, 0x8E1C]
     with pytest.raises(ValueError, match="not the Disufiroa plugin"):
         patched(made)
+    old[ROAR_AT] = 1
+    with pytest.raises(ValueError, match="not the Disufiroa plugin"):
+        patched(bytes(old))
 
 
 def test_the_arena_moves_with_its_paths_and_its_materials_keep_their_names() -> None:

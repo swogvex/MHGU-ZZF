@@ -7,7 +7,8 @@ The pack of Disufiroa puts it on map 72, which in ZZF is the Volcano. Its arena 
 moved as ZZF's own (WORLDS_END in sdk/zzf.patch), and its plugin moves that arena's sky, fog and
 light, so ZZF takes the arena's picture and its music from the pack and keeps its own camp, walls
 and minimaps, which zzf-maps wrote in the player's files. The plugin comes closed: only the two
-places where it names its map change.
+places where it names its map change, and what he does when he discovers a hunter. In Frontier he
+turns to them and roars before the first attack; the plugin attacked at once.
 The files are the player's own: no folder belongs in this repository.
 """
 
@@ -20,6 +21,30 @@ from fix_weapon_models import ENTRY, MODEL, fix_archive
 PLUGIN = "plugins/em107_disufiroa.nro"
 MAP_AT = (0x2BC, 0x3A8)  # mov r1, #72: before it registers its map and before it asks for its tick
 OLD_MAP, NEW_MAP = bytes.fromhex("4810a0e3"), bytes.fromhex("4c10a0e3")
+# Where it notes that the fight has begun, before it chooses the first attack.
+ENGAGE_AT, ENGAGE = 0x8D14, bytes.fromhex("0020c0e5")  # strb r2, [r0]
+TO_ROAR = bytes.fromhex("39f200ea")  # b ROAR_AT
+# The empty end of its code.
+ROAR_AT = 0x45600
+ROAR = bytes.fromhex(
+    "0030d0e5"  # ldrb r3, [r0]          was he fighting?
+    "0020c0e5"  # strb r2, [r0]
+    "000053e3"  # cmp r3, #0
+    "c10dff1a"  # bne 0x8d18             yes: on with the attack
+    "0500a0e1"  # mov r0, r5
+    "0410a0e1"  # mov r1, r4
+    "fe20a0e3"  # mov r2, #254
+    "d309ffeb"  # bl 0x7d70              the plugin's own turn to the hunter
+    "700195e5"  # ldr r0, [r5, #0x170]   clips that follow it: none, or the two of a turn in steps
+    "14108fe2"  # adr r1, tail
+    "801041e0"  # sub r1, r1, r0, lsl #1
+    "010080e2"  # add r0, r0, #1
+    "6c1185e5"  # str r1, [r5, #0x16c]
+    "700185e5"  # str r0, [r5, #0x170]
+    "f70dffea"  # b 0x8e1c               done for this frame
+    "16002600"  # .short 22, 38
+    "20000000"  # tail: .short 32, 0     the roar
+)
 OLD, NEW = "m72", "m76"
 ARENA = "arc/stage/{0}d/a01.arc"
 PLACE = "arc/stage/{0}d/{0}d.arc"
@@ -37,6 +62,11 @@ def patched(plugin: bytes) -> bytes:
         if plugin[at : at + 4] != OLD_MAP:
             raise ValueError("not the Disufiroa plugin ZZF knows")
         out[at : at + 4] = NEW_MAP
+    end = ROAR_AT + len(ROAR)
+    if plugin[ENGAGE_AT : ENGAGE_AT + 4] != ENGAGE or plugin[ROAR_AT:end] != bytes(len(ROAR)):
+        raise ValueError("not the Disufiroa plugin ZZF knows")
+    out[ENGAGE_AT : ENGAGE_AT + 4] = TO_ROAR
+    out[ROAR_AT:end] = ROAR
     return bytes(out)
 
 

@@ -22,7 +22,7 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 - **Before the fight**, Hyujikiki and Toa Tesukatora walk around, stop, look about and react to the noise you make, as in Frontier.
 - **The three Espinas, once awake,** can stand, turn to one side or growl at a noise, and can greet you with one of Frontier's gestures when they find you again, calm or angry. The green one wakes with its own leap: it takes off and lands a little further on.
 - **Hunter's Notes** for the three Espinas, in every language, with what hurts each one most and their size in centimetres and crowns. Their names are in every language too.
-- **Elzelion and Disufiroa from Frontier**, in five hunts of one monster each, only in G Rank as there: Elzelion from G★1 and Disufiroa at G★4, each with a much stronger version. Their quests, carves and breaks give their own materials. The moon turns red when Disufiroa wakes up in earnest.
+- **Elzelion and Disufiroa from Frontier**, in five hunts of one monster each, only in G Rank as there: Elzelion from G★1 and Disufiroa at G★4, each with a much stronger version. Their quests, carves and breaks give their own materials. The moon turns red when Disufiroa wakes up in earnest. As there, Disufiroa turns to the hunter and roars before its first attack, and Elzelion looks up at a noise.
 - **Hunter's Notes** for both, in every language, with what hurts each part and Disufiroa's size in centimetres and crowns (Elzelion's stays in %: its length is not known).
 - **Two maps for them:** World's End and the top of the Ancient Tower, with their camps.
 - **Their gear, from Frontier:** twelve weapons and four armour sets, all G Rank. Elzelion's have the Ice element, and its dual blades Fire too; Disufiroa's have Fire.

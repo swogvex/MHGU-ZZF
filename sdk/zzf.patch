@@ -5814,13 +5814,14 @@ index e7c040e..d3c8d79 100644
      forge::install_hook!(base, enemy_dtor);
 diff --git a/plugins/mhgu-sdk-runtime/src/monster/calm.rs b/plugins/mhgu-sdk-runtime/src/monster/calm.rs
 new file mode 100644
-index 0000000..7c7db18
+index 0000000..b47a385
 --- /dev/null
 +++ b/plugins/mhgu-sdk-runtime/src/monster/calm.rs
-@@ -0,0 +1,913 @@
+@@ -0,0 +1,973 @@
 +//! What these monsters do in Frontier before they discover a hunter: Voljang looks around and turns
 +//! on the spot, the others also walk (Hyujikiki on his rounds, gesture and rest), and they turn or
-+//! walk to a noise. The Espinas, once awake, stand and turn to one side. Keoaruboru only stands.
++//! walk to a noise. The Espinas, once awake, stand and turn to one side. Keoaruboru only stands, and
++//! so does Elzelion, who also looks to one side at a noise.
 +//! Their plugins stand still. Each animation has an action of its own that the plugins ignore, so
 +//! the other players see it too; its clip, sounds and turns are played here. Numbers from the
 +//! client's scripts.
@@ -5847,6 +5848,8 @@ index 0000000..7c7db18
 +    first: u8,
 +    gestures: &'static [Gesture],
 +    base: Bank,
++    /// Its cues are those with `EXTRA`.
++    plus: Option<Bank>,
 +    /// Frontier's four hearing distances.
 +    hearing: [f32; 4],
 +    habit: Habit,
@@ -5859,6 +5862,7 @@ index 0000000..7c7db18
 +#[derive(Clone, Copy, PartialEq)]
 +enum Habit {
 +    Still,
++    Elzelion,
 +    Voljang,
 +    Doragyurosu,
 +    Hyujikiki,
@@ -5866,6 +5870,8 @@ index 0000000..7c7db18
 +    Espinas,
 +}
 +
++// A cue of the second bank.
++const EXTRA: u8 = 0x80;
 +const QUARTER: i32 = 0x4000;
 +const HALF: i32 = 0x8000;
 +// The same place in every list of a monster with calm gestures.
@@ -5965,6 +5971,7 @@ index 0000000..7c7db18
 +        },
 +    ],
 +    base: Bank::new(c"sound\\se\\em\\em111_00\\base"),
++    plus: None,
 +    hearing: [600., 1200., 2700., 5000.],
 +    habit: Habit::Voljang,
 +    short: 0,
@@ -6012,6 +6019,7 @@ index 0000000..7c7db18
 +        },
 +    ],
 +    base: Bank::new(c"sound\\se\\em\\em110_09\\base"),
++    plus: None,
 +    hearing: [1000., 3000., 5000., 8000.],
 +    habit: Habit::Doragyurosu,
 +    short: TWENTY_DEGREES,
@@ -6103,6 +6111,7 @@ index 0000000..7c7db18
 +        },
 +    ],
 +    base: Bank::new(c"sound\\se\\em\\em210_00\\base"),
++    plus: None,
 +    hearing: [1000., 3000., 5000., 8000.],
 +    habit: Habit::Hyujikiki,
 +    short: TWENTY_DEGREES,
@@ -6170,6 +6179,7 @@ index 0000000..7c7db18
 +        },
 +    ],
 +    base: Bank::new(c"sound\\se\\em\\em150_00\\base"),
++    plus: None,
 +    hearing: [540., 1200., 2700., 5000.],
 +    habit: Habit::Toa,
 +    short: 0,
@@ -6200,10 +6210,57 @@ index 0000000..7c7db18
 +        ],
 +    }],
 +    base: Bank::new(c"sound\\se\\em\\em160_00\\base"),
++    plus: None,
 +    hearing: [1600., 3000., 5000., 10000.],
 +    habit: Habit::Still,
 +    short: 0,
 +    waking: None,
++};
++
++/// Calm he only stands. His plugin has his entrance, but not that he looks at a noise.
++pub static ELZELION: Calm = Calm {
++    first: 244 - LOOK_A,
++    gestures: &[
++        STANDS,
++        STANDS,
++        Gesture {
++            clip: 11,
++            end: 164.,
++            turns: &[],
++            sounds: &[
++                (8, EXTRA | 7, 23),
++                (10, 10, 3),
++                (62, 0, 9),
++                (90, 3, 44),
++                (146, 2, 38),
++            ],
++        },
++        Gesture {
++            clip: 39,
++            end: 164.,
++            turns: &[],
++            sounds: &[
++                (8, EXTRA | 7, 23),
++                (10, 10, 3),
++                (62, 1, 16),
++                (90, 2, 38),
++                (146, 3, 44),
++            ],
++        },
++    ],
++    base: Bank::new(c"sound\\se\\em\\em166_00\\base"),
++    plus: Some(Bank::new(c"sound\\se\\em\\em166_00\\plus")),
++    hearing: [300., 700., 2500., 5000.],
++    habit: Habit::Elzelion,
++    short: 0,
++    waking: None,
++};
++/// In the place of a gesture he does not have.
++const STANDS: Gesture = Gesture {
++    clip: 1,
++    end: 222.,
++    turns: &[],
++    sounds: &[],
 +};
 +
 +const ESPINAS_GESTURES: &[Gesture] = &[
@@ -6302,6 +6359,7 @@ index 0000000..7c7db18
 +        first: 244,
 +        gestures: ESPINAS_GESTURES,
 +        base: Bank::new(bank),
++        plus: None,
 +        hearing: [1000., 3000., 5000., 8000.],
 +        habit: Habit::Espinas,
 +        short: 0,
@@ -6388,11 +6446,11 @@ index 0000000..7c7db18
 +
 +    /// Whether he does nothing until he discovers a hunter.
 +    pub fn stands(&self) -> bool {
-+        self.habit == Habit::Still
++        matches!(self.habit, Habit::Still | Habit::Elzelion)
 +    }
 +
 +    fn walks(&self) -> bool {
-+        !matches!(self.habit, Habit::Still | Habit::Voljang | Habit::Espinas)
++        !(self.stands() || matches!(self.habit, Habit::Voljang | Habit::Espinas))
 +    }
 +
 +    /// Whether he is still getting up with an animation that his plugin lacks.
@@ -6493,7 +6551,9 @@ index 0000000..7c7db18
 +                let at = character
 +                    .joint_position(joint)
 +                    .unwrap_or_else(|| character.position());
-+                calm.base.play_monster_at(ctx, cue, at);
++                let extra = calm.plus.as_ref().filter(|_| cue & EXTRA != 0);
++                let bank = extra.unwrap_or(&calm.base);
++                bank.play_monster_at(ctx, cue & !EXTRA, at);
 +            }
 +        }
 +        let heading = Angle::from_units(ctx.yaw());
@@ -6656,7 +6716,7 @@ index 0000000..7c7db18
 +    /// Counts the noise of the hunters. True when he has just noticed one: he turns to look.
 +    pub fn listen(&mut self, ctx: &MonsterContext<'_>, calm: &Calm) -> bool {
 +        let frames = scene_frames();
-+        if frames <= 0. || calm.stands() {
++        if frames <= 0. || calm.habit == Habit::Still {
 +            return false;
 +        }
 +        let seen = core::mem::replace(&mut self.seen, ctx.hunters_in_area());
@@ -6682,10 +6742,10 @@ index 0000000..7c7db18
 +                self.noise = [0.; 4];
 +                self.noticing = true;
 +                self.point = None;
-+                self.goal = Some(bearing.yaw);
++                self.goal = (calm.habit != Habit::Elzelion).then_some(bearing.yaw);
 +                let look = |first| Some(if roll() < first { LOOK_A } else { LOOK_B });
 +                self.after = match calm.habit {
-+                    Habit::Voljang => look(16),
++                    Habit::Voljang | Habit::Elzelion => look(16),
 +                    Habit::Doragyurosu => look(22),
 +                    Habit::Espinas => {
 +                        let (one, other) = if roll() < 16 {
@@ -6733,15 +6793,15 @@ index 0000000..7c7db18
 +}
 diff --git a/plugins/mhgu-sdk-runtime/src/monster/entrance.rs b/plugins/mhgu-sdk-runtime/src/monster/entrance.rs
 new file mode 100644
-index 0000000..41ef34b
+index 0000000..a43d27b
 --- /dev/null
 +++ b/plugins/mhgu-sdk-runtime/src/monster/entrance.rs
-@@ -0,0 +1,359 @@
+@@ -0,0 +1,379 @@
 +//! What these monsters do in Frontier when they discover a hunter: turn to them and play one
 +//! animation, before the first attack. Their plugins choose that attack in the same frame in
 +//! which they see the hunter, so it is swapped here for the turn, and what follows it for the
 +//! entrance. The player's files give Voljang and Doragyurosu both actions (ZZF's
-+//! tools/add_entrances.py). Toa Tesukatora's plugin plays its own.
++//! tools/add_entrances.py). Toa Tesukatora's and Elzelion's plugins play their own.
 +//! The three Espinas sleep until they are hurt: only when they are up and find a hunter again.
 +//! Until then they do what `calm` says.
 +
@@ -6781,6 +6841,9 @@ index 0000000..41ef34b
 +    Calm { left: ActionId, right: ActionId },
 +    /// Frontier's does not turn: `calm` chooses what he plays.
 +    None,
++    /// The plugin turns him and roars. Until then it only stands, although GU says that the
++    /// battle has begun as soon as he sees a hunter, from much farther.
++    Whole { stands: u16, roar: u16 },
 +}
 +
 +const VOLJANG: Way = Way {
@@ -6811,6 +6874,15 @@ index 0000000..41ef34b
 +    urgent: 255..=255,
 +    calm: &calm::TOA_TESUKATORA,
 +};
++const ELZELION: Way = Way {
++    entrance: None, // his plugin's is Frontier's
++    turn: Turn::Whole {
++        stands: 1,
++        roar: 96,
++    },
++    urgent: 255..=255,
++    calm: &calm::ELZELION,
++};
 +const KEOARUBORU: Way = Way {
 +    entrance: Some(ActionId::new(3, 244)), // of `calm`
 +    turn: Turn::Plugin(ActionId::new(3, 129)),
@@ -6837,6 +6909,7 @@ index 0000000..41ef34b
 +        0xd2 => Some(&HYUJIKIKI),
 +        0x96 => Some(&TOA_TESUKATORA),
 +        0xa0 => Some(&KEOARUBORU),
++        0xa6 => Some(&ELZELION),
 +        0xfb4 => Some(&GREEN_ESPINAS),
 +        0xfb5 => Some(&ORANGE_ESPINAS),
 +        0xfbe => Some(&WHITE_ESPINAS),
@@ -6898,7 +6971,11 @@ index 0000000..41ef34b
 +            self.stage = Stage::None;
 +            return;
 +        }
-+        let fighting = ctx.in_battle();
++        let motion = ctx.character().packed_motion();
++        let (fighting, busy) = match way.turn {
++            Turn::Whole { stands, roar } => (self.fighting || motion == roar, motion != stands),
++            _ => (ctx.in_battle(), false),
++        };
 +        if !fighting {
 +            self.stage = Stage::None;
 +        } else if !self.fighting {
@@ -6906,7 +6983,7 @@ index 0000000..41ef34b
 +            self.goal = None;
 +        }
 +        self.fighting = fighting;
-+        if !way.turns_first() && ASLEEP.contains(&ctx.character().packed_motion()) {
++        if !way.turns_first() && ASLEEP.contains(&motion) {
 +            self.stage = Stage::None;
 +            self.calm.reset();
 +            return;
@@ -6914,15 +6991,18 @@ index 0000000..41ef34b
 +        let action = ctx.current_action();
 +        // The plugins would never leave these by themselves.
 +        let stays = action == before && (gesture || before == ARRIVAL && way.turns_first());
-+        if !fighting && ctx.health().0 > 0 && (stays || action == before && action == IDLE) {
++        if !fighting && ctx.health().0 > 0 && (stays || action == before && action == IDLE && !busy)
++        {
 +            // A noise cuts what he was doing; a hunter in sight does too, below.
-+            if self.calm.listen(ctx, way.calm) || over || action == IDLE || action == ARRIVAL {
++            let heard = self.calm.listen(ctx, way.calm);
++            if heard || over || action == IDLE || action == ARRIVAL {
 +                let alone = ctx.hunters_in_area().iter().all(Option::is_none);
-+                if !alone && !way.calm.stands() {
++                if !alone && (heard || !way.calm.stands()) {
 +                    let ended = gesture.then_some(before.slot);
 +                    let next = self.calm.next(ctx, way.calm, ended);
 +                    request(ctx, ActionId::new(3, next));
 +                } else if action != IDLE {
++                    self.calm.reset();
 +                    request(ctx, IDLE);
 +                }
 +            }
@@ -7002,7 +7082,7 @@ index 0000000..41ef34b
 +    fn next_turn(&self, ctx: &MonsterContext<'_>, way: &Way) -> ActionId {
 +        match way.turn {
 +            Turn::Plugin(action) => action,
-+            Turn::None => IDLE,
++            Turn::None | Turn::Whole { .. } => IDLE,
 +            Turn::Calm { left, right } => {
 +                let heading = Angle::from_units(ctx.yaw());
 +                let delta = self
@@ -7044,7 +7124,7 @@ index 0000000..41ef34b
 +        match self.turn {
 +            Turn::Plugin(turn) => action == turn,
 +            Turn::Calm { left, right } => action == left || action == right,
-+            Turn::None => false,
++            Turn::None | Turn::Whole { .. } => false,
 +        }
 +    }
 +
