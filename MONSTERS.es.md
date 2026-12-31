@@ -422,7 +422,7 @@ Puedes romperle la cabeza, las alas, el lomo y el cuerpo, y cortarle la cola.
 | Espinas (cuerpo a cuerpo y a distancia) | Alto, y hasta G | Más fuerza con poca salud cuerpo a cuerpo, afinidad y recarga a distancia, y sin veneno |
 | Espi rojo, azul y amarillo (cuerpo a cuerpo y a distancia) | Alto, y hasta G | El mismo conjunto con la tela de otro color |
 | Espinas G (cuerpo a cuerpo y a distancia) | G | Ataque y artillería, con guardia o pulso firme |
-| Máscara Espi verde | Alto, y hasta G | Protección contra los estados en una sola pieza, y algo contra el Fuego |
+| Máscara Espi verde | Alto, y hasta G | Protección contra los estados en una sola pieza, y 5 puntos de resistencia al Fuego |
 
 ## Espinas naranja
 
@@ -451,7 +451,7 @@ Duerme hasta que lo despiertas: aprovecha para prepararte.
 
 Puedes romperle la cabeza, las alas, el lomo y el cuerpo, y cortarle la cola.
 
-**Equipo:** el propio de Frontier. Fuego, o Veneno en la espada larga de espinas, y la afinidad más alta de los tres. La mayoría de las armas van del rango bajo al alto y en rango G se convierten en su segundo aspecto.
+**Equipo:** el propio de Frontier. Fuego, o Veneno en la espada larga de espinas, y la afinidad más alta de los tres; sus espadas dobles tienen los dos. La mayoría de las armas van del rango bajo al alto y en rango G se convierten en su segundo aspecto.
 
 | Arma | Tipo |
 |---|---|
@@ -474,7 +474,7 @@ Puedes romperle la cabeza, las alas, el lomo y el cuerpo, y cortarle la cola.
 |---|---|---|
 | Espinas U (cuerpo a cuerpo y a distancia) | Alto, y hasta G | Fuerza con poca salud o afinidad, y sin veneno; débil al sueño |
 | Espinas B G (cuerpo a cuerpo y a distancia) | G | Afinidad, con pulso firme a distancia |
-| Máscara Espi naranja | Alto, y hasta G | Protección contra los estados en una sola pieza, y algo contra el Hielo |
+| Máscara Espi naranja | Alto, y hasta G | Protección contra los estados en una sola pieza, y 5 puntos de resistencia al Hielo |
 
 ## Espinas blanco
 
@@ -493,7 +493,7 @@ El más raro de los tres, blanco y morado, que duerme en la cima más alta y des
 
 Duerme hasta que lo despiertas: aprovecha para prepararte.
 
-**Dónde vive:** en la Cima del gran bosque de Frontier, con su propio campamento.
+**Dónde vive:** en la Cima del bosque de Frontier, con su propio campamento.
 
 **Materiales**
 
@@ -503,7 +503,7 @@ Duerme hasta que lo despiertas: aprovecha para prepararte.
 
 Puedes romperle la cabeza, las alas, el lomo y el cuerpo, y cortarle la cola.
 
-**Equipo:** el propio de Frontier. Fuego y el ataque más alto de los tres, casi sin afinidad. La mayoría de las armas van del rango bajo al alto y en rango G se convierten en su segundo aspecto.
+**Equipo:** el propio de Frontier. Fuego y el ataque más alto de los tres, casi sin afinidad; sus espadas dobles añaden Veneno. La mayoría de las armas van del rango bajo al alto y en rango G se convierten en su segundo aspecto.
 
 | Arma | Tipo |
 |---|---|
@@ -525,4 +525,4 @@ Puedes romperle la cabeza, las alas, el lomo y el cuerpo, y cortarle la cola.
 |---|---|---|
 | Weiss (cuerpo a cuerpo y a distancia) | Alto, y hasta G | Protección contra plagas y recuperación, o más munición cargada; cada una con una habilidad mala |
 | Weiss G (cuerpo a cuerpo y a distancia) | G | Poder cuando te hieren o te cansas, y daño crítico |
-| Máscara Espi blanca | Alto, y hasta G | Protección contra los estados en una sola pieza, y algo contra el Rayo |
+| Máscara Espi blanca | Alto, y hasta G | Protección contra los estados en una sola pieza, y 5 puntos de resistencia al Rayo |

@@ -17,11 +17,11 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 - **Hyujikiki and Keoaruboru have their Frontier entrance:** when they discover you, they turn to you and play their own animation before the first attack.
 - **Three Espinas from Frontier**, the green, the orange and the white one, in 12 hunts of one monster each: Low Rank (Hub 3★), High Rank (Hub 7★) and G Rank (Pub G★3 and G★4) for each. They sleep until you wake them. In each rank its quests, carves and breaks give materials of that rank.
 - **Two maps for them:** the Great Forest and the Ancient Tower, each with all its areas, its camp, vines to climb and gathering points. The white one is on the Great Forest Peak.
-- **Their gear, from Frontier:** 78 weapons, 18 armour sets and three masks. Most weapons have two looks: the first goes from Low to High Rank and becomes the second in G Rank. The green one's bring Poison and high affinity, the orange one's Fire and the highest affinity, and the white one's Fire and the highest attack. The first green set also comes in red, blue and yellow cloth.
+- **Their gear, from Frontier:** 78 weapons, 18 armour sets and three masks. Most weapons have two looks: the first goes from Low to High Rank and becomes the second in G Rank. The green one's bring Poison and high affinity, the orange one's Fire and the highest affinity, and the white one's Fire and the highest attack; the dual blades of these two have Fire and Poison. The first green set also comes in red, blue and yellow cloth.
 - **Rosen Dorn, Kaktus Dorn and Perle Dorn**, the Accel Axes of the green, the orange and the white Espinas, of ZZF's own design: one giant rose thorn of crystal hung from a spiked tail, in the colours of each, with Poison, Fire and Fire, from Low Rank to the end of G Rank. `MAKE-PLAYER-FILES.bat` makes them too.
 - **Before the fight**, Hyujikiki and Toa Tesukatora walk around, stop, look about and react to the noise you make, as in Frontier.
-- **The three Espinas, once awake,** stand, turn to one side and growl at the noise you make, and often greet you with one of Frontier's gestures when they find you again, calm or angry. The green one wakes with its own leap: it takes off and lands a little further on.
-- **Hunter's Notes** for the three Espinas, in every language, with what hurts each one most and their size in centimetres and crowns. Their names are in every language too, in the notes and the hunting log.
+- **The three Espinas, once awake,** can stand, turn to one side or growl at a noise, and can greet you with one of Frontier's gestures when they find you again, calm or angry. The green one wakes with its own leap: it takes off and lands a little further on.
+- **Hunter's Notes** for the three Espinas, in every language, with what hurts each one most and their size in centimetres and crowns. Their names are in every language too.
 
 ### Fixed
 
