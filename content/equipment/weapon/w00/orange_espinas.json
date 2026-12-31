@@ -1,0 +1,182 @@
+{
+  "weapon": 0,
+  "equipments": [
+    {
+      "id": 10998,
+      "rarity": 3,
+      "name": {
+        "default": "Kaktus Brett",
+        "fre": "Kaktus Brett",
+        "spa": "Kaktus Brett",
+        "ger": "Kaktus Brett",
+        "ita": "Kaktus Brett",
+        "chT": "棘刺大劍",
+        "chS": "棘刺大剑"
+      },
+      "details": {
+        "default": "A cactus grown into a blade. It never\nasks for water, only for fire.",
+        "fre": "Un cactus devenu lame. Il ne réclame\njamais d'eau, seulement du feu.",
+        "spa": "Un cactus que creció como hoja. Nunca\npide agua, solo pide fuego.",
+        "ger": "Ein Kaktus, zur Klinge gewachsen. Er\nwill nie Wasser, nur Feuer.",
+        "ita": "Un cactus cresciuto come lama. Non\nchiede mai acqua, solo fuoco.",
+        "chT": "長成劍刃的仙人掌。\n從不要水，只要火。",
+        "chS": "长成剑刃的仙人掌。\n从不要水，只要火。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 13,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\ora_gs",
+      "model": "weapon\\espinas\\we695",
+      "forge_recipe": {
+        "materials": [
+          [21055, 3],
+          [21056, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 10,
+          "element_value": 22,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21053, 4],
+              [21054, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 10,
+          "element_value": 26,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21057, 2],
+              [21054, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 20,
+          "element_value": 31,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21060, 3],
+              [21058, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 25,
+          "element_value": 35,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41517,
+      "rarity": 8,
+      "name": {
+        "default": "Kaktus Hersteller",
+        "fre": "Kaktus Hersteller",
+        "spa": "Kaktus Hersteller",
+        "ger": "Kaktus Hersteller",
+        "ita": "Kaktus Hersteller",
+        "chT": "棘刺大劍【技藝】",
+        "chS": "棘刺大剑【技艺】"
+      },
+      "details": {
+        "default": "A cactus grown into a blade. It never\nasks for water, only for fire.",
+        "fre": "Un cactus devenu lame. Il ne réclame\njamais d'eau, seulement du feu.",
+        "spa": "Un cactus que creció como hoja. Nunca\npide agua, solo pide fuego.",
+        "ger": "Ein Kaktus, zur Klinge gewachsen. Er\nwill nie Wasser, nur Feuer.",
+        "ita": "Un cactus cresciuto come lama. Non\nchiede mai acqua, solo fuoco.",
+        "chT": "長成劍刃的仙人掌。\n從不要水，只要火。",
+        "chS": "长成剑刃的仙人掌。\n从不要水，只要火。"
+      },
+      "price": 20000,
+      "element": 1,
+      "sound_request": 13,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\ora_gs",
+      "model": "weapon\\espinas\\we829",
+      "forge_recipe": {
+        "materials": [
+          [43517, 3],
+          [43518, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 255,
+          "affinity": 30,
+          "element_value": 42,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43521, 4],
+              [43522, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 285,
+          "affinity": 35,
+          "element_value": 46,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43525, 2],
+              [43520, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 40,
+          "element_value": 50,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 10998,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43517, 3],
+            [21059, 3],
+            [330, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

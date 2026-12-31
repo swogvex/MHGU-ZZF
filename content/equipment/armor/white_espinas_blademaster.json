@@ -1,0 +1,686 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\espinas_41611_m",
+    "female": "arc\\frontier\\espinas_41611_f"
+  },
+  "equipments": [
+    {
+      "id": 41611,
+      "part": 0,
+      "sort_id": 41611,
+      "symbol_color": 0,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Weiss Helm",
+        "fre": "Heaume Weiss",
+        "spa": "Casco Weiss",
+        "ger": "Weiss-Helm",
+        "ita": "Elmo Weiss",
+        "chT": "棘白龍頭盔",
+        "chS": "棘白龙头盔"
+      },
+      "details": {
+        "default": "White cloth on a hunt. Someone trusts\nhis dodging very much.",
+        "fre": "Du blanc à la chasse. Quelqu'un est\nbien sûr de ses esquives.",
+        "spa": "Ropa blanca para ir de caza. Alguien\nse fía mucho de sus esquivas.",
+        "ger": "Weiß auf der Jagd. Da vertraut jemand\nsehr auf sein Ausweichen.",
+        "ita": "Bianco per andare a caccia. Qualcuno\nsi fida molto delle sue schivate.",
+        "chT": "穿白衣去狩獵。\n看來對自己的閃避很有信心。",
+        "chS": "穿白衣去狩猎。\n看来对自己的闪避很有信心。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [3, -3, 2, -1, 0],
+      "slots": 1,
+      "skills": [
+        [26, 5],
+        [118, 4],
+        [18, 5],
+        [85, 5],
+        [103, -4]
+      ],
+      "model": {
+        "male": "armor\\head\\m_41611",
+        "female": "armor\\head\\f_41611"
+      },
+      "chain": {
+        "female": "armor\\head\\f_41611"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21875, 3],
+          [21874, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21875, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21874, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43531, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43533, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43536, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41611,
+      "part": 1,
+      "sort_id": 41611,
+      "symbol_color": 0,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Weiss Mail",
+        "fre": "Cotte Weiss",
+        "spa": "Malla Weiss",
+        "ger": "Weiss-Harnisch",
+        "ita": "Cotta Weiss",
+        "chT": "棘白龍鎧甲",
+        "chS": "棘白龙铠甲"
+      },
+      "details": {
+        "default": "White cloth on a hunt. Someone trusts\nhis dodging very much.",
+        "fre": "Du blanc à la chasse. Quelqu'un est\nbien sûr de ses esquives.",
+        "spa": "Ropa blanca para ir de caza. Alguien\nse fía mucho de sus esquivas.",
+        "ger": "Weiß auf der Jagd. Da vertraut jemand\nsehr auf sein Ausweichen.",
+        "ita": "Bianco per andare a caccia. Qualcuno\nsi fida molto delle sue schivate.",
+        "chT": "穿白衣去狩獵。\n看來對自己的閃避很有信心。",
+        "chS": "穿白衣去狩猎。\n看来对自己的闪避很有信心。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [3, -3, 2, -1, 0],
+      "slots": 1,
+      "skills": [
+        [26, 5],
+        [118, 4],
+        [36, 5],
+        [103, -4]
+      ],
+      "model": {
+        "male": "armor\\body\\m_41611",
+        "female": "armor\\body\\f_41611"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21872, 3],
+          [21875, 2],
+          [21873, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21875, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21874, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43531, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43533, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43536, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41611,
+      "part": 2,
+      "sort_id": 41611,
+      "symbol_color": 0,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Weiss Arms",
+        "fre": "Avant-bras Weiss",
+        "spa": "Brazales Weiss",
+        "ger": "Weiss-Armschienen",
+        "ita": "Parabraccia Weiss",
+        "chT": "棘白龍腕甲",
+        "chS": "棘白龙腕甲"
+      },
+      "details": {
+        "default": "White cloth on a hunt. Someone trusts\nhis dodging very much.",
+        "fre": "Du blanc à la chasse. Quelqu'un est\nbien sûr de ses esquives.",
+        "spa": "Ropa blanca para ir de caza. Alguien\nse fía mucho de sus esquivas.",
+        "ger": "Weiß auf der Jagd. Da vertraut jemand\nsehr auf sein Ausweichen.",
+        "ita": "Bianco per andare a caccia. Qualcuno\nsi fida molto delle sue schivate.",
+        "chT": "穿白衣去狩獵。\n看來對自己的閃避很有信心。",
+        "chS": "穿白衣去狩猎。\n看来对自己的闪避很有信心。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [3, -3, 2, -1, 0],
+      "slots": 1,
+      "skills": [
+        [26, 5],
+        [118, 4],
+        [35, 3],
+        [103, -4]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_41611",
+        "female": "armor\\arm\\f_41611"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21874, 3],
+          [21872, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21875, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21874, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43531, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43533, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43536, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41611,
+      "part": 3,
+      "sort_id": 41611,
+      "symbol_color": 0,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Weiss Coil",
+        "fre": "Tassette Weiss",
+        "spa": "Muslera Weiss",
+        "ger": "Weiss-Beinzeug",
+        "ita": "Falda Weiss",
+        "chT": "棘白龍護裙",
+        "chS": "棘白龙护裙"
+      },
+      "details": {
+        "default": "White cloth on a hunt. Someone trusts\nhis dodging very much.",
+        "fre": "Du blanc à la chasse. Quelqu'un est\nbien sûr de ses esquives.",
+        "spa": "Ropa blanca para ir de caza. Alguien\nse fía mucho de sus esquivas.",
+        "ger": "Weiß auf der Jagd. Da vertraut jemand\nsehr auf sein Ausweichen.",
+        "ita": "Bianco per andare a caccia. Qualcuno\nsi fida molto delle sue schivate.",
+        "chT": "穿白衣去狩獵。\n看來對自己的閃避很有信心。",
+        "chS": "穿白衣去狩猎。\n看来对自己的闪避很有信心。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [3, -3, 2, -1, 0],
+      "slots": 1,
+      "skills": [
+        [26, 5],
+        [118, 4],
+        [5, 5],
+        [4, 5],
+        [103, -4]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_41611",
+        "female": "armor\\wst\\f_41611"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21875, 3],
+          [21874, 2],
+          [21873, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21875, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21874, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43531, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43533, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43536, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41611,
+      "part": 4,
+      "sort_id": 41611,
+      "symbol_color": 0,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Weiss Greaves",
+        "fre": "Grèves Weiss",
+        "spa": "Grebas Weiss",
+        "ger": "Weiss-Beinschienen",
+        "ita": "Schinieri Weiss",
+        "chT": "棘白龍護腿",
+        "chS": "棘白龙护腿"
+      },
+      "details": {
+        "default": "White cloth on a hunt. Someone trusts\nhis dodging very much.",
+        "fre": "Du blanc à la chasse. Quelqu'un est\nbien sûr de ses esquives.",
+        "spa": "Ropa blanca para ir de caza. Alguien\nse fía mucho de sus esquivas.",
+        "ger": "Weiß auf der Jagd. Da vertraut jemand\nsehr auf sein Ausweichen.",
+        "ita": "Bianco per andare a caccia. Qualcuno\nsi fida molto delle sue schivate.",
+        "chT": "穿白衣去狩獵。\n看來對自己的閃避很有信心。",
+        "chS": "穿白衣去狩猎。\n看来对自己的闪避很有信心。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [3, -3, 2, -1, 0],
+      "slots": 1,
+      "skills": [
+        [26, 5],
+        [118, 4],
+        [78, 5],
+        [82, 5],
+        [103, -4]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_41611",
+        "female": "armor\\leg\\f_41611"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21872, 3],
+          [21875, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21875, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21874, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43531, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43533, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43536, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

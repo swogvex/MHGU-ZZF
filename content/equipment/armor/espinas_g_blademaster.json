@@ -1,0 +1,542 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\espinas_41603_m",
+    "female": "arc\\frontier\\espinas_41603_f"
+  },
+  "equipments": [
+    {
+      "id": 41603,
+      "part": 0,
+      "sort_id": 41603,
+      "symbol_color": 4,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Espinas G Helm",
+        "fre": "Heaume Espinas G",
+        "spa": "Casco de Espinas G",
+        "ger": "Espinas-G-Helm",
+        "ita": "Elmo Espinas G",
+        "chT": "棘龍G頭盔",
+        "chS": "棘龙G头盔"
+      },
+      "details": {
+        "default": "Thorns on both fists. Shaking hands is\nstrictly forbidden.",
+        "fre": "Des épines aux deux poings. Serrer la\nmain est interdit.",
+        "spa": "Espinas en los dos puños. Prohibido\ndar la mano.",
+        "ger": "Dornen an beiden Fäusten. Hände\nschütteln ist streng verboten.",
+        "ita": "Spine su entrambi i pugni. Vietato\nstringere la mano.",
+        "chT": "雙拳皆是尖刺。\n嚴禁握手。",
+        "chS": "双拳皆是尖刺。\n严禁握手。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [3, 1, 4, 0, 1],
+      "slots": 1,
+      "skills": [
+        [18, 4],
+        [85, 4],
+        [90, 7]
+      ],
+      "model": {
+        "male": "armor\\head\\m_41603",
+        "female": "armor\\head\\f_41603"
+      },
+      "chain": {
+        "female": "armor\\head\\f_41603"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43501, 3],
+          [43502, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 120,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 127,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 141,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 148,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43507, 1]
+            ]
+          }
+        },
+        {
+          "defense": 155,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 162,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41603,
+      "part": 1,
+      "sort_id": 41603,
+      "symbol_color": 4,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Espinas G Mail",
+        "fre": "Cotte Espinas G",
+        "spa": "Malla de Espinas G",
+        "ger": "Espinas-G-Harnisch",
+        "ita": "Cotta Espinas G",
+        "chT": "棘龍G鎧甲",
+        "chS": "棘龙G铠甲"
+      },
+      "details": {
+        "default": "Thorns on both fists. Shaking hands is\nstrictly forbidden.",
+        "fre": "Des épines aux deux poings. Serrer la\nmain est interdit.",
+        "spa": "Espinas en los dos puños. Prohibido\ndar la mano.",
+        "ger": "Dornen an beiden Fäusten. Hände\nschütteln ist streng verboten.",
+        "ita": "Spine su entrambi i pugni. Vietato\nstringere la mano.",
+        "chT": "雙拳皆是尖刺。\n嚴禁握手。",
+        "chS": "双拳皆是尖刺。\n严禁握手。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [3, 1, 4, 0, 1],
+      "slots": 1,
+      "skills": [
+        [18, 5],
+        [190, 5],
+        [32, 6],
+        [90, 7],
+        [71, 5]
+      ],
+      "model": {
+        "male": "armor\\body\\m_41603",
+        "female": "armor\\body\\f_41603"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43503, 3],
+          [43504, 2],
+          [43506, 1],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 120,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 127,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 141,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 148,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43507, 1]
+            ]
+          }
+        },
+        {
+          "defense": 155,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 162,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41603,
+      "part": 2,
+      "sort_id": 41603,
+      "symbol_color": 4,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Espinas G Arms",
+        "fre": "Avant-bras Espinas G",
+        "spa": "Brazales de Espinas G",
+        "ger": "Espinas-G-Armschienen",
+        "ita": "Parabraccia Espinas G",
+        "chT": "棘龍G腕甲",
+        "chS": "棘龙G腕甲"
+      },
+      "details": {
+        "default": "Thorns on both fists. Shaking hands is\nstrictly forbidden.",
+        "fre": "Des épines aux deux poings. Serrer la\nmain est interdit.",
+        "spa": "Espinas en los dos puños. Prohibido\ndar la mano.",
+        "ger": "Dornen an beiden Fäusten. Hände\nschütteln ist streng verboten.",
+        "ita": "Spine su entrambi i pugni. Vietato\nstringere la mano.",
+        "chT": "雙拳皆是尖刺。\n嚴禁握手。",
+        "chS": "双拳皆是尖刺。\n严禁握手。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [3, 1, 4, 0, 1],
+      "slots": 1,
+      "skills": [
+        [18, 5],
+        [190, 5],
+        [32, 6],
+        [90, 7]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_41603",
+        "female": "armor\\arm\\f_41603"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43505, 3],
+          [43507, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 120,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 127,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 141,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 148,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43507, 1]
+            ]
+          }
+        },
+        {
+          "defense": 155,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 162,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41603,
+      "part": 3,
+      "sort_id": 41603,
+      "symbol_color": 4,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Espinas G Coil",
+        "fre": "Tassette Espinas G",
+        "spa": "Muslera de Espinas G",
+        "ger": "Espinas-G-Beinzeug",
+        "ita": "Falda Espinas G",
+        "chT": "棘龍G護裙",
+        "chS": "棘龙G护裙"
+      },
+      "details": {
+        "default": "Thorns on both fists. Shaking hands is\nstrictly forbidden.",
+        "fre": "Des épines aux deux poings. Serrer la\nmain est interdit.",
+        "spa": "Espinas en los dos puños. Prohibido\ndar la mano.",
+        "ger": "Dornen an beiden Fäusten. Hände\nschütteln ist streng verboten.",
+        "ita": "Spine su entrambi i pugni. Vietato\nstringere la mano.",
+        "chT": "雙拳皆是尖刺。\n嚴禁握手。",
+        "chS": "双拳皆是尖刺。\n严禁握手。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [3, 1, 4, 0, 1],
+      "slots": 1,
+      "skills": [
+        [18, 4],
+        [85, 4],
+        [90, 7]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_41603",
+        "female": "armor\\wst\\f_41603"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43508, 3],
+          [43509, 2],
+          [43506, 1],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 120,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 127,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 141,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 148,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43507, 1]
+            ]
+          }
+        },
+        {
+          "defense": 155,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 162,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41603,
+      "part": 4,
+      "sort_id": 41603,
+      "symbol_color": 4,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Espinas G Greaves",
+        "fre": "Grèves Espinas G",
+        "spa": "Grebas de Espinas G",
+        "ger": "Espinas-G-Beinschienen",
+        "ita": "Schinieri Espinas G",
+        "chT": "棘龍G護腿",
+        "chS": "棘龙G护腿"
+      },
+      "details": {
+        "default": "Thorns on both fists. Shaking hands is\nstrictly forbidden.",
+        "fre": "Des épines aux deux poings. Serrer la\nmain est interdit.",
+        "spa": "Espinas en los dos puños. Prohibido\ndar la mano.",
+        "ger": "Dornen an beiden Fäusten. Hände\nschütteln ist streng verboten.",
+        "ita": "Spine su entrambi i pugni. Vietato\nstringere la mano.",
+        "chT": "雙拳皆是尖刺。\n嚴禁握手。",
+        "chS": "双拳皆是尖刺。\n严禁握手。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [3, 1, 4, 0, 1],
+      "slots": 1,
+      "skills": [
+        [18, 4],
+        [85, 4],
+        [90, 7],
+        [99, 3]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_41603",
+        "female": "armor\\leg\\f_41603"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43510, 3],
+          [43511, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 120,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 127,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 141,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 148,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43507, 1]
+            ]
+          }
+        },
+        {
+          "defense": 155,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 162,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "weapon": 12,
+  "equipments": [
+    {
+      "id": 10867,
+      "rarity": 3,
+      "name": {
+        "default": "Rosengitare",
+        "fre": "Rosengitare",
+        "spa": "Rosengitare",
+        "ger": "Rosengitare",
+        "ita": "Rosengitare",
+        "chT": "薔薇笛",
+        "chS": "蔷薇笛"
+      },
+      "details": {
+        "default": "It plays a soft lullaby. Whoever wakes\nup does it in a bad mood.",
+        "fre": "Elle joue une douce berceuse. Au\nréveil, l'humeur est mauvaise.",
+        "spa": "Toca una nana muy suave. Quien se\ndespierta lo hace de mal humor.",
+        "ger": "Es spielt ein sanftes Schlaflied. Wer\naufwacht, hat schlechte Laune.",
+        "ita": "Suona una dolce ninna nanna. Chi si\nsveglia è di cattivo umore.",
+        "chT": "吹奏輕柔的搖籃曲。\n醒來的人心情都不好。",
+        "chS": "吹奏轻柔的摇篮曲。\n醒来的人心情都不好。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 125,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\esp_horn",
+      "model": "weapon\\espinas\\we553",
+      "forge_recipe": {
+        "materials": [
+          [21047, 3],
+          [21048, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 5,
+          "element_value": 10,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "music_type": 8,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21049, 4],
+              [21046, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 5,
+          "element_value": 12,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "music_type": 8,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21050, 2],
+              [21046, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 10,
+          "element_value": 14,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "music_type": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [23720, 3],
+              [21051, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 10,
+          "element_value": 15,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "music_type": 8,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41506,
+      "rarity": 8,
+      "name": {
+        "default": "Rosentrauer",
+        "fre": "Rosentrauer",
+        "spa": "Rosentrauer",
+        "ger": "Rosentrauer",
+        "ita": "Rosentrauer",
+        "chT": "薔薇笛【靈魂】",
+        "chS": "蔷薇笛【灵魂】"
+      },
+      "details": {
+        "default": "It plays a soft lullaby. Whoever wakes\nup does it in a bad mood.",
+        "fre": "Elle joue une douce berceuse. Au\nréveil, l'humeur est mauvaise.",
+        "spa": "Toca una nana muy suave. Quien se\ndespierta lo hace de mal humor.",
+        "ger": "Es spielt ein sanftes Schlaflied. Wer\naufwacht, hat schlechte Laune.",
+        "ita": "Suona una dolce ninna nanna. Chi si\nsveglia è di cattivo umore.",
+        "chT": "吹奏輕柔的搖籃曲。\n醒來的人心情都不好。",
+        "chS": "吹奏轻柔的摇篮曲。\n醒来的人心情都不好。"
+      },
+      "price": 20000,
+      "element": 1,
+      "sound_request": 125,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\esp_horn",
+      "model": "weapon\\espinas\\we554",
+      "forge_recipe": {
+        "materials": [
+          [43507, 3],
+          [43508, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 250,
+          "affinity": 15,
+          "element_value": 19,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "music_type": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43510, 4],
+              [43511, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 275,
+          "affinity": 20,
+          "element_value": 20,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "music_type": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43514, 2],
+              [43506, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 300,
+          "affinity": 20,
+          "element_value": 22,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "music_type": 8,
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 10867,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43507, 3],
+            [21052, 3],
+            [330, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

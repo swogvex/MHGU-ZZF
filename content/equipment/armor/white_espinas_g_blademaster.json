@@ -1,0 +1,544 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\espinas_41613_m",
+    "female": "arc\\frontier\\espinas_41613_f"
+  },
+  "equipments": [
+    {
+      "id": 41613,
+      "part": 0,
+      "sort_id": 41613,
+      "symbol_color": 0,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Weiss G Helm",
+        "fre": "Heaume Weiss G",
+        "spa": "Casco Weiss G",
+        "ger": "Weiss-G-Helm",
+        "ita": "Elmo Weiss G",
+        "chT": "棘白龍G頭盔",
+        "chS": "棘白龙G头盔"
+      },
+      "details": {
+        "default": "Snow and wine in one coat. It asks for\ncalm, and gives fury.",
+        "fre": "Neige et vin dans un manteau. Il veut\ndu calme et donne la fureur.",
+        "spa": "Nieve y vino en un abrigo. Pide calma\ny a cambio da furia.",
+        "ger": "Schnee und Wein in einem Mantel. Er\nwill Ruhe und gibt Wut.",
+        "ita": "Neve e vino in un cappotto. Chiede\ncalma e dona furia.",
+        "chT": "雪與酒交織的外衣。\n要求冷靜，回報狂怒。",
+        "chS": "雪与酒交织的外衣。\n要求冷静，回报狂怒。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [4, -3, 4, -4, -1],
+      "slots": 1,
+      "skills": [
+        [190, 4],
+        [75, 3],
+        [187, 3],
+        [37, 5]
+      ],
+      "model": {
+        "male": "armor\\head\\m_41613",
+        "female": "armor\\head\\f_41613"
+      },
+      "chain": {
+        "female": "armor\\head\\f_41613"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43531, 3],
+          [43532, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 126,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 133,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 140,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 147,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 154,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43537, 1]
+            ]
+          }
+        },
+        {
+          "defense": 161,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43536, 1]
+            ]
+          }
+        },
+        {
+          "defense": 168,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41613,
+      "part": 1,
+      "sort_id": 41613,
+      "symbol_color": 0,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Weiss G Mail",
+        "fre": "Cotte Weiss G",
+        "spa": "Malla Weiss G",
+        "ger": "Weiss-G-Harnisch",
+        "ita": "Cotta Weiss G",
+        "chT": "棘白龍G鎧甲",
+        "chS": "棘白龙G铠甲"
+      },
+      "details": {
+        "default": "Snow and wine in one coat. It asks for\ncalm, and gives fury.",
+        "fre": "Neige et vin dans un manteau. Il veut\ndu calme et donne la fureur.",
+        "spa": "Nieve y vino en un abrigo. Pide calma\ny a cambio da furia.",
+        "ger": "Schnee und Wein in einem Mantel. Er\nwill Ruhe und gibt Wut.",
+        "ita": "Neve e vino in un cappotto. Chiede\ncalma e dona furia.",
+        "chT": "雪與酒交織的外衣。\n要求冷靜，回報狂怒。",
+        "chS": "雪与酒交织的外衣。\n要求冷静，回报狂怒。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [4, -3, 4, -4, -1],
+      "slots": 1,
+      "skills": [
+        [190, 4],
+        [75, 3],
+        [187, 3],
+        [37, 5],
+        [71, 5]
+      ],
+      "model": {
+        "male": "armor\\body\\m_41613",
+        "female": "armor\\body\\f_41613"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43533, 3],
+          [43534, 2],
+          [43536, 1],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 126,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 133,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 140,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 147,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 154,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43537, 1]
+            ]
+          }
+        },
+        {
+          "defense": 161,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43536, 1]
+            ]
+          }
+        },
+        {
+          "defense": 168,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41613,
+      "part": 2,
+      "sort_id": 41613,
+      "symbol_color": 0,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Weiss G Arms",
+        "fre": "Avant-bras Weiss G",
+        "spa": "Brazales Weiss G",
+        "ger": "Weiss-G-Armschienen",
+        "ita": "Parabraccia Weiss G",
+        "chT": "棘白龍G腕甲",
+        "chS": "棘白龙G腕甲"
+      },
+      "details": {
+        "default": "Snow and wine in one coat. It asks for\ncalm, and gives fury.",
+        "fre": "Neige et vin dans un manteau. Il veut\ndu calme et donne la fureur.",
+        "spa": "Nieve y vino en un abrigo. Pide calma\ny a cambio da furia.",
+        "ger": "Schnee und Wein in einem Mantel. Er\nwill Ruhe und gibt Wut.",
+        "ita": "Neve e vino in un cappotto. Chiede\ncalma e dona furia.",
+        "chT": "雪與酒交織的外衣。\n要求冷靜，回報狂怒。",
+        "chS": "雪与酒交织的外衣。\n要求冷静，回报狂怒。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [4, -3, 4, -4, -1],
+      "slots": 1,
+      "skills": [
+        [190, 4],
+        [75, 3],
+        [187, 3],
+        [37, 5]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_41613",
+        "female": "armor\\arm\\f_41613"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43535, 3],
+          [43537, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 126,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 133,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 140,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 147,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 154,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43537, 1]
+            ]
+          }
+        },
+        {
+          "defense": 161,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43536, 1]
+            ]
+          }
+        },
+        {
+          "defense": 168,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41613,
+      "part": 3,
+      "sort_id": 41613,
+      "symbol_color": 0,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Weiss G Coil",
+        "fre": "Tassette Weiss G",
+        "spa": "Muslera Weiss G",
+        "ger": "Weiss-G-Beinzeug",
+        "ita": "Falda Weiss G",
+        "chT": "棘白龍G護裙",
+        "chS": "棘白龙G护裙"
+      },
+      "details": {
+        "default": "Snow and wine in one coat. It asks for\ncalm, and gives fury.",
+        "fre": "Neige et vin dans un manteau. Il veut\ndu calme et donne la fureur.",
+        "spa": "Nieve y vino en un abrigo. Pide calma\ny a cambio da furia.",
+        "ger": "Schnee und Wein in einem Mantel. Er\nwill Ruhe und gibt Wut.",
+        "ita": "Neve e vino in un cappotto. Chiede\ncalma e dona furia.",
+        "chT": "雪與酒交織的外衣。\n要求冷靜，回報狂怒。",
+        "chS": "雪与酒交织的外衣。\n要求冷静，回报狂怒。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [4, -3, 4, -4, -1],
+      "slots": 1,
+      "skills": [
+        [190, 4],
+        [75, 3],
+        [187, 3],
+        [37, 5]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_41613",
+        "female": "armor\\wst\\f_41613"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43538, 3],
+          [43539, 2],
+          [43536, 1],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 126,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 133,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 140,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 147,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 154,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43537, 1]
+            ]
+          }
+        },
+        {
+          "defense": 161,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43536, 1]
+            ]
+          }
+        },
+        {
+          "defense": 168,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41613,
+      "part": 4,
+      "sort_id": 41613,
+      "symbol_color": 0,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Weiss G Greaves",
+        "fre": "Grèves Weiss G",
+        "spa": "Grebas Weiss G",
+        "ger": "Weiss-G-Beinschienen",
+        "ita": "Schinieri Weiss G",
+        "chT": "棘白龍G護腿",
+        "chS": "棘白龙G护腿"
+      },
+      "details": {
+        "default": "Snow and wine in one coat. It asks for\ncalm, and gives fury.",
+        "fre": "Neige et vin dans un manteau. Il veut\ndu calme et donne la fureur.",
+        "spa": "Nieve y vino en un abrigo. Pide calma\ny a cambio da furia.",
+        "ger": "Schnee und Wein in einem Mantel. Er\nwill Ruhe und gibt Wut.",
+        "ita": "Neve e vino in un cappotto. Chiede\ncalma e dona furia.",
+        "chT": "雪與酒交織的外衣。\n要求冷靜，回報狂怒。",
+        "chS": "雪与酒交织的外衣。\n要求冷静，回报狂怒。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [4, -3, 4, -4, -1],
+      "slots": 1,
+      "skills": [
+        [190, 4],
+        [75, 3],
+        [187, 3],
+        [37, 5]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_41613",
+        "female": "armor\\leg\\f_41613"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43540, 3],
+          [43541, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 126,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 133,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 140,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 147,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 154,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43537, 1]
+            ]
+          }
+        },
+        {
+          "defense": 161,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43536, 1]
+            ]
+          }
+        },
+        {
+          "defense": 168,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

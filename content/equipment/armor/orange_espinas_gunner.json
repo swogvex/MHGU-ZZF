@@ -1,0 +1,688 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\espinas_41607_m",
+    "female": "arc\\frontier\\espinas_41607_f"
+  },
+  "equipments": [
+    {
+      "id": 41607,
+      "part": 0,
+      "sort_id": 41607,
+      "symbol_color": 1,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espinas U Cap",
+        "fre": "Calot Espinas U",
+        "spa": "Gorro de Espinas U",
+        "ger": "Espinas-U-Kappe",
+        "ita": "Cappello Espinas U",
+        "chT": "棘龍U帽",
+        "chS": "棘龙U帽"
+      },
+      "details": {
+        "default": "Warm as a stove. Gunners like it, and\nso do their Palicoes.",
+        "fre": "Chaude comme un poêle. Les tireurs\nl'aiment, leurs Palicos aussi.",
+        "spa": "Caliente como una estufa. Gusta a los\nartilleros y a sus Felynes.",
+        "ger": "Warm wie ein Ofen. Schützen mögen sie,\nihre Palicos auch.",
+        "ita": "Calda come una stufa. Piace agli\nartiglieri e ai loro Palico.",
+        "chT": "溫暖得像火爐。\n射手喜歡，隨從貓也喜歡。",
+        "chS": "温暖得像火炉。\n射手喜欢，随从猫也喜欢。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [1, -1, 0, 3, 2],
+      "slots": 1,
+      "skills": [
+        [70, 3],
+        [1, 3],
+        [26, 5],
+        [46, 5],
+        [3, -4]
+      ],
+      "model": {
+        "male": "armor\\head\\m_41607",
+        "female": "armor\\head\\f_41607"
+      },
+      "chain": {
+        "female": "armor\\head\\f_41607"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21057, 3],
+          [21060, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21059, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21057, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43516, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43518, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43520, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41607,
+      "part": 1,
+      "sort_id": 41607,
+      "symbol_color": 1,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espinas U Vest",
+        "fre": "Tunique Espinas U",
+        "spa": "Chaleco de Espinas U",
+        "ger": "Espinas-U-Weste",
+        "ita": "Pettorina Espinas U",
+        "chT": "棘龍U輕甲",
+        "chS": "棘龙U轻甲"
+      },
+      "details": {
+        "default": "Warm as a stove. Gunners like it, and\nso do their Palicoes.",
+        "fre": "Chaude comme un poêle. Les tireurs\nl'aiment, leurs Palicos aussi.",
+        "spa": "Caliente como una estufa. Gusta a los\nartilleros y a sus Felynes.",
+        "ger": "Warm wie ein Ofen. Schützen mögen sie,\nihre Palicos auch.",
+        "ita": "Calda come una stufa. Piace agli\nartiglieri e ai loro Palico.",
+        "chT": "溫暖得像火爐。\n射手喜歡，隨從貓也喜歡。",
+        "chS": "温暖得像火炉。\n射手喜欢，随从猫也喜欢。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [1, -1, 0, 3, 2],
+      "slots": 1,
+      "skills": [
+        [70, 3],
+        [1, 3],
+        [6, 5],
+        [118, 5],
+        [3, -4]
+      ],
+      "model": {
+        "male": "armor\\body\\m_41607",
+        "female": "armor\\body\\f_41607"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21059, 3],
+          [21057, 2],
+          [21058, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21059, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21057, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43516, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43518, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43520, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41607,
+      "part": 2,
+      "sort_id": 41607,
+      "symbol_color": 1,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espinas U Guard",
+        "fre": "Gardes Espinas U",
+        "spa": "Guardabr. de Espinas U",
+        "ger": "Espinas-U-Armschutz",
+        "ita": "Protezioni Espinas U",
+        "chT": "棘龍U手甲",
+        "chS": "棘龙U手甲"
+      },
+      "details": {
+        "default": "Warm as a stove. Gunners like it, and\nso do their Palicoes.",
+        "fre": "Chaude comme un poêle. Les tireurs\nl'aiment, leurs Palicos aussi.",
+        "spa": "Caliente como una estufa. Gusta a los\nartilleros y a sus Felynes.",
+        "ger": "Warm wie ein Ofen. Schützen mögen sie,\nihre Palicos auch.",
+        "ita": "Calda come una stufa. Piace agli\nartiglieri e ai loro Palico.",
+        "chT": "溫暖得像火爐。\n射手喜歡，隨從貓也喜歡。",
+        "chS": "温暖得像火炉。\n射手喜欢，随从猫也喜欢。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [1, -1, 0, 3, 2],
+      "slots": 1,
+      "skills": [
+        [70, 3],
+        [1, 3],
+        [103, 5],
+        [98, 5],
+        [3, -4]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_41607",
+        "female": "armor\\arm\\f_41607"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21060, 3],
+          [21059, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21059, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21057, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43516, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43518, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43520, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41607,
+      "part": 3,
+      "sort_id": 41607,
+      "symbol_color": 1,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espinas U Coat",
+        "fre": "Taille Espinas U",
+        "spa": "Cota de Espinas U",
+        "ger": "Espinas-U-Waffenrock",
+        "ita": "Fiancale Espinas U",
+        "chT": "棘龍U護腰",
+        "chS": "棘龙U护腰"
+      },
+      "details": {
+        "default": "Warm as a stove. Gunners like it, and\nso do their Palicoes.",
+        "fre": "Chaude comme un poêle. Les tireurs\nl'aiment, leurs Palicos aussi.",
+        "spa": "Caliente como una estufa. Gusta a los\nartilleros y a sus Felynes.",
+        "ger": "Warm wie ein Ofen. Schützen mögen sie,\nihre Palicos auch.",
+        "ita": "Calda come una stufa. Piace agli\nartiglieri e ai loro Palico.",
+        "chT": "溫暖得像火爐。\n射手喜歡，隨從貓也喜歡。",
+        "chS": "温暖得像火炉。\n射手喜欢，随从猫也喜欢。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [1, -1, 0, 3, 2],
+      "slots": 1,
+      "skills": [
+        [70, 3],
+        [1, 3],
+        [5, 5],
+        [78, 5],
+        [3, -4]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_41607",
+        "female": "armor\\wst\\f_41607"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21057, 3],
+          [21060, 2],
+          [21058, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21059, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21057, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43516, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43518, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43520, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41607,
+      "part": 4,
+      "sort_id": 41607,
+      "symbol_color": 1,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espinas U Leggings",
+        "fre": "Cuissard Espinas U",
+        "spa": "Calzas de Espinas U",
+        "ger": "Espinas-U-Gamaschen",
+        "ita": "Gambali Espinas U",
+        "chT": "棘龍U脛甲",
+        "chS": "棘龙U胫甲"
+      },
+      "details": {
+        "default": "Warm as a stove. Gunners like it, and\nso do their Palicoes.",
+        "fre": "Chaude comme un poêle. Les tireurs\nl'aiment, leurs Palicos aussi.",
+        "spa": "Caliente como una estufa. Gusta a los\nartilleros y a sus Felynes.",
+        "ger": "Warm wie ein Ofen. Schützen mögen sie,\nihre Palicos auch.",
+        "ita": "Calda come una stufa. Piace agli\nartiglieri e ai loro Palico.",
+        "chT": "溫暖得像火爐。\n射手喜歡，隨從貓也喜歡。",
+        "chS": "温暖得像火炉。\n射手喜欢，随从猫也喜欢。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [1, -1, 0, 3, 2],
+      "slots": 1,
+      "skills": [
+        [70, 3],
+        [1, 3],
+        [49, 5],
+        [9, 5],
+        [3, -4]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_41607",
+        "female": "armor\\leg\\f_41607"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21059, 3],
+          [21057, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21059, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21057, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43516, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43518, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43520, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

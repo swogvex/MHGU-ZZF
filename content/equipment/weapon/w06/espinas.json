@@ -1,0 +1,208 @@
+{
+  "weapon": 6,
+  "equipments": [
+    {
+      "id": 10191,
+      "rarity": 3,
+      "name": {
+        "default": "Rosen Gewehr",
+        "fre": "Rosen Gewehr",
+        "spa": "Rosen Gewehr",
+        "ger": "Rosen Gewehr",
+        "ita": "Rosen Gewehr",
+        "chT": "薔薇輕弩",
+        "chS": "蔷薇轻弩"
+      },
+      "details": {
+        "default": "Light as a branch. Its berries should\nnever be tasted.",
+        "fre": "Légère comme une branche. Ne goûtez\njamais ses baies.",
+        "spa": "Ligera como una rama. Sus bayas no\nse deben probar jamás.",
+        "ger": "Leicht wie ein Zweig. Seine Beeren\nsollte man niemals kosten.",
+        "ita": "Leggera come un ramo. Le sue bacche\nnon vanno mai assaggiate.",
+        "chT": "輕如樹枝。\n它的果實千萬不可品嘗。",
+        "chS": "轻如树枝。\n它的果实千万不可品尝。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 123,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\esp_lbg",
+      "model": "weapon\\espinas\\we557",
+      "forge_recipe": {
+        "materials": [
+          [21047, 3],
+          [21048, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 135,
+          "affinity": 5,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [16, 21, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [4, 4, 4, 2, 2, 2, 3, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21049, 4],
+              [21046, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 150,
+          "affinity": 5,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [16, 21, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [5, 5, 5, 3, 3, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [23720, 2],
+              [21046, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 5,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [16, 21, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [6, 6, 6, 4, 4, 3, 4, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 3, 2, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21052, 3],
+              [21051, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 210,
+          "affinity": 5,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [16, 21, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [6, 7, 7, 4, 4, 3, 5, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 3, 2, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41510,
+      "rarity": 8,
+      "name": {
+        "default": "Rosen Siegen",
+        "fre": "Rosen Siegen",
+        "spa": "Rosen Siegen",
+        "ger": "Rosen Siegen",
+        "ita": "Rosen Siegen",
+        "chT": "薔薇輕弩【勝利】",
+        "chS": "蔷薇轻弩【胜利】"
+      },
+      "details": {
+        "default": "Light as a branch. Its berries should\nnever be tasted.",
+        "fre": "Légère comme une branche. Ne goûtez\njamais ses baies.",
+        "spa": "Ligera como una rama. Sus bayas no\nse deben probar jamás.",
+        "ger": "Leicht wie ein Zweig. Seine Beeren\nsollte man niemals kosten.",
+        "ita": "Leggera come un ramo. Le sue bacche\nnon vanno mai assaggiate.",
+        "chT": "輕如樹枝。\n它的果實千萬不可品嘗。",
+        "chS": "轻如树枝。\n它的果实千万不可品尝。"
+      },
+      "price": 20000,
+      "sound_request": 123,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\esp_lbg",
+      "model": "weapon\\espinas\\we558",
+      "forge_recipe": {
+        "materials": [
+          [43511, 3],
+          [43512, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 275,
+          "affinity": 10,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [16, 21, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [7, 8, 8, 4, 4, 4, 5, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 4, 3, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43514, 4],
+              [43501, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "affinity": 10,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [16, 21, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [8, 9, 9, 5, 5, 4, 6, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0, 0, 4, 3, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43504, 2],
+              [43506, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 330,
+          "affinity": 10,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [16, 21, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [8, 9, 9, 5, 5, 4, 6, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0, 0, 4, 3, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 10191,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43511, 3],
+            [21050, 3],
+            [330, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

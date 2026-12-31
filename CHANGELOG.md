@@ -17,6 +17,7 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 - **Hyujikiki and Keoaruboru have their Frontier entrance:** when they discover you, they turn to you and play their own animation before the first attack.
 - **Three Espinas from Frontier**, the green, the orange and the white one, in 12 hunts of one monster each: Low Rank (Hub 3★), High Rank (Hub 7★) and G Rank (Pub G★3 and G★4) for each. They sleep until you wake them. In each rank its quests, carves and breaks give materials of that rank.
 - **Two maps for them:** the Great Forest and the Ancient Tower, each with all its areas, its camp, vines to climb and gathering points. The white one is on the Great Forest Peak.
+- **Their gear, from Frontier:** 78 weapons, 18 armour sets and three masks. Most weapons have two looks: the first goes from Low to High Rank and becomes the second in G Rank. The green one's bring Poison and high affinity, the orange one's Fire and the highest affinity, and the white one's Fire and the highest attack. The first green set also comes in red, blue and yellow cloth.
 - **Before the fight**, Hyujikiki and Toa Tesukatora walk around, stop, look about and react to the noise you make, as in Frontier.
 
 ### Fixed

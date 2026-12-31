@@ -1,0 +1,361 @@
+{
+  "weapon": 7,
+  "equipments": [
+    {
+      "id": 11006,
+      "rarity": 3,
+      "name": {
+        "default": "Kaktus Fader",
+        "fre": "Kaktus Fader",
+        "spa": "Kaktus Fader",
+        "ger": "Kaktus Fader",
+        "ita": "Kaktus Fader",
+        "chT": "棘刺太刀",
+        "chS": "棘刺太刀"
+      },
+      "details": {
+        "default": "Its edge glows like dry land at dusk.\nThe wound burns until morning.",
+        "fre": "Le fil luit comme la terre au soir.\nLa plaie brûle jusqu'au matin.",
+        "spa": "Su filo brilla como tierra seca al\nocaso. La herida arde hasta el alba.",
+        "ger": "Die Schneide glüht wie Land am Abend.\nDie Wunde brennt bis zum Morgen.",
+        "ita": "Il filo brilla come terra al tramonto.\nLa ferita brucia fino all'alba.",
+        "chT": "刃光如黃昏的旱地。\n傷口會灼燒到天明。",
+        "chS": "刃光如黄昏的旱地。\n伤口会灼烧到天明。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 164,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\ora_ls",
+      "model": "weapon\\espinas\\we696",
+      "forge_recipe": {
+        "materials": [
+          [21056, 3],
+          [21053, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 10,
+          "element_value": 16,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21054, 4],
+              [21055, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 10,
+          "element_value": 19,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21060, 2],
+              [21055, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 20,
+          "element_value": 22,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21059, 3],
+              [21058, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 25,
+          "element_value": 25,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41518,
+      "rarity": 8,
+      "name": {
+        "default": "Kaktus Himmel",
+        "fre": "Kaktus Himmel",
+        "spa": "Kaktus Himmel",
+        "ger": "Kaktus Himmel",
+        "ita": "Kaktus Himmel",
+        "chT": "棘刺太刀【天空】",
+        "chS": "棘刺太刀【天空】"
+      },
+      "details": {
+        "default": "Its edge glows like dry land at dusk.\nThe wound burns until morning.",
+        "fre": "Le fil luit comme la terre au soir.\nLa plaie brûle jusqu'au matin.",
+        "spa": "Su filo brilla como tierra seca al\nocaso. La herida arde hasta el alba.",
+        "ger": "Die Schneide glüht wie Land am Abend.\nDie Wunde brennt bis zum Morgen.",
+        "ita": "Il filo brilla come terra al tramonto.\nLa ferita brucia fino all'alba.",
+        "chT": "刃光如黃昏的旱地。\n傷口會灼燒到天明。",
+        "chS": "刃光如黄昏的旱地。\n伤口会灼烧到天明。"
+      },
+      "price": 20000,
+      "element": 1,
+      "sound_request": 164,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\ora_ls",
+      "model": "weapon\\espinas\\we830",
+      "forge_recipe": {
+        "materials": [
+          [43518, 3],
+          [43519, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 255,
+          "affinity": 30,
+          "element_value": 31,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43522, 4],
+              [43523, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 285,
+          "affinity": 35,
+          "element_value": 33,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43526, 2],
+              [43520, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 40,
+          "element_value": 36,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 11006,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43518, 3],
+            [21057, 3],
+            [330, 4]
+          ]
+        }
+      }
+    },
+    {
+      "id": 50411,
+      "rarity": 3,
+      "name": {
+        "default": "Orange Thorn",
+        "fre": "Épine orange",
+        "spa": "Espina naranja",
+        "ger": "Oranger Dorn",
+        "ita": "Spina arancio",
+        "chT": "棘茶太刀",
+        "chS": "棘茶太刀"
+      },
+      "details": {
+        "default": "The spines point backwards. Going in\nis easy, coming out is not.",
+        "fre": "Ses piquants pointent en arrière.\nEntrer est facile, pas sortir.",
+        "spa": "Sus púas miran hacia atrás. Entrar es\nfácil, salir ya no tanto.",
+        "ger": "Die Stacheln zeigen nach hinten. Rein\ngeht es leicht, raus nicht.",
+        "ita": "Gli aculei puntano indietro. Entrare\nè facile, uscire no.",
+        "chT": "棘刺朝向後方。\n刺入容易，拔出難。",
+        "chS": "棘刺朝向后方。\n刺入容易，拔出难。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 6,
+      "sound_request": 156,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\ora_thorn",
+      "model": "weapon\\espinas\\wf700",
+      "offhand_model": "weapon\\espinas\\wf700_off",
+      "forge_recipe": {
+        "materials": [
+          [21056, 3],
+          [21053, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 15,
+          "element_value": 16,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21054, 4],
+              [21055, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 15,
+          "element_value": 19,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21057, 2],
+              [21055, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 25,
+          "element_value": 22,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21060, 3],
+              [21058, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "affinity": 30,
+          "element_value": 24,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41526,
+      "rarity": 8,
+      "name": {
+        "default": "Columbine Thorn",
+        "fre": "Épine ancolie",
+        "spa": "Espina aguileña",
+        "ger": "Akeleidorn",
+        "ita": "Spina aquilegia",
+        "chT": "棘茶太刀【苧環】",
+        "chS": "棘茶太刀【苎环】"
+      },
+      "details": {
+        "default": "The spines point backwards. Going in\nis easy, coming out is not.",
+        "fre": "Ses piquants pointent en arrière.\nEntrer est facile, pas sortir.",
+        "spa": "Sus púas miran hacia atrás. Entrar es\nfácil, salir ya no tanto.",
+        "ger": "Die Stacheln zeigen nach hinten. Rein\ngeht es leicht, raus nicht.",
+        "ita": "Gli aculei puntano indietro. Entrare\nè facile, uscire no.",
+        "chT": "棘刺朝向後方。\n刺入容易，拔出難。",
+        "chS": "棘刺朝向后方。\n刺入容易，拔出难。"
+      },
+      "price": 20000,
+      "element": 6,
+      "sound_request": 156,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\ora_thorn",
+      "model": "weapon\\espinas\\wf745",
+      "offhand_model": "weapon\\espinas\\wf745_off",
+      "forge_recipe": {
+        "materials": [
+          [43527, 3],
+          [43528, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 255,
+          "affinity": 40,
+          "element_value": 30,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43530, 4],
+              [43515, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 280,
+          "affinity": 45,
+          "element_value": 32,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43518, 2],
+              [43520, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "affinity": 50,
+          "element_value": 35,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 50411,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43527, 3],
+            [21059, 3],
+            [330, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

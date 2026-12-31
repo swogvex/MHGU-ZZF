@@ -1,0 +1,193 @@
+{
+  "weapon": 11,
+  "equipments": [
+    {
+      "id": 10987,
+      "rarity": 3,
+      "name": {
+        "default": "Kaktus Zern",
+        "fre": "Kaktus Zern",
+        "spa": "Kaktus Zern",
+        "ger": "Kaktus Zern",
+        "ita": "Kaktus Zern",
+        "chT": "棘刺雙劍",
+        "chS": "棘刺双剑"
+      },
+      "details": {
+        "default": "One ring burns and the other poisons.\nNobody remembers which is which.",
+        "fre": "Un anneau brûle, l'autre empoisonne.\nNul ne sait plus lequel.",
+        "spa": "Un aro quema y el otro envenena.\nNadie recuerda cuál es cuál.",
+        "ger": "Ein Ring brennt, der andere vergiftet.\nWelcher welcher ist, weiß keiner.",
+        "ita": "Un anello brucia, l'altro avvelena.\nNessuno ricorda quale sia quale.",
+        "chT": "一環燃燒，一環帶毒。\n沒人記得哪個是哪個。",
+        "chS": "一环燃烧，一环带毒。\n没人记得哪个是哪个。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "element2": 6,
+      "sound_request": 20,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\ora_db",
+      "model": "weapon\\espinas\\we694",
+      "offhand_model": "weapon\\espinas\\we694_off",
+      "forge_recipe": {
+        "materials": [
+          [21054, 3],
+          [21055, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 10,
+          "element_value": 11,
+          "element_value2": 5,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21056, 4],
+              [21053, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 10,
+          "element_value": 13,
+          "element_value2": 6,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21059, 2],
+              [21053, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 20,
+          "element_value": 16,
+          "element_value2": 7,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21057, 3],
+              [21058, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 20,
+          "element_value": 18,
+          "element_value2": 8,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41516,
+      "rarity": 8,
+      "name": {
+        "default": "Kaktus Tyrannen",
+        "fre": "Kaktus Tyrannen",
+        "spa": "Kaktus Tyrannen",
+        "ger": "Kaktus Tyrannen",
+        "ita": "Kaktus Tyrannen",
+        "chT": "棘刺雙劍【雄心】",
+        "chS": "棘刺双剑【雄心】"
+      },
+      "details": {
+        "default": "One ring burns and the other poisons.\nNobody remembers which is which.",
+        "fre": "Un anneau brûle, l'autre empoisonne.\nNul ne sait plus lequel.",
+        "spa": "Un aro quema y el otro envenena.\nNadie recuerda cuál es cuál.",
+        "ger": "Ein Ring brennt, der andere vergiftet.\nWelcher welcher ist, weiß keiner.",
+        "ita": "Un anello brucia, l'altro avvelena.\nNessuno ricorda quale sia quale.",
+        "chT": "一環燃燒，一環帶毒。\n沒人記得哪個是哪個。",
+        "chS": "一环燃烧，一环带毒。\n没人记得哪个是哪个。"
+      },
+      "price": 20000,
+      "element": 1,
+      "element2": 6,
+      "sound_request": 20,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\ora_db",
+      "model": "weapon\\espinas\\we828",
+      "offhand_model": "weapon\\espinas\\we828_off",
+      "forge_recipe": {
+        "materials": [
+          [43516, 3],
+          [43517, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 250,
+          "affinity": 30,
+          "element_value": 21,
+          "element_value2": 10,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43519, 4],
+              [43521, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 275,
+          "affinity": 30,
+          "element_value": 23,
+          "element_value2": 11,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43524, 2],
+              [43520, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 300,
+          "affinity": 35,
+          "element_value": 25,
+          "element_value2": 12,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 10987,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43516, 3],
+            [21060, 3],
+            [330, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

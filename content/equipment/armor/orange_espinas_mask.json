@@ -1,0 +1,143 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\espinas_41610_m",
+    "female": "arc\\frontier\\espinas_41610_f"
+  },
+  "equipments": [
+    {
+      "id": 41610,
+      "part": 0,
+      "sort_id": 41610,
+      "symbol_color": 1,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Orange Espi Mask",
+        "fre": "Masque Espi orange",
+        "spa": "Máscara Espi naranja",
+        "ger": "Orange Espi-Maske",
+        "ita": "Maschera Espi arancio",
+        "chT": "棘龍面甲・茶",
+        "chS": "棘龙面甲・茶"
+      },
+      "details": {
+        "default": "It is hot inside, and it smells of\nburnt thorns. It looks great.",
+        "fre": "Il y fait chaud et ça sent l'épine\nbrûlée. Mais quelle allure !",
+        "spa": "Dentro hace calor y huele a espina\nquemada. Pero queda genial.",
+        "ger": "Innen ist es heiß und riecht nach\nverbranntem Dorn. Sieht toll aus.",
+        "ita": "Dentro fa caldo e sa di spina\nbruciata. Però fa un figurone.",
+        "chT": "裡面又熱又有焦刺味。\n但戴起來非常帥氣。",
+        "chS": "里面又热又有焦刺味。\n但戴起来非常帅气。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": true,
+      "resistances": [0, 0, 0, 0, 0],
+      "slots": 2,
+      "skills": [
+        [35, 2],
+        [189, 10],
+        [24, 10],
+        [10, 25]
+      ],
+      "model": {
+        "male": "armor\\head\\m_41610",
+        "female": "armor\\head\\f_41610"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21060, 3],
+          [21059, 2],
+          [21058, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21060, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21059, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43515, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43517, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43520, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

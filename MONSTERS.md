@@ -369,3 +369,154 @@ You can break its horns, claws and back, and cut its tail.
 | Armour set, for both bodies | Rank | Made for |
 |---|---|---|
 | Keo (Blademaster and Gunner) | G | Attack, and affinity that grows as you chain hits |
+
+## Espinas
+
+<img src="assets/monsters/espinas.png" width="96" align="right" alt="">
+
+A green flying wyvern full of thorns that sleeps through almost anything. Hit it enough and it wakes up, with fire, poison and paralysis. **In ZZF since 0.8.0.**
+
+**Quests**
+
+| Quest | Where | Goal | Opens |
+|---|---|---|---|
+| **The Forest Lord Awakens** | Hunters Hub 3★ | Hunt an Espinas | With the 3★ Hub quests |
+| **Venom in the Deep Green** | Hunters Hub 7★ | Hunt an Espinas | At HR 7 |
+| **Thorns Asleep** | Hunters' Pub G★3 | Hunt an Espinas | With the G★3 quests |
+| **Emerald Thorns** | Hunters' Pub G★4 | Hunt an Espinas | At HR 12 |
+
+It sleeps until you wake it: use that time to prepare.
+
+**Where it lives:** in Frontier's Great Forest, with its own camp.
+
+**Materials**
+
+| Low Rank | High Rank | G Rank |
+|---|---|---|
+| Espinas Scale, Espinas Shell, Espinas Spike, Espinas Scalp | Espinas Rage Spike, Espinas Horn, Espinas Tail, Espinas Ruby | Espinas Scale+, Espinas Shell+, Espinas Spike+, Espinas Skull, Espinas Tail+, Espinas Ruby+, Espinas Horn+, Espinas Greatspike, Espinas Swiftspike, Espinas Pure Shell, Espinas Blade Thorn, Espinas Deep Shell, Espinas Pure Scale, Espinas Toxin Spine |
+
+You can break its head, wings, back and body, and cut its tail.
+
+**Gear:** Frontier's own. Poison, or Paralysis in the thorn long sword, with some Fire, and good affinity. Most weapons go from Low to High Rank and become their second look in G Rank.
+
+| Weapon | Type |
+|---|---|
+| Rosenklinge → Rosen Kunst | Great Sword |
+| Rosen Schwinden → Rosen Himmel; Green Thorn → Lacquer Thorn | Long Sword |
+| Rosenmesser → Rosendien | Sword and Shield |
+| Rosenzahn → Rosenarie Gaits | Dual Blades |
+| Rosen Brecher → Rosen Ende | Hammer |
+| Rosengitare → Rosentrauer | Hunting Horn |
+| Rosen Lanze → Rosenbetören | Lance |
+| Rosenkanone → Rosenherrlich | Gunlance |
+| Rosen Acanta | Switch Axe |
+| Rosen Gewehr → Rosen Siegen | Light Bowgun |
+| Rosen Kugel → Rosen Prima | Heavy Bowgun |
+| Rosen Bogen → Rosen Sichel | Bow |
+| Rosen Dreusa | Tonfa |
+
+| Armour, for both bodies | Rank | Made for |
+|---|---|---|
+| Espinas (Blademaster and Gunner) | High, and up to G | More strength when your health is low for Blademasters, affinity and reload for Gunners, and no poison |
+| Espi Red, Blue and Yellow (Blademaster and Gunner) | High, and up to G | The same set with cloth of another colour |
+| Espinas G (Blademaster and Gunner) | G | Attack and artillery, with guard or a steady aim |
+| Green Espi Mask | High, and up to G | Protection from Fire and from ailments, on one piece |
+
+## Orange Espinas
+
+<img src="assets/monsters/orange_espinas.png" width="96" align="right" alt="">
+
+A cousin of the green one: faster, hotter and with an acid that eats your defence. **In ZZF since 0.8.0.**
+
+**Quests**
+
+| Quest | Where | Goal | Opens |
+|---|---|---|---|
+| **Rust on the Tower** | Hunters Hub 3★ | Hunt an Orange Espinas | With the 3★ Hub quests |
+| **All-Out Strike** | Hunters Hub 7★ | Hunt an Orange Espinas | At HR 7 |
+| **Dodge the Miasma Blast!** | Hunters' Pub G★3 | Hunt an Orange Espinas | With the G★3 quests |
+| **The Blow through the Tower** | Hunters' Pub G★4 | Hunt an Orange Espinas | At HR 12 |
+
+It sleeps until you wake it: use that time to prepare.
+
+**Where it lives:** in Frontier's Ancient Tower, with its own camp.
+
+**Materials**
+
+| Low Rank | High Rank | G Rank |
+|---|---|---|
+| O. Espinas Scale, O. Espinas Shell, O. Espinas Spike, O. Espinas Scalp | O. Espinas Acid, O. Espinas Horn, O. Espinas Tail, O. Espinas Ruby | O. Espinas Scale+, O. Espinas Shell+, O. Espinas Spike+, O. Espinas Skull, O. Espinas Tail+, O. Espinas Ruby+, O. Espinas Horn+, O. Espinas Heavy Acid, O. Espinas Greatspike, O. Espinas Miasma Thorn, O. Espinas Drill Thorn, O. Espinas Toxin Spine, O. Espinas Pure Scale, O. Espinas Pure Shell, O. Espinas Blade Thorn, O. Espinas Deep Shell |
+
+You can break its head, wings, back and body, and cut its tail.
+
+**Gear:** Frontier's own. Fire, or Poison in the thorn long sword, and the highest affinity of the three. Most weapons go from Low to High Rank and become their second look in G Rank.
+
+| Weapon | Type |
+|---|---|
+| Kaktus Brett → Kaktus Hersteller | Great Sword |
+| Kaktus Fader → Kaktus Himmel; Orange Thorn → Columbine Thorn | Long Sword |
+| Kaktus Messer → Kaktus Unterbrecher | Sword and Shield |
+| Kaktus Zern → Kaktus Tyrannen | Dual Blades |
+| Kaktus Hammer → Kaktus Unwetter; Cactus Ash | Hammer |
+| Kaktus Gitarre → Kaktus Seele | Hunting Horn |
+| Kaktus Lanze → Kaktus Verführerin | Lance |
+| Kaktus Kanone → Kaktus Herrich; Kaktus Frist | Gunlance |
+| Kaktus Gewehr → Kaktus Siegen | Light Bowgun |
+| Kaktus Kugel | Heavy Bowgun |
+| Kaktus Bogen → Kaktus Sichel | Bow |
+| Kaktus Dreng | Tonfa |
+
+| Armour, for both bodies | Rank | Made for |
+|---|---|---|
+| Espinas U (Blademaster and Gunner) | High, and up to G | Strength with low health or affinity, and no poison; weak to sleep |
+| Espinas B G (Blademaster and Gunner) | G | Affinity, with a steady aim for Gunners |
+| Orange Espi Mask | High, and up to G | Protection from Ice, cold and ailments, on one piece |
+
+## White Espinas
+
+<img src="assets/monsters/white_espinas.png" width="96" align="right" alt="">
+
+The rarest of the three, white and purple, which sleeps on the highest peak and wakes up in flames. **In ZZF since 0.8.0.**
+
+**Quests**
+
+| Quest | Where | Goal | Opens |
+|---|---|---|---|
+| **White Wreathed in Flame** | Hunters Hub 3★ | Hunt a White Espinas | With the 3★ Hub quests |
+| **The White Flame Closes In** | Hunters Hub 7★ | Hunt a White Espinas | At HR 7 |
+| **Swirling Venom Fire** | Hunters' Pub G★3 | Hunt a White Espinas | With the G★3 quests |
+| **White Inferno, Dark Venom** | Hunters' Pub G★4 | Hunt a White Espinas | At HR 12 |
+
+It sleeps until you wake it: use that time to prepare.
+
+**Where it lives:** on Frontier's Great Forest Peak, with its own camp.
+
+**Materials**
+
+| Low Rank | High Rank | G Rank |
+|---|---|---|
+| W. Espinas Scale, W. Espinas Shell, W. Espinas Spike, W. Espinas Scalp | W. Espinas Flint, W. Espinas Horn, W. Espinas Tail, W. Espinas Ruby | W. Espinas Scale+, W. Espinas Shell+, W. Espinas Spike+, W. Espinas Skull, W. Espinas Tail+, W. Espinas Ruby+, W. Espinas Horn+, W. Espinas Firestone, W. Espinas Greatspike, W. Espinas Toxin Spine, W. Espinas Pure Scale, W. Espinas Pure Shell, W. Espinas Blade Thorn, W. Espinas Deep Shell, W. Espinas Flamestone |
+
+You can break its head, wings, back and body, and cut its tail.
+
+**Gear:** Frontier's own. Fire and the highest attack of the three, with almost no affinity. Most weapons go from Low to High Rank and become their second look in G Rank.
+
+| Weapon | Type |
+|---|---|
+| Perle Brett → Perle Kraft | Great Sword |
+| Perle Fader → Perle Himmel; White Thorn → Skyfire Thorn; Firegold Thorn | Long Sword |
+| Perle Messer → Perle Gedeihen | Sword and Shield |
+| Perle Zahn → Perle Ehrgeiz; Perle Guller | Dual Blades |
+| Perle Hammer → Perle Unwetter | Hammer |
+| Perle Gitarre → Perle Seele | Hunting Horn |
+| Perle Lanze → Perle Begierde | Lance |
+| Perle Kanone → Perle Herrlich | Gunlance |
+| Perlengewehr → Perlen Sieg | Light Bowgun |
+| Perlenkugel → Perle Prima | Heavy Bowgun |
+| Perlenbogen → Perlen Sichel | Bow |
+
+| Armour, for both bodies | Rank | Made for |
+|---|---|---|
+| Weiss (Blademaster and Gunner) | High, and up to G | Protection from blights and faster recovery, or more shots loaded; each has one bad skill |
+| Weiss G (Blademaster and Gunner) | G | Power when you are hit or tired, and critical damage |
+| White Espi Mask | High, and up to G | Protection from Thunder and ailments, on one piece |

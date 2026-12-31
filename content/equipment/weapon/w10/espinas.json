@@ -1,0 +1,198 @@
+{
+  "weapon": 10,
+  "equipments": [
+    {
+      "id": 10194,
+      "rarity": 3,
+      "name": {
+        "default": "Rosen Bogen",
+        "fre": "Rosen Bogen",
+        "spa": "Rosen Bogen",
+        "ger": "Rosen Bogen",
+        "ita": "Rosen Bogen",
+        "chT": "薔薇弓",
+        "chS": "蔷薇弓"
+      },
+      "details": {
+        "default": "It bends like a young stem. The rose\nflies, and only the thorn lands.",
+        "fre": "Il plie comme une jeune tige. La rose\ns'envole, l'épine se pose.",
+        "spa": "Se dobla como un tallo joven. Vuela\nla rosa y solo llega la espina.",
+        "ger": "Er biegt sich wie ein junger Trieb.\nDie Rose fliegt, der Dorn trifft.",
+        "ita": "Si piega come un giovane stelo. Vola\nla rosa, arriva solo la spina.",
+        "chT": "如嫩莖般彎曲。\n飛出的是花，落下的是刺。",
+        "chS": "如嫩茎般弯曲。\n飞出的是花，落下的是刺。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 7,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\esp_bow",
+      "model": "weapon\\espinas\\we559",
+      "offhand_model": "weapon\\espinas\\we559_off",
+      "forge_recipe": {
+        "materials": [
+          [21048, 3],
+          [21049, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 130,
+          "affinity": 5,
+          "element_value": 10,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [1, 2, 3, 4],
+          "coatings": [1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21046, 4],
+              [21047, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 145,
+          "affinity": 5,
+          "element_value": 12,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [1, 2, 3, 4],
+          "coatings": [1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21052, 2],
+              [21047, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 185,
+          "affinity": 10,
+          "element_value": 14,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [1, 2, 3, 4],
+          "coatings": [1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21050, 3],
+              [21051, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 205,
+          "affinity": 10,
+          "element_value": 15,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [1, 2, 3, 4],
+          "coatings": [1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0],
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41511,
+      "rarity": 8,
+      "name": {
+        "default": "Rosen Sichel",
+        "fre": "Rosen Sichel",
+        "spa": "Rosen Sichel",
+        "ger": "Rosen Sichel",
+        "ita": "Rosen Sichel",
+        "chT": "薔薇弓【鐮月】",
+        "chS": "蔷薇弓【镰月】"
+      },
+      "details": {
+        "default": "It bends like a young stem. The rose\nflies, and only the thorn lands.",
+        "fre": "Il plie comme une jeune tige. La rose\ns'envole, l'épine se pose.",
+        "spa": "Se dobla como un tallo joven. Vuela\nla rosa y solo llega la espina.",
+        "ger": "Er biegt sich wie ein junger Trieb.\nDie Rose fliegt, der Dorn trifft.",
+        "ita": "Si piega come un giovane stelo. Vola\nla rosa, arriva solo la spina.",
+        "chT": "如嫩莖般彎曲。\n飛出的是花，落下的是刺。",
+        "chS": "如嫩茎般弯曲。\n飞出的是花，落下的是刺。"
+      },
+      "price": 20000,
+      "element": 1,
+      "sound_request": 7,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\esp_bow",
+      "model": "weapon\\espinas\\we560",
+      "offhand_model": "weapon\\espinas\\we560_off",
+      "forge_recipe": {
+        "materials": [
+          [43512, 3],
+          [43513, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 265,
+          "affinity": 15,
+          "element_value": 19,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [1, 2, 3, 4],
+          "coatings": [1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43501, 4],
+              [43502, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 295,
+          "affinity": 20,
+          "element_value": 20,
+          "arc_shot": 0,
+          "charge_levels": 4,
+          "charge_shots": [1, 2, 3, 4],
+          "coatings": [1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43505, 2],
+              [43506, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 320,
+          "affinity": 20,
+          "element_value": 22,
+          "arc_shot": 0,
+          "charge_levels": 4,
+          "charge_shots": [1, 2, 3, 4],
+          "coatings": [1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0],
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 10194,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43512, 3],
+            [23720, 3],
+            [330, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "weapon": 10,
+  "equipments": [
+    {
+      "id": 10248,
+      "rarity": 3,
+      "name": {
+        "default": "Kaktus Bogen",
+        "fre": "Kaktus Bogen",
+        "spa": "Kaktus Bogen",
+        "ger": "Kaktus Bogen",
+        "ita": "Kaktus Bogen",
+        "chT": "棘刺弓",
+        "chS": "棘刺弓"
+      },
+      "details": {
+        "default": "The string smells of smoke. Its arrows\narrive already lit.",
+        "fre": "La corde sent la fumée. Ses flèches\narrivent déjà allumées.",
+        "spa": "La cuerda huele a humo. Sus flechas\nllegan ya encendidas.",
+        "ger": "Die Sehne riecht nach Rauch. Ihre\nPfeile kommen brennend an.",
+        "ita": "La corda sa di fumo. Le sue frecce\narrivano già accese.",
+        "chT": "弓弦帶著煙味。\n箭矢抵達時已在燃燒。",
+        "chS": "弓弦带着烟味。\n箭矢抵达时已在燃烧。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 7,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\ora_bow",
+      "model": "weapon\\espinas\\we703",
+      "offhand_model": "weapon\\espinas\\we703_off",
+      "forge_recipe": {
+        "materials": [
+          [21055, 3],
+          [21056, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 10,
+          "element_value": 13,
+          "arc_shot": 1,
+          "charge_levels": 3,
+          "charge_shots": [2, 7, 8, 9],
+          "coatings": [1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21053, 4],
+              [21054, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 10,
+          "element_value": 15,
+          "arc_shot": 1,
+          "charge_levels": 3,
+          "charge_shots": [2, 7, 8, 9],
+          "coatings": [1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21059, 2],
+              [21054, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 20,
+          "element_value": 17,
+          "arc_shot": 1,
+          "charge_levels": 3,
+          "charge_shots": [2, 7, 8, 9],
+          "coatings": [1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21057, 3],
+              [21058, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 25,
+          "element_value": 20,
+          "arc_shot": 1,
+          "charge_levels": 3,
+          "charge_shots": [2, 7, 8, 9],
+          "coatings": [1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0],
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41525,
+      "rarity": 8,
+      "name": {
+        "default": "Kaktus Sichel",
+        "fre": "Kaktus Sichel",
+        "spa": "Kaktus Sichel",
+        "ger": "Kaktus Sichel",
+        "ita": "Kaktus Sichel",
+        "chT": "棘刺弓【鐮月】",
+        "chS": "棘刺弓【镰月】"
+      },
+      "details": {
+        "default": "The string smells of smoke. Its arrows\narrive already lit.",
+        "fre": "La corde sent la fumée. Ses flèches\narrivent déjà allumées.",
+        "spa": "La cuerda huele a humo. Sus flechas\nllegan ya encendidas.",
+        "ger": "Die Sehne riecht nach Rauch. Ihre\nPfeile kommen brennend an.",
+        "ita": "La corda sa di fumo. Le sue frecce\narrivano già accese.",
+        "chT": "弓弦帶著煙味。\n箭矢抵達時已在燃燒。",
+        "chS": "弓弦带着烟味。\n箭矢抵达时已在燃烧。"
+      },
+      "price": 20000,
+      "element": 1,
+      "sound_request": 7,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\ora_bow",
+      "model": "weapon\\espinas\\we837",
+      "offhand_model": "weapon\\espinas\\we837_off",
+      "forge_recipe": {
+        "materials": [
+          [43526, 3],
+          [43527, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 255,
+          "affinity": 30,
+          "element_value": 24,
+          "arc_shot": 1,
+          "charge_levels": 3,
+          "charge_shots": [2, 7, 8, 9],
+          "coatings": [1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43529, 4],
+              [43530, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 285,
+          "affinity": 35,
+          "element_value": 26,
+          "arc_shot": 1,
+          "charge_levels": 4,
+          "charge_shots": [2, 7, 8, 9],
+          "coatings": [1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43517, 2],
+              [43520, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 40,
+          "element_value": 28,
+          "arc_shot": 1,
+          "charge_levels": 4,
+          "charge_shots": [2, 7, 8, 9],
+          "coatings": [1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0],
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 10248,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43526, 3],
+            [21060, 3],
+            [330, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

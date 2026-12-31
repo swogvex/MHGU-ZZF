@@ -56,7 +56,8 @@ def test_every_weapon_has_its_own_id_and_text_in_every_language() -> None:
     magnet_spikes = [50300 + model for model in (2, 3, 5, 8, 19, 26, 37, 38, 39)]
     # game classes: 10000 + Frontier's number (Heavy Bowgun, Dual Blades, Long Sword, Horn, Axe)
     voljang = [13530, 24735, 24741, 24750, 24756]
-    own = [*range(50400, 50410)]  # ZZF's numbers: an Accel Axe per monster, two of Doragyurosu's
+    # ZZF's numbers: an Accel Axe per monster, two of Doragyurosu's, three thorn long swords
+    own = [*range(50400, 50413)]
     doragyurosu = [
         *(10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917),
         *(14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300, 24690),
@@ -64,7 +65,12 @@ def test_every_weapon_has_its_own_id_and_text_in_every_language() -> None:
     varusaburosu = [12922, 12927, 22813, 22818, 22823, 22828, 25072]
     block = [*range(15219, 15237), *range(15245, 15253)]  # their pack's numbers, from Inagami on
     block += [13784, 13788, 13916, 13920, 25606, 26104, 26108, 26112, 26944, 26960]
-    classes = sorted(voljang + doragyurosu + varusaburosu + block)
+    first_looks = [(852, 855, 858, 861, 864, 867, 870, 873), (188, 191, 194)]  # green Espinas
+    first_looks += [(975, 987, 998, 1006, 1043, 1050, 1058, 1066), (241, 248)]  # orange
+    first_looks += [(4085, 4088, 4091, 4094, 4097, 4100, 4103, 4106), (758, 760, 762)]  # white
+    espinas = [10000 + number for group in first_looks for number in group]
+    espinas += range(41501, 41544)  # their pack's numbers
+    classes = sorted(voljang + doragyurosu + varusaburosu + block + espinas)
     assert sorted(ids) == prototypes + classes + tonfas + magnet_spikes + own
 
 
@@ -201,6 +207,11 @@ NEW_WEAPONS = {  # monster: how many weapons
     "toa_tesukatora": 5,
     "keoaruboru": 5,
 }
+ESPINAS_WEAPONS = {  # lines with two looks and weapons with one, for each Espinas
+    "espinas": (12, 2),
+    "orange_espinas": (11, 4),
+    "white_espinas": (12, 2),
+}
 
 
 @pytest.mark.parametrize("monster", NEW_WEAPONS)
@@ -225,6 +236,42 @@ def test_low_rank_weapons_climb_the_three_ranks(monster: str) -> None:
     assert {item["id"] for item in items} <= asked  # every part has its use
 
 
+@pytest.mark.parametrize("monster", ESPINAS_WEAPONS)
+def test_espinas_weapons_climb_the_three_ranks(monster: str) -> None:
+    high = {5, 6}
+    ranks = [{3}, {3}, {3, *high}, high, {*high, *G_RANK}, set(G_RANK), set(G_RANK)]
+    weapons = {
+        weapon["id"]: weapon
+        for path in (CONTENT / "equipment" / "weapon").rglob(f"{monster}.json")
+        for weapon in json.loads(path.read_text(encoding="utf-8"))["equipments"]
+    }
+    last = {w["derived_from"]["from"]: w for w in weapons.values() if "derived_from" in w}
+    asked: set[int] = set()
+    single = 0
+    for number, weapon in weapons.items():
+        if "derived_from" in weapon:
+            assert (weapon["rarity"], len(weapon["levels"])) == (8, 3)
+            assert used_ranks([weapon["forge_recipe"]], monster) <= set(G_RANK)
+            continue
+        assert weapon["rarity"] == LOW_RANK_RARITY
+        recipes = [weapon["forge_recipe"], *(x["upgrade_recipe"] for x in weapon["levels"][:-1])]
+        if number in last:
+            second = last[number]
+            assert (second["derived_from"]["level"], len(weapon["levels"])) == (4, 4)
+            assert second["levels"][0]["attack"] > weapon["levels"][-1]["attack"]
+            recipes += [second["derived_from"]["recipe"]]
+            recipes += [x["upgrade_recipe"] for x in second["levels"][:-1]]
+        else:
+            single += 1
+        for recipe, rank in zip(recipes, ranks, strict=True):
+            used = used_ranks([recipe], monster)
+            assert used and used <= rank, number
+            asked |= {item for item, _ in recipe["materials"]}
+    assert (len(last), single) == ESPINAS_WEAPONS[monster]
+    items = json.loads((CONTENT / "item" / f"{monster}.json").read_text(encoding="utf-8"))["items"]
+    assert {item["id"] for item in items} <= asked  # every part has its use
+
+
 def test_rarity_attack_and_price_go_together_as_in_the_game() -> None:
     # rarity: first attack, price; from GU's own 1187 weapons
     bands = {
@@ -240,7 +287,7 @@ def test_rarity_attack_and_price_go_together_as_in_the_game() -> None:
         10: ((250, 320), (52000, 70000)),
     }
     first_high, first_g = 4, 8  # GU's rarity says in which rank a weapon is born
-    monsters = ("voljang", "doragyurosu", "varusaburosu", *NEW_WEAPONS)
+    monsters = ("voljang", "doragyurosu", "varusaburosu", *NEW_WEAPONS, *ESPINAS)
     for path in sorted((CONTENT / "equipment" / "weapon").rglob("*.json")):
         for weapon in json.loads(path.read_text(encoding="utf-8"))["equipments"]:
             rarity = weapon["rarity"]
@@ -267,7 +314,7 @@ def test_the_step_to_a_new_rank_takes_parts_of_both() -> None:
         order = (LOW_RANK, HIGH_RANK, G_RANK)
         return [i for i, x in enumerate(order) if used_ranks([recipe], monster) & set(x)]
 
-    for monster in ("voljang", "doragyurosu", "varusaburosu", *NEW_WEAPONS):
+    for monster in ("voljang", "doragyurosu", "varusaburosu", *NEW_WEAPONS, *ESPINAS):
         for path in sorted((CONTENT / "equipment" / "weapon").rglob("*.json")):
             for weapon in json.loads(path.read_text(encoding="utf-8"))["equipments"]:
                 upgrades = [x["upgrade_recipe"] for x in weapon["levels"][:-1]]
@@ -375,6 +422,37 @@ def test_frontier_armour_has_whole_sets_of_its_ranks() -> None:
         assert sorted(points.values()) == skills
 
 
+def test_espinas_armour_has_whole_sets_of_its_ranks() -> None:
+    folder = CONTENT / "equipment" / "armor"
+    numbers = []
+    for path in sorted(folder.glob("*espinas*.json")):
+        parts = json.loads(path.read_text(encoding="utf-8"))["equipments"]
+        mask, gunner = path.stem.endswith("_mask"), path.stem.endswith("_gunner")
+        g_rank = "_g_" in path.stem
+        monster = next(x for x in ("orange_espinas", "white_espinas", "espinas") if x in path.stem)
+        numbers.append(parts[0]["id"])
+        assert [part["part"] for part in parts] == list(range(1 if mask else 5))
+        for part in parts:
+            assert part["id"] == numbers[-1]
+            assert (part["gunner_wearable"], part["blade_wearable"]) == (
+                mask or gunner,
+                not gunner,
+            )
+            assert len(part["skills"]) <= len(parts) + 4 * mask
+            for text in (part["name"], part["details"]):
+                assert set(text) == LANGUAGES
+                for value in text.values():
+                    assert all(0 < len(x) <= MAX_LINE for x in value.split("\n")), value
+            levels = part["levels"]
+            assert levels == parts[0]["levels"]  # the SDK refuses a set with two ladders
+            defense = [level["defense"] for level in levels]
+            assert defense == sorted(set(defense))
+            assert [("upgrade_recipe" in x) for x in levels] == [True] * (len(levels) - 1) + [False]
+            used = used_ranks([part["forge_recipe"]], monster)
+            assert used and used <= set(G_RANK if g_rank else HIGH_RANK), path.name
+    assert sorted(numbers) == [*range(10403, 10409), *range(41601, 41616)]
+
+
 def test_hanging_armour_has_the_same_pieces_in_the_converter_and_the_tables() -> None:
     models = json.loads((CONTENT.parent / "converter" / "models.json").read_text("utf-8"))
     hangs = {
@@ -417,6 +495,15 @@ def test_breaks_pay_the_materials_of_each_rank(monster: str, parts: str) -> None
             assert sum(entry["weight"] for entry in group["entries"]) == FULL
             paid = {rarity[entry["item"]] for entry in group["entries"]}
             assert paid <= set(ranks) and paid & set(ranks[-len(HIGH_RANK) :])
+
+
+def test_simplified_chinese_holds_no_traditional_letters() -> None:
+    # The ones a hand-made conversion left behind once.
+    left = set("別報帥爐獸環睏結聾荊藝許說達們這為時會還個無龍")
+    for path in CONTENT.rglob("*.json"):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if '"chS":' in line:
+                assert not left & set(line), f"{path.name}: {line.strip()}"
 
 
 def test_every_style_has_text_and_controls_in_every_language() -> None:

@@ -1,0 +1,208 @@
+{
+  "weapon": 6,
+  "equipments": [
+    {
+      "id": 10760,
+      "rarity": 3,
+      "name": {
+        "default": "Perlengewehr",
+        "fre": "Perlengewehr",
+        "spa": "Perlengewehr",
+        "ger": "Perlengewehr",
+        "ita": "Perlengewehr",
+        "chT": "珍珠輕弩",
+        "chS": "珍珠轻弩"
+      },
+      "details": {
+        "default": "Elegant enough for a ball. The shots\nput an end to the dance.",
+        "fre": "Assez élégante pour un bal. Ses tirs\nmettent fin à la danse.",
+        "spa": "Tan elegante que serviría para un\nbaile. Sus tiros lo acaban pronto.",
+        "ger": "Elegant genug für einen Ball. Ihre\nSchüsse beenden den Tanz.",
+        "ita": "Elegante quanto basta per un ballo. I\nsuoi colpi chiudono le danze.",
+        "chT": "優雅得足以參加舞會。\n它的槍聲會讓舞會結束。",
+        "chS": "优雅得足以参加舞会。\n它的枪声会让舞会结束。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 123,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\wei_lbg",
+      "model": "weapon\\espinas\\wf233",
+      "forge_recipe": {
+        "materials": [
+          [21869, 3],
+          [21870, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 140,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [16, 5, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [4, 4, 4, 2, 2, 2, 3, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21871, 4],
+              [21868, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 160,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [16, 5, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [5, 5, 5, 3, 3, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21875, 2],
+              [21868, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [16, 5, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [6, 6, 6, 4, 4, 3, 4, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21874, 3],
+              [21873, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 225,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [16, 5, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [6, 7, 7, 4, 4, 3, 5, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41539,
+      "rarity": 8,
+      "name": {
+        "default": "Perlen Sieg",
+        "fre": "Perlen Sieg",
+        "spa": "Perlen Sieg",
+        "ger": "Perlen Sieg",
+        "ita": "Perlen Sieg",
+        "chT": "珍珠輕弩【勝利】",
+        "chS": "珍珠轻弩【胜利】"
+      },
+      "details": {
+        "default": "Elegant enough for a ball. The shots\nput an end to the dance.",
+        "fre": "Assez élégante pour un bal. Ses tirs\nmettent fin à la danse.",
+        "spa": "Tan elegante que serviría para un\nbaile. Sus tiros lo acaban pronto.",
+        "ger": "Elegant genug für einen Ball. Ihre\nSchüsse beenden den Tanz.",
+        "ita": "Elegante quanto basta per un ballo. I\nsuoi colpi chiudono le danze.",
+        "chT": "優雅得足以參加舞會。\n它的槍聲會讓舞會結束。",
+        "chS": "优雅得足以参加舞会。\n它的枪声会让舞会结束。"
+      },
+      "price": 20000,
+      "sound_request": 123,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\wei_lbg",
+      "model": "weapon\\espinas\\wf278",
+      "forge_recipe": {
+        "materials": [
+          [43541, 3],
+          [43542, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 280,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [16, 5, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [7, 8, 8, 4, 4, 4, 5, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 3, 1, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43544, 4],
+              [43545, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 325,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [16, 5, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [8, 9, 9, 5, 5, 4, 6, 0, 0, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 3, 1, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43533, 2],
+              [43536, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 350,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [16, 5, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [8, 9, 9, 5, 5, 4, 6, 0, 0, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 3, 1, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 10760,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43541, 3],
+            [21872, 3],
+            [330, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,543 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\espinas_41604_m",
+    "female": "arc\\frontier\\espinas_41604_f"
+  },
+  "equipments": [
+    {
+      "id": 41604,
+      "part": 0,
+      "sort_id": 41604,
+      "symbol_color": 4,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Espinas G Cap",
+        "fre": "Calot Espinas G",
+        "spa": "Gorro de Espinas G",
+        "ger": "Espinas-G-Kappe",
+        "ita": "Cappello Espinas G",
+        "chT": "棘龍G帽",
+        "chS": "棘龙G帽"
+      },
+      "details": {
+        "default": "The arm of thorns aims by itself. You\nonly have to agree with it.",
+        "fre": "Le bras d'épines vise tout seul. Il\nsuffit d'être d'accord.",
+        "spa": "El brazo de espinas apunta solo. Tú\nsolo tienes que darle la razón.",
+        "ger": "Der Dornenarm zielt von allein. Du\nmusst ihm nur zustimmen.",
+        "ita": "Il braccio di spine mira da solo.\nBasta dargli ragione.",
+        "chT": "長滿刺的手臂會自己瞄準。\n你只要同意就好。",
+        "chS": "长满刺的手臂会自己瞄准。\n你只要同意就好。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [4, 2, 5, 1, 2],
+      "slots": 1,
+      "skills": [
+        [18, 4],
+        [188, 4],
+        [90, 7]
+      ],
+      "model": {
+        "male": "armor\\head\\m_41604",
+        "female": "armor\\head\\f_41604"
+      },
+      "chain": {
+        "female": "armor\\head\\f_41604"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43507, 3],
+          [43508, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 77,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 81,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 85,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 89,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43508, 1]
+            ]
+          }
+        },
+        {
+          "defense": 93,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 97,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41604,
+      "part": 1,
+      "sort_id": 41604,
+      "symbol_color": 4,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Espinas G Vest",
+        "fre": "Tunique Espinas G",
+        "spa": "Chaleco de Espinas G",
+        "ger": "Espinas-G-Weste",
+        "ita": "Pettorina Espinas G",
+        "chT": "棘龍G輕甲",
+        "chS": "棘龙G轻甲"
+      },
+      "details": {
+        "default": "The arm of thorns aims by itself. You\nonly have to agree with it.",
+        "fre": "Le bras d'épines vise tout seul. Il\nsuffit d'être d'accord.",
+        "spa": "El brazo de espinas apunta solo. Tú\nsolo tienes que darle la razón.",
+        "ger": "Der Dornenarm zielt von allein. Du\nmusst ihm nur zustimmen.",
+        "ita": "Il braccio di spine mira da solo.\nBasta dargli ragione.",
+        "chT": "長滿刺的手臂會自己瞄準。\n你只要同意就好。",
+        "chS": "长满刺的手臂会自己瞄准。\n你只要同意就好。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [4, 2, 5, 1, 2],
+      "slots": 1,
+      "skills": [
+        [18, 5],
+        [190, 5],
+        [32, 6],
+        [90, 7]
+      ],
+      "model": {
+        "male": "armor\\body\\m_41604",
+        "female": "armor\\body\\f_41604"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43509, 3],
+          [43510, 2],
+          [43506, 1],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 77,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 81,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 85,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 89,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43508, 1]
+            ]
+          }
+        },
+        {
+          "defense": 93,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 97,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41604,
+      "part": 2,
+      "sort_id": 41604,
+      "symbol_color": 4,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Espinas G Guard",
+        "fre": "Gardes Espinas G",
+        "spa": "Guardabr. de Espinas G",
+        "ger": "Espinas-G-Armschutz",
+        "ita": "Protezioni Espinas G",
+        "chT": "棘龍G手甲",
+        "chS": "棘龙G手甲"
+      },
+      "details": {
+        "default": "The arm of thorns aims by itself. You\nonly have to agree with it.",
+        "fre": "Le bras d'épines vise tout seul. Il\nsuffit d'être d'accord.",
+        "spa": "El brazo de espinas apunta solo. Tú\nsolo tienes que darle la razón.",
+        "ger": "Der Dornenarm zielt von allein. Du\nmusst ihm nur zustimmen.",
+        "ita": "Il braccio di spine mira da solo.\nBasta dargli ragione.",
+        "chT": "長滿刺的手臂會自己瞄準。\n你只要同意就好。",
+        "chS": "长满刺的手臂会自己瞄准。\n你只要同意就好。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [4, 2, 5, 1, 2],
+      "slots": 1,
+      "skills": [
+        [18, 5],
+        [190, 5],
+        [32, 6],
+        [90, 7],
+        [188, 6]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_41604",
+        "female": "armor\\arm\\f_41604"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43511, 3],
+          [43512, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 77,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 81,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 85,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 89,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43508, 1]
+            ]
+          }
+        },
+        {
+          "defense": 93,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 97,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41604,
+      "part": 3,
+      "sort_id": 41604,
+      "symbol_color": 4,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Espinas G Coat",
+        "fre": "Taille Espinas G",
+        "spa": "Cota de Espinas G",
+        "ger": "Espinas-G-Waffenrock",
+        "ita": "Fiancale Espinas G",
+        "chT": "棘龍G護腰",
+        "chS": "棘龙G护腰"
+      },
+      "details": {
+        "default": "The arm of thorns aims by itself. You\nonly have to agree with it.",
+        "fre": "Le bras d'épines vise tout seul. Il\nsuffit d'être d'accord.",
+        "spa": "El brazo de espinas apunta solo. Tú\nsolo tienes que darle la razón.",
+        "ger": "Der Dornenarm zielt von allein. Du\nmusst ihm nur zustimmen.",
+        "ita": "Il braccio di spine mira da solo.\nBasta dargli ragione.",
+        "chT": "長滿刺的手臂會自己瞄準。\n你只要同意就好。",
+        "chS": "长满刺的手臂会自己瞄准。\n你只要同意就好。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [4, 2, 5, 1, 2],
+      "slots": 1,
+      "skills": [
+        [18, 4],
+        [188, 4],
+        [90, 7],
+        [71, 3]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_41604",
+        "female": "armor\\wst\\f_41604"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43513, 3],
+          [43514, 2],
+          [43506, 1],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 77,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 81,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 85,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 89,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43508, 1]
+            ]
+          }
+        },
+        {
+          "defense": 93,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 97,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41604,
+      "part": 4,
+      "sort_id": 41604,
+      "symbol_color": 4,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Espinas G Leggings",
+        "fre": "Cuissard Espinas G",
+        "spa": "Calzas de Espinas G",
+        "ger": "Espinas-G-Gamaschen",
+        "ita": "Gambali Espinas G",
+        "chT": "棘龍G脛甲",
+        "chS": "棘龙G胫甲"
+      },
+      "details": {
+        "default": "The arm of thorns aims by itself. You\nonly have to agree with it.",
+        "fre": "Le bras d'épines vise tout seul. Il\nsuffit d'être d'accord.",
+        "spa": "El brazo de espinas apunta solo. Tú\nsolo tienes que darle la razón.",
+        "ger": "Der Dornenarm zielt von allein. Du\nmusst ihm nur zustimmen.",
+        "ita": "Il braccio di spine mira da solo.\nBasta dargli ragione.",
+        "chT": "長滿刺的手臂會自己瞄準。\n你只要同意就好。",
+        "chS": "长满刺的手臂会自己瞄准。\n你只要同意就好。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [4, 2, 5, 1, 2],
+      "slots": 1,
+      "skills": [
+        [18, 4],
+        [188, 4],
+        [90, 7],
+        [83, 4]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_41604",
+        "female": "armor\\leg\\f_41604"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43501, 3],
+          [43502, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 77,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 81,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 85,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 89,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43508, 1]
+            ]
+          }
+        },
+        {
+          "defense": 93,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 97,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

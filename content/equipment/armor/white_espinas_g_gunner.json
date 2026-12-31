@@ -1,0 +1,541 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\espinas_41614_m",
+    "female": "arc\\frontier\\espinas_41614_f"
+  },
+  "equipments": [
+    {
+      "id": 41614,
+      "part": 0,
+      "sort_id": 41614,
+      "symbol_color": 0,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Weiss G Cap",
+        "fre": "Calot Weiss G",
+        "spa": "Gorro Weiss G",
+        "ger": "Weiss-G-Kappe",
+        "ita": "Cappello Weiss G",
+        "chT": "棘白龍G帽",
+        "chS": "棘白龙G帽"
+      },
+      "details": {
+        "default": "It looks fragile from afar. Up close\nnobody has said that again.",
+        "fre": "De loin, elle semble fragile. De près,\nnul ne l'a redit.",
+        "spa": "De lejos parece frágil. De cerca nadie\nlo ha vuelto a decir.",
+        "ger": "Von fern wirkt sie zart. Von nah hat\ndas keiner mehr gesagt.",
+        "ita": "Da lontano sembra fragile. Da vicino\nnessuno l'ha più detto.",
+        "chT": "遠看似乎很脆弱。\n近看過的人都不再這麼說。",
+        "chS": "远看似乎很脆弱。\n近看过的人都不再这么说。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [4, -3, 4, -4, -1],
+      "slots": 1,
+      "skills": [
+        [190, 4],
+        [75, 3],
+        [189, 5],
+        [69, 4]
+      ],
+      "model": {
+        "male": "armor\\head\\m_41614",
+        "female": "armor\\head\\f_41614"
+      },
+      "chain": {
+        "female": "armor\\head\\f_41614"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43537, 3],
+          [43538, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 76,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 81,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 85,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 89,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 93,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43538, 1]
+            ]
+          }
+        },
+        {
+          "defense": 97,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43536, 1]
+            ]
+          }
+        },
+        {
+          "defense": 101,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41614,
+      "part": 1,
+      "sort_id": 41614,
+      "symbol_color": 0,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Weiss G Vest",
+        "fre": "Tunique Weiss G",
+        "spa": "Chaleco Weiss G",
+        "ger": "Weiss-G-Weste",
+        "ita": "Pettorina Weiss G",
+        "chT": "棘白龍G輕甲",
+        "chS": "棘白龙G轻甲"
+      },
+      "details": {
+        "default": "It looks fragile from afar. Up close\nnobody has said that again.",
+        "fre": "De loin, elle semble fragile. De près,\nnul ne l'a redit.",
+        "spa": "De lejos parece frágil. De cerca nadie\nlo ha vuelto a decir.",
+        "ger": "Von fern wirkt sie zart. Von nah hat\ndas keiner mehr gesagt.",
+        "ita": "Da lontano sembra fragile. Da vicino\nnessuno l'ha più detto.",
+        "chT": "遠看似乎很脆弱。\n近看過的人都不再這麼說。",
+        "chS": "远看似乎很脆弱。\n近看过的人都不再这么说。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [4, -3, 4, -4, -1],
+      "slots": 1,
+      "skills": [
+        [190, 4],
+        [75, 3],
+        [189, 5]
+      ],
+      "model": {
+        "male": "armor\\body\\m_41614",
+        "female": "armor\\body\\f_41614"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43539, 3],
+          [43540, 2],
+          [43536, 1],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 76,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 81,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 85,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 89,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 93,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43538, 1]
+            ]
+          }
+        },
+        {
+          "defense": 97,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43536, 1]
+            ]
+          }
+        },
+        {
+          "defense": 101,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41614,
+      "part": 2,
+      "sort_id": 41614,
+      "symbol_color": 0,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Weiss G Guard",
+        "fre": "Gardes Weiss G",
+        "spa": "Guardabr. Weiss G",
+        "ger": "Weiss-G-Armschutz",
+        "ita": "Protezioni Weiss G",
+        "chT": "棘白龍G手甲",
+        "chS": "棘白龙G手甲"
+      },
+      "details": {
+        "default": "It looks fragile from afar. Up close\nnobody has said that again.",
+        "fre": "De loin, elle semble fragile. De près,\nnul ne l'a redit.",
+        "spa": "De lejos parece frágil. De cerca nadie\nlo ha vuelto a decir.",
+        "ger": "Von fern wirkt sie zart. Von nah hat\ndas keiner mehr gesagt.",
+        "ita": "Da lontano sembra fragile. Da vicino\nnessuno l'ha più detto.",
+        "chT": "遠看似乎很脆弱。\n近看過的人都不再這麼說。",
+        "chS": "远看似乎很脆弱。\n近看过的人都不再这么说。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [4, -3, 4, -4, -1],
+      "slots": 1,
+      "skills": [
+        [190, 4],
+        [75, 3],
+        [189, 5],
+        [128, 5]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_41614",
+        "female": "armor\\arm\\f_41614"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43541, 3],
+          [43542, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 76,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 81,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 85,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 89,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 93,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43538, 1]
+            ]
+          }
+        },
+        {
+          "defense": 97,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43536, 1]
+            ]
+          }
+        },
+        {
+          "defense": 101,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41614,
+      "part": 3,
+      "sort_id": 41614,
+      "symbol_color": 0,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Weiss G Coat",
+        "fre": "Taille Weiss G",
+        "spa": "Cota Weiss G",
+        "ger": "Weiss-G-Waffenrock",
+        "ita": "Fiancale Weiss G",
+        "chT": "棘白龍G護腰",
+        "chS": "棘白龙G护腰"
+      },
+      "details": {
+        "default": "It looks fragile from afar. Up close\nnobody has said that again.",
+        "fre": "De loin, elle semble fragile. De près,\nnul ne l'a redit.",
+        "spa": "De lejos parece frágil. De cerca nadie\nlo ha vuelto a decir.",
+        "ger": "Von fern wirkt sie zart. Von nah hat\ndas keiner mehr gesagt.",
+        "ita": "Da lontano sembra fragile. Da vicino\nnessuno l'ha più detto.",
+        "chT": "遠看似乎很脆弱。\n近看過的人都不再這麼說。",
+        "chS": "远看似乎很脆弱。\n近看过的人都不再这么说。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [4, -3, 4, -4, -1],
+      "slots": 1,
+      "skills": [
+        [190, 4],
+        [75, 3],
+        [189, 5],
+        [67, 5]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_41614",
+        "female": "armor\\wst\\f_41614"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43543, 3],
+          [43544, 2],
+          [43536, 1],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 76,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 81,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 85,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 89,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 93,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43538, 1]
+            ]
+          }
+        },
+        {
+          "defense": 97,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43536, 1]
+            ]
+          }
+        },
+        {
+          "defense": 101,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41614,
+      "part": 4,
+      "sort_id": 41614,
+      "symbol_color": 0,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Weiss G Leggings",
+        "fre": "Cuissard Weiss G",
+        "spa": "Calzas Weiss G",
+        "ger": "Weiss-G-Gamaschen",
+        "ita": "Gambali Weiss G",
+        "chT": "棘白龍G脛甲",
+        "chS": "棘白龙G胫甲"
+      },
+      "details": {
+        "default": "It looks fragile from afar. Up close\nnobody has said that again.",
+        "fre": "De loin, elle semble fragile. De près,\nnul ne l'a redit.",
+        "spa": "De lejos parece frágil. De cerca nadie\nlo ha vuelto a decir.",
+        "ger": "Von fern wirkt sie zart. Von nah hat\ndas keiner mehr gesagt.",
+        "ita": "Da lontano sembra fragile. Da vicino\nnessuno l'ha più detto.",
+        "chT": "遠看似乎很脆弱。\n近看過的人都不再這麼說。",
+        "chS": "远看似乎很脆弱。\n近看过的人都不再这么说。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [4, -3, 4, -4, -1],
+      "slots": 1,
+      "skills": [
+        [190, 4],
+        [75, 3],
+        [189, 5]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_41614",
+        "female": "armor\\leg\\f_41614"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43545, 3],
+          [43531, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 76,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 81,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 85,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 89,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 93,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43538, 1]
+            ]
+          }
+        },
+        {
+          "defense": 97,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43536, 1]
+            ]
+          }
+        },
+        {
+          "defense": 101,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

@@ -847,5 +847,721 @@
       {"name": "armor\\wst\\f_11943", "file": "keo-g_f_waist.glb", "kind": "armour", "dim": 0.3},
       {"name": "armor\\leg\\f_11943", "file": "keo-g_f_legs.glb", "kind": "armour", "dim": 0.3}
     ]
+  },
+  {
+    "archive": "esp_sns",
+    "parts": [
+      {"name": "weapon\\espinas\\we539", "file": "we539.glb", "kind": "weapon", "meshes": [0], "scale": 0.72},
+      {"name": "weapon\\espinas\\we539_off", "file": "we539.glb", "kind": "weapon", "meshes": [1], "scale": 0.72},
+      {"name": "weapon\\espinas\\we540", "file": "we540.glb", "kind": "weapon", "meshes": [0], "scale": 0.72},
+      {"name": "weapon\\espinas\\we540_off", "file": "we540.glb", "kind": "weapon", "meshes": [1], "scale": 0.72}
+    ]
+  },
+  {
+    "archive": "esp_db",
+    "parts": [
+      {"name": "weapon\\espinas\\we541", "file": "we541.glb", "kind": "weapon", "meshes": [0], "scale": 0.78},
+      {"name": "weapon\\espinas\\we541_off", "file": "we541.glb", "kind": "weapon", "meshes": [1], "scale": 0.78},
+      {"name": "weapon\\espinas\\we542", "file": "we542.glb", "kind": "weapon", "meshes": [0], "scale": 0.78},
+      {"name": "weapon\\espinas\\we542_off", "file": "we542.glb", "kind": "weapon", "meshes": [1], "scale": 0.78}
+    ]
+  },
+  {
+    "archive": "esp_gs",
+    "parts": [
+      {"name": "weapon\\espinas\\we543", "file": "we543.glb", "kind": "weapon"},
+      {"name": "weapon\\espinas\\we544", "file": "we544.glb", "kind": "weapon"}
+    ]
+  },
+  {
+    "archive": "esp_ls",
+    "parts": [
+      {"name": "weapon\\espinas\\we545", "file": "we545.glb", "kind": "weapon", "meshes": [0], "scale": 0.76},
+      {"name": "weapon\\espinas\\we546", "file": "we546.glb", "kind": "weapon", "meshes": [0], "scale": 0.76}
+    ]
+  },
+  {
+    "archive": "esp_lance",
+    "parts": [
+      {"name": "weapon\\espinas\\we547", "file": "we547.glb", "kind": "lance", "meshes": [0], "scale": 0.8},
+      {"name": "weapon\\espinas\\we547_off", "file": "we547.glb", "kind": "weapon", "meshes": [1]},
+      {"name": "weapon\\espinas\\we548", "file": "we548.glb", "kind": "lance", "meshes": [0], "scale": 0.8},
+      {"name": "weapon\\espinas\\we548_off", "file": "we548.glb", "kind": "weapon", "meshes": [1]}
+    ]
+  },
+  {
+    "archive": "esp_gl",
+    "parts": [
+      {"name": "weapon\\espinas\\we549", "file": "we549.glb", "kind": "gunlance", "meshes": [1, 2, 3]},
+      {"name": "weapon\\espinas\\we549_off", "file": "we549.glb", "kind": "weapon", "meshes": [0]},
+      {"name": "weapon\\espinas\\we550", "file": "we550.glb", "kind": "gunlance", "meshes": [1, 2, 3]},
+      {"name": "weapon\\espinas\\we550_off", "file": "we550.glb", "kind": "weapon", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "esp_hammer",
+    "parts": [
+      {"name": "weapon\\espinas\\we551", "file": "we551.glb", "kind": "weapon", "scale": 0.92},
+      {"name": "weapon\\espinas\\we552", "file": "we552.glb", "kind": "weapon", "scale": 0.92}
+    ]
+  },
+  {
+    "archive": "esp_horn",
+    "parts": [
+      {"name": "weapon\\espinas\\we553", "file": "we553.glb", "kind": "hunting-horn"},
+      {"name": "weapon\\espinas\\we554", "file": "we554.glb", "kind": "hunting-horn"}
+    ]
+  },
+  {
+    "archive": "esp_hbg",
+    "parts": [
+      {"name": "weapon\\espinas\\we555", "file": "we555.glb", "kind": "heavy-bowgun", "groups": [0, 1, 2]},
+      {"name": "weapon\\espinas\\we556", "file": "we556.glb", "kind": "heavy-bowgun", "groups": [0, 1, 2]}
+    ]
+  },
+  {
+    "archive": "esp_lbg",
+    "parts": [
+      {"name": "weapon\\espinas\\we557", "file": "we557.glb", "kind": "light-bowgun", "groups": [0, 1, 2]},
+      {"name": "weapon\\espinas\\we558", "file": "we558.glb", "kind": "light-bowgun", "groups": [0, 1, 2]}
+    ]
+  },
+  {
+    "archive": "esp_bow",
+    "parts": [
+      {"name": "weapon\\espinas\\we559", "file": "we559.glb", "kind": "bow", "meshes": [1, 2, 3, 4]},
+      {"name": "weapon\\espinas\\we559_off", "file": "we559.glb", "kind": "weapon", "meshes": [0]},
+      {"name": "weapon\\espinas\\we560", "file": "we560.glb", "kind": "bow", "meshes": [1, 2, 3, 4]},
+      {"name": "weapon\\espinas\\we560_off", "file": "we560.glb", "kind": "weapon", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "ora_sns",
+    "parts": [
+      {"name": "weapon\\espinas\\we693", "file": "we693.glb", "kind": "weapon", "meshes": [0], "scale": 0.72},
+      {"name": "weapon\\espinas\\we693_off", "file": "we693.glb", "kind": "weapon", "meshes": [1], "scale": 0.72},
+      {"name": "weapon\\espinas\\we827", "file": "we827.glb", "kind": "weapon", "meshes": [0], "scale": 0.72},
+      {"name": "weapon\\espinas\\we827_off", "file": "we827.glb", "kind": "weapon", "meshes": [1], "scale": 0.72}
+    ]
+  },
+  {
+    "archive": "ora_db",
+    "parts": [
+      {"name": "weapon\\espinas\\we694", "file": "we694.glb", "kind": "weapon", "meshes": [0], "scale": 0.78},
+      {"name": "weapon\\espinas\\we694_off", "file": "we694.glb", "kind": "weapon", "meshes": [1], "scale": 0.78},
+      {"name": "weapon\\espinas\\we828", "file": "we828.glb", "kind": "weapon", "meshes": [0], "scale": 0.78},
+      {"name": "weapon\\espinas\\we828_off", "file": "we828.glb", "kind": "weapon", "meshes": [1], "scale": 0.78}
+    ]
+  },
+  {
+    "archive": "ora_gs",
+    "parts": [
+      {"name": "weapon\\espinas\\we695", "file": "we695.glb", "kind": "weapon"},
+      {"name": "weapon\\espinas\\we829", "file": "we829.glb", "kind": "weapon"}
+    ]
+  },
+  {
+    "archive": "ora_ls",
+    "parts": [
+      {"name": "weapon\\espinas\\we696", "file": "we696.glb", "kind": "weapon", "meshes": [0], "scale": 0.76},
+      {"name": "weapon\\espinas\\we830", "file": "we830.glb", "kind": "weapon", "meshes": [0], "scale": 0.76}
+    ]
+  },
+  {
+    "archive": "ora_lance",
+    "parts": [
+      {"name": "weapon\\espinas\\we697", "file": "we697.glb", "kind": "lance", "meshes": [0], "scale": 0.8},
+      {"name": "weapon\\espinas\\we697_off", "file": "we697.glb", "kind": "weapon", "meshes": [1]},
+      {"name": "weapon\\espinas\\we831", "file": "we831.glb", "kind": "lance", "meshes": [0], "scale": 0.8},
+      {"name": "weapon\\espinas\\we831_off", "file": "we831.glb", "kind": "weapon", "meshes": [1]}
+    ]
+  },
+  {
+    "archive": "ora_gl",
+    "parts": [
+      {"name": "weapon\\espinas\\we698", "file": "we698.glb", "kind": "gunlance", "meshes": [1, 2, 3]},
+      {"name": "weapon\\espinas\\we698_off", "file": "we698.glb", "kind": "weapon", "meshes": [0]},
+      {"name": "weapon\\espinas\\we832", "file": "we832.glb", "kind": "gunlance", "meshes": [1, 2, 3]},
+      {"name": "weapon\\espinas\\we832_off", "file": "we832.glb", "kind": "weapon", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "ora_hammer",
+    "parts": [
+      {"name": "weapon\\espinas\\we699", "file": "we699.glb", "kind": "weapon", "scale": 0.92},
+      {"name": "weapon\\espinas\\we833", "file": "we833.glb", "kind": "weapon", "scale": 0.92}
+    ]
+  },
+  {
+    "archive": "ora_horn",
+    "parts": [
+      {"name": "weapon\\espinas\\we700", "file": "we700.glb", "kind": "hunting-horn"},
+      {"name": "weapon\\espinas\\we834", "file": "we834.glb", "kind": "hunting-horn"}
+    ]
+  },
+  {
+    "archive": "ora_hbg",
+    "parts": [
+      {"name": "weapon\\espinas\\we701", "file": "we701.glb", "kind": "heavy-bowgun", "groups": [0, 1, 2]}
+    ]
+  },
+  {
+    "archive": "ora_lbg",
+    "parts": [
+      {"name": "weapon\\espinas\\we702", "file": "we702.glb", "kind": "light-bowgun", "groups": [0, 1, 2]},
+      {"name": "weapon\\espinas\\we836", "file": "we836.glb", "kind": "light-bowgun", "groups": [0, 1, 2]}
+    ]
+  },
+  {
+    "archive": "ora_bow",
+    "parts": [
+      {"name": "weapon\\espinas\\we703", "file": "we703.glb", "kind": "bow", "meshes": [1, 2, 3, 4]},
+      {"name": "weapon\\espinas\\we703_off", "file": "we703.glb", "kind": "weapon", "meshes": [0]},
+      {"name": "weapon\\espinas\\we837", "file": "we837.glb", "kind": "bow", "meshes": [1, 2, 3, 4]},
+      {"name": "weapon\\espinas\\we837_off", "file": "we837.glb", "kind": "weapon", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "wei_sns",
+    "parts": [
+      {"name": "weapon\\espinas\\wf224", "file": "wf224.glb", "kind": "weapon", "meshes": [0], "scale": 0.72, "dim": 0.3},
+      {"name": "weapon\\espinas\\wf224_off", "file": "wf224.glb", "kind": "weapon", "meshes": [1], "scale": 0.72, "dim": 0.3},
+      {"name": "weapon\\espinas\\wf269", "file": "wf269.glb", "kind": "weapon", "meshes": [0], "scale": 0.72},
+      {"name": "weapon\\espinas\\wf269_off", "file": "wf269.glb", "kind": "weapon", "meshes": [1], "scale": 0.72}
+    ]
+  },
+  {
+    "archive": "wei_db",
+    "parts": [
+      {"name": "weapon\\espinas\\wf225", "file": "wf225.glb", "kind": "weapon", "meshes": [0], "scale": 0.78, "dim": 0.3},
+      {"name": "weapon\\espinas\\wf225_off", "file": "wf225.glb", "kind": "weapon", "meshes": [1], "scale": 0.78, "dim": 0.3},
+      {"name": "weapon\\espinas\\wf270", "file": "wf270.glb", "kind": "weapon", "meshes": [0], "scale": 0.78},
+      {"name": "weapon\\espinas\\wf270_off", "file": "wf270.glb", "kind": "weapon", "meshes": [1], "scale": 0.78}
+    ]
+  },
+  {
+    "archive": "wei_gs",
+    "parts": [
+      {"name": "weapon\\espinas\\wf226", "file": "wf226.glb", "kind": "weapon", "dim": 0.3},
+      {"name": "weapon\\espinas\\wf271", "file": "wf271.glb", "kind": "weapon"}
+    ]
+  },
+  {
+    "archive": "wei_ls",
+    "parts": [
+      {"name": "weapon\\espinas\\wf227", "file": "wf227.glb", "kind": "weapon", "meshes": [0], "scale": 0.76, "dim": 0.3},
+      {"name": "weapon\\espinas\\wf272", "file": "wf272.glb", "kind": "weapon", "meshes": [0], "scale": 0.76}
+    ]
+  },
+  {
+    "archive": "wei_lance",
+    "parts": [
+      {"name": "weapon\\espinas\\wf228", "file": "wf228.glb", "kind": "lance", "meshes": [0], "scale": 0.8, "dim": 0.3},
+      {"name": "weapon\\espinas\\wf228_off", "file": "wf228.glb", "kind": "weapon", "meshes": [1], "dim": 0.3},
+      {"name": "weapon\\espinas\\wf273", "file": "wf273.glb", "kind": "lance", "meshes": [0], "scale": 0.8},
+      {"name": "weapon\\espinas\\wf273_off", "file": "wf273.glb", "kind": "weapon", "meshes": [1]}
+    ]
+  },
+  {
+    "archive": "wei_gl",
+    "parts": [
+      {"name": "weapon\\espinas\\wf229", "file": "wf229.glb", "kind": "gunlance", "meshes": [1, 2, 3], "dim": 0.3},
+      {"name": "weapon\\espinas\\wf229_off", "file": "wf229.glb", "kind": "weapon", "meshes": [0], "dim": 0.3},
+      {"name": "weapon\\espinas\\wf274", "file": "wf274.glb", "kind": "gunlance", "meshes": [1, 2, 3]},
+      {"name": "weapon\\espinas\\wf274_off", "file": "wf274.glb", "kind": "weapon", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "wei_hammer",
+    "parts": [
+      {"name": "weapon\\espinas\\wf230", "file": "wf230.glb", "kind": "weapon", "scale": 0.92, "dim": 0.3},
+      {"name": "weapon\\espinas\\wf275", "file": "wf275.glb", "kind": "weapon", "scale": 0.92}
+    ]
+  },
+  {
+    "archive": "wei_horn",
+    "parts": [
+      {"name": "weapon\\espinas\\wf231", "file": "wf231.glb", "kind": "hunting-horn", "dim": 0.3},
+      {"name": "weapon\\espinas\\wf276", "file": "wf276.glb", "kind": "hunting-horn"}
+    ]
+  },
+  {
+    "archive": "wei_hbg",
+    "parts": [
+      {"name": "weapon\\espinas\\wf232", "file": "wf232.glb", "kind": "heavy-bowgun", "groups": [0, 1, 2], "dim": 0.3},
+      {"name": "weapon\\espinas\\wf277", "file": "wf277.glb", "kind": "heavy-bowgun", "groups": [0, 1, 2]}
+    ]
+  },
+  {
+    "archive": "wei_lbg",
+    "parts": [
+      {"name": "weapon\\espinas\\wf233", "file": "wf233.glb", "kind": "light-bowgun", "groups": [0, 1, 2], "dim": 0.3},
+      {"name": "weapon\\espinas\\wf278", "file": "wf278.glb", "kind": "light-bowgun", "groups": [0, 1, 2]}
+    ]
+  },
+  {
+    "archive": "wei_bow",
+    "parts": [
+      {"name": "weapon\\espinas\\wf234", "file": "wf234.glb", "kind": "bow", "meshes": [1, 2, 3, 4], "dim": 0.3},
+      {"name": "weapon\\espinas\\wf234_off", "file": "wf234.glb", "kind": "weapon", "meshes": [0], "dim": 0.3},
+      {"name": "weapon\\espinas\\wf279", "file": "wf279.glb", "kind": "bow", "meshes": [1, 2, 3, 4]},
+      {"name": "weapon\\espinas\\wf279_off", "file": "wf279.glb", "kind": "weapon", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "esp_thorn",
+    "parts": [
+      {"name": "weapon\\espinas\\wf699", "file": "wf699.glb", "kind": "weapon", "meshes": [0], "scale": 0.76},
+      {"name": "weapon\\espinas\\wf699_off", "file": "wf699.glb", "kind": "weapon", "meshes": [3, 4], "scale": 0.76},
+      {"name": "weapon\\espinas\\wf744", "file": "wf744.glb", "kind": "weapon", "meshes": [0, 5], "scale": 0.76, "glow": [1]},
+      {"name": "weapon\\espinas\\wf744_off", "file": "wf744.glb", "kind": "weapon", "meshes": [3, 4], "scale": 0.76}
+    ]
+  },
+  {
+    "archive": "ora_thorn",
+    "parts": [
+      {"name": "weapon\\espinas\\wf700", "file": "wf700.glb", "kind": "weapon", "meshes": [0], "scale": 0.76},
+      {"name": "weapon\\espinas\\wf700_off", "file": "wf700.glb", "kind": "weapon", "meshes": [3, 4], "scale": 0.76},
+      {"name": "weapon\\espinas\\wf745", "file": "wf745.glb", "kind": "weapon", "meshes": [0, 5], "scale": 0.76, "glow": [1]},
+      {"name": "weapon\\espinas\\wf745_off", "file": "wf745.glb", "kind": "weapon", "meshes": [3, 4], "scale": 0.76}
+    ]
+  },
+  {
+    "archive": "wei_thorn",
+    "parts": [
+      {"name": "weapon\\espinas\\wf701", "file": "wf701.glb", "kind": "weapon", "meshes": [0], "scale": 0.76},
+      {"name": "weapon\\espinas\\wf701_off", "file": "wf701.glb", "kind": "weapon", "meshes": [3, 4], "scale": 0.76},
+      {"name": "weapon\\espinas\\wf746", "file": "wf746.glb", "kind": "weapon", "meshes": [0, 5], "scale": 0.76, "glow": [1]},
+      {"name": "weapon\\espinas\\wf746_off", "file": "wf746.glb", "kind": "weapon", "meshes": [3, 4], "scale": 0.76}
+    ]
+  },
+  {
+    "archive": "esp_sa",
+    "parts": [
+      {"name": "weapon\\espinas\\wi706", "file": "wi706.glb", "kind": "switch-axe"}
+    ]
+  },
+  {
+    "archive": "esp_tonfa",
+    "parts": [
+      {"name": "weapon\\espinas\\wh667", "file": "wh667.glb", "kind": "tonfa", "meshes": [0]},
+      {"name": "weapon\\espinas\\wh667_off", "file": "wh667.glb", "kind": "tonfa", "meshes": [1]}
+    ]
+  },
+  {
+    "archive": "ora_tonfa",
+    "parts": [
+      {"name": "weapon\\espinas\\wi473", "file": "wi473.glb", "kind": "tonfa", "meshes": [0]},
+      {"name": "weapon\\espinas\\wi473_off", "file": "wi473.glb", "kind": "tonfa", "meshes": [1]}
+    ]
+  },
+  {
+    "archive": "ora_ash",
+    "parts": [
+      {"name": "weapon\\espinas\\wg285", "file": "wg285.glb", "kind": "weapon", "scale": 0.92}
+    ]
+  },
+  {
+    "archive": "ora_frist",
+    "parts": [
+      {"name": "weapon\\espinas\\wg181", "file": "wg181.glb", "kind": "gunlance", "meshes": [1, 2, 3]},
+      {"name": "weapon\\espinas\\wg181_off", "file": "wg181.glb", "kind": "weapon", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "espinas_41601_m",
+    "parts": [
+      {"name": "armor\\head\\m_41601", "file": "esp_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_41601", "file": "esp_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_41601", "file": "esp_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_41601", "file": "esp_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_41601", "file": "esp_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_41601_f",
+    "parts": [
+      {"name": "armor\\head\\f_41601", "file": "esp_f_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\f_41601", "file": "esp_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_41601", "file": "esp_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_41601", "file": "esp_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_41601", "file": "esp_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_41602_m",
+    "parts": [
+      {"name": "armor\\head\\m_41602", "file": "esp-g_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_41602", "file": "esp-g_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_41602", "file": "esp-g_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_41602", "file": "esp-g_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_41602", "file": "esp-g_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_41602_f",
+    "parts": [
+      {"name": "armor\\head\\f_41602", "file": "esp-g_f_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\f_41602", "file": "esp-g_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_41602", "file": "esp-g_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_41602", "file": "esp-g_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_41602", "file": "esp-g_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_10403_m",
+    "parts": [
+      {"name": "armor\\head\\m_10403", "file": "espr_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_10403", "file": "espr_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_10403", "file": "espr_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_10403", "file": "espr_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_10403", "file": "espr_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_10403_f",
+    "parts": [
+      {"name": "armor\\head\\f_10403", "file": "espr_f_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\f_10403", "file": "espr_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_10403", "file": "espr_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_10403", "file": "espr_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_10403", "file": "espr_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_10404_m",
+    "parts": [
+      {"name": "armor\\head\\m_10404", "file": "espb_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_10404", "file": "espb_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_10404", "file": "espb_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_10404", "file": "espb_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_10404", "file": "espb_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_10404_f",
+    "parts": [
+      {"name": "armor\\head\\f_10404", "file": "espb_f_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\f_10404", "file": "espb_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_10404", "file": "espb_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_10404", "file": "espb_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_10404", "file": "espb_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_10405_m",
+    "parts": [
+      {"name": "armor\\head\\m_10405", "file": "espy_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_10405", "file": "espy_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_10405", "file": "espy_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_10405", "file": "espy_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_10405", "file": "espy_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_10405_f",
+    "parts": [
+      {"name": "armor\\head\\f_10405", "file": "espy_f_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\f_10405", "file": "espy_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_10405", "file": "espy_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_10405", "file": "espy_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_10405", "file": "espy_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_10406_m",
+    "parts": [
+      {"name": "armor\\head\\m_10406", "file": "espr-g_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_10406", "file": "espr-g_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_10406", "file": "espr-g_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_10406", "file": "espr-g_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_10406", "file": "espr-g_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_10406_f",
+    "parts": [
+      {"name": "armor\\head\\f_10406", "file": "espr-g_f_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\f_10406", "file": "espr-g_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_10406", "file": "espr-g_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_10406", "file": "espr-g_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_10406", "file": "espr-g_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_10407_m",
+    "parts": [
+      {"name": "armor\\head\\m_10407", "file": "espb-g_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_10407", "file": "espb-g_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_10407", "file": "espb-g_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_10407", "file": "espb-g_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_10407", "file": "espb-g_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_10407_f",
+    "parts": [
+      {"name": "armor\\head\\f_10407", "file": "espb-g_f_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\f_10407", "file": "espb-g_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_10407", "file": "espb-g_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_10407", "file": "espb-g_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_10407", "file": "espb-g_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_10408_m",
+    "parts": [
+      {"name": "armor\\head\\m_10408", "file": "espy-g_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_10408", "file": "espy-g_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_10408", "file": "espy-g_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_10408", "file": "espy-g_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_10408", "file": "espy-g_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_10408_f",
+    "parts": [
+      {"name": "armor\\head\\f_10408", "file": "espy-g_f_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\f_10408", "file": "espy-g_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_10408", "file": "espy-g_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_10408", "file": "espy-g_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_10408", "file": "espy-g_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_41603_m",
+    "parts": [
+      {"name": "armor\\head\\m_41603", "file": "espG_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_41603", "file": "espG_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_41603", "file": "espG_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_41603", "file": "espG_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_41603", "file": "espG_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_41603_f",
+    "parts": [
+      {"name": "armor\\head\\f_41603", "file": "espG_f_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\f_41603", "file": "espG_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_41603", "file": "espG_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_41603", "file": "espG_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_41603", "file": "espG_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_41604_m",
+    "parts": [
+      {"name": "armor\\head\\m_41604", "file": "espG-g_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_41604", "file": "espG-g_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_41604", "file": "espG-g_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_41604", "file": "espG-g_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_41604", "file": "espG-g_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_41604_f",
+    "parts": [
+      {"name": "armor\\head\\f_41604", "file": "espG-g_f_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\f_41604", "file": "espG-g_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_41604", "file": "espG-g_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_41604", "file": "espG-g_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_41604", "file": "espG-g_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_41605_m",
+    "parts": [
+      {"name": "armor\\head\\m_41605", "file": "masG_m_head.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_41605_f",
+    "parts": [
+      {"name": "armor\\head\\f_41605", "file": "masG_f_head.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_41606_m",
+    "parts": [
+      {"name": "armor\\head\\m_41606", "file": "espu_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_41606", "file": "espu_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_41606", "file": "espu_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_41606", "file": "espu_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_41606", "file": "espu_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_41606_f",
+    "parts": [
+      {"name": "armor\\head\\f_41606", "file": "espu_f_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\f_41606", "file": "espu_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_41606", "file": "espu_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_41606", "file": "espu_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_41606", "file": "espu_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_41607_m",
+    "parts": [
+      {"name": "armor\\head\\m_41607", "file": "espu-g_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_41607", "file": "espu-g_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_41607", "file": "espu-g_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_41607", "file": "espu-g_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_41607", "file": "espu-g_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_41607_f",
+    "parts": [
+      {"name": "armor\\head\\f_41607", "file": "espu-g_f_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\f_41607", "file": "espu-g_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_41607", "file": "espu-g_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_41607", "file": "espu-g_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_41607", "file": "espu-g_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_41608_m",
+    "parts": [
+      {"name": "armor\\head\\m_41608", "file": "oraG_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_41608", "file": "oraG_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_41608", "file": "oraG_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_41608", "file": "oraG_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_41608", "file": "oraG_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_41608_f",
+    "parts": [
+      {"name": "armor\\head\\f_41608", "file": "oraG_f_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\f_41608", "file": "oraG_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_41608", "file": "oraG_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_41608", "file": "oraG_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_41608", "file": "oraG_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_41609_m",
+    "parts": [
+      {"name": "armor\\head\\m_41609", "file": "oraG-g_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_41609", "file": "oraG-g_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_41609", "file": "oraG-g_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_41609", "file": "oraG-g_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_41609", "file": "oraG-g_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_41609_f",
+    "parts": [
+      {"name": "armor\\head\\f_41609", "file": "oraG-g_f_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\f_41609", "file": "oraG-g_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_41609", "file": "oraG-g_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_41609", "file": "oraG-g_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_41609", "file": "oraG-g_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_41610_m",
+    "parts": [
+      {"name": "armor\\head\\m_41610", "file": "masO_m_head.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_41610_f",
+    "parts": [
+      {"name": "armor\\head\\f_41610", "file": "masO_f_head.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "espinas_41611_m",
+    "parts": [
+      {"name": "armor\\head\\m_41611", "file": "wei_m_head.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\body\\m_41611", "file": "wei_m_chest.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\arm\\m_41611", "file": "wei_m_arms.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\wst\\m_41611", "file": "wei_m_waist.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\leg\\m_41611", "file": "wei_m_legs.glb", "kind": "armour", "dim": 0.3}
+    ]
+  },
+  {
+    "archive": "espinas_41611_f",
+    "parts": [
+      {"name": "armor\\head\\f_41611", "file": "wei_f_head.glb", "kind": "armour", "dim": 0.3, "hang": ["bone04"]},
+      {"name": "armor\\body\\f_41611", "file": "wei_f_chest.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\arm\\f_41611", "file": "wei_f_arms.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\wst\\f_41611", "file": "wei_f_waist.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\leg\\f_41611", "file": "wei_f_legs.glb", "kind": "armour", "dim": 0.3}
+    ]
+  },
+  {
+    "archive": "espinas_41612_m",
+    "parts": [
+      {"name": "armor\\head\\m_41612", "file": "wei-g_m_head.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\body\\m_41612", "file": "wei-g_m_chest.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\arm\\m_41612", "file": "wei-g_m_arms.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\wst\\m_41612", "file": "wei-g_m_waist.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\leg\\m_41612", "file": "wei-g_m_legs.glb", "kind": "armour", "dim": 0.3}
+    ]
+  },
+  {
+    "archive": "espinas_41612_f",
+    "parts": [
+      {"name": "armor\\head\\f_41612", "file": "wei-g_f_head.glb", "kind": "armour", "dim": 0.3, "hang": ["bone04"]},
+      {"name": "armor\\body\\f_41612", "file": "wei-g_f_chest.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\arm\\f_41612", "file": "wei-g_f_arms.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\wst\\f_41612", "file": "wei-g_f_waist.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\leg\\f_41612", "file": "wei-g_f_legs.glb", "kind": "armour", "dim": 0.3}
+    ]
+  },
+  {
+    "archive": "espinas_41613_m",
+    "parts": [
+      {"name": "armor\\head\\m_41613", "file": "weiG_m_head.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\body\\m_41613", "file": "weiG_m_chest.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\arm\\m_41613", "file": "weiG_m_arms.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\wst\\m_41613", "file": "weiG_m_waist.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\leg\\m_41613", "file": "weiG_m_legs.glb", "kind": "armour", "dim": 0.3}
+    ]
+  },
+  {
+    "archive": "espinas_41613_f",
+    "parts": [
+      {"name": "armor\\head\\f_41613", "file": "weiG_f_head.glb", "kind": "armour", "dim": 0.3, "hang": ["bone04"]},
+      {"name": "armor\\body\\f_41613", "file": "weiG_f_chest.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\arm\\f_41613", "file": "weiG_f_arms.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\wst\\f_41613", "file": "weiG_f_waist.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\leg\\f_41613", "file": "weiG_f_legs.glb", "kind": "armour", "dim": 0.3}
+    ]
+  },
+  {
+    "archive": "espinas_41614_m",
+    "parts": [
+      {"name": "armor\\head\\m_41614", "file": "weiG-g_m_head.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\body\\m_41614", "file": "weiG-g_m_chest.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\arm\\m_41614", "file": "weiG-g_m_arms.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\wst\\m_41614", "file": "weiG-g_m_waist.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\leg\\m_41614", "file": "weiG-g_m_legs.glb", "kind": "armour", "dim": 0.3}
+    ]
+  },
+  {
+    "archive": "espinas_41614_f",
+    "parts": [
+      {"name": "armor\\head\\f_41614", "file": "weiG-g_f_head.glb", "kind": "armour", "dim": 0.3, "hang": ["bone04"]},
+      {"name": "armor\\body\\f_41614", "file": "weiG-g_f_chest.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\arm\\f_41614", "file": "weiG-g_f_arms.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\wst\\f_41614", "file": "weiG-g_f_waist.glb", "kind": "armour", "dim": 0.3},
+      {"name": "armor\\leg\\f_41614", "file": "weiG-g_f_legs.glb", "kind": "armour", "dim": 0.3}
+    ]
+  },
+  {
+    "archive": "espinas_41615_m",
+    "parts": [
+      {"name": "armor\\head\\m_41615", "file": "masW_m_head.glb", "kind": "armour", "dim": 0.3}
+    ]
+  },
+  {
+    "archive": "espinas_41615_f",
+    "parts": [
+      {"name": "armor\\head\\f_41615", "file": "masW_f_head.glb", "kind": "armour", "dim": 0.3}
+    ]
   }
 ]

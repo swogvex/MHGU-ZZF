@@ -369,3 +369,154 @@ Puedes romperle los cuernos, las garras y el lomo, y cortarle la cola.
 | Armadura, para los dos cuerpos | Rango | Pensada para |
 |---|---|---|
 | Keo (cuerpo a cuerpo y a distancia) | G | Ataque, y afinidad que crece al encadenar golpes |
+
+## Espinas
+
+<img src="assets/monsters/espinas.png" width="96" align="right" alt="">
+
+Un wyvern volador verde lleno de espinas que duerme pase lo que pase. Si le pegas lo bastante, despierta con fuego, veneno y parálisis. **En ZZF desde la 0.8.0.**
+
+**Misiones**
+
+| Misión | Dónde | Objetivo | Se abre |
+|---|---|---|---|
+| **El amo del bosque** | Campamento de cazadores 3★ | Caza un Espinas | Junto a las misiones de campamento de 3★ |
+| **Veneno en lo verde** | Campamento de cazadores 7★ | Caza un Espinas | Con RC 7 |
+| **Espinas dormidas** | Taberna de cazadores G★3 | Caza un Espinas | Junto a las misiones de G★3 |
+| **Espinas de esmeralda** | Taberna de cazadores G★4 | Caza un Espinas | Con RC 12 |
+
+Duerme hasta que lo despiertas: aprovecha para prepararte.
+
+**Dónde vive:** en el Gran bosque de Frontier, con su propio campamento.
+
+**Materiales**
+
+| Rango bajo | Rango alto | Rango G |
+|---|---|---|
+| Escama de Espinas, Caparazón de Espinas, Púa de Espinas, Testuz de Espinas | Púa furiosa de Espinas, Cuerno de Espinas, Cola de Espinas, Rubí de Espinas | Escama de Espinas+, Caparazón de Espinas+, Púa de Espinas+, Cráneo de Espinas, Cola de Espinas+, Rubí de Espinas+, Cuerno de Espinas+, Gran púa de Espinas, Púa veloz de Espinas, Coraza pura de Espinas, Púa filosa de Espinas, Coraza oscura de Espinas, Escama pura de Espinas, Púa tóxica de Espinas |
+
+Puedes romperle la cabeza, las alas, el lomo y el cuerpo, y cortarle la cola.
+
+**Equipo:** el propio de Frontier. Veneno, o Parálisis en la espada larga de espinas, con algo de Fuego, y buena afinidad. La mayoría de las armas van del rango bajo al alto y en rango G se convierten en su segundo aspecto.
+
+| Arma | Tipo |
+|---|---|
+| Rosenklinge → Rosen Kunst | Gran espada |
+| Rosen Schwinden → Rosen Himmel; Espina verde → Espina lacada | Espada larga |
+| Rosenmesser → Rosendien | Espada y escudo |
+| Rosenzahn → Rosenarie Gaits | Espadas dobles |
+| Rosen Brecher → Rosen Ende | Martillo |
+| Rosengitare → Rosentrauer | Cornamusa |
+| Rosen Lanze → Rosenbetören | Lanza |
+| Rosenkanone → Rosenherrlich | Lanza pistola |
+| Rosen Acanta | Hacha espada |
+| Rosen Gewehr → Rosen Siegen | Ballesta ligera |
+| Rosen Kugel → Rosen Prima | Ballesta pesada |
+| Rosen Bogen → Rosen Sichel | Arco |
+| Rosen Dreusa | Tonfa |
+
+| Armadura, para los dos cuerpos | Rango | Pensada para |
+|---|---|---|
+| Espinas (cuerpo a cuerpo y a distancia) | Alto, y hasta G | Más fuerza con poca salud cuerpo a cuerpo, afinidad y recarga a distancia, y sin veneno |
+| Espi rojo, azul y amarillo (cuerpo a cuerpo y a distancia) | Alto, y hasta G | El mismo conjunto con la tela de otro color |
+| Espinas G (cuerpo a cuerpo y a distancia) | G | Ataque y artillería, con guardia o pulso firme |
+| Máscara Espi verde | Alto, y hasta G | Protección contra el Fuego y los estados, en una sola pieza |
+
+## Espinas naranja
+
+<img src="assets/monsters/orange_espinas.png" width="96" align="right" alt="">
+
+Un primo del verde: más rápido, más ardiente y con un ácido que se come tu defensa. **En ZZF desde la 0.8.0.**
+
+**Misiones**
+
+| Misión | Dónde | Objetivo | Se abre |
+|---|---|---|---|
+| **Óxido en la torre** | Campamento de cazadores 3★ | Caza un Espinas naranja | Junto a las misiones de campamento de 3★ |
+| **Golpe con toda el alma** | Campamento de cazadores 7★ | Caza un Espinas naranja | Con RC 7 |
+| **¡Esquiva el miasma!** | Taberna de cazadores G★3 | Caza un Espinas naranja | Junto a las misiones de G★3 |
+| **El golpe en la torre** | Taberna de cazadores G★4 | Caza un Espinas naranja | Con RC 12 |
+
+Duerme hasta que lo despiertas: aprovecha para prepararte.
+
+**Dónde vive:** en la Torre antigua de Frontier, con su propio campamento.
+
+**Materiales**
+
+| Rango bajo | Rango alto | Rango G |
+|---|---|---|
+| Escama de E. naranja, Caparazón de E. naranja, Púa de E. naranja, Testuz de E. naranja | Ácido de E. naranja, Cuerno de E. naranja, Cola de E. naranja, Rubí de E. naranja | Escama de E. naranja+, Caparazón de E. naranja+, Púa de E. naranja+, Cráneo de E. naranja, Cola de E. naranja+, Rubí de E. naranja+, Cuerno de E. naranja+, Ácido denso de E. naranja, Gran púa de E. naranja, Púa miasma de E. naranja, Púa taladro de E. naranja, Púa tóxica de E. naranja, Escama pura de E. naranja, Coraza pura de E. naranja, Púa filosa de E. naranja, Coraza osc. de E. naranja |
+
+Puedes romperle la cabeza, las alas, el lomo y el cuerpo, y cortarle la cola.
+
+**Equipo:** el propio de Frontier. Fuego, o Veneno en la espada larga de espinas, y la afinidad más alta de los tres. La mayoría de las armas van del rango bajo al alto y en rango G se convierten en su segundo aspecto.
+
+| Arma | Tipo |
+|---|---|
+| Kaktus Brett → Kaktus Hersteller | Gran espada |
+| Kaktus Fader → Kaktus Himmel; Espina naranja → Espina aguileña | Espada larga |
+| Kaktus Messer → Kaktus Unterbrecher | Espada y escudo |
+| Kaktus Zern → Kaktus Tyrannen | Espadas dobles |
+| Kaktus Hammer → Kaktus Unwetter; Cactus Ash | Martillo |
+| Kaktus Gitarre → Kaktus Seele | Cornamusa |
+| Kaktus Lanze → Kaktus Verführerin | Lanza |
+| Kaktus Kanone → Kaktus Herrich; Kaktus Frist | Lanza pistola |
+| Kaktus Gewehr → Kaktus Siegen | Ballesta ligera |
+| Kaktus Kugel | Ballesta pesada |
+| Kaktus Bogen → Kaktus Sichel | Arco |
+| Kaktus Dreng | Tonfa |
+
+| Armadura, para los dos cuerpos | Rango | Pensada para |
+|---|---|---|
+| Espinas U (cuerpo a cuerpo y a distancia) | Alto, y hasta G | Fuerza con poca salud o afinidad, y sin veneno; débil al sueño |
+| Espinas B G (cuerpo a cuerpo y a distancia) | G | Afinidad, con pulso firme a distancia |
+| Máscara Espi naranja | Alto, y hasta G | Protección contra el Hielo, el frío y los estados, en una sola pieza |
+
+## Espinas blanco
+
+<img src="assets/monsters/white_espinas.png" width="96" align="right" alt="">
+
+El más raro de los tres, blanco y morado, que duerme en la cima más alta y despierta entre llamas. **En ZZF desde la 0.8.0.**
+
+**Misiones**
+
+| Misión | Dónde | Objetivo | Se abre |
+|---|---|---|---|
+| **El blanco entre llamas** | Campamento de cazadores 3★ | Caza un Espinas blanco | Junto a las misiones de campamento de 3★ |
+| **La llama blanca acecha** | Campamento de cazadores 7★ | Caza un Espinas blanco | Con RC 7 |
+| **Remolino de fuego y veneno** | Taberna de cazadores G★3 | Caza un Espinas blanco | Junto a las misiones de G★3 |
+| **Infierno blanco y veneno** | Taberna de cazadores G★4 | Caza un Espinas blanco | Con RC 12 |
+
+Duerme hasta que lo despiertas: aprovecha para prepararte.
+
+**Dónde vive:** en la Cima del gran bosque de Frontier, con su propio campamento.
+
+**Materiales**
+
+| Rango bajo | Rango alto | Rango G |
+|---|---|---|
+| Escama de E. blanco, Caparazón de E. blanco, Púa de E. blanco, Testuz de E. blanco | Pedernal de E. blanco, Cuerno de E. blanco, Cola de E. blanco, Rubí de E. blanco | Escama de E. blanco+, Caparazón de E. blanco+, Púa de E. blanco+, Cráneo de E. blanco, Cola de E. blanco+, Rubí de E. blanco+, Cuerno de E. blanco+, Piedra ígnea de E. blanco, Gran púa de E. blanco, Púa tóxica de E. blanco, Escama pura de E. blanco, Coraza pura de E. blanco, Púa filosa de E. blanco, Coraza osc. de E. blanco, Piedra llama de E. blanco |
+
+Puedes romperle la cabeza, las alas, el lomo y el cuerpo, y cortarle la cola.
+
+**Equipo:** el propio de Frontier. Fuego y el ataque más alto de los tres, casi sin afinidad. La mayoría de las armas van del rango bajo al alto y en rango G se convierten en su segundo aspecto.
+
+| Arma | Tipo |
+|---|---|
+| Perle Brett → Perle Kraft | Gran espada |
+| Perle Fader → Perle Himmel; Espina blanca → Espina fuego celeste; Espina oro de fuego | Espada larga |
+| Perle Messer → Perle Gedeihen | Espada y escudo |
+| Perle Zahn → Perle Ehrgeiz; Perle Guller | Espadas dobles |
+| Perle Hammer → Perle Unwetter | Martillo |
+| Perle Gitarre → Perle Seele | Cornamusa |
+| Perle Lanze → Perle Begierde | Lanza |
+| Perle Kanone → Perle Herrlich | Lanza pistola |
+| Perlengewehr → Perlen Sieg | Ballesta ligera |
+| Perlenkugel → Perle Prima | Ballesta pesada |
+| Perlenbogen → Perlen Sichel | Arco |
+
+| Armadura, para los dos cuerpos | Rango | Pensada para |
+|---|---|---|
+| Weiss (cuerpo a cuerpo y a distancia) | Alto, y hasta G | Protección contra plagas y recuperación, o más munición cargada; cada una con una habilidad mala |
+| Weiss G (cuerpo a cuerpo y a distancia) | G | Poder cuando te hieren o te cansas, y daño crítico |
+| Máscara Espi blanca | Alto, y hasta G | Protección contra el Rayo y los estados, en una sola pieza |

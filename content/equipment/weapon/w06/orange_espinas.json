@@ -1,0 +1,208 @@
+{
+  "weapon": 6,
+  "equipments": [
+    {
+      "id": 10241,
+      "rarity": 3,
+      "name": {
+        "default": "Kaktus Gewehr",
+        "fre": "Kaktus Gewehr",
+        "spa": "Kaktus Gewehr",
+        "ger": "Kaktus Gewehr",
+        "ita": "Kaktus Gewehr",
+        "chT": "棘刺輕弩",
+        "chS": "棘刺轻弩"
+      },
+      "details": {
+        "default": "It shoots seeds of fire. Where they\nfall, nothing grows for a while.",
+        "fre": "Elle tire des graines de feu. Là où\nelles tombent, rien ne pousse.",
+        "spa": "Dispara semillas de fuego. Donde caen\nno crece nada por un tiempo.",
+        "ger": "Sie schießt Feuersamen. Wo sie fallen,\nwächst eine Weile nichts mehr.",
+        "ita": "Spara semi di fuoco. Dove cadono non\ncresce nulla per un po'.",
+        "chT": "射出火之種子。\n落地之處暫時寸草不生。",
+        "chS": "射出火之种子。\n落地之处暂时寸草不生。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 123,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\ora_lbg",
+      "model": "weapon\\espinas\\we702",
+      "forge_recipe": {
+        "materials": [
+          [21054, 3],
+          [21055, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 135,
+          "affinity": 10,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [16, 3, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [4, 4, 4, 2, 2, 2, 3, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21056, 4],
+              [21053, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 150,
+          "affinity": 10,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [16, 3, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [5, 5, 5, 3, 3, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21060, 2],
+              [21053, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 15,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [16, 3, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [6, 6, 6, 4, 4, 3, 4, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21059, 3],
+              [21058, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 210,
+          "affinity": 20,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [16, 3, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [6, 7, 7, 4, 4, 3, 5, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41524,
+      "rarity": 8,
+      "name": {
+        "default": "Kaktus Siegen",
+        "fre": "Kaktus Siegen",
+        "spa": "Kaktus Siegen",
+        "ger": "Kaktus Siegen",
+        "ita": "Kaktus Siegen",
+        "chT": "棘刺輕弩【勝利】",
+        "chS": "棘刺轻弩【胜利】"
+      },
+      "details": {
+        "default": "It shoots seeds of fire. Where they\nfall, nothing grows for a while.",
+        "fre": "Elle tire des graines de feu. Là où\nelles tombent, rien ne pousse.",
+        "spa": "Dispara semillas de fuego. Donde caen\nno crece nada por un tiempo.",
+        "ger": "Sie schießt Feuersamen. Wo sie fallen,\nwächst eine Weile nichts mehr.",
+        "ita": "Spara semi di fuoco. Dove cadono non\ncresce nulla per un po'.",
+        "chT": "射出火之種子。\n落地之處暫時寸草不生。",
+        "chS": "射出火之种子。\n落地之处暂时寸草不生。"
+      },
+      "price": 20000,
+      "sound_request": 123,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\ora_lbg",
+      "model": "weapon\\espinas\\we836",
+      "forge_recipe": {
+        "materials": [
+          [43525, 3],
+          [43526, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 275,
+          "affinity": 25,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [16, 3, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [7, 8, 8, 4, 4, 4, 5, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0, 0, 3, 2, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43528, 4],
+              [43529, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "affinity": 25,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [16, 3, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [8, 9, 9, 5, 5, 4, 6, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 3, 2, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43516, 2],
+              [43520, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 330,
+          "affinity": 30,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [16, 3, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [8, 9, 9, 5, 5, 4, 6, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 3, 2, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 10241,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43525, 3],
+            [21057, 3],
+            [330, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

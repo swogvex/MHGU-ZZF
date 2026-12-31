@@ -1,0 +1,140 @@
+{
+  "weapon": 17,
+  "equipments": [
+    {
+      "id": 41529,
+      "rarity": 3,
+      "name": {
+        "default": "Kaktus Dreng",
+        "fre": "Kaktus Dreng",
+        "spa": "Kaktus Dreng",
+        "ger": "Kaktus Dreng",
+        "ita": "Kaktus Dreng",
+        "chT": "棘刺拐",
+        "chS": "棘刺拐"
+      },
+      "details": {
+        "default": "It screws itself into the shell. Do\nnot forget how to take it out.",
+        "fre": "Il se visse dans la carapace. Pensez\nà la façon de le retirer.",
+        "spa": "Se atornilla en el caparazón. Que no\nse te olvide cómo se saca.",
+        "ger": "Er bohrt sich in den Panzer. Vergiss\nnicht, wie man ihn löst.",
+        "ita": "Si avvita nel guscio. Non scordare\ncome si toglie.",
+        "chT": "旋入甲殼之中。\n別忘了怎麼拔出來。",
+        "chS": "旋入甲壳之中。\n别忘了怎么拔出来。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "archive": "arc\\frontier\\ora_tonfa",
+      "model": "weapon\\espinas\\wi473",
+      "offhand_model": "weapon\\espinas\\wi473_off",
+      "forge_recipe": {
+        "materials": [
+          [21053, 3],
+          [21054, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 5,
+          "element_value": 4,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21055, 4],
+              [21056, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 5,
+          "element_value": 5,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21060, 2],
+              [21056, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 10,
+          "element_value": 6,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21059, 3],
+              [21058, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 10,
+          "element_value": 7,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43528, 3],
+              [21057, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 10,
+          "element_value": 8,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43515, 4],
+              [43516, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 285,
+          "affinity": 15,
+          "element_value": 9,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43519, 2],
+              [43520, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 15,
+          "element_value": 10,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

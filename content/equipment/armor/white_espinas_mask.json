@@ -1,0 +1,142 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\espinas_41615_m",
+    "female": "arc\\frontier\\espinas_41615_f"
+  },
+  "equipments": [
+    {
+      "id": 41615,
+      "part": 0,
+      "sort_id": 41615,
+      "symbol_color": 0,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "White Espi Mask",
+        "fre": "Masque Espi blanc",
+        "spa": "Máscara Espi blanca",
+        "ger": "Weiße Espi-Maske",
+        "ita": "Maschera Espi bianca",
+        "chT": "棘龍面甲・白",
+        "chS": "棘龙面甲・白"
+      },
+      "details": {
+        "default": "A pale face that never blinks. Nobody\nwins a staring contest against it.",
+        "fre": "Un visage pâle qui ne cligne jamais.\nNul ne soutient son regard.",
+        "spa": "Una cara pálida que nunca parpadea.\nNadie le aguanta la mirada.",
+        "ger": "Ein bleiches Gesicht, das nie\nblinzelt. Keiner hält dem Blick stand.",
+        "ita": "Un volto pallido che non batte ciglio.\nNessuno regge il suo sguardo.",
+        "chT": "從不眨眼的蒼白面容。\n沒人能與它對視。",
+        "chS": "从不眨眼的苍白面容。\n没人能与它对视。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": true,
+      "resistances": [0, 0, 0, 0, 0],
+      "slots": 2,
+      "skills": [
+        [98, 5],
+        [189, 10],
+        [23, 10]
+      ],
+      "model": {
+        "male": "armor\\head\\m_41615",
+        "female": "armor\\head\\f_41615"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21875, 3],
+          [21874, 2],
+          [21873, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21875, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21874, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43531, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43533, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43536, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

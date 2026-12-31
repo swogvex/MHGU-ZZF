@@ -1,0 +1,318 @@
+{
+  "weapon": 2,
+  "equipments": [
+    {
+      "id": 11043,
+      "rarity": 3,
+      "name": {
+        "default": "Kaktus Hammer",
+        "fre": "Kaktus Hammer",
+        "spa": "Kaktus Hammer",
+        "ger": "Kaktus Hammer",
+        "ita": "Kaktus Hammer",
+        "chT": "棘刺錘",
+        "chS": "棘刺锤"
+      },
+      "details": {
+        "default": "A desert storm on a stick. It leaves\nthe ground flat and smoking.",
+        "fre": "Une tempête du désert au bout d'un\nmanche. Le sol en fume encore.",
+        "spa": "Una tormenta del desierto con mango.\nDeja el suelo liso y humeando.",
+        "ger": "Ein Wüstensturm am Stiel. Der Boden\nist danach flach und raucht.",
+        "ita": "Una tempesta del deserto col manico.\nLascia il suolo piatto e fumante.",
+        "chT": "裝上握柄的沙漠風暴。\n所過之處平坦而冒煙。",
+        "chS": "装上握柄的沙漠风暴。\n所过之处平坦而冒烟。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 8,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\ora_hammer",
+      "model": "weapon\\espinas\\we699",
+      "forge_recipe": {
+        "materials": [
+          [21053, 3],
+          [21054, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 10,
+          "element_value": 16,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21055, 4],
+              [21056, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 10,
+          "element_value": 19,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21059, 2],
+              [21056, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 20,
+          "element_value": 22,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21057, 3],
+              [21058, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 25,
+          "element_value": 24,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41519,
+      "rarity": 8,
+      "name": {
+        "default": "Kaktus Unwetter",
+        "fre": "Kaktus Unwetter",
+        "spa": "Kaktus Unwetter",
+        "ger": "Kaktus Unwetter",
+        "ita": "Kaktus Unwetter",
+        "chT": "棘刺錘【風暴】",
+        "chS": "棘刺锤【风暴】"
+      },
+      "details": {
+        "default": "A desert storm on a stick. It leaves\nthe ground flat and smoking.",
+        "fre": "Une tempête du désert au bout d'un\nmanche. Le sol en fume encore.",
+        "spa": "Una tormenta del desierto con mango.\nDeja el suelo liso y humeando.",
+        "ger": "Ein Wüstensturm am Stiel. Der Boden\nist danach flach und raucht.",
+        "ita": "Una tempesta del deserto col manico.\nLascia il suolo piatto e fumante.",
+        "chT": "裝上握柄的沙漠風暴。\n所過之處平坦而冒煙。",
+        "chS": "装上握柄的沙漠风暴。\n所过之处平坦而冒烟。"
+      },
+      "price": 20000,
+      "element": 1,
+      "sound_request": 8,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\ora_hammer",
+      "model": "weapon\\espinas\\we833",
+      "forge_recipe": {
+        "materials": [
+          [43519, 3],
+          [43521, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 250,
+          "affinity": 30,
+          "element_value": 30,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43523, 4],
+              [43524, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 275,
+          "affinity": 35,
+          "element_value": 32,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43527, 2],
+              [43520, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 300,
+          "affinity": 40,
+          "element_value": 35,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 11043,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43519, 3],
+            [21060, 3],
+            [330, 4]
+          ]
+        }
+      }
+    },
+    {
+      "id": 41528,
+      "rarity": 3,
+      "name": {
+        "default": "Cactus Ash",
+        "fre": "Cactus Ash",
+        "spa": "Cactus Ash",
+        "ger": "Cactus Ash",
+        "ita": "Cactus Ash",
+        "chT": "棘刺錘【灰燼】",
+        "chS": "棘刺锤【灰烬】"
+      },
+      "details": {
+        "default": "All that was left of the storm. The\nashes are still quite warm.",
+        "fre": "Tout ce qui reste de la tempête. Les\ncendres sont encore tièdes.",
+        "spa": "Es lo que quedó de la tormenta. La\nceniza todavía está caliente.",
+        "ger": "Alles, was vom Sturm übrig blieb. Die\nAsche ist noch recht warm.",
+        "ita": "Ciò che resta della tempesta. La\ncenere è ancora ben calda.",
+        "chT": "風暴所留下的一切。\n灰燼至今仍有餘溫。",
+        "chS": "风暴所留下的一切。\n灰烬至今仍有余温。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 8,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\ora_ash",
+      "model": "weapon\\espinas\\wg285",
+      "forge_recipe": {
+        "materials": [
+          [21054, 3],
+          [21055, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 135,
+          "affinity": 0,
+          "element_value": 15,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21056, 4],
+              [21053, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 150,
+          "affinity": 0,
+          "element_value": 18,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21059, 2],
+              [21053, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 0,
+          "element_value": 21,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21057, 3],
+              [21058, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 210,
+          "affinity": 0,
+          "element_value": 24,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43529, 3],
+              [21060, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 275,
+          "affinity": 0,
+          "element_value": 29,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43516, 4],
+              [43517, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "affinity": 0,
+          "element_value": 31,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43521, 2],
+              [43520, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 330,
+          "affinity": 0,
+          "element_value": 34,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

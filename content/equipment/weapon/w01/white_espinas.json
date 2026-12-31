@@ -1,0 +1,184 @@
+{
+  "weapon": 1,
+  "equipments": [
+    {
+      "id": 14085,
+      "rarity": 3,
+      "name": {
+        "default": "Perle Messer",
+        "fre": "Perle Messer",
+        "spa": "Perle Messer",
+        "ger": "Perle Messer",
+        "ita": "Perle Messer",
+        "chT": "珍珠劍",
+        "chS": "珍珠剑"
+      },
+      "details": {
+        "default": "Polished until it shines like a jewel.\nJewels do not usually bite.",
+        "fre": "Polie jusqu'à briller. Un bijou\nne mord pas, d'habitude.",
+        "spa": "Pulida hasta brillar como una joya.\nLas joyas no suelen morder.",
+        "ger": "Poliert, bis sie wie Schmuck glänzt.\nSchmuck beißt sonst nicht.",
+        "ita": "Lucidata fino a brillare. Di solito i\ngioielli non mordono.",
+        "chT": "打磨得如珠寶般閃亮。\n只是珠寶通常不會咬人。",
+        "chS": "打磨得如珠宝般闪亮。\n只是珠宝通常不会咬人。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 16,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\wei_sns",
+      "model": "weapon\\espinas\\wf224",
+      "offhand_model": "weapon\\espinas\\wf224_off",
+      "forge_recipe": {
+        "materials": [
+          [21868, 3],
+          [21869, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 135,
+          "affinity": 0,
+          "element_value": 19,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21870, 4],
+              [21871, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 150,
+          "affinity": 0,
+          "element_value": 22,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21875, 2],
+              [21871, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 0,
+          "element_value": 26,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21874, 3],
+              [21873, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 210,
+          "affinity": 0,
+          "element_value": 29,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41530,
+      "rarity": 8,
+      "name": {
+        "default": "Perle Gedeihen",
+        "fre": "Perle Gedeihen",
+        "spa": "Perle Gedeihen",
+        "ger": "Perle Gedeihen",
+        "ita": "Perle Gedeihen",
+        "chT": "珍珠劍【繁盛】",
+        "chS": "珍珠剑【繁盛】"
+      },
+      "details": {
+        "default": "Polished until it shines like a jewel.\nJewels do not usually bite.",
+        "fre": "Polie jusqu'à briller. Un bijou\nne mord pas, d'habitude.",
+        "spa": "Pulida hasta brillar como una joya.\nLas joyas no suelen morder.",
+        "ger": "Poliert, bis sie wie Schmuck glänzt.\nSchmuck beißt sonst nicht.",
+        "ita": "Lucidata fino a brillare. Di solito i\ngioielli non mordono.",
+        "chT": "打磨得如珠寶般閃亮。\n只是珠寶通常不會咬人。",
+        "chS": "打磨得如珠宝般闪亮。\n只是珠宝通常不会咬人。"
+      },
+      "price": 20000,
+      "element": 1,
+      "sound_request": 16,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\wei_sns",
+      "model": "weapon\\espinas\\wf269",
+      "offhand_model": "weapon\\espinas\\wf269_off",
+      "forge_recipe": {
+        "materials": [
+          [43531, 3],
+          [43532, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 275,
+          "affinity": 0,
+          "element_value": 36,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43534, 4],
+              [43535, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "affinity": 0,
+          "element_value": 39,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43539, 2],
+              [43536, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 330,
+          "affinity": 0,
+          "element_value": 42,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 14085,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43531, 3],
+            [21872, 3],
+            [330, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "weapon": 0,
+  "equipments": [
+    {
+      "id": 14091,
+      "rarity": 3,
+      "name": {
+        "default": "Perle Brett",
+        "fre": "Perle Brett",
+        "spa": "Perle Brett",
+        "ger": "Perle Brett",
+        "ita": "Perle Brett",
+        "chT": "珍珠大劍",
+        "chS": "珍珠大剑"
+      },
+      "details": {
+        "default": "White as a pearl and longer than its\nshadow. The sea never made this one.",
+        "fre": "Blanche comme une perle, plus longue\nque son ombre. Pas de mer ici.",
+        "spa": "Blanca como una perla y más larga que\nsu sombra. Esta no la hizo el mar.",
+        "ger": "Weiß wie eine Perle, länger als ihr\nSchatten. Kein Meer schuf sie.",
+        "ita": "Bianca come una perla, più lunga della\nsua ombra. Non è opera del mare.",
+        "chT": "潔白如珍珠，比影子還長。\n但它並非大海所造。",
+        "chS": "洁白如珍珠，比影子还长。\n但它并非大海所造。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 13,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\wei_gs",
+      "model": "weapon\\espinas\\wf226",
+      "forge_recipe": {
+        "materials": [
+          [21870, 3],
+          [21871, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 135,
+          "affinity": 0,
+          "element_value": 28,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21868, 4],
+              [21869, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 150,
+          "affinity": 0,
+          "element_value": 33,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21872, 2],
+              [21869, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 0,
+          "element_value": 38,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21875, 3],
+              [21873, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 210,
+          "affinity": 0,
+          "element_value": 43,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41532,
+      "rarity": 8,
+      "name": {
+        "default": "Perle Kraft",
+        "fre": "Perle Kraft",
+        "spa": "Perle Kraft",
+        "ger": "Perle Kraft",
+        "ita": "Perle Kraft",
+        "chT": "珍珠大劍【技藝】",
+        "chS": "珍珠大剑【技艺】"
+      },
+      "details": {
+        "default": "White as a pearl and longer than its\nshadow. The sea never made this one.",
+        "fre": "Blanche comme une perle, plus longue\nque son ombre. Pas de mer ici.",
+        "spa": "Blanca como una perla y más larga que\nsu sombra. Esta no la hizo el mar.",
+        "ger": "Weiß wie eine Perle, länger als ihr\nSchatten. Kein Meer schuf sie.",
+        "ita": "Bianca come una perla, più lunga della\nsua ombra. Non è opera del mare.",
+        "chT": "潔白如珍珠，比影子還長。\n但它並非大海所造。",
+        "chS": "洁白如珍珠，比影子还长。\n但它并非大海所造。"
+      },
+      "price": 20000,
+      "element": 1,
+      "sound_request": 13,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\wei_gs",
+      "model": "weapon\\espinas\\wf271",
+      "forge_recipe": {
+        "materials": [
+          [43533, 3],
+          [43534, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 275,
+          "affinity": 0,
+          "element_value": 53,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43537, 4],
+              [43538, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "affinity": 0,
+          "element_value": 57,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43541, 2],
+              [43536, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 330,
+          "affinity": 0,
+          "element_value": 62,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 14091,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43533, 3],
+            [21874, 3],
+            [330, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

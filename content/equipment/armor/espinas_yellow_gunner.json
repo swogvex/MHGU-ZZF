@@ -1,0 +1,688 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\espinas_10408_m",
+    "female": "arc\\frontier\\espinas_10408_f"
+  },
+  "equipments": [
+    {
+      "id": 10408,
+      "part": 0,
+      "sort_id": 10408,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espi Yellow Cap",
+        "fre": "Calot Espi jaune",
+        "spa": "Gorro Espi amarillo",
+        "ger": "Espi-Gelb-Kappe",
+        "ita": "Cappello Espi giallo",
+        "chT": "棘龍黃帽",
+        "chS": "棘龙黄帽"
+      },
+      "details": {
+        "default": "Dyed so your friends can find you. The\nprey finds you too.",
+        "fre": "Teinte pour que vos amis vous voient.\nLa proie aussi vous voit.",
+        "spa": "Teñida para que te vean tus amigos.\nLa presa también te ve.",
+        "ger": "Gefärbt, damit Freunde dich finden.\nDie Beute findet dich auch.",
+        "ita": "Tinta perché gli amici ti trovino. Ti\ntrova anche la preda.",
+        "chT": "染了色，好讓同伴找到你。\n獵物也找得到你。",
+        "chS": "染了色，好让同伴找到你。\n猎物也找得到你。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [3, 1, 4, 0, 0],
+      "slots": 1,
+      "skills": [
+        [70, 4],
+        [1, 4],
+        [45, 3],
+        [49, 5],
+        [18, 5]
+      ],
+      "model": {
+        "male": "armor\\head\\m_10408",
+        "female": "armor\\head\\f_10408"
+      },
+      "chain": {
+        "female": "armor\\head\\f_10408"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21050, 3],
+          [23720, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21052, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21050, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43502, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43504, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 10408,
+      "part": 1,
+      "sort_id": 10408,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espi Yellow Vest",
+        "fre": "Tunique Espi jaune",
+        "spa": "Chaleco Espi amarillo",
+        "ger": "Espi-Gelb-Weste",
+        "ita": "Pettorina Espi giallo",
+        "chT": "棘龍黃輕甲",
+        "chS": "棘龙黄轻甲"
+      },
+      "details": {
+        "default": "Dyed so your friends can find you. The\nprey finds you too.",
+        "fre": "Teinte pour que vos amis vous voient.\nLa proie aussi vous voit.",
+        "spa": "Teñida para que te vean tus amigos.\nLa presa también te ve.",
+        "ger": "Gefärbt, damit Freunde dich finden.\nDie Beute findet dich auch.",
+        "ita": "Tinta perché gli amici ti trovino. Ti\ntrova anche la preda.",
+        "chT": "染了色，好讓同伴找到你。\n獵物也找得到你。",
+        "chS": "染了色，好让同伴找到你。\n猎物也找得到你。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [3, 1, 4, 0, 0],
+      "slots": 1,
+      "skills": [
+        [70, 4],
+        [1, 4],
+        [45, 3],
+        [5, 5],
+        [78, 5]
+      ],
+      "model": {
+        "male": "armor\\body\\m_10408",
+        "female": "armor\\body\\f_10408"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21052, 3],
+          [21050, 2],
+          [21051, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21052, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21050, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43502, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43504, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 10408,
+      "part": 2,
+      "sort_id": 10408,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espi Yellow Guard",
+        "fre": "Gardes Espi jaune",
+        "spa": "Guardabr. Espi amarillo",
+        "ger": "Espi-Gelb-Armschutz",
+        "ita": "Protezioni Espi giallo",
+        "chT": "棘龍黃手甲",
+        "chS": "棘龙黄手甲"
+      },
+      "details": {
+        "default": "Dyed so your friends can find you. The\nprey finds you too.",
+        "fre": "Teinte pour que vos amis vous voient.\nLa proie aussi vous voit.",
+        "spa": "Teñida para que te vean tus amigos.\nLa presa también te ve.",
+        "ger": "Gefärbt, damit Freunde dich finden.\nDie Beute findet dich auch.",
+        "ita": "Tinta perché gli amici ti trovino. Ti\ntrova anche la preda.",
+        "chT": "染了色，好讓同伴找到你。\n獵物也找得到你。",
+        "chS": "染了色，好让同伴找到你。\n猎物也找得到你。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [3, 1, 4, 0, 0],
+      "slots": 1,
+      "skills": [
+        [70, 4],
+        [1, 4],
+        [45, 3],
+        [5, 5],
+        [46, 5]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_10408",
+        "female": "armor\\arm\\f_10408"
+      },
+      "forge_recipe": {
+        "materials": [
+          [23720, 3],
+          [21052, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21052, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21050, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43502, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43504, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 10408,
+      "part": 3,
+      "sort_id": 10408,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espi Yellow Coat",
+        "fre": "Taille Espi jaune",
+        "spa": "Cota Espi amarillo",
+        "ger": "Espi-Gelb-Waffenrock",
+        "ita": "Fiancale Espi giallo",
+        "chT": "棘龍黃護腰",
+        "chS": "棘龙黄护腰"
+      },
+      "details": {
+        "default": "Dyed so your friends can find you. The\nprey finds you too.",
+        "fre": "Teinte pour que vos amis vous voient.\nLa proie aussi vous voit.",
+        "spa": "Teñida para que te vean tus amigos.\nLa presa también te ve.",
+        "ger": "Gefärbt, damit Freunde dich finden.\nDie Beute findet dich auch.",
+        "ita": "Tinta perché gli amici ti trovino. Ti\ntrova anche la preda.",
+        "chT": "染了色，好讓同伴找到你。\n獵物也找得到你。",
+        "chS": "染了色，好让同伴找到你。\n猎物也找得到你。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [3, 1, 4, 0, 0],
+      "slots": 1,
+      "skills": [
+        [70, 4],
+        [1, 4],
+        [45, 3],
+        [5, 5],
+        [119, 5]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_10408",
+        "female": "armor\\wst\\f_10408"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21050, 3],
+          [23720, 2],
+          [21051, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21052, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21050, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43502, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43504, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 10408,
+      "part": 4,
+      "sort_id": 10408,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espi Yellow Leggings",
+        "fre": "Cuissard Espi jaune",
+        "spa": "Calzas Espi amarillo",
+        "ger": "Espi-Gelb-Gamaschen",
+        "ita": "Gambali Espi giallo",
+        "chT": "棘龍黃脛甲",
+        "chS": "棘龙黄胫甲"
+      },
+      "details": {
+        "default": "Dyed so your friends can find you. The\nprey finds you too.",
+        "fre": "Teinte pour que vos amis vous voient.\nLa proie aussi vous voit.",
+        "spa": "Teñida para que te vean tus amigos.\nLa presa también te ve.",
+        "ger": "Gefärbt, damit Freunde dich finden.\nDie Beute findet dich auch.",
+        "ita": "Tinta perché gli amici ti trovino. Ti\ntrova anche la preda.",
+        "chT": "染了色，好讓同伴找到你。\n獵物也找得到你。",
+        "chS": "染了色，好让同伴找到你。\n猎物也找得到你。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [3, 1, 4, 0, 0],
+      "slots": 1,
+      "skills": [
+        [70, 4],
+        [1, 4],
+        [45, 3],
+        [49, 5],
+        [47, 5]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_10408",
+        "female": "armor\\leg\\f_10408"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21052, 3],
+          [21050, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21052, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21050, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43502, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43504, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "weapon": 9,
+  "equipments": [
+    {
+      "id": 14106,
+      "rarity": 3,
+      "name": {
+        "default": "Perle Kanone",
+        "fre": "Perle Kanone",
+        "spa": "Perle Kanone",
+        "ger": "Perle Kanone",
+        "ita": "Perle Kanone",
+        "chT": "珍珠銃槍",
+        "chS": "珍珠铳枪"
+      },
+      "details": {
+        "default": "It keeps a small sun in the barrel.\nThe pearl on top is just for show.",
+        "fre": "Un petit soleil dort dans le canon.\nLa perle n'est que décor.",
+        "spa": "Guarda un pequeño sol en el cañón.\nLa perla es solo un adorno.",
+        "ger": "Im Rohr steckt eine kleine Sonne. Die\nPerle dient nur zur Zierde.",
+        "ita": "Ha un piccolo sole nella canna. La\nperla è solo per bellezza.",
+        "chT": "砲管裡藏著小小的太陽。\n珍珠只是裝飾。",
+        "chS": "炮管里藏着小小的太阳。\n珍珠只是装饰。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 136,
+      "sound_material": 0,
+      "shoot_type": 0,
+      "archive": "arc\\frontier\\wei_gl",
+      "model": "weapon\\espinas\\wf229",
+      "offhand_model": "weapon\\espinas\\wf229_off",
+      "forge_recipe": {
+        "materials": [
+          [21871, 3],
+          [21868, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 130,
+          "affinity": 0,
+          "element_value": 15,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "shoot_level": 1,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21869, 4],
+              [21870, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 145,
+          "affinity": 0,
+          "element_value": 18,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "shoot_level": 1,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21874, 2],
+              [21870, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 185,
+          "affinity": 0,
+          "element_value": 21,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "shoot_level": 2,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21872, 3],
+              [21873, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 205,
+          "affinity": 0,
+          "element_value": 24,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "shoot_level": 2,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41537,
+      "rarity": 8,
+      "name": {
+        "default": "Perle Herrlich",
+        "fre": "Perle Herrlich",
+        "spa": "Perle Herrlich",
+        "ger": "Perle Herrlich",
+        "ita": "Perle Herrlich",
+        "chT": "珍珠銃槍【壯麗】",
+        "chS": "珍珠铳枪【壮丽】"
+      },
+      "details": {
+        "default": "It keeps a small sun in the barrel.\nThe pearl on top is just for show.",
+        "fre": "Un petit soleil dort dans le canon.\nLa perle n'est que décor.",
+        "spa": "Guarda un pequeño sol en el cañón.\nLa perla es solo un adorno.",
+        "ger": "Im Rohr steckt eine kleine Sonne. Die\nPerle dient nur zur Zierde.",
+        "ita": "Ha un piccolo sole nella canna. La\nperla è solo per bellezza.",
+        "chT": "砲管裡藏著小小的太陽。\n珍珠只是裝飾。",
+        "chS": "炮管里藏着小小的太阳。\n珍珠只是装饰。"
+      },
+      "price": 20000,
+      "element": 1,
+      "sound_request": 136,
+      "sound_material": 0,
+      "shoot_type": 0,
+      "archive": "arc\\frontier\\wei_gl",
+      "model": "weapon\\espinas\\wf274",
+      "offhand_model": "weapon\\espinas\\wf274_off",
+      "forge_recipe": {
+        "materials": [
+          [43539, 3],
+          [43540, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 265,
+          "affinity": 0,
+          "element_value": 29,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "shoot_level": 3,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43542, 4],
+              [43543, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 295,
+          "affinity": 0,
+          "element_value": 31,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "shoot_level": 3,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43531, 2],
+              [43536, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 320,
+          "affinity": 0,
+          "element_value": 34,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "shoot_level": 4,
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 14106,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43539, 3],
+            [21875, 3],
+            [330, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

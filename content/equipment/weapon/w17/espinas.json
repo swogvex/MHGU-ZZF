@@ -1,0 +1,140 @@
+{
+  "weapon": 17,
+  "equipments": [
+    {
+      "id": 41513,
+      "rarity": 3,
+      "name": {
+        "default": "Rosen Dreusa",
+        "fre": "Rosen Dreusa",
+        "spa": "Rosen Dreusa",
+        "ger": "Rosen Dreusa",
+        "ita": "Rosen Dreusa",
+        "chT": "薔薇拐",
+        "chS": "蔷薇拐"
+      },
+      "details": {
+        "default": "A stump with a surprise inside. It\nknocks before it comes in.",
+        "fre": "Une souche à surprise. Elle frappe\navant d'entrer.",
+        "spa": "Un tocón con sorpresa dentro. Llama a\nla puerta antes de entrar.",
+        "ger": "Ein Baumstumpf mit Überraschung. Er\nklopft an, bevor er eintritt.",
+        "ita": "Un ceppo con sorpresa. Bussa prima di\nentrare.",
+        "chT": "暗藏驚喜的樹樁。\n進門之前會先敲門。",
+        "chS": "暗藏惊喜的树桩。\n进门之前会先敲门。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 6,
+      "archive": "arc\\frontier\\esp_tonfa",
+      "model": "weapon\\espinas\\wh667",
+      "offhand_model": "weapon\\espinas\\wh667_off",
+      "forge_recipe": {
+        "materials": [
+          [21047, 3],
+          [21048, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 135,
+          "affinity": 0,
+          "element_value": 4,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21049, 4],
+              [21046, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 150,
+          "affinity": 0,
+          "element_value": 5,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21052, 2],
+              [21046, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 0,
+          "element_value": 6,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21050, 3],
+              [21051, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 210,
+          "affinity": 0,
+          "element_value": 7,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43501, 3],
+              [23720, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 275,
+          "affinity": 0,
+          "element_value": 8,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43504, 4],
+              [43505, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "affinity": 0,
+          "element_value": 9,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43509, 2],
+              [43506, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 330,
+          "affinity": 0,
+          "element_value": 10,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}
