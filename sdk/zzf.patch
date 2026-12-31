@@ -6793,10 +6793,10 @@ index 0000000..b47a385
 +}
 diff --git a/plugins/mhgu-sdk-runtime/src/monster/entrance.rs b/plugins/mhgu-sdk-runtime/src/monster/entrance.rs
 new file mode 100644
-index 0000000..a43d27b
+index 0000000..b11694d
 --- /dev/null
 +++ b/plugins/mhgu-sdk-runtime/src/monster/entrance.rs
-@@ -0,0 +1,379 @@
+@@ -0,0 +1,391 @@
 +//! What these monsters do in Frontier when they discover a hunter: turn to them and play one
 +//! animation, before the first attack. Their plugins choose that attack in the same frame in
 +//! which they see the hunter, so it is swapped here for the turn, and what follows it for the
@@ -6843,7 +6843,9 @@ index 0000000..a43d27b
 +    None,
 +    /// The plugin turns him and roars. Until then it only stands, although GU says that the
 +    /// battle has begun as soon as he sees a hunter, from much farther.
-+    Whole { stands: u16, roar: u16 },
++    /// The plugin begins when a hunter is this near, or at the first hit, and stands a moment
++    /// before each of its actions: a noise must not cut those.
++    Whole { stands: u16, near: f32 },
 +}
 +
 +const VOLJANG: Way = Way {
@@ -6878,7 +6880,7 @@ index 0000000..a43d27b
 +    entrance: None, // his plugin's is Frontier's
 +    turn: Turn::Whole {
 +        stands: 1,
-+        roar: 96,
++        near: 2500.,
 +    },
 +    urgent: 255..=255,
 +    calm: &calm::ELZELION,
@@ -6973,7 +6975,11 @@ index 0000000..a43d27b
 +        }
 +        let motion = ctx.character().packed_motion();
 +        let (fighting, busy) = match way.turn {
-+            Turn::Whole { stands, roar } => (self.fighting || motion == roar, motion != stands),
++            Turn::Whole { stands, near } => {
++                let (health, full) = ctx.health();
++                let begun = health < full || hunter_within(ctx, near);
++                (self.fighting || begun, motion != stands)
++            }
 +            _ => (ctx.in_battle(), false),
 +        };
 +        if !fighting {
@@ -7145,6 +7151,12 @@ index 0000000..a43d27b
 +    pub fn turns_first(&self) -> bool {
 +        !matches!(self.turn, Turn::None)
 +    }
++}
++
++fn hunter_within(ctx: &MonsterContext<'_>, near: f32) -> bool {
++    let [x, _, z] = ctx.simulation_position();
++    let mut hunters = ctx.hunters_in_area().into_iter().flatten();
++    hunters.any(|at| Bearing::between_xz((x, z), (at[0], at[2])).distance < near)
 +}
 +
 +fn bearing(ctx: &MonsterContext<'_>) -> Option<Angle> {
