@@ -420,7 +420,7 @@ Puedes romperle la cabeza, las alas, el lomo y el cuerpo, y cortarle la cola.
 | Espinas (cuerpo a cuerpo y a distancia) | Alto, y hasta G | Más fuerza con poca salud cuerpo a cuerpo, afinidad y recarga a distancia, y sin veneno |
 | Espi rojo, azul y amarillo (cuerpo a cuerpo y a distancia) | Alto, y hasta G | El mismo conjunto con la tela de otro color |
 | Espinas G (cuerpo a cuerpo y a distancia) | G | Ataque y artillería, con guardia o pulso firme |
-| Máscara Espi verde | Alto, y hasta G | Protección contra el Fuego y los estados, en una sola pieza |
+| Máscara Espi verde | Alto, y hasta G | Protección contra los estados en una sola pieza, y algo contra el Fuego |
 
 ## Espinas naranja
 
@@ -470,7 +470,7 @@ Puedes romperle la cabeza, las alas, el lomo y el cuerpo, y cortarle la cola.
 |---|---|---|
 | Espinas U (cuerpo a cuerpo y a distancia) | Alto, y hasta G | Fuerza con poca salud o afinidad, y sin veneno; débil al sueño |
 | Espinas B G (cuerpo a cuerpo y a distancia) | G | Afinidad, con pulso firme a distancia |
-| Máscara Espi naranja | Alto, y hasta G | Protección contra el Hielo, el frío y los estados, en una sola pieza |
+| Máscara Espi naranja | Alto, y hasta G | Protección contra los estados en una sola pieza, y algo contra el Hielo |
 
 ## Espinas blanco
 
@@ -519,4 +519,4 @@ Puedes romperle la cabeza, las alas, el lomo y el cuerpo, y cortarle la cola.
 |---|---|---|
 | Weiss (cuerpo a cuerpo y a distancia) | Alto, y hasta G | Protección contra plagas y recuperación, o más munición cargada; cada una con una habilidad mala |
 | Weiss G (cuerpo a cuerpo y a distancia) | G | Poder cuando te hieren o te cansas, y daño crítico |
-| Máscara Espi blanca | Alto, y hasta G | Protección contra el Rayo y los estados, en una sola pieza |
+| Máscara Espi blanca | Alto, y hasta G | Protección contra los estados en una sola pieza, y algo contra el Rayo |

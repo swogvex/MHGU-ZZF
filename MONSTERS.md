@@ -420,7 +420,7 @@ You can break its head, wings, back and body, and cut its tail.
 | Espinas (Blademaster and Gunner) | High, and up to G | More strength when your health is low for Blademasters, affinity and reload for Gunners, and no poison |
 | Espi Red, Blue and Yellow (Blademaster and Gunner) | High, and up to G | The same set with cloth of another colour |
 | Espinas G (Blademaster and Gunner) | G | Attack and artillery, with guard or a steady aim |
-| Green Espi Mask | High, and up to G | Protection from Fire and from ailments, on one piece |
+| Green Espi Mask | High, and up to G | Protection from ailments on one piece, and some from Fire |
 
 ## Orange Espinas
 
@@ -470,7 +470,7 @@ You can break its head, wings, back and body, and cut its tail.
 |---|---|---|
 | Espinas U (Blademaster and Gunner) | High, and up to G | Strength with low health or affinity, and no poison; weak to sleep |
 | Espinas B G (Blademaster and Gunner) | G | Affinity, with a steady aim for Gunners |
-| Orange Espi Mask | High, and up to G | Protection from Ice, cold and ailments, on one piece |
+| Orange Espi Mask | High, and up to G | Protection from ailments on one piece, and some from Ice |
 
 ## White Espinas
 
@@ -519,4 +519,4 @@ You can break its head, wings, back and body, and cut its tail.
 |---|---|---|
 | Weiss (Blademaster and Gunner) | High, and up to G | Protection from blights and faster recovery, or more shots loaded; each has one bad skill |
 | Weiss G (Blademaster and Gunner) | G | Power when you are hit or tired, and critical damage |
-| White Espi Mask | High, and up to G | Protection from Thunder and ailments, on one piece |
+| White Espi Mask | High, and up to G | Protection from ailments on one piece, and some from Thunder |

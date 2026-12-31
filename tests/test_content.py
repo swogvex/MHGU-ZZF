@@ -431,6 +431,8 @@ def test_espinas_armour_has_whole_sets_of_its_ranks() -> None:
         g_rank = "_g_" in path.stem
         monster = next(x for x in ("orange_espinas", "white_espinas", "espinas") if x in path.stem)
         numbers.append(parts[0]["id"])
+        points = sum(n for part in parts for _, n in part["skills"] if n > 0)
+        assert (15 if mask else 30) <= points <= (15 if mask else 45), path.name
         assert [part["part"] for part in parts] == list(range(1 if mask else 5))
         for part in parts:
             assert part["id"] == numbers[-1]
