@@ -276,7 +276,7 @@ source = "[DE] notes/items-append.md: rItemData holds 2991 records (2977..2990 D
 space = "sdk_item"
 by = "mhgu-mods"
 range = [20000, 39999]
-source = "mhgu-mods bb7437a, docs/content-ids.md: 20000 + Frontier's item ID; Voljang 31714 and 33346-33359 (content/item/voljang.json); Doragyurosu 22954-22963, 25423, 26114, 32816 and 32820 (content/item/doragyurosu.json); Varusaburosu 31183-31194 (content/item/varusaburosu.json); the 0.8.0 pack's own Inagami 29585 and 29630-29642, Hyujikiki 29650-29659, Toa Tesukatora 29660-29667 and Frontier's 32826-32832, Keoaruboru 29680-29687"
+source = "mhgu-mods bb7437a, docs/content-ids.md: 20000 + Frontier's item ID; Voljang 31714 and 33346-33359 (content/item/voljang.json); Doragyurosu 22954-22963, 25423, 26114, 32816 and 32820 (content/item/doragyurosu.json); Varusaburosu 31183-31194 (content/item/varusaburosu.json); the 0.8.0 pack's own Inagami 29585 and 29630-29642, Hyujikiki 29650-29659, Toa Tesukatora 29660-29667 and Frontier's 32826-32832, Keoaruboru 29680-29687; Espinas 21046-21052 and 23720, Orange Espinas 21053-21060, White Espinas 21868-21875"
 
 [[taken]]
 space = "sdk_item"
@@ -288,7 +288,7 @@ source = "mhgu-mods bb7437a, docs/content-ids.md: 40000 + MH4U's item ID; ZZF us
 space = "sdk_quest"
 by = "mhgu-mods"
 range = [11000000, 11999999]
-source = "mhgu-mods bb7437a, docs/content-ids.md: its Frontier quests; Howling Zinogre 11000001-11000003, Doragyurosu 11000007-11000009, Voljang 11000010-11000012 and Varusaburosu 11000013-11000015, ZZF uses all but 11000010; ZZF's own 11020011, 11020013, 11020016 and 11020017, outside the numbers MHGU Recomp counts as village quests (content/quest/voljang.json); Inagami, Hyujikiki, Toa Tesukatora and Keoaruboru 11021101, 11021102, 11021736, 11023318, 11025485, 11025884 and 11026043 as their pack has them, and ZZF's own 11020018-11020024 (owner D151 2026-12-30)"
+source = "mhgu-mods bb7437a, docs/content-ids.md: its Frontier quests; Howling Zinogre 11000001-11000003, Doragyurosu 11000007-11000009, Voljang 11000010-11000012 and Varusaburosu 11000013-11000015, ZZF uses all but 11000010; ZZF's own 11020011, 11020013, 11020016 and 11020017, outside the numbers MHGU Recomp counts as village quests (content/quest/voljang.json); Inagami, Hyujikiki, Toa Tesukatora and Keoaruboru 11021101, 11021102, 11021736, 11023318, 11025485, 11025884 and 11026043 as their pack has them, and ZZF's own 11020018-11020024 (owner D151 2026-12-30); the three Espinas, ZZF's own 11020025-11020036 (owner D164 2026-12-30), made from their pack's 41500001-41500006"
 
 [[taken]]
 space = "sdk_weapon"
@@ -856,6 +856,13 @@ space = "ui_icon"
 name = "ZZF bench test icon"
 range = [197, 197]
 source = "owner S3.4 2026-12-22: past the game's 196 cells; ZZF's own atlas has 49 (plugin/src/icons.c)"
+released = false
+
+[[zzf]]
+space = "sdk_item"
+name = "ZZF Espinas G Rank materials"
+range = [43501, 43545]
+source = "owner 2026-12-31: the numbers of the pack ZZF makes their quests from; Espinas 43501-43514, Orange 43515-43530, White 43531-43545 (content/item/)"
 released = false
 
 [[zzf]]

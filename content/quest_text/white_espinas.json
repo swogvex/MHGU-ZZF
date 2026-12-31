@@ -1,0 +1,178 @@
+{
+  "11020033": {
+    "eng": {
+      "title": "White Wreathed in Flame",
+      "client": "Snowless Painter",
+      "objective": "Hunt a White Espinas",
+      "description": "I saw white at the top of the forest\nand went up to paint the snow. It was a\nWhite Espinas, and it set my canvas on\nfire! Hunt it, please. And if a white\nscale falls off, keep it for me: I\nstill need the colour."
+    },
+    "fre": {
+      "title": "Le blanc dans la flamme",
+      "client": "Peintre sans neige",
+      "objective": "Chasser 1 Espinas blanc",
+      "description": "J'ai vu du blanc à la cime de la forêt\net je suis montée peindre la neige.\nC'était un Espinas blanc, et il a brûlé\nma toile ! Chassez-le. Et si une\nécaille blanche tombe, gardez-la-moi\npour la couleur."
+    },
+    "spa": {
+      "title": "El blanco entre llamas",
+      "client": "Pintora sin nieve",
+      "objective": "Caza un Espinas blanco",
+      "description": "Vi algo blanco en la Cima del bosque y\nsubí a pintar la nieve. Era un Espinas\nblanco, ¡y me quemó el lienzo! Cázalo,\npor favor. Y si se le cae una escama\nblanca, guárdamela: aún me falta ese\ncolor."
+    },
+    "ger": {
+      "title": "Weiß in Flammen",
+      "client": "Malerin ohne Schnee",
+      "objective": "Jage einen Weißen Espinas.",
+      "description": "Auf dem Waldgipfel sah ich Weiß und\nstieg hinauf, um Schnee zu malen. Es\nwar ein Weißer Espinas, und er\nverbrannte meine Leinwand! Jage ihn\nbitte. Fällt eine weiße Schuppe ab, heb\nsie mir auf."
+    },
+    "ita": {
+      "title": "Il bianco tra le fiamme",
+      "client": "Pittrice senza neve",
+      "objective": "Caccia un Espinas bianco",
+      "description": "Ho visto del bianco sulla Cima del\nbosco e sono salita a dipingere la\nneve. Era un Espinas bianco, e mi ha\nbruciato la tela! Caccialo. E se perde\nuna scaglia bianca, tienila per me: mi\nmanca il colore."
+    },
+    "chT": {
+      "title": "炎中之白",
+      "client": "找雪的畫家",
+      "objective": "狩獵1頭棘白龍",
+      "description": "我看到森林頂峰一片白，\n便上山去畫雪景。\n沒想到那是一頭棘白龍，\n還把我的畫布燒了！\n請你狩獵牠。\n要是有白鱗掉下來，\n請替我留著調顏料。"
+    },
+    "chS": {
+      "title": "炎中之白",
+      "client": "找雪的画家",
+      "objective": "狩猎1头棘白龙",
+      "description": "我看到森林顶峰一片白，\n便上山去画雪景。\n没想到那是一头棘白龙，\n还把我的画布烧了！\n请你狩猎它。\n要是有白鳞掉下来，\n请替我留着调颜料。"
+    }
+  },
+  "11020034": {
+    "eng": {
+      "title": "The White Flame Closes In",
+      "client": "Peak Shepherd",
+      "objective": "Hunt a White Espinas",
+      "description": "One of my sheep would not come home, so\nI pulled its ear. It was a White\nEspinas! Now there is fire all around\nthe peak and my flock is hiding under\nmy bed. Hunt it before I run out of\nblankets."
+    },
+    "fre": {
+      "title": "La flamme blanche",
+      "client": "Berger des cimes",
+      "objective": "Chasser 1 Espinas blanc",
+      "description": "Un de mes moutons refusait de rentrer,\nalors je lui ai tiré l'oreille. C'était\nun Espinas blanc ! Le feu entoure la\ncime et mon troupeau se cache sous mon\nlit. Chassez-le avant que je manque de\ncouvertures."
+    },
+    "spa": {
+      "title": "La llama blanca acecha",
+      "client": "Pastora de la cima",
+      "objective": "Caza un Espinas blanco",
+      "description": "Una de mis ovejas no quería volver a\ncasa y le tiré de la oreja. ¡Era un\nEspinas blanco! Ahora hay fuego por\ntoda la cima y el rebaño se esconde\nbajo mi cama. Cázalo antes de que me\nquede sin mantas."
+    },
+    "ger": {
+      "title": "Die weiße Flamme",
+      "client": "Hirte vom Gipfel",
+      "objective": "Jage einen Weißen Espinas.",
+      "description": "Eines meiner Schafe wollte nicht heim,\nda zog ich es am Ohr. Es war ein Weißer\nEspinas! Nun brennt es rund um den\nGipfel, und die Herde liegt unter\nmeinem Bett. Jage ihn, ehe mir die\nDecken ausgehen."
+    },
+    "ita": {
+      "title": "La fiamma bianca",
+      "client": "Pastore della cima",
+      "objective": "Caccia un Espinas bianco",
+      "description": "Una delle mie pecore non voleva tornare\ne le ho tirato l'orecchio. Era un\nEspinas bianco! Ora c'è fuoco su tutta\nla cima e il gregge è sotto il mio\nletto. Caccialo prima che finisca le\ncoperte."
+    },
+    "chT": {
+      "title": "圍襲的白炎",
+      "client": "頂峰的牧羊人",
+      "objective": "狩獵1頭棘白龍",
+      "description": "有隻羊怎麼都不肯回家，\n我就拉了拉牠的耳朵。\n結果那是一頭棘白龍！\n現在頂峰四周都是火，\n羊群全躲在我的床底下。\n趁棉被還夠用，\n快去狩獵牠！"
+    },
+    "chS": {
+      "title": "围袭的白炎",
+      "client": "顶峰的牧羊人",
+      "objective": "狩猎1头棘白龙",
+      "description": "有只羊怎么都不肯回家，\n我就拉了拉它的耳朵。\n结果那是一头棘白龙！\n现在顶峰四周都是火，\n羊群全躲在我的床底下。\n趁棉被还够用，\n快去狩猎它！"
+    }
+  },
+  "11020035": {
+    "eng": {
+      "title": "Swirling Venom Fire",
+      "client": "Hunter's Guild",
+      "objective": "Hunt a White Espinas",
+      "description": "White Espinas are so rare that many\nhunters take them for a legend. This\none is real: it swirls poison and flame\naround itself at the Great Forest Peak.\nWatch the ground as well as the sky,\nand bring it down."
+    },
+    "fre": {
+      "title": "Tourbillon de feu",
+      "client": "Guilde des chasseurs",
+      "objective": "Chasser 1 Espinas blanc",
+      "description": "L'Espinas blanc est si rare que\nbeaucoup le croient légendaire.\nCelui-ci est bien réel : poison et\nflammes tourbillonnent autour de lui à\nla Cime de la forêt. Surveillez le sol\nautant que le ciel."
+    },
+    "spa": {
+      "title": "Remolino de fuego y veneno",
+      "client": "Gremio de cazadores",
+      "objective": "Caza un Espinas blanco",
+      "description": "El Espinas blanco es tan raro que\nmuchos cazadores lo creen una leyenda.\nEste es muy real: en la Cima del bosque\nhace girar veneno y llamas a su\nalrededor. Vigila el suelo tanto como\nel cielo y derrótalo."
+    },
+    "ger": {
+      "title": "Wirbel aus Gift und Glut",
+      "client": "Jägergilde",
+      "objective": "Jage einen Weißen Espinas.",
+      "description": "Weiße Espinas sind so selten, dass\nviele sie für eine Legende halten.\nDieser ist echt: Auf dem Waldgipfel\nwirbeln Gift und Flammen um ihn. Achte\nauf den Boden wie auf den Himmel und\nbring ihn zu Fall."
+    },
+    "ita": {
+      "title": "Vortice di fuoco e veleno",
+      "client": "Gilda dei cacciatori",
+      "objective": "Caccia un Espinas bianco",
+      "description": "L'Espinas bianco è così raro che molti\nlo credono una leggenda. Questo è vero:\nsulla Cima del bosco fa vorticare\nveleno e fiamme intorno a sé. Tieni\nd'occhio la terra quanto il cielo e\nabbattilo."
+    },
+    "chT": {
+      "title": "毒炎繚繞的白龍",
+      "client": "獵人公會",
+      "objective": "狩獵1頭棘白龍",
+      "description": "棘白龍極為罕見，\n許多獵人以為只是傳說。\n但這一頭千真萬確，\n正在大森林頂峰\n捲起毒與火的漩渦。\n請同時留意天空與地面，\n將牠擊倒。"
+    },
+    "chS": {
+      "title": "毒炎缭绕的白龙",
+      "client": "猎人公会",
+      "objective": "狩猎1头棘白龙",
+      "description": "棘白龙极为罕见，\n许多猎人以为只是传说。\n但这一头千真万确，\n正在大森林顶峰\n卷起毒与火的漩涡。\n请同时留意天空与地面，\n将它击倒。"
+    }
+  },
+  "11020036": {
+    "eng": {
+      "title": "White Inferno, Dark Venom",
+      "client": "Hunter's Guild",
+      "objective": "Hunt a White Espinas",
+      "description": "The peak burns white by day and glows\npurple by night. A White Espinas of\nunheard-of strength has claimed it, and\nevery survey team came back\nempty-handed and singed. This is a task\nfor the very best. Come back alive."
+    },
+    "fre": {
+      "title": "Enfer blanc, noir venin",
+      "client": "Guilde des chasseurs",
+      "objective": "Chasser 1 Espinas blanc",
+      "description": "La cime brûle de blanc le jour et luit\nde violet la nuit. Un Espinas blanc\nd'une force inouïe s'en est emparé, et\ntoutes nos équipes sont rentrées\nroussies. Une tâche pour l'élite.\nRevenez en vie."
+    },
+    "spa": {
+      "title": "Infierno blanco y veneno",
+      "client": "Gremio de cazadores",
+      "objective": "Caza un Espinas blanco",
+      "description": "La cima arde de blanco por el día y\nbrilla de morado por la noche. La\ndomina un Espinas blanco de una fuerza\nnunca vista, y todos los equipos\nvolvieron chamuscados. Es tarea para\nlos mejores. Vuelve con vida."
+    },
+    "ger": {
+      "title": "Weißes Inferno, Gift",
+      "client": "Jägergilde",
+      "objective": "Jage einen Weißen Espinas.",
+      "description": "Der Gipfel brennt am Tag weiß und glüht\nnachts violett. Ein Weißer Espinas von\nunerhörter Kraft beherrscht ihn, und\nalle Spähtrupps kamen angesengt zurück.\nEine Aufgabe für die Besten. Komm\nlebend heim."
+    },
+    "ita": {
+      "title": "Inferno bianco e veleno",
+      "client": "Gilda dei cacciatori",
+      "objective": "Caccia un Espinas bianco",
+      "description": "La cima brucia di bianco di giorno e\nbrilla di viola di notte. La domina un\nEspinas bianco di forza inaudita, e\ntutte le squadre sono tornate\nbruciacchiate. È un compito per i\nmigliori. Torna vivo."
+    },
+    "chT": {
+      "title": "白之豪炎紫之毒",
+      "client": "獵人公會",
+      "objective": "狩獵1頭棘白龍",
+      "description": "頂峰白天燃著白焰，\n夜晚則泛起紫光。\n一頭前所未見的強大棘白龍\n佔據了那裡，\n調查隊全都焦頭爛額地回來。\n這是給頂尖獵人的任務，\n請務必活著回來。"
+    },
+    "chS": {
+      "title": "白之豪炎紫之毒",
+      "client": "猎人公会",
+      "objective": "狩猎1头棘白龙",
+      "description": "顶峰白天燃着白焰，\n夜晚则泛起紫光。\n一头前所未见的强大棘白龙\n占据了那里，\n调查队全都焦头烂额地回来。\n这是给顶尖猎人的任务，\n请务必活着回来。"
+    }
+  }
+}

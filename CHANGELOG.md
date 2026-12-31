@@ -15,6 +15,8 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 - **Waking Peak**, Keoaruboru's Accel Axe, of ZZF's own design: three hooves of burning rock under a pair of antlers, tied with the sacred rope, with the Fire element, from Low Rank to the end of G Rank. `MAKE-PLAYER-FILES.bat` makes it too.
 - **Hunter's Notes** for the four new monsters, in every language, with their size in centimetres and crowns (Keoaruboru's stays in %: its length is not known). The notices of Keoaruboru's siege are in every language too.
 - **Hyujikiki and Keoaruboru have their Frontier entrance:** when they discover you, they turn to you and play their own animation before the first attack.
+- **Three Espinas from Frontier**, the green, the orange and the white one, in 12 hunts of one monster each: Low Rank (Hub 3★), High Rank (Hub 7★) and G Rank (Pub G★3 and G★4) for each. They sleep until you wake them. In each rank its quests, carves and breaks give materials of that rank.
+- **Two maps for them:** the Great Forest and the Ancient Tower, each with all its areas, its camp, vines to climb and gathering points. The white one is on the Great Forest Peak.
 - **Before the fight**, Hyujikiki and Toa Tesukatora walk around, stop, look about and react to the noise you make, as in Frontier.
 
 ### Fixed

@@ -27,7 +27,7 @@ La 0.1.0 fue un primer paso dentro de otro mod. Ahora ZZF es un mod propio:
 |---|---|---|
 | **Necesita** | Definitive Edition y el Magnet Spike + Tonfa de 403JT | Ninguno de los dos: ZZF funciona sin ellos, nunca a su lado |
 | **Construido sobre** | Definitive Edition | [mhgu-mods](https://github.com/super-wzk/mhgu-mods), con cambios propios de ZZF |
-| **Añade** | Nada todavía, solo una línea en `log.txt` | Ocho monstruos, ocho mapas, tres tipos de arma, seis estilos, equipo y misiones |
+| **Añade** | Nada todavía, solo una línea en `log.txt` | Ocho monstruos, diez mapas, tres tipos de arma, seis estilos, equipo y misiones |
 | **Se instala** | A mano, tercero en el orden de carga | Con `INSTALL-ZZF.bat`, todo en una carpeta |
 | **Se actualiza** | A mano | Con `UPDATE-ZZF.bat` |
 
@@ -60,7 +60,7 @@ Frontier se abre junto al juego base y crece con él:
 
 - **Tres tipos de arma:** Magnet Spike, Tonfa y Accel Axe, cada uno con armas para forjar y mejorar hasta el rango G.
 - **Seis estilos Extreme:** gran espada, espadas dobles, espada larga, hacha espada, espada y escudo y lanza pistola.
-- **Ocho mapas de Frontier:** las Ruinas antiguas, las Ruinas del fuerte, la Cima del bosque, el Bosque de bambú, las Tierras altas y el Mar polar, con sus campamentos; la arena volcánica; y la Base de intercepción, un fuerte que se defiende con balistas, cañones y un matadragones.
+- **Diez mapas de Frontier:** las Ruinas antiguas, las Ruinas del fuerte, el Gran bosque, su Cima, la Torre antigua, el Bosque de bambú, las Tierras altas y el Mar polar, con sus campamentos; la arena volcánica; y la Base de intercepción, un fuerte que se defiende con balistas, cañones y un matadragones.
 - **Tres camaradas cuando cazas en solitario,** y también en las aldeas: el siguiente de tu lista se une a tus dos y gana experiencia como ellos. Con dos cazadores cada uno lleva uno, y con tres o cuatro no va ninguno, como en el juego.
 - **Beber en marcha:** con cualquier poción, zumo o droga puedes seguir andando o corriendo.
 - **Todos los idiomas de MHGU**, siempre el que tenga puesto el juego.

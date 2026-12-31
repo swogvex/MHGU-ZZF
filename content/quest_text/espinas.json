@@ -1,0 +1,178 @@
+{
+  "11020025": {
+    "eng": {
+      "title": "The Forest Lord Awakens",
+      "client": "Lost Herbalist",
+      "objective": "Hunt an Espinas",
+      "description": "I sat down on a mossy rock in the Great\nForest, and the rock was snoring! It is\nan Espinas. It does not mind anyone\nwhile it sleeps, but once it wakes up,\nit charges at everything. Hunt it so I\ncan get my basket back."
+    },
+    "fre": {
+      "title": "Le maître des bois",
+      "client": "Herboriste égarée",
+      "objective": "Chasser 1 Espinas",
+      "description": "Je me suis assise sur un rocher moussu\nde la Grande forêt, et le rocher\nronflait ! C'est un Espinas. Endormi,\nil ignore tout le monde, mais réveillé,\nil charge sur tout. Chassez-le, que je\nrécupère mon panier."
+    },
+    "spa": {
+      "title": "El amo del bosque",
+      "client": "Herbolaria perdida",
+      "objective": "Caza un Espinas",
+      "description": "Me senté en una roca con musgo del Gran\nbosque ¡y la roca roncaba! Es un\nEspinas. Dormido no hace caso a nadie,\npero cuando despierta embiste a todo lo\nque ve. Cázalo para que pueda recuperar\nmi cesta."
+    },
+    "ger": {
+      "title": "Der Herr des Waldes",
+      "client": "Verirrte Kräuterfrau",
+      "objective": "Jage einen Espinas.",
+      "description": "Im Großen Wald setzte ich mich auf\neinen Felsen voller Moos, und der\nFelsen schnarchte! Es ist ein Espinas.\nSchlafend stört ihn nichts, doch einmal\nwach, rammt er alles. Jage ihn, damit\nich meinen Korb holen kann."
+    },
+    "ita": {
+      "title": "Il signore del bosco",
+      "client": "Erborista smarrita",
+      "objective": "Caccia un Espinas",
+      "description": "Mi sono seduta su una roccia coperta di\nmuschio nella Grande foresta, e la\nroccia russava! È un Espinas. Finché\ndorme ignora tutti, ma da sveglio\ncarica ogni cosa. Caccialo, così\nriprendo il mio cesto."
+    },
+    "chT": {
+      "title": "樹海之主甦醒",
+      "client": "迷路的採藥人",
+      "objective": "狩獵1頭棘龍",
+      "description": "我在大森林的苔石上坐下，\n沒想到石頭竟然在打呼！\n原來那是一頭棘龍。\n牠睡著時對誰都毫不在意，\n一旦醒來卻見什麼撞什麼。\n請狩獵牠，讓我取回籃子。"
+    },
+    "chS": {
+      "title": "树海之主苏醒",
+      "client": "迷路的采药人",
+      "objective": "狩猎1头棘龙",
+      "description": "我在大森林的苔石上坐下，\n没想到石头竟然在打呼！\n原来那是一头棘龙。\n它睡着时对谁都毫不在意，\n一旦醒来却见什么撞什么。\n请狩猎它，让我取回篮子。"
+    }
+  },
+  "11020026": {
+    "eng": {
+      "title": "Venom in the Deep Green",
+      "client": "Eager Mountaineer",
+      "objective": "Hunt an Espinas",
+      "description": "I climbed the vine of the Great Forest\nto admire the view, and a spine as long\nas my arm flew past my ear! An Espinas\nsleeps down there. Its spines and its\nfire carry venom that also numbs you.\nBring antidotes and hunt it!"
+    },
+    "fre": {
+      "title": "Venin au cœur du vert",
+      "client": "Alpiniste passionné",
+      "objective": "Chasser 1 Espinas",
+      "description": "J'ai grimpé la liane de la Grande forêt\npour la vue, et une épine longue comme\nmon bras m'a frôlé l'oreille ! Un\nEspinas dort en bas. Ses épines et son\nfeu empoisonnent et paralysent. Prenez\ndes antidotes !"
+    },
+    "spa": {
+      "title": "Veneno en lo verde",
+      "client": "Montañero entusiasta",
+      "objective": "Caza un Espinas",
+      "description": "Trepé por la enredadera del Gran bosque\npara ver el paisaje, ¡y una espina\nlarga como mi brazo me rozó la oreja!\nAbajo duerme un Espinas. Sus espinas y\nsu fuego envenenan y paralizan. ¡Lleva\nantídotos y cázalo!"
+    },
+    "ger": {
+      "title": "Gift im tiefen Grün",
+      "client": "Eifriger Bergsteiger",
+      "objective": "Jage einen Espinas.",
+      "description": "Ich kletterte im Großen Wald die Ranke\nhoch, und ein Dorn, lang wie mein Arm,\nflog an meinem Ohr vorbei! Unten\nschläft ein Espinas. Seine Dornen und\nsein Feuer vergiften und lähmen. Nimm\nGegengift mit!"
+    },
+    "ita": {
+      "title": "Veleno nel verde fitto",
+      "client": "Alpinista entusiasta",
+      "objective": "Caccia un Espinas",
+      "description": "Mi sono arrampicato sulla liana della\nGrande foresta per il panorama, e una\nspina lunga quanto il mio braccio mi ha\nsfiorato! Là sotto dorme un Espinas.\nSpine e fuoco avvelenano e paralizzano.\nPorta antidoti!"
+    },
+    "chT": {
+      "title": "潛伏深綠的毒棘",
+      "client": "熱血登山家",
+      "objective": "狩獵1頭棘龍",
+      "description": "我爬上大森林的藤蔓看風景，\n一根手臂長的棘刺\n竟從耳邊飛過！\n下面睡著一頭棘龍。\n牠的棘刺和火焰\n會讓人中毒又麻痺。\n請帶上解毒藥去狩獵牠！"
+    },
+    "chS": {
+      "title": "潜伏深绿的毒棘",
+      "client": "热血登山家",
+      "objective": "狩猎1头棘龙",
+      "description": "我爬上大森林的藤蔓看风景，\n一根手臂长的棘刺\n竟从耳边飞过！\n下面睡着一头棘龙。\n它的棘刺和火焰\n会让人中毒又麻痹。\n请带上解毒药去狩猎它！"
+    }
+  },
+  "11020027": {
+    "eng": {
+      "title": "Thorns Asleep",
+      "client": "Forest Wanderer",
+      "objective": "Hunt an Espinas",
+      "description": "I have been walking in circles for a\nweek, and I always end up beside the\nsame sleeping Espinas. I even say good\nnight to it now. Yesterday it opened\none eye. Please hunt it before it opens\nthe other one!"
+    },
+    "fre": {
+      "title": "Les épines endormies",
+      "client": "Promeneur perdu",
+      "objective": "Chasser 1 Espinas",
+      "description": "Je tourne en rond depuis une semaine et\nje reviens toujours près du même\nEspinas endormi. Je lui dis même bonne\nnuit. Hier, il a ouvert un œil.\nChassez-le avant qu'il n'ouvre l'autre."
+    },
+    "spa": {
+      "title": "Espinas dormidas",
+      "client": "Extraviado del bosque",
+      "objective": "Caza un Espinas",
+      "description": "Llevo una semana dando vueltas y\nsiempre acabo junto al mismo Espinas\ndormido. Ya hasta le doy las buenas\nnoches. Ayer abrió un ojo. ¡Cázalo, por\nfavor, antes de que abra el otro!"
+    },
+    "ger": {
+      "title": "Schlafende Dornen",
+      "client": "Verirrter Wanderer",
+      "objective": "Jage einen Espinas.",
+      "description": "Seit einer Woche laufe ich im Kreis und\nlande immer neben demselben schlafenden\nEspinas. Ich sage ihm schon Gute Nacht.\nGestern öffnete er ein Auge. Jage ihn\nbitte, ehe er auch das andere öffnet!"
+    },
+    "ita": {
+      "title": "Spine addormentate",
+      "client": "Viandante smarrito",
+      "objective": "Caccia un Espinas",
+      "description": "Da una settimana giro in tondo e\nfinisco sempre accanto allo stesso\nEspinas che dorme. Ormai gli do la\nbuonanotte. Ieri ha aperto un occhio.\nCaccialo, ti prego, prima che apra\nanche l'altro!"
+    },
+    "chT": {
+      "title": "沉睡樹海之棘",
+      "client": "樹海的迷途者",
+      "objective": "狩獵1頭棘龍",
+      "description": "我在森林裡繞了一星期，\n每次都回到\n同一頭沉睡的棘龍身邊，\n現在甚至會跟牠說晚安。\n前幾天牠睜開了一隻眼睛。\n求你在牠睜開另一隻之前\n狩獵牠！"
+    },
+    "chS": {
+      "title": "沉睡树海之棘",
+      "client": "树海的迷途者",
+      "objective": "狩猎1头棘龙",
+      "description": "我在森林里绕了一星期，\n每次都回到\n同一头沉睡的棘龙身边，\n现在甚至会跟它说晚安。\n前几天它睁开了一只眼睛。\n求你在它睁开另一只之前\n狩猎它！"
+    }
+  },
+  "11020028": {
+    "eng": {
+      "title": "Emerald Thorns",
+      "client": "Hunter's Guild",
+      "objective": "Hunt an Espinas",
+      "description": "The lord of the Great Forest is awake,\nand red veins are showing on its green\nshell. That is an Espinas in full fury:\nits shell softens, but nothing stops\nits charge. Only our finest hunters may\ntake this request."
+    },
+    "fre": {
+      "title": "Épines d'émeraude",
+      "client": "Guilde des chasseurs",
+      "objective": "Chasser 1 Espinas",
+      "description": "Le maître de la Grande forêt est\nréveillé, et des veines rouges courent\nsur sa carapace verte. C'est un Espinas\nfurieux : sa carapace s'attendrit, mais\nrien n'arrête sa charge. Réservé à nos\nmeilleurs chasseurs."
+    },
+    "spa": {
+      "title": "Espinas de esmeralda",
+      "client": "Gremio de cazadores",
+      "objective": "Caza un Espinas",
+      "description": "El amo del Gran bosque está despierto y\nen su coraza verde asoman venas rojas.\nEs un Espinas furioso: su coraza se\nablanda, pero nada frena su embestida.\nSolo nuestros mejores cazadores pueden\naceptar este encargo."
+    },
+    "ger": {
+      "title": "Smaragdgrüne Dornen",
+      "client": "Jägergilde",
+      "objective": "Jage einen Espinas.",
+      "description": "Der Herr des Großen Waldes ist wach,\nund rote Adern ziehen sich über seinen\ngrünen Panzer. Ein Espinas in voller\nWut: Sein Panzer wird weich, doch\nnichts hält ihn auf. Nur unsere besten\nJäger dürfen gehen."
+    },
+    "ita": {
+      "title": "Spine di smeraldo",
+      "client": "Gilda dei cacciatori",
+      "objective": "Caccia un Espinas",
+      "description": "Il signore della Grande foresta è\nsveglio, e vene rosse segnano la sua\ncorazza verde. È un Espinas furioso: la\ncorazza si ammorbidisce, ma nulla ferma\nla sua carica. Solo i migliori\ncacciatori possono accettare."
+    },
+    "chT": {
+      "title": "翠綠的荊棘",
+      "client": "獵人公會",
+      "objective": "狩獵1頭棘龍",
+      "description": "大森林之主已經甦醒，\n翠綠的甲殼浮現出紅色血管。\n那是暴怒的棘龍！\n此時牠的甲殼會變軟，\n但沒有什麼擋得住牠的衝撞。\n這份委託只交給\n最優秀的獵人。"
+    },
+    "chS": {
+      "title": "翠绿的荆棘",
+      "client": "猎人公会",
+      "objective": "狩猎1头棘龙",
+      "description": "大森林之主已经苏醒，\n翠绿的甲壳浮现出红色血管。\n那是暴怒的棘龙！\n此时它的甲壳会变软，\n但没有什么挡得住它的冲撞。\n这份委托只交给\n最优秀的猎人。"
+    }
+  }
+}

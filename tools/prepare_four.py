@@ -1,13 +1,18 @@
-"""Make the quests of Inagami, Hyujikiki, Toa Tesukatora and Keoaruboru from the player's own files.
+"""Make the quests of 0.8.0's monsters from the player's own files.
 
-usage: python prepare_four.py <their pack's nativeNX folder> <player-files nativeNX folder> <output>
+usage: python prepare_four.py <a pack's nativeNX folder> <player-files nativeNX folder> <output>
 
-Their pack has seven quests, High and G Rank only, with Chinese texts. ZZF adds seven: each monster
-in Low Rank and the last three in High Rank. The second folder is ZZF's own player files: from
+Run it once for each of the two packs: the one of Inagami, Hyujikiki, Toa Tesukatora and
+Keoaruboru, and the one of the three Espinas. Only the quests of that pack are made. The first one
+has seven quests, High and G Rank only, with Chinese texts. ZZF adds seven: each monster in Low
+Rank and the last three in High Rank. The second folder is ZZF's own player files: from
 Varusaburosu's quests come the texts the game writes in each language and what the blue box holds.
-Each rank pays its own materials (content/item), in the quest, the carves and the breaks (Inagami's
-paid nothing). The quests
-at night are played by day, and Keoaruboru waits in area 1 of the fort, where the siege weapons are.
+Each rank pays its own materials (content/item), in the quest, the carves and the breaks
+(Inagami's paid nothing). The quests at night are played by day, and Keoaruboru waits in area 1 of
+the fort, where the siege weapons are. The pack of the Espinas has six quests, G Rank only, on
+maps numbered as two of ZZF's: they go to ZZF's Great Forest, Ancient Tower and Great Forest Peak,
+in every rank. Its monsters never leave the area they start in: their plugins, which come closed,
+have no such thing.
 The files are the player's own: no folder belongs in this repository.
 """
 
@@ -36,6 +41,8 @@ from prepare_voljang import (
     MESSAGE,
     MONEY,
     PARTS,
+    PEAK,
+    PEAK_SPOT,
     QUEST,
     QUEST_ID,
     REWARDS,
@@ -67,6 +74,9 @@ FORT, FORT_AREA = 80, 1
 NIGHT = 100  # a map's number at night is this much higher
 AMMO = struct.pack("<2H", 1730, 10)  # Ballista Ammo, one row for each hunter
 HUNTERS = 4
+OTHERS = 41500000  # the quests of the Espinas' pack are above this number
+FOREST, TOWER = 74, 75
+SUBQUEST = b"rem_530034", b"rem_000000"  # these quests have none, so its table goes
 
 Pay = tuple[int, int, int, int]  # fee, reward, Wycademy points and HR points
 
@@ -82,6 +92,7 @@ class Quest(NamedTuple):
     sure: int = 1  # how many of the first thing it pays it always gives
 
 
+G3_PAY = (2200, 21600, 1730, 1010)  # as Hyujikiki's; the Espinas' pack paid as in G-star 4
 # Health: Low about 4320 and High about 10800, as ZZF's other monsters. Attack: the rows of the
 # game's own elder dragons (22 and 82) and, for Hyujikiki, of its 7-star Rajang (72). Parts: x0.4
 # and x0.85 of what they take in G Rank. They pay as the game's elder dragons of the same star,
@@ -101,14 +112,70 @@ QUESTS = {
     11020023: Quest(11026043, "keoaruboru", LOW, 2, 22, 100, (1500, 15000, 1500, 840)),
     11020024: Quest(11026043, "keoaruboru", HIGH, 9, 82, 1, (2000, 19200, 1920, 1000)),
     11026043: Quest(11026043, "keoaruboru", G),
+    11020025: Quest(41500004, "espinas", LOW, 21, 22, 100, (1200, 11100, 1110, 560)),
+    11020026: Quest(41500004, "espinas", HIGH, 57, 72, 1, (1600, 15600, 1560, 800)),
+    11020027: Quest(41500004, "espinas", G, pay=G3_PAY),
+    11020028: Quest(41500001, "espinas", G),
+    11020029: Quest(41500005, "orange_espinas", LOW, 21, 22, 100, (1200, 11100, 1110, 560)),
+    11020030: Quest(41500005, "orange_espinas", HIGH, 57, 72, 1, (1600, 15600, 1560, 800)),
+    11020031: Quest(41500005, "orange_espinas", G, pay=G3_PAY),
+    11020032: Quest(41500002, "orange_espinas", G),
+    11020033: Quest(41500006, "white_espinas", LOW, 21, 22, 100, (1200, 11100, 1110, 560)),
+    11020034: Quest(41500006, "white_espinas", HIGH, 57, 72, 1, (1600, 15600, 1560, 800)),
+    11020035: Quest(41500006, "white_espinas", G, pay=G3_PAY),
+    11020036: Quest(41500003, "white_espinas", G),
 }
 ARCHIVES = {
     "inagami": "em129_00",
     "hyujikiki": "em210_00",
     "toa_tesukatora": "em150_00",
     "keoaruboru": "em160_00",
+    "espinas": "em180_15",
+    "orange_espinas": "em181_15",
+    "white_espinas": "em190_15",
+}
+# Where the Espinas sleep: map, area and position. Frontier's area of the tower is not known
+PLACES = {
+    "espinas": (FOREST, 7, (-1738.0, 0.0, -38.0)),
+    "orange_espinas": (TOWER, 4, (605.0, 20.0, 33.0)),
+    "white_espinas": (PEAK, 1, PEAK_SPOT),
 }
 Row = tuple[int, int, int]  # item, how many, chance
+
+
+class Parts(NamedTuple):
+    """An Espinas' materials: 20000 + Frontier's number, and in G Rank the pack's own numbers."""
+
+    low: tuple[int, ...]  # scale, carapace, spike, scalp
+    high: tuple[int, ...]  # its own part, horn, tail, ruby
+    g: range  # scale, carapace, spike, scalp, tail, ruby and others
+    g_chances: tuple[int, ...]
+    g_carved: tuple[int, int]  # the last two things its body gives
+
+
+ESPINAS = {
+    "espinas": Parts(
+        (21046, 21047, 21048, 21049),
+        (23720, 21052, 21050, 21051),
+        range(43501, 43515),
+        (8, 10, 10, 6, 7, 4, 7, 8, 6, 7, 6, 8, 6, 7),
+        (43508, 43514),
+    ),
+    "orange_espinas": Parts(
+        (21053, 21054, 21055, 21056),
+        (21060, 21059, 21057, 21058),
+        range(43515, 43531),
+        (8, 10, 10, 6, 7, 4, 7, 7, 6, 6, 4, 5, 5, 5, 5, 5),
+        (43523, 43526),
+    ),
+    "white_espinas": Parts(
+        (21868, 21869, 21870, 21871),
+        (21875, 21874, 21872, 21873),
+        range(43531, 43546),
+        (8, 10, 10, 6, 7, 4, 7, 7, 6, 6, 6, 6, 6, 6, 5),
+        (43539, 43540),
+    ),
+}
 # What a quest pays; its first row's item is also given for sure. In Inagami's High Rank that is his
 # proof, as in Frontier
 PAID: dict[tuple[str, int], tuple[Row, ...]] = {
@@ -154,6 +221,17 @@ PAID: dict[tuple[str, int], tuple[Row, ...]] = {
     ("keoaruboru", LOW): ((50013, 1, 30), (50014, 1, 28), (50015, 1, 24), (50016, 1, 18)),
     ("keoaruboru", HIGH): ((50017, 1, 36), (50018, 1, 34), (50019, 1, 26), (50020, 1, 4)),
     ("keoaruboru", G): ((29680, 1, 40), (29681, 1, 40), (29682, 1, 17), (29683, 1, 3)),
+    **{
+        (monster, rank): tuple(
+            (item, 1, chance) for item, chance in zip(items, chances, strict=True)
+        )
+        for monster, parts in ESPINAS.items()
+        for rank, items, chances in (
+            (LOW, parts.low, (26, 26, 26, 22)),
+            (HIGH, parts.high, (34, 32, 30, 4)),
+            (G, parts.g, parts.g_chances),
+        )
+    },
 }
 # What the pack's bodies and tails give, and what they give instead in the ranks it left out
 CARVED: dict[tuple[str, int], dict[int, int]] = {
@@ -199,6 +277,17 @@ CARVED: dict[tuple[str, int], dict[int, int]] = {
     },
     ("keoaruboru", LOW): {29680: 50013, 29681: 50014, 29682: 50015, 29683: 50016, 29684: 50014},
     ("keoaruboru", HIGH): {29680: 50017, 29681: 50018, 29682: 50017, 29683: 50019, 29684: 50018},
+    **{
+        (monster, rank): {
+            before: items[i]
+            for before, i in zip((*parts.g[:6], *parts.g_carved), order, strict=True)
+        }
+        for monster, parts in ESPINAS.items()
+        for rank, items, order in (
+            (LOW, parts.low, (0, 1, 2, 3, 0, 1, 2, 0)),
+            (HIGH, parts.high, (0, 1, 0, 1, 2, 3, 0, 1)),
+        )
+    },
 }
 # Its parts by the joints they cover: 6 the tail, 0 the head, 2 to 5 the legs
 INAGAMI_BREAKS = {(6, 2): 1, (0, 2): 2, (2, 2): 3, (3, 2): 3, (4, 2): 3, (5, 2): 3}
@@ -210,6 +299,26 @@ def one(files: list[tuple[str, int, bytes]], kind: int, part: str = "") -> bytes
     if len(found) != 1:
         raise ValueError("not a quest archive ZZF knows")
     return found[0]
+
+
+def by_number(files: list[tuple[str, int, bytes]]) -> list[tuple[str, int, bytes]]:
+    """The Espinas' quests, with their rewards named after the quest as in all the others."""
+    number = struct.unpack_from("<I", one(files, QUEST), QUEST_ID)[0]
+    lanes = {f"rem_{number // 10000}{number % 10}{lane}": lane for lane in (7, 8, 9)}
+
+    def named(text: str) -> str:
+        for old, lane in lanes.items():
+            text = text.replace(old, f"rem_{lane}{number % 10**5:05}")
+        return text
+
+    return [
+        (
+            named(name),
+            kind,
+            named(data.decode("latin-1")).encode("latin-1") if kind == LINK else data,
+        )
+        for name, kind, data in files
+    ]
 
 
 def rewards(table: bytes, rows: tuple[Row, ...], how: int) -> bytes:
@@ -238,7 +347,7 @@ def quest_data(data: bytes, number: int, model: bytes) -> bytes:
     out = bytearray(data)
     struct.pack_into("<I", out, QUEST_ID, number)
     out[MAP] %= NIGHT
-    if number != quest.source:
+    if quest.rank != G:
         for at, size in RANK_BYTES:
             out[at : at + size] = model[at : at + size]
         out[BOSSES + 12] = model[BOSSES + 12]  # and the monster's own row
@@ -267,6 +376,7 @@ def quest_archive(
     if struct.unpack_from("<I", data, QUEST_ID)[0] != quest.source:
         raise ValueError("not the quest data ZZF knows")
     fort = data[MAP] % NIGHT == FORT
+    place = PLACES.get(quest.monster)
     paid = PAID[quest.monster, quest.rank]
     sure = ((paid[0][0], quest.sure, FULL),)
     out: dict[str, tuple[int, bytes]] = {}
@@ -275,8 +385,11 @@ def quest_archive(
         if kind == QUEST:
             content = quest_data(theirs, number, one(model, QUEST))
             content = content.replace(old.encode(), new.encode())
+            if place:
+                content = content[:MAP] + bytes([place[0]]) + content[MAP + 1 :]
         elif kind == LINK:
             content = renamed(theirs.decode("latin-1"), old, new).encode("latin-1")
+            content = content.replace(*SUBQUEST)
         elif kind == MESSAGE:
             language = name.rpartition("_")[2]
             content = one(model, MESSAGE, f"_{language}").replace(game, new.encode())
@@ -291,6 +404,8 @@ def quest_archive(
                 content = with_ammo(content)
         elif kind == SPOT and fort and ARCHIVES[quest.monster] in name:
             content = theirs[:AREA] + struct.pack("<I", FORT_AREA) + theirs[AREA + 4 :]
+        elif kind == SPOT and place and ARCHIVES[quest.monster] in name:
+            content = struct.pack("<12sI4s3f", theirs, place[1], theirs[AREA + 4 :], *place[2])
         out[name] = (kind, content)
     return out
 
@@ -321,15 +436,26 @@ def main() -> int:
         return entries((root / f"loc/arc/quest/q{number}.arc").read_bytes())
 
     models = {rank: read(ours, number) for rank, number in MODEL.items()}
-    sources = {quest.source: read(theirs, quest.source) for quest in QUESTS.values()}
+    quests = {
+        number: quest
+        for number, quest in QUESTS.items()
+        if (theirs / f"loc/arc/quest/q{quest.source}.arc").exists()
+    }
+    if not quests:
+        raise ValueError(f"no quest ZZF knows in {theirs}")
+    sources = {quest.source: read(theirs, quest.source) for quest in quests.values()}
+    sources = {
+        number: by_number(files) if number > OTHERS else files for number, files in sources.items()
+    }
     done = {}
-    for number, quest in QUESTS.items():
+    for number, quest in quests.items():
         inside = quest_archive(sources[quest.source], number, models[quest.rank])
         done[f"loc/arc/quest/q{number}.arc"] = pack(inside)
         for name, (kind, data) in inside.items():
             if kind in LOOSE:
                 done[name.replace("\\", "/") + LOOSE[kind]] = data
-    for monster, name in ARCHIVES.items():
+    for monster in dict.fromkeys(quest.monster for quest in quests.values()):
+        name = ARCHIVES[monster]
         file = f"arc/enemy/{name}.arc"
         data = (theirs / file).read_bytes()
         done[file] = fix_archive(data, partial(change, monster))

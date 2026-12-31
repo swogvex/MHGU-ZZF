@@ -27,6 +27,7 @@ LOW_RANK, HIGH_RANK, G_RANK = (
 )  # rarities of materials, from 0 as GU stores them
 G4, FULL = 4, 100  # the reward rank of G-star 4; what a reward group's weights add up to
 MAX_QUEST_LINES = 7
+ESPINAS = ("espinas", "orange_espinas", "white_espinas")
 LOW_RANK_RARITY = 3  # these start in Low Rank, where GU has almost no blue
 
 
@@ -400,6 +401,7 @@ def test_hanging_armour_has_the_same_pieces_in_the_converter_and_the_tables() ->
         ("hyujikiki", "e123"),  # e: "capture"
         ("toa_tesukatora", "12"),
         ("keoaruboru", "123"),
+        *((monster, "e1234") for monster in ESPINAS),
     ],
 )
 def test_breaks_pay_the_materials_of_each_rank(monster: str, parts: str) -> None:
@@ -479,6 +481,21 @@ ITEM_LANGUAGES = LANGUAGES - {"default"} | {"eng"}  # the SDK's item tables name
             [*range(29680, 29688), *range(50013, 50021)],
             LOW_RANK + HIGH_RANK + G_RANK,
         ),
+        (
+            "espinas",
+            [*range(21046, 21053), 23720, *range(43501, 43515)],
+            LOW_RANK + HIGH_RANK + G_RANK,
+        ),
+        (
+            "orange_espinas",
+            [*range(21053, 21061), *range(43515, 43531)],
+            LOW_RANK + HIGH_RANK + G_RANK,
+        ),
+        (
+            "white_espinas",
+            [*range(21868, 21876), *range(43531, 43546)],
+            LOW_RANK + HIGH_RANK + G_RANK,
+        ),
     ],
 )
 def test_materials_fit_the_game(monster: str, numbers: list[int], ranks: tuple[int, ...]) -> None:
@@ -500,8 +517,10 @@ def test_materials_fit_the_game(monster: str, numbers: list[int], ranks: tuple[i
                 assert all(0 < len(row) <= limit for row in rows), value
 
 
-@pytest.mark.parametrize("monster", ["inagami", "hyujikiki", "toa_tesukatora", "keoaruboru"])
-def test_quests_of_the_four_monsters_fit_the_game(monster: str) -> None:
+@pytest.mark.parametrize(
+    "monster", ["inagami", "hyujikiki", "toa_tesukatora", "keoaruboru", *ESPINAS]
+)
+def test_quests_of_the_new_monsters_fit_the_game(monster: str) -> None:
     def table(name: str) -> Any:
         return json.loads((CONTENT / name / f"{monster}.json").read_text(encoding="utf-8"))
 

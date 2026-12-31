@@ -15,9 +15,11 @@ from prepare_four import (
     HUNTERS,
     LOW,
     PAID,
+    PLACES,
     QUESTS,
     TEXTS,
     G,
+    by_number,
     change,
     quest_archive,
     rewards,
@@ -123,6 +125,29 @@ def test_a_g_rank_quest_keeps_the_pack_s_numbers_and_is_played_by_day() -> None:
         quest_archive(source(11021102, "em210_00", 78), number, model(11000015, 14, 4))
 
 
+def test_an_espinas_waits_on_zzf_s_map_and_its_rewards_follow_the_quest() -> None:
+    old, number = 41500005, 11020029
+    files = [
+        (name.replace("rem_", "rem_41505").replace("00005", ""), kind, content)
+        for name, kind, content in source(old, "em181_15", 73)
+        if kind == REWARDS
+    ] + [
+        (name, kind, b"rem_415057rem_530034" if kind == LINK else content)
+        for name, kind, content in source(old, "em181_15", 73)
+        if kind != REWARDS
+    ]
+    made = quest_archive(by_number(files), number, model(11000013, 3, 1))
+    assert {name for name, (kind, _) in made.items() if kind == REWARDS} == {
+        f"quest\\rem\\rem_{lane}20029" for lane in (7, 8, 9)
+    }
+    assert made[f"loc\\quest\\questLink\\questLink_{number}"][1] == b"rem_720029rem_000000"
+    on_map, area, spot = PLACES["orange_espinas"]
+    assert made[f"loc\\quest\\questData\\questData_{number}"][1][20] == on_map
+    waits = made["quest\\boss\\setEmMain\\b_m80em181_15"][1]
+    assert struct.unpack_from("<I", waits, AREA) == (area,)
+    assert struct.unpack_from("<3f", waits, 20) == spot
+
+
 def test_every_quest_pays_the_materials_of_its_rank() -> None:
     assert set(PAID) == {(quest.monster, quest.rank) for quest in QUESTS.values()}
     for (monster, rank), rows in PAID.items():
@@ -172,3 +197,9 @@ def test_every_quest_has_its_texts_and_its_row() -> None:
         table = json.loads((CONTENT / "quest" / f"{monster}.json").read_text(encoding="utf-8"))
         assert {int(number) for number in texts} == mine
         assert {quest["quest_id"] for quest in table["quests"]} == mine
+
+
+def test_a_g_rank_quest_keeps_its_star_under_another_number() -> None:
+    files = quest_archive(source(41500004, "em180_15", 71), 11020027, model(11000015, 13, 4))
+    g3 = files["loc\\quest\\questData\\questData_11020027"][1]
+    assert (g3[18], struct.unpack_from("<I", g3, MONEY)[0]) == (14, 2200)  # the made-up source's
