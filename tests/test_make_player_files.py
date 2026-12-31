@@ -70,7 +70,7 @@ def test_makes_the_files_and_checks_them(tmp_path: Path, stand_in: Path) -> None
 def test_expects_every_map_file_of_the_list() -> None:
     listed = (ROOT / "installer/player-files.sha256").read_text(encoding="ascii").splitlines()
     # the siege's own tunes, m80a00d_b.opus and the like, are not made by the tool
-    made = re.compile(r"/(stage/(mapUI/|map_com/)?|bgm/map/)m(7[0-5]|77|78|79|80)(?!.*d_[abc]\.)")
+    made = re.compile(r"/(stage/(mapUI/|map_com/)?|bgm/map/)m(7[0-9]|80|81)(?!.*d_[abc]\.)")
     maps = [line for line in listed if not line.startswith("#") and made.search(line)]
     script = (ROOT / "installer/make-player-files.ps1").read_text(encoding="utf-8")
     assert f"$expected += {len(maps)} }}" in script

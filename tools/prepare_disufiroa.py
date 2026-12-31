@@ -31,17 +31,18 @@ ROAR = bytes.fromhex(
     "0020c0e5"  # strb r2, [r0]
     "000053e3"  # cmp r3, #0
     "c10dff1a"  # bne 0x8d18             yes: on with the attack
+    "703185e5"  # str r3, [r5, #0x170]   nothing left of what he was doing
     "0500a0e1"  # mov r0, r5
     "0410a0e1"  # mov r1, r4
     "fe20a0e3"  # mov r2, #254
-    "d309ffeb"  # bl 0x7d70              the plugin's own turn to the hunter
-    "700195e5"  # ldr r0, [r5, #0x170]   clips that follow it: none, or the two of a turn in steps
+    "d209ffeb"  # bl 0x7d70              the plugin's own turn to the hunter
+    "700195e5"  # ldr r0, [r5, #0x170]   clips that follow it: none, or two if he turns in steps
     "14108fe2"  # adr r1, tail
     "801041e0"  # sub r1, r1, r0, lsl #1
     "010080e2"  # add r0, r0, #1
     "6c1185e5"  # str r1, [r5, #0x16c]
     "700185e5"  # str r0, [r5, #0x170]
-    "f70dffea"  # b 0x8e1c               done for this frame
+    "f60dffea"  # b 0x8e1c               done for this frame
     "16002600"  # .short 22, 38
     "20000000"  # tail: .short 32, 0     the roar
 )
@@ -95,11 +96,22 @@ def score(archive: bytes) -> bytes:
     return found[0]
 
 
+def needed(theirs: Path, ours: Path) -> list[Path]:
+    """The pack's files, and the map that MAKE-PLAYER-FILES makes."""
+    names = (PLUGIN, ARENA.format(OLD), PLACE.format(OLD), *COPIED)
+    songs = (song.format(OLD) for song in SONGS)
+    return [theirs / name for name in (*names, *songs)] + [ours / PLACE.format(NEW)]
+
+
 def main() -> int:
     try:
         theirs, ours, target = map(Path, sys.argv[1:])
     except ValueError:
         sys.exit(__doc__)
+    if target.resolve() in (theirs.resolve(), ours.resolve()):
+        sys.exit("the output folder must be another one")
+    if missing := [str(p) for p in needed(theirs, ours) if not p.is_file()]:
+        sys.exit("missing: " + ", ".join(missing))
     songs = score((theirs / PLACE.format(OLD)).read_bytes())
     place = (ours / PLACE.format(NEW)).read_bytes()
     done = {

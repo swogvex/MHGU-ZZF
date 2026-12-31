@@ -1,6 +1,8 @@
 """tools/prepare_disufiroa.py, on made-up files."""
 
 import struct
+import sys
+from pathlib import Path
 
 import pytest
 from fix_weapon_models import MODEL, stored
@@ -14,6 +16,7 @@ from prepare_disufiroa import (
     ROAR_AT,
     SCORE,
     arena,
+    main,
     patched,
     score,
 )
@@ -48,7 +51,7 @@ def test_the_plugin_gets_its_new_map_and_the_roar() -> None:
     assert len(made) == len(old)
     assert target(made, ENGAGE_AT, 0) == ROAR_AT
     assert made[ROAR_AT : ROAR_AT + len(ROAR)] == ROAR
-    assert [target(ROAR, at, ROAR_AT) for at in (0xC, 0x1C, 0x38)] == [0x8D18, 0x7D70, 0x8E1C]
+    assert [target(ROAR, at, ROAR_AT) for at in (0xC, 0x20, 0x3C)] == [0x8D18, 0x7D70, 0x8E1C]
     with pytest.raises(ValueError, match="not the Disufiroa plugin"):
         patched(made)
     old[ROAR_AT] = 1
@@ -70,3 +73,16 @@ def test_the_songs_are_those_of_the_new_map() -> None:
     assert score(archive(("a", SCORE, b"m72a00d"), ("b", 1, b"-"))) == b"m76a00d"
     with pytest.raises(ValueError, match="map archive"):
         score(archive(("a", 1, b"-")))
+
+
+def test_never_writes_over_the_pack_and_names_what_is_missing(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    pack, ours = str(tmp_path / "pack"), str(tmp_path / "ours")
+    monkeypatch.setattr(sys, "argv", ["", pack, ours, pack])
+    with pytest.raises(SystemExit, match="another one"):
+        main()
+    monkeypatch.setattr(sys, "argv", ["", pack, ours, str(tmp_path / "new")])
+    with pytest.raises(SystemExit, match=r"missing: .*em107_disufiroa\.nro.*m76d\.arc"):
+        main()
+    assert not list(tmp_path.iterdir())
