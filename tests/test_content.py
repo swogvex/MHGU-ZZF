@@ -708,7 +708,7 @@ def test_every_new_monster_has_its_page_in_every_language() -> None:
     file = json.loads((CONTENT / "style" / "text.json").read_text(encoding="utf-8"))
     assert [(n["em"], n.get("variant", 0)) for n in file["notes"]] == [
         *((111, 0), (57, 11), (110, 9), (129, 0), (150, 0), (160, 0), (210, 0)),
-        *((180, 15), (181, 15), (190, 15)),
+        *((180, 15), (181, 15), (190, 15), (166, 0), (107, 0)),
     ]
     for note in file["notes"]:
         assert note["family"] in range(15) and note["danger"] in range(1, 9)

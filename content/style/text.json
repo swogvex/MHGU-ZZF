@@ -2858,6 +2858,72 @@
         "chT": "火焰落地後會持續燃燒，\r\n請留意腳下。\r\n頭部怕水屬性，\r\n腹部和尾尖怕龍屬性。",
         "chS": "火焰落地后会持续燃烧，\r\n请留意脚下。\r\n头部怕水属性，\r\n腹部和尾尖怕龙属性。"
       }
+    },
+    {
+      "em": 166,
+      "name": {
+        "default": "Elzelion",
+        "fre": "Elzelion",
+        "spa": "Elzelion",
+        "ger": "Elzelion",
+        "ita": "Elzelion",
+        "chT": "灼零龍",
+        "chS": "灼零龙"
+      },
+      "family": 13,
+      "danger": 7,
+      "capturable": false,
+      "description": {
+        "default": "An elder dragon with white fur that lives\r\non top of the Ancient Tower. One side of\r\nits body burns and the other freezes.",
+        "fre": "Dragon ancien au poil blanc qui vit au\r\nsommet de la Tour ancienne. Un côté de\r\nson corps brûle, l'autre gèle.",
+        "spa": "Dragón anciano de pelo blanco que vive\r\nen lo alto de la Torre antigua. Un lado\r\nde su cuerpo arde y el otro se hiela.",
+        "ger": "Ein Drachenältester mit weißem Fell, der\r\nauf der Spitze des Alten Turms lebt.\r\nEine Seite seines Körpers brennt, die\r\nandere gefriert.",
+        "ita": "Drago antico dal pelo bianco che vive in\r\ncima alla Torre antica. Un lato del suo\r\ncorpo brucia, l'altro gela.",
+        "chT": "棲息於古塔頂端的古龍，\r\n身披白色毛皮。\r\n半身燃燒，半身冰封。",
+        "chS": "栖息于古塔顶端的古龙，\r\n身披白色毛皮。\r\n半身燃烧，半身冰封。"
+      },
+      "tips": {
+        "default": "Use ice on its burning side and fire on\r\nits freezing side. Its head is weak to\r\nboth, and to blunt hits.",
+        "fre": "Utilisez la glace sur son côté brûlant\r\net le feu sur son côté gelé. La tête\r\ncraint les deux, et les coups\r\ncontondants.",
+        "spa": "Usa hielo en el lado que arde y fuego en\r\nel que se hiela. La cabeza teme a los\r\ndos, y también los golpes contundentes.",
+        "ger": "Nimm Eis für die brennende Seite und\r\nFeuer für die gefrorene. Der Kopf ist\r\ngegen beides schwach, ebenso gegen\r\nstumpfe Schläge.",
+        "ita": "Usa il ghiaccio sul lato che brucia e il\r\nfuoco su quello che gela. La testa teme\r\nentrambi, e anche i colpi contundenti.",
+        "chT": "燃燒的半身怕冰屬性，\r\n冰封的半身怕火屬性。\r\n頭部兩者都怕，也怕打擊。",
+        "chS": "燃烧的半身怕冰属性，\r\n冰封的半身怕火属性。\r\n头部两者都怕，也怕打击。"
+      }
+    },
+    {
+      "em": 107,
+      "name": {
+        "default": "Disufiroa",
+        "fre": "Disufiroa",
+        "spa": "Disufiroa",
+        "ger": "Disufiroa",
+        "ita": "Disufiroa",
+        "chT": "熾凍龍",
+        "chS": "炽冻龙"
+      },
+      "family": 13,
+      "danger": 8,
+      "capturable": false,
+      "description": {
+        "default": "An elder dragon of fire and ice that slept\r\nat World's End. When it wakes up in\r\nearnest, the moon turns red.",
+        "fre": "Dragon ancien de feu et de glace qui\r\ndormait au Bout du monde. Quand il\r\ns'éveille pour de bon, la lune devient\r\nrouge.",
+        "spa": "Dragón anciano de fuego y hielo que\r\ndormía en el Fin del mundo. Cuando\r\ndespierta de verdad, la luna se vuelve\r\nroja.",
+        "ger": "Ein Drachenältester aus Feuer und Eis,\r\nder am Ende der Welt schlief. Erwacht er\r\nwirklich, färbt sich der Mond rot.",
+        "ita": "Drago antico di fuoco e ghiaccio che\r\ndormiva ai Confini del mondo. Quando si\r\nsveglia davvero, la luna diventa rossa.",
+        "chT": "沉睡在世界盡頭的古龍，\r\n同時操縱火與冰。\r\n完全覺醒時，月亮會變紅。",
+        "chS": "沉睡在世界尽头的古龙，\r\n同时操纵火与冰。\r\n完全觉醒时，月亮会变红。"
+      },
+      "tips": {
+        "default": "When walls of ice rise and the sky burns,\r\nstay between the ice and its body. Thunder\r\nand dragon hurt its head and wings; fire,\r\nits tail.",
+        "fre": "Quand des murs de glace se dressent et\r\nque le ciel brûle, restez entre la glace\r\net lui. La foudre et le dragon blessent\r\nla tête et les ailes ; le feu, la queue.",
+        "spa": "Cuando se alcen muros de hielo y arda el\r\ncielo, quédate entre el hielo y su\r\ncuerpo. El rayo y el draco le duelen en\r\nla cabeza y las alas; el fuego, en la\r\ncola.",
+        "ger": "Wenn Eiswände aufragen und der Himmel\r\nbrennt, bleib zwischen dem Eis und ihm.\r\nBlitz und Drache schaden Kopf und\r\nFlügeln, Feuer dem Schweif.",
+        "ita": "Quando si alzano muri di ghiaccio e il\r\ncielo brucia, resta tra il ghiaccio e il\r\nsuo corpo. Tuono e drago colpiscono\r\ntesta e ali; il fuoco, la coda.",
+        "chT": "冰牆升起、天空燃燒時，\r\n請留在冰牆與牠之間。\r\n頭和翼怕雷與龍屬性，\r\n尾巴怕火屬性。",
+        "chS": "冰墙升起、天空燃烧时，\r\n请留在冰墙与它之间。\r\n头和翼怕雷与龙属性，\r\n尾巴怕火属性。"
+      }
     }
   ]
 }

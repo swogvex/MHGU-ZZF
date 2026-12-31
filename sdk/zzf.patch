@@ -8536,10 +8536,10 @@ index d77c826..d49d8f5 100644
          error!("mhgu-sdk: failed to save new character data slot={slot}: {reason}");
 diff --git a/plugins/mhgu-sdk-runtime/src/species/card.rs b/plugins/mhgu-sdk-runtime/src/species/card.rs
 new file mode 100644
-index 0000000..8e1c3a6
+index 0000000..7ede381
 --- /dev/null
 +++ b/plugins/mhgu-sdk-runtime/src/species/card.rs
-@@ -0,0 +1,161 @@
+@@ -0,0 +1,162 @@
 +//! Sizes of registered species and their rows in the player's own hunting log (guild card).
 +//! GU then draws both as it does for its own monsters: name, centimetres and crowns.
 +use super::{CHARACTER, DEFINITIONS, MonsterKind, custom::FIRST};
@@ -8550,8 +8550,9 @@ index 0000000..8e1c3a6
 +/// Length in cm of a 100% specimen. Voljang: its published small crown, 1276.8 cm, is GU's 90%.
 +/// Doragyurosu and Espinas: Frontier's own size table; its orange and white kin have no row of their
 +/// own there and take the same. The rest: their published small crowns are Frontier's 80%.
-+const LENGTHS: [(MonsterKind, f32); 8] = [
++const LENGTHS: [(MonsterKind, f32); 9] = [
 +    (MonsterKind(111), 1418.67),
++    (MonsterKind(107), 1645.6),
 +    (MonsterKind(110 | 9 << 8), 1467.),
 +    (MonsterKind(129), 1892.4),
 +    (MonsterKind(150), 1751.3),
