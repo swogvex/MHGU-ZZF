@@ -21,6 +21,7 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 - **Rosen Dorn, Kaktus Dorn and Perle Dorn**, the Accel Axes of the green, the orange and the white Espinas, of ZZF's own design: one giant rose thorn of crystal hung from a spiked tail, in the colours of each, with Poison, Fire and Fire, from Low Rank to the end of G Rank. `MAKE-PLAYER-FILES.bat` makes them too.
 - **Before the fight**, Hyujikiki and Toa Tesukatora walk around, stop, look about and react to the noise you make, as in Frontier.
 - **The three Espinas, once awake,** stand, turn to one side and growl at the noise you make, and often greet you with one of Frontier's gestures when they find you again, calm or angry. The green one wakes with its own leap: it takes off and lands a little further on.
+- **Hunter's Notes** for the three Espinas, in every language, with what hurts each one most and their size in centimetres and crowns. Their names are in every language too, in the notes and the hunting log.
 
 ### Fixed
 

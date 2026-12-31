@@ -680,10 +680,12 @@ def test_howling_zinogre_s_breaks_pay_the_materials_of_each_rank() -> None:
 def test_every_new_monster_has_its_page_in_every_language() -> None:
     file = json.loads((CONTENT / "style" / "text.json").read_text(encoding="utf-8"))
     assert [(n["em"], n.get("variant", 0)) for n in file["notes"]] == [
-        *((111, 0), (57, 11), (110, 9), (129, 0), (150, 0), (160, 0), (210, 0))
+        *((111, 0), (57, 11), (110, 9), (129, 0), (150, 0), (160, 0), (210, 0)),
+        *((180, 15), (181, 15), (190, 15)),
     ]
     for note in file["notes"]:
         assert note["family"] in range(15) and note["danger"] in range(1, 9)
+        assert set(note.get("name", LANGUAGES)) == LANGUAGES
         for text in (note["description"], note["tips"]):
             assert set(text) == LANGUAGES
             for language, value in text.items():

@@ -2756,6 +2756,108 @@
         "chT": "防禦態勢期間肉質極硬但畏懼火屬性。\r\n留意插在地上的針刺與龍捲風，\r\n優先破壞背部、下顎、翼爪並切斷尾巴。",
         "chS": "防御态势期间肉质极硬但畏惧火属性。\r\n留意插在地上的针刺与龙卷风，\r\n优先破坏背部、下颚、翼爪并切断尾巴。"
       }
+    },
+    {
+      "em": 180,
+      "variant": 15,
+      "name": {
+        "default": "Espinas",
+        "fre": "Espinas",
+        "spa": "Espinas",
+        "ger": "Espinas",
+        "ita": "Espinas",
+        "chT": "棘龍",
+        "chS": "棘龙"
+      },
+      "family": 11,
+      "danger": 6,
+      "capturable": true,
+      "description": {
+        "default": "A flying wyvern with a green shell and\r\nvenomous spines. It sleeps deep in the\r\nforest and ignores everyone until it is\r\nhurt.",
+        "fre": "Wyverne volante à la carapace verte et\r\naux épines venimeuses. L'Espinas dort au\r\nfond de la forêt et ignore tout le monde\r\ntant qu'on ne le blesse pas.",
+        "spa": "Wyvern volador de coraza verde y espinas\r\nvenenosas. Duerme en lo más hondo del\r\nbosque y no hace caso a nadie hasta que\r\nlo hieren.",
+        "ger": "Ein Flugwyvern mit grünem Panzer und\r\ngiftigen Dornen. Er schläft tief im Wald\r\nund beachtet niemanden, bis man ihn\r\nverletzt.",
+        "ita": "Wyvern volante dalla corazza verde e\r\ndalle spine velenose. Dorme nel cuore\r\ndella foresta e ignora tutti finché non\r\nviene ferito.",
+        "chT": "擁有翠綠甲殼與毒棘的飛龍。\r\n平時在森林深處沉睡，\r\n受傷之前對誰都毫不在意。",
+        "chS": "拥有翠绿甲壳与毒棘的飞龙。\r\n平时在森林深处沉睡，\r\n受伤之前对谁都毫不在意。"
+      },
+      "tips": {
+        "default": "Its shell is hard, but it softens when\r\nrage brings out its red veins. Ice hurts\r\nit most. Its fire poisons and paralyses:\r\nbring antidotes.",
+        "fre": "Sa carapace est dure, mais elle\r\ns'attendrit quand la rage fait ressortir\r\nses veines rouges. La glace est son\r\npoint faible. Son feu empoisonne et\r\nparalyse : prenez des antidotes.",
+        "spa": "Su coraza es dura, pero se ablanda\r\ncuando la furia le marca las venas\r\nrojas. El hielo es lo que más le duele.\r\nSu fuego envenena y paraliza: lleva\r\nantídotos.",
+        "ger": "Sein Panzer ist hart, wird aber weich,\r\nwenn in der Wut rote Adern hervortreten.\r\nEis schadet ihm am meisten. Sein Feuer\r\nvergiftet und lähmt: Nimm Gegengift mit.",
+        "ita": "La corazza è dura, ma si ammorbidisce\r\nquando la furia fa affiorare le vene\r\nrosse. Il ghiaccio è il suo punto\r\ndebole. Il suo fuoco avvelena e\r\nparalizza: porta antidoti.",
+        "chT": "甲殼堅硬，但暴怒而浮現\r\n紅色血管時會變軟。\r\n最怕冰屬性。火焰會使人\r\n中毒和麻痺，請帶解毒藥。",
+        "chS": "甲壳坚硬，但暴怒而浮现\r\n红色血管时会变软。\r\n最怕冰属性。火焰会使人\r\n中毒和麻痹，请带解毒药。"
+      }
+    },
+    {
+      "em": 181,
+      "variant": 15,
+      "name": {
+        "default": "Orange Espinas",
+        "fre": "Espinas orange",
+        "spa": "Espinas naranja",
+        "ger": "Orange-Espinas",
+        "ita": "Espinas arancione",
+        "chT": "棘茶龍",
+        "chS": "棘茶龙"
+      },
+      "family": 11,
+      "danger": 6,
+      "capturable": true,
+      "description": {
+        "default": "A subspecies of Espinas with an orange\r\nshell. It sleeps lightly and can put all\r\nits strength into a single blast of fire.",
+        "fre": "Sous-espèce d'Espinas à la carapace\r\norange. Il a le sommeil léger et peut\r\nmettre toute sa force dans un seul\r\nsouffle de feu.",
+        "spa": "Subespecie de Espinas con la coraza\r\nnaranja. Tiene el sueño ligero y puede\r\nponer toda su fuerza en una sola\r\nllamarada.",
+        "ger": "Eine Unterart des Espinas mit orangem\r\nPanzer. Er schläft leicht und kann seine\r\nganze Kraft in einen einzigen Feuerstoß\r\nlegen.",
+        "ita": "Sottospecie di Espinas dalla corazza\r\narancione. Ha il sonno leggero e può\r\nmettere tutta la sua forza in una sola\r\nfiammata.",
+        "chT": "甲殼呈橙色的棘龍亞種。\r\n睡得較淺，能將全身力量\r\n集中在一發火焰吐息中。",
+        "chS": "甲壳呈橙色的棘龙亚种。\r\n睡得较浅，能将全身力量\r\n集中在一发火焰吐息中。"
+      },
+      "tips": {
+        "default": "When it lowers its head to charge its\r\nbreath, get out from in front of it. Water\r\nhurts it most, above all on the head and\r\nbelly. Its shell also softens in rage.",
+        "fre": "Quand il baisse la tête pour charger son\r\nsouffle, ne restez pas devant lui. L'eau\r\nest son point faible, surtout à la tête\r\net au ventre. Sa carapace s'attendrit\r\naussi avec la rage.",
+        "spa": "Cuando baje la cabeza para cargar su\r\naliento, apártate de delante. El agua es\r\nlo que más le duele, sobre todo en la\r\ncabeza y el vientre. Con la furia su\r\ncoraza también se ablanda.",
+        "ger": "Senkt er den Kopf, um seinen Atem zu\r\nladen, geh ihm aus dem Weg. Wasser\r\nschadet ihm am meisten, vor allem an\r\nKopf und Bauch. Auch sein Panzer wird in\r\nder Wut weich.",
+        "ita": "Quando abbassa la testa per caricare il\r\nsoffio, non restargli davanti. L'acqua è\r\nil suo punto debole, soprattutto su\r\ntesta e ventre. Anche la sua corazza si\r\nammorbidisce con la furia.",
+        "chT": "當牠低頭蓄力準備吐息時，\r\n應避開正面。\r\n最怕水屬性，頭部和腹部\r\n尤其有效。暴怒時甲殼\r\n同樣會變軟。",
+        "chS": "当它低头蓄力准备吐息时，\r\n应避开正面。\r\n最怕水属性，头部和腹部\r\n尤其有效。暴怒时甲壳\r\n同样会变软。"
+      }
+    },
+    {
+      "em": 190,
+      "variant": 15,
+      "name": {
+        "default": "White Espinas",
+        "fre": "Espinas blanc",
+        "spa": "Espinas blanco",
+        "ger": "Weißer Espinas",
+        "ita": "Espinas bianco",
+        "chT": "棘白龍",
+        "chS": "棘白龙"
+      },
+      "family": 11,
+      "danger": 6,
+      "capturable": true,
+      "description": {
+        "default": "A rare species of Espinas, white as snow.\r\nSo few have seen it that many hunters take\r\nit for a legend.",
+        "fre": "Espèce rare d'Espinas, blanche comme\r\nneige. Si peu l'ont vue que beaucoup de\r\nchasseurs la prennent pour une légende.",
+        "spa": "Especie rara de Espinas, blanca como la\r\nnieve. La han visto tan pocos que muchos\r\ncazadores la creen una leyenda.",
+        "ger": "Eine seltene Art des Espinas, weiß wie\r\nSchnee. So wenige haben ihn gesehen,\r\ndass viele Jäger ihn für eine Legende\r\nhalten.",
+        "ita": "Specie rara di Espinas, bianca come la\r\nneve. L'hanno vista così in pochi che\r\nmolti cacciatori la credono una\r\nleggenda.",
+        "chT": "潔白如雪的棘龍稀少種。\r\n見過的人寥寥無幾，\r\n許多獵人以為只是傳說。",
+        "chS": "洁白如雪的棘龙稀少种。\r\n见过的人寥寥无几，\r\n许多猎人以为只是传说。"
+      },
+      "tips": {
+        "default": "Its fire keeps burning on the ground after\r\nit lands: watch where you step. Water\r\nworks best on its head; dragon, on its\r\nbelly and the tip of its tail.",
+        "fre": "Son feu continue de brûler au sol :\r\nregardez où vous marchez. L'eau est\r\nefficace sur la tête ; le dragon, sur le\r\nventre et le bout de la queue.",
+        "spa": "Su fuego sigue ardiendo en el suelo:\r\nmira bien dónde pisas. El agua funciona\r\nmejor en la cabeza; el draco, en el\r\nvientre y la punta de la cola.",
+        "ger": "Sein Feuer brennt am Boden weiter: Achte\r\nauf deine Schritte. Wasser wirkt am\r\nbesten am Kopf, Drache am Bauch und an\r\nder Schweifspitze.",
+        "ita": "Il suo fuoco continua a bruciare a\r\nterra: attento a dove metti i piedi.\r\nL'acqua è più efficace sulla testa; il\r\ndrago, sul ventre e sulla punta della\r\ncoda.",
+        "chT": "火焰落地後會持續燃燒，\r\n請留意腳下。\r\n頭部怕水屬性，\r\n腹部和尾尖怕龍屬性。",
+        "chS": "火焰落地后会持续燃烧，\r\n请留意脚下。\r\n头部怕水属性，\r\n腹部和尾尖怕龙属性。"
+      }
     }
   ]
 }

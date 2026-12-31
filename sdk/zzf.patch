@@ -5231,10 +5231,10 @@ index 0b8f9f0..2e0310a 100644
          crate::stage::install();
 diff --git a/plugins/mhgu-sdk-runtime/src/localization.rs b/plugins/mhgu-sdk-runtime/src/localization.rs
 new file mode 100644
-index 0000000..fa9a9e5
+index 0000000..597ebd8
 --- /dev/null
 +++ b/plugins/mhgu-sdk-runtime/src/localization.rs
-@@ -0,0 +1,241 @@
+@@ -0,0 +1,245 @@
 +//! Language of the game and optional texts for registered weapons, styles and monsters
 +//! (`app:/nativeNX/table/style/text.json`).
 +use crate::{
@@ -5331,6 +5331,8 @@ index 0000000..fa9a9e5
 +    em: u8,
 +    #[serde(default)]
 +    variant: u8,
++    /// Its name everywhere in the game, over the plugin's.
++    name: Option<JsonText>,
 +    /// GU's monster classification.
 +    family: u8,
 +    danger: u8,
@@ -5351,6 +5353,7 @@ index 0000000..fa9a9e5
 +
 +#[derive(Clone)]
 +pub(crate) struct Note {
++    pub name: Option<LocalizedText>,
 +    pub family: u8,
 +    pub danger: u8,
 +    pub capturable: bool,
@@ -5403,6 +5406,7 @@ index 0000000..fa9a9e5
 +        let kind = MonsterKind::large(n.em, n.variant)
 +            .ok_or_else(|| format!("bad monster {} {}", n.em, n.variant))?;
 +        let note = Note {
++            name: n.name.map(|t| t.compile()).transpose()?,
 +            family: n.family,
 +            danger: n.danger,
 +            capturable: n.capturable,
@@ -8482,10 +8486,10 @@ index d77c826..d49d8f5 100644
          error!("mhgu-sdk: failed to save new character data slot={slot}: {reason}");
 diff --git a/plugins/mhgu-sdk-runtime/src/species/card.rs b/plugins/mhgu-sdk-runtime/src/species/card.rs
 new file mode 100644
-index 0000000..fbecb01
+index 0000000..8e1c3a6
 --- /dev/null
 +++ b/plugins/mhgu-sdk-runtime/src/species/card.rs
-@@ -0,0 +1,157 @@
+@@ -0,0 +1,161 @@
 +//! Sizes of registered species and their rows in the player's own hunting log (guild card).
 +//! GU then draws both as it does for its own monsters: name, centimetres and crowns.
 +use super::{CHARACTER, DEFINITIONS, MonsterKind, custom::FIRST};
@@ -8494,13 +8498,17 @@ index 0000000..fbecb01
 +use mhgu_sdk::sync::Shared;
 +
 +/// Length in cm of a 100% specimen. Voljang: its published small crown, 1276.8 cm, is GU's 90%.
-+/// Doragyurosu: Frontier's own size table. The rest: their published small crowns are Frontier's 80%.
-+const LENGTHS: [(MonsterKind, f32); 5] = [
++/// Doragyurosu and Espinas: Frontier's own size table; its orange and white kin have no row of their
++/// own there and take the same. The rest: their published small crowns are Frontier's 80%.
++const LENGTHS: [(MonsterKind, f32); 8] = [
 +    (MonsterKind(111), 1418.67),
 +    (MonsterKind(110 | 9 << 8), 1467.),
 +    (MonsterKind(129), 1892.4),
 +    (MonsterKind(150), 1751.3),
 +    (MonsterKind(210), 1479.1),
++    (MonsterKind(180 | 15 << 8), 1673.8),
++    (MonsterKind(181 | 15 << 8), 1673.8),
++    (MonsterKind(190 | 15 << 8), 1673.8),
 +];
 +
 +const PAGE: u32 = 0x418;
@@ -8659,7 +8667,7 @@ index 08c5b8d..9ce78d1 100644
      }
      if group == 3 {
 diff --git a/plugins/mhgu-sdk-runtime/src/species/mod.rs b/plugins/mhgu-sdk-runtime/src/species/mod.rs
-index 8c9aadc..53f41c9 100644
+index 8c9aadc..c9420af 100644
 --- a/plugins/mhgu-sdk-runtime/src/species/mod.rs
 +++ b/plugins/mhgu-sdk-runtime/src/species/mod.rs
 @@ -14,6 +14,7 @@ use mhgu_sdk::{
@@ -8670,7 +8678,7 @@ index 8c9aadc..53f41c9 100644
  mod custom;
  mod hunt;
  pub(crate) mod icon;
-@@ -127,10 +128,19 @@ unsafe extern "C" fn register_species(raw: *const SpeciesRegistration) -> i32 {
+@@ -127,15 +128,30 @@ unsafe extern "C" fn register_species(raw: *const SpeciesRegistration) -> i32 {
                      continue;
                  }
                  let s = unsafe { CStr::from_ptr(ptr) };
@@ -8692,7 +8700,18 @@ index 8c9aadc..53f41c9 100644
                  any = true;
              }
              if !any {
-@@ -298,8 +308,10 @@ unsafe extern "C" fn register_species(raw: *const SpeciesRegistration) -> i32 {
+                 return 2;
+             }
++            if let Some(own) = crate::localization::note(reg.id).and_then(|note| note.name) {
++                for (dst, own) in parsed.iter_mut().zip(own.langs) {
++                    *dst = own.or(dst.take());
++                }
++                parsed[1] = own.default.or(parsed[1].take());
++            }
+             Some(parsed)
+         }
+         _ => return 2,
+@@ -298,8 +314,10 @@ unsafe extern "C" fn register_species(raw: *const SpeciesRegistration) -> i32 {
          let base = forge::mem::text_addr();
          forge::install_hook!(base, index);
          hunt::install(base);
@@ -8704,7 +8723,7 @@ index 8c9aadc..53f41c9 100644
      }
      result
 diff --git a/plugins/mhgu-sdk-runtime/src/species/notes.rs b/plugins/mhgu-sdk-runtime/src/species/notes.rs
-index c3be13d..4b28810 100644
+index c3be13d..63e730b 100644
 --- a/plugins/mhgu-sdk-runtime/src/species/notes.rs
 +++ b/plugins/mhgu-sdk-runtime/src/species/notes.rs
 @@ -1,7 +1,8 @@
@@ -8725,7 +8744,7 @@ index c3be13d..4b28810 100644
  
  // Layout of GU's 16-byte monster-list record at 162D9F0.
  #[repr(C)]
-@@ -34,78 +34,99 @@ const _: () = assert!(mem::size_of::<Row>() == 16);
+@@ -34,78 +34,100 @@ const _: () = assert!(mem::size_of::<Row>() == 16);
  struct Note {
      row: Row,
      after_hunt: bool,
@@ -8788,6 +8807,7 @@ index c3be13d..4b28810 100644
 +        return 0;
 +    }
 +    let note = localization::Note {
++        name: None,
 +        family: def.family,
 +        danger: def.danger,
 +        capturable: def.capturable == 1,
@@ -8858,7 +8878,7 @@ index c3be13d..4b28810 100644
          })));
          (0, book.len() == 1)
      });
-@@ -129,10 +150,7 @@ pub(super) fn message(key: u32) -> Option<u32> {
+@@ -129,10 +151,7 @@ pub(super) fn message(key: u32) -> Option<u32> {
          } else {
              &note.tips
          };
@@ -8870,7 +8890,7 @@ index c3be13d..4b28810 100644
              .map(|s| s.as_ptr() as u32)
      })
  }
-@@ -268,7 +286,7 @@ unsafe fn draw_list(panel: u32) -> u32 {
+@@ -268,7 +287,7 @@ unsafe fn draw_list(panel: u32) -> u32 {
      }
  }
  
@@ -8879,7 +8899,7 @@ index c3be13d..4b28810 100644
  // scale relative to the base specimen without inventing a length or crown.
  #[forge::hook(offset = 0x5b20b0)]
  unsafe fn detail(panel: u32) -> u32 {
-@@ -278,7 +296,10 @@ unsafe fn detail(panel: u32) -> u32 {
+@@ -278,7 +297,10 @@ unsafe fn detail(panel: u32) -> u32 {
          if list == 0 || cursor(panel, 36) != 0 {
              return result;
          }
