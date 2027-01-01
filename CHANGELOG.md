@@ -39,6 +39,7 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 - Doragyurosu had no page in the Hunter's Notes. Hunt it once, or have hunted it before, and it is there.
 - The pages of Voljang and Howling Zinogre were in English for players in French, Spanish, German and Italian, and Howling Zinogre's had no danger stars.
 - Some thin pieces of Voljang and Howling Zinogre vanished when seen from behind. Both sides show now, as in Frontier.
+- The sounds of Voljang, Howling Zinogre and Doragyurosu can play together, as in Frontier: only one was allowed at a time, so a footstep could cut a roar or the lightning.
 - The music of the volcanic arena repeats where it should.
 - The area minimaps of the Ancient Ruins' camp and of the volcanic arena show all of their ground: part of it was cut off. In the volcanic arena's camp, your arrow is where you are.
 

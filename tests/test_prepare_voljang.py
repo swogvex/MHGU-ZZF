@@ -25,6 +25,7 @@ from prepare_voljang import (
     REWARDS,
     ROWS,
     RUINS,
+    SOUNDS,
     SPOT,
     SUPPLIES,
     TEXTURE,
@@ -356,3 +357,38 @@ def test_voljang_alone_in_the_volcanic_arena() -> None:
     link = files["loc\\quest\\questLink\\questLink_11020013"][1]
     assert link == b"\0questData_11020013\0"
     assert "quest\\supp\\supp_11020013" in files  # the link asks for it: else the blue box is empty
+
+
+def requests(count: int, limit: int = 1) -> bytes:
+    """A .srqr as the old converter wrote it, with one row for each sound."""
+    end = 52 + 132 * count
+    head = struct.pack("<4sII20x5I", b"SRQR", 5, count, end, *[end + 32] * 4)
+    table = b"".join(
+        struct.pack("<H10xBx3hBBxxB107x", 4096 + i, 0, 0, 0, 1, 100, 1, limit) for i in range(count)
+    )
+    return head + table + struct.pack("<I28s", end + 4, b"sound")
+
+
+def test_sounds_get_frontiers_groups_and_limits() -> None:
+    made = change("sound\\se\\em\\em057_11\\plus", SOUNDS, requests(100))
+    rows = [made[52 + 132 * i : 184 + 132 * i] for i in range(200)]
+    seen = [
+        (struct.unpack_from("<H", x)[0], x[12], struct.unpack_from("<3h", x, 14), x[20], x[24])
+        for x in rows
+    ]
+    assert seen[42] == (4096 + 42, 1, (0x4606, 0, 0), 50, 22)
+    assert seen[142] == (4096 + 256 + 42, 2, (0x4606, 146, 0), 50, 22)
+    assert seen[199] == (4096 + 256 + 99, 2, (0x4606, 146, 30), 55, 1)
+    end = 52 + 132 * 200
+    assert struct.unpack_from("<I", made, 8) == (200,)
+    assert struct.unpack_from("<5I", made, 32) == (end, *[end + 32] * 4)
+    assert made[end:] == struct.pack("<I28s", end + 4, b"sound") and len(made) == end + 32
+
+    base = change("sound\\se\\em\\em111_00\\base", SOUNDS, requests(100))
+    assert struct.unpack_from("<I", base, 8) == (100,)
+    assert base[52 + 12] == 0 and struct.unpack_from("<3h", base, 66) == (6, 158, 0)
+    other = requests(100)
+    assert change("sound\\se\\em\\em007_11\\base", SOUNDS, other) == other
+    assert change("sound\\se\\em\\em057_11\\plus", SOUNDS, made) == made  # right already
+    with pytest.raises(ValueError, match="sound requests"):
+        change("sound\\se\\em\\em057_11\\plus", SOUNDS, requests(100, 22))

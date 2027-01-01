@@ -54,6 +54,7 @@ from prepare_voljang import (
     ROLLS,
     ROWS,
     SECOND_LANE,
+    SOUNDS,
     SPOT,
     SUPPLIES,
     SUPPLY_COUNT,
@@ -63,6 +64,7 @@ from prepare_voljang import (
     pack,
     quest_text,
     reward_breaks,
+    sounds,
 )
 
 TEXTS = Path(__file__).resolve().parent.parent / "content" / "quest_text"
@@ -518,6 +520,8 @@ def change(monster: str, name: str, kind: int, data: bytes) -> bytes:
         return disufiroa_parts(data)
     if kind == MATERIALS:
         return both_sides(name, data)
+    if kind == SOUNDS:
+        return sounds(name, data)
     if kind != CARVES or (monster, LOW) not in CARVED:
         return data
     known = CARVED[monster, LOW].keys() | CARVED.get((monster, G), {}).values() | {0}
@@ -560,11 +564,13 @@ def main() -> int:
             if kind in LOOSE:
                 done[name.replace("\\", "/") + LOOSE[kind]] = data
     for monster in dict.fromkeys(quest.monster for quest in quests.values()):
-        if monster == NO_PACK:
-            continue
         name = ARCHIVES[monster]
         file = f"arc/enemy/{name}.arc"
-        data = (theirs / file).read_bytes()
+        root = ours if monster == NO_PACK else theirs
+        if monster == NO_PACK and not (root / file).exists():
+            print(f"{file} is not in player-files: put it there and run this again")
+            continue
+        data = (root / file).read_bytes()
         done[file] = fix_archive(data, partial(change, monster))
     root = target.resolve()
     if not all((root / name).resolve().is_relative_to(root) for name in done):
