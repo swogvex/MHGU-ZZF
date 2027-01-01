@@ -1,0 +1,90 @@
+{
+  "11020042": {
+    "eng": {
+      "title": "Giant Legs Shake the Fort",
+      "client": "Hunter's Guild",
+      "objective": "Slay a Shen Gaoren",
+      "description": "The ground around the Fort has been\nshaking since dawn. A Shen Gaoren is\ncoming, a crab so tall that it walks\nover the walls. Break its legs to stop\nit, and use the cannons. If the gate\nfalls, all is lost."
+    },
+    "fre": {
+      "title": "Des pattes géantes au fort",
+      "client": "Guilde des chasseurs",
+      "objective": "Tuer 1 Shen Gaoren",
+      "description": "Le sol tremble autour du fort depuis\nl'aube. Un Shen Gaoren approche, un\ncrabe si grand qu'il enjambe les murs.\nBrisez ses pattes, servez-vous des\ncanons. Si la porte tombe, tout est\nperdu."
+    },
+    "spa": {
+      "title": "Patas que mueven el Fuerte",
+      "client": "Gremio de cazadores",
+      "objective": "Abate un Shen Gaoren",
+      "description": "La tierra tiembla alrededor del Fuerte\ndesde el amanecer. Viene un Shen\nGaoren, un cangrejo tan alto que pasa\npor encima de los muros. Golpea sus\npatas y usa los cañones. Si cae la\npuerta, todo está perdido."
+    },
+    "ger": {
+      "title": "Riesenbeine an der Festung",
+      "client": "Jägergilde",
+      "objective": "Erlege einen Shen Gaoren.",
+      "description": "Seit dem Morgen bebt die Erde um die\nFestung. Ein Shen Gaoren kommt, eine\nKrabbe, die über Mauern steigt. Schlagt\nauf seine Beine und nutzt die Kanonen.\nFällt das Tor, ist alles verloren."
+    },
+    "ita": {
+      "title": "Zampe giganti al forte",
+      "client": "Gilda dei cacciatori",
+      "objective": "Uccidi uno Shen Gaoren",
+      "description": "La terra trema attorno al forte\ndall'alba. Arriva uno Shen Gaoren, un\ngranchio così alto che scavalca le\nmura. Colpite le zampe e usate i\ncannoni. Se cade la porta, tutto è\nperduto."
+    },
+    "chT": {
+      "title": "撼動要塞的巨腿",
+      "client": "獵人公會",
+      "objective": "討伐1頭要塞蟹",
+      "description": "要塞一帶從清晨就開始搖晃。\n是要塞蟹來了。\n牠高得可以跨過城牆。\n請攻擊牠的腿，\n也別忘了使用大砲。\n大門一旦被攻破，\n一切就完了。"
+    },
+    "chS": {
+      "title": "撼动要塞的巨腿",
+      "client": "猎人公会",
+      "objective": "讨伐1头要塞蟹",
+      "description": "要塞一带从清晨就开始摇晃。\n是要塞蟹来了。\n它高得可以跨过城墙。\n请攻击它的腿，\n也别忘了使用大炮。\n大门一旦被攻破，\n一切就完了。"
+    }
+  },
+  "11020043": {
+    "eng": {
+      "title": "A Crab at the Gate",
+      "client": "Fort Cook",
+      "objective": "Slay a Shen Gaoren",
+      "description": "A Shen Gaoren is walking to our gate.\nIt is a young one, but it is still\ntaller than the walls. My pots will not\nstop jumping! Hit its legs and load the\ncannons before it gets here."
+    },
+    "fre": {
+      "title": "Un crabe à la porte",
+      "client": "Cuisinier du fort",
+      "objective": "Tuer 1 Shen Gaoren",
+      "description": "Un Shen Gaoren marche vers notre porte.\nIl est jeune, mais déjà plus haut que\nles murs. Mes casseroles sautent sans\narrêt ! Frappez ses pattes et chargez\nles canons avant qu'il n'arrive."
+    },
+    "spa": {
+      "title": "Un cangrejo en la puerta",
+      "client": "Cocinero del Fuerte",
+      "objective": "Abate un Shen Gaoren",
+      "description": "Un Shen Gaoren camina hacia nuestra\npuerta. Es joven, pero ya es más alto\nque los muros. ¡Mis ollas no paran de\nsaltar! Golpea sus patas y carga los\ncañones antes de que llegue."
+    },
+    "ger": {
+      "title": "Die Krabbe vor dem Tor",
+      "client": "Koch der Festung",
+      "objective": "Erlege einen Shen Gaoren.",
+      "description": "Ein Shen Gaoren läuft auf unser Tor zu.\nEr ist jung, aber schon höher als die\nMauern. Meine Töpfe hüpfen ständig!\nSchlagt auf seine Beine und ladet die\nKanonen, bevor er hier ist."
+    },
+    "ita": {
+      "title": "Un granchio alla porta",
+      "client": "Cuoco del forte",
+      "objective": "Uccidi uno Shen Gaoren",
+      "description": "Uno Shen Gaoren cammina verso la nostra\nporta. È giovane, ma già più alto delle\nmura. Le mie pentole saltano di\ncontinuo! Colpisci le zampe e carica i\ncannoni prima che arrivi."
+    },
+    "chT": {
+      "title": "門前的大蟹",
+      "client": "要塞廚師",
+      "objective": "討伐1頭要塞蟹",
+      "description": "有隻要塞蟹正往大門走來。\n雖然還年輕，\n卻已經比城牆還高。\n我的鍋子一直在跳！\n請在牠到達之前攻擊牠的腿，\n並裝好大砲。"
+    },
+    "chS": {
+      "title": "门前的大蟹",
+      "client": "要塞厨师",
+      "objective": "讨伐1头要塞蟹",
+      "description": "有只要塞蟹正往大门走来。\n虽然还年轻，\n却已经比城墙还高。\n我的锅子一直在跳！\n请在它到达之前攻击它的腿，\n并装好大炮。"
+    }
+  }
+}

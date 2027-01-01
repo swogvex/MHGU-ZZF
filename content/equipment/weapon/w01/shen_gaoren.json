@@ -1,0 +1,106 @@
+{
+  "weapon": 1,
+  "equipments": [
+    {
+      "id": 14109,
+      "rarity": 3,
+      "name": {
+        "default": "Unfailing Fortress",
+        "fre": "Forteresse infaillible",
+        "spa": "Fortaleza Infalible",
+        "ger": "Unfehlbare Festung",
+        "ita": "Fortezza Infallibile",
+        "chT": "城塞王劍【不落】",
+        "chS": "城塞王剑【不落】"
+      },
+      "details": {
+        "default": "The shield fell asleep first. The\nenemy gave up soon after.",
+        "fre": "Le bouclier s'est endormi d'abord.\nL'ennemi a renoncé peu après.",
+        "spa": "Primero se durmió el escudo. Poco\ndespués se rindió el enemigo.",
+        "ger": "Erst schlief der Schild ein, und bald\ngab auch der Gegner auf.",
+        "ita": "Prima si è addormentato lo scudo.\nPoi si è arreso il nemico.",
+        "chT": "盾先睡著了。\n敵人隨後也放棄了。",
+        "chS": "盾先睡着了。\n敌人随后也放弃了。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 161,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\gao_sns",
+      "model": "weapon\\gaoren\\wf193",
+      "offhand_model": "weapon\\gaoren\\wf193_off",
+      "forge_recipe": {
+        "materials": [
+          [50022, 3],
+          [50023, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 130,
+          "defense": 8,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50021, 4],
+              [50022, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 145,
+          "defense": 9,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20544, 2],
+              [50021, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "defense": 10,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20981, 3],
+              [20543, 2],
+              [334, 3]
+            ]
+          }
+        },
+        {
+          "attack": 205,
+          "defense": 11,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20546, 4],
+              [21867, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 220,
+          "defense": 12,
+          "sharpness": [55, 95, 165, 265, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    }
+  ]
+}

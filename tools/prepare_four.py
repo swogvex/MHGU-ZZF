@@ -2,8 +2,10 @@
 
 usage: python prepare_four.py <a pack's nativeNX folder> <player-files nativeNX folder> <output>
 
-Run it once for each of the three packs: the one of Inagami, Hyujikiki, Toa Tesukatora and
-Keoaruboru, the one of the three Espinas and Disufiroa's. Only the quests of that pack are made.
+Run it once for each pack: the one of Inagami, Hyujikiki, Toa Tesukatora and
+Keoaruboru, the one of the three Espinas, Disufiroa's, and what sdk/zzf.patch builds for Shen Gaoren
+and for Yama Tsukami: one High Rank quest each, and ZZF adds the Low Rank one. Only the quests of
+that pack are made.
 The first one has seven quests, High and G Rank only, with Chinese texts. ZZF adds seven:
 each monster in Low Rank and the last three in High Rank. The second folder is ZZF's own player
 files: from Varusaburosu's quests come the texts the game writes in each language and what the blue
@@ -137,6 +139,10 @@ QUESTS = {
     11020039: Quest(11023602, "elzelion", G, 132, 117, 95, HARD_PAY),
     11020040: Quest(11023602, "disufiroa", G),
     11020041: Quest(11023602, "disufiroa", G, 90, 124, 120, HARD_PAY),
+    11020043: Quest(11020042, "shen_gaoren", LOW, 17, 22, 100, (1500, 15000, 1500, 840)),
+    11020042: Quest(11020042, "shen_gaoren", HIGH, 48, 82, 1, (2000, 19200, 1920, 1000)),
+    11020046: Quest(11020045, "yama_tsukami", LOW, 17, 22, 100, (1500, 15000, 1500, 840)),
+    11020045: Quest(11020045, "yama_tsukami", HIGH, 48, 82, 1, (2000, 19200, 1920, 1000)),
 }
 ARCHIVES = {
     "inagami": "em129_00",
@@ -148,6 +154,8 @@ ARCHIVES = {
     "white_espinas": "em190_15",
     "disufiroa": "em107_00",
     "elzelion": "em166_00",
+    "shen_gaoren": "em019_02",
+    "yama_tsukami": "em019_03",
 }
 NO_PACK = "elzelion"  # its archive comes from its own converter, and its quests from Disufiroa's
 G1, G1_REWARDS = 11, bytes((60, 75, 34))  # G-star 1, and what its quests say at 165
@@ -259,6 +267,23 @@ PAID: dict[tuple[str, int], tuple[Row, ...]] = {
         (34359, 1, 3),
         (34355, 1, 3),
     ),
+    ("shen_gaoren", LOW): ((50021, 1, 38), (50022, 1, 34), (50023, 1, 28)),
+    ("shen_gaoren", HIGH): (
+        (21867, 1, 12),
+        (20543, 1, 24),
+        (20544, 1, 20),
+        (20545, 1, 16),
+        (20546, 1, 14),
+        (20981, 1, 14),
+    ),
+    ("yama_tsukami", LOW): ((50024, 1, 38), (50025, 1, 34), (50026, 1, 28)),
+    ("yama_tsukami", HIGH): (
+        (22207, 1, 12),
+        (20588, 1, 24),
+        (20590, 1, 22),
+        (20983, 1, 21),
+        (20984, 1, 21),
+    ),
     ("keoaruboru", G): ((29680, 1, 40), (29681, 1, 40), (29682, 1, 17), (29683, 1, 3)),
     **{
         (monster, rank): tuple(
@@ -314,6 +339,8 @@ CARVED: dict[tuple[str, int], dict[int, int]] = {
         29666: 50012,
         29667: 32829,
     },
+    ("shen_gaoren", LOW): {20543: 50021, 20544: 50022, 20545: 50023, 20546: 50023, 20981: 50021},
+    ("yama_tsukami", LOW): {20588: 50024, 20590: 50025, 20983: 50026, 20984: 50024},
     ("keoaruboru", LOW): {29680: 50013, 29681: 50014, 29682: 50015, 29683: 50016, 29684: 50014},
     ("keoaruboru", HIGH): {29680: 50017, 29681: 50018, 29682: 50017, 29683: 50019, 29684: 50018},
     **{

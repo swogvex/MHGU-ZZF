@@ -1,0 +1,106 @@
+{
+  "weapon": 2,
+  "equipments": [
+    {
+      "id": 14519,
+      "rarity": 3,
+      "name": {
+        "default": "Sky Fortress Daruma",
+        "fre": "Daruma Fort céleste",
+        "spa": "Daruma Fuerte Celeste",
+        "ger": "Himmelsfestung-Daruma",
+        "ita": "Daruma Fortezza Celeste",
+        "chT": "浮岳龍錘【天城】",
+        "chS": "浮岳龙锤【天城】"
+      },
+      "details": {
+        "default": "Knock it down and it stands up again.\nThe monster does not.",
+        "fre": "Renversez-le, il se relève. Le\nmonstre, lui, reste à terre.",
+        "spa": "Si lo tumbas, se levanta otra vez. El\nmonstruo, no.",
+        "ger": "Stößt man ihn um, steht er wieder\nauf. Das Monster nicht.",
+        "ita": "Se lo butti giù, si rialza. Il\nmostro invece no.",
+        "chT": "推倒了它會再站起來。\n魔物可就不會了。",
+        "chS": "推倒了它会再站起来。\n魔物可就不会了。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 7,
+      "sound_request": 48,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\yam_hammer",
+      "model": "weapon\\yama\\wf386",
+      "forge_recipe": {
+        "materials": [
+          [50025, 3],
+          [50026, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 115,
+          "element_value": 10,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50024, 4],
+              [50025, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 130,
+          "element_value": 11,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20983, 2],
+              [50024, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 160,
+          "element_value": 12,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20588, 3],
+              [20590, 2],
+              [334, 3]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "element_value": 14,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [20984, 4],
+              [22207, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "element_value": 15,
+          "sharpness": [55, 95, 165, 265, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

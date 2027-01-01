@@ -79,8 +79,8 @@ TEXT: dict[str, dict[str, Any]] = {
         "INSTALL-ZZF.bat checks them and builds one mod. 3, play. UPDATE-ZZF.bat brings each new "
         "version and never touches your save",
         "way_alt": "The way up. Frontier opens beside the base game: Frontier Low from Hub 3-star,"
-        " ten monsters; Frontier High with High Rank, eleven monsters at Hub 7-star; Frontier G "
-        "with G Rank, thirteen monsters from G1 to G4; Supremacy and Zenith after G4, planned",
+        " twelve monsters; Frontier High with High Rank, thirteen monsters at Hub 7-star; Frontier "
+        "G with G Rank, thirteen monsters from G1 to G4; Supremacy and Zenith after G4, planned",
         "steps": [
             ("Your files", "MHGU 1.4.0 and MHGU Recomp", "+ the player files"),
             ("INSTALL-ZZF.bat", "checks every file, keeps a backup", "and builds one mod"),
@@ -91,8 +91,8 @@ TEXT: dict[str, dict[str, Any]] = {
         "frontier": "Frontier",
         "gates": ("Low Rank", "High Rank", "G Rank", "After G★4"),
         "tiers": (
-            ("Frontier Low", "10 monsters · Hub 3★", True),
-            ("Frontier High", "11 monsters · Hub 7★", True),
+            ("Frontier Low", "12 monsters · Hub 3★", True),
+            ("Frontier High", "13 monsters · Hub 7★", True),
             ("Frontier G", "13 monsters · G★1-4", True),
             ("Supremacy · Zenith", "planned", False),
         ),
@@ -106,7 +106,7 @@ TEXT: dict[str, dict[str, Any]] = {
         "jugador. 2, INSTALL-ZZF.bat los comprueba y crea un solo mod. 3, a jugar. UPDATE-ZZF.bat "
         "trae cada versión nueva y nunca toca la partida",
         "way_alt": "El camino. Frontier se abre junto al juego base: Frontier Bajo desde "
-        "Campamento 3 estrellas, diez monstruos; Frontier Alto con el rango alto, once "
+        "Campamento 3 estrellas, doce monstruos; Frontier Alto con el rango alto, trece "
         "monstruos en Campamento 7 estrellas; Frontier G con el rango G, trece de G1 a G4; "
         "Supremacía y Zenith tras G4, previsto",
         "steps": [

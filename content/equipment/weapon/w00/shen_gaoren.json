@@ -1,0 +1,161 @@
+{
+  "weapon": 0,
+  "equipments": [
+    {
+      "id": 10720,
+      "rarity": 3,
+      "name": {
+        "default": "Gaoren's Hobby",
+        "fre": "Passion de Gaoren",
+        "spa": "Capricho de Gaoren",
+        "ger": "Gaorens Vorliebe",
+        "ita": "Passione di Gaoren",
+        "chT": "要塞蟹大劍",
+        "chS": "要塞蟹大剑"
+      },
+      "details": {
+        "default": "A blade cut from a fortress on legs.\nIt is heavy, and it holds any gate.",
+        "fre": "Lame taillée dans une forteresse à\npattes. Lourde, elle tient la porte.",
+        "spa": "Hoja sacada de una fortaleza con\npatas. Pesa, pero aguanta la puerta.",
+        "ger": "Aus einer Festung auf Beinen gehauen.\nSchwer, doch sie hält jedes Tor.",
+        "ita": "Lama tratta da una fortezza con le\nzampe. Pesa, ma tiene ogni porta.",
+        "chT": "取自長了腳的要塞。\n沉重，卻能守住大門。",
+        "chS": "取自长了脚的要塞。\n沉重，却能守住大门。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 161,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\gao_gs",
+      "model": "weapon\\gaoren\\we527",
+      "forge_recipe": {
+        "materials": [
+          [50021, 3],
+          [50022, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "defense": 14,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50023, 4],
+              [50021, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "defense": 16,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20543, 2],
+              [50023, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 170,
+          "defense": 18,
+          "sharpness": [55, 100, 175, 285, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20545, 3],
+              [20546, 2],
+              [334, 3]
+            ]
+          }
+        },
+        {
+          "attack": 185,
+          "defense": 20,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 0
+        }
+      ]
+    },
+    {
+      "id": 16783,
+      "rarity": 7,
+      "name": {
+        "default": "Indestructive Shellking",
+        "fre": "Roi-carapace éternel",
+        "spa": "Rey Coraza Indestructible",
+        "ger": "Unzerstörbarer Panzerkönig",
+        "ita": "Re Corazza Indistruttibile",
+        "chT": "城塞王大劍【不壞】",
+        "chS": "城塞王大剑【不坏】"
+      },
+      "details": {
+        "default": "A blade cut from a fortress on legs.\nIt is heavy, and it holds any gate.",
+        "fre": "Lame taillée dans une forteresse à\npattes. Lourde, elle tient la porte.",
+        "spa": "Hoja sacada de una fortaleza con\npatas. Pesa, pero aguanta la puerta.",
+        "ger": "Aus einer Festung auf Beinen gehauen.\nSchwer, doch sie hält jedes Tor.",
+        "ita": "Lama tratta da una fortezza con le\nzampe. Pesa, ma tiene ogni porta.",
+        "chT": "取自長了腳的要塞。\n沉重，卻能守住大門。",
+        "chS": "取自长了脚的要塞。\n沉重，却能守住大门。"
+      },
+      "price": 20000,
+      "sound_request": 161,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\gao_gs",
+      "model": "weapon\\gaoren\\wg364",
+      "forge_recipe": {
+        "materials": [
+          [20545, 4],
+          [21867, 1],
+          [329, 4],
+          [334, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 200,
+          "defense": 22,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20543, 4],
+              [20546, 3],
+              [21867, 2],
+              [334, 5]
+            ]
+          }
+        },
+        {
+          "attack": 215,
+          "defense": 25,
+          "sharpness": [55, 95, 165, 265, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ],
+      "derived_from": {
+        "from": 10720,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [20544, 4],
+            [21867, 1],
+            [334, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

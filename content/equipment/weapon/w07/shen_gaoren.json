@@ -1,0 +1,101 @@
+{
+  "weapon": 7,
+  "equipments": [
+    {
+      "id": 14113,
+      "rarity": 3,
+      "name": {
+        "default": "Shellking Hardsword",
+        "fre": "Lame dure Roi-carapace",
+        "spa": "Filo duro Rey Coraza",
+        "ger": "Panzerkönig-Hartklinge",
+        "ita": "Lama dura Re Corazza",
+        "chT": "城塞王太刀",
+        "chS": "城塞王太刀"
+      },
+      "details": {
+        "default": "A straight, quiet blade. The crab's\nlong leg was straight and quiet too.",
+        "fre": "Lame droite et calme, comme la longue\npatte du crabe.",
+        "spa": "Hoja recta y callada, como lo era la\nlarga pata del cangrejo.",
+        "ger": "Eine gerade, stille Klinge. So war\nauch das lange Bein der Krabbe.",
+        "ita": "Lama dritta e silenziosa, come la\nlunga zampa del granchio.",
+        "chT": "又直又靜的刀刃。\n巨蟹的長腿也是如此。",
+        "chS": "又直又静的刀刃。\n巨蟹的长腿也是如此。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 163,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\gao_ls",
+      "model": "weapon\\gaoren\\wf197",
+      "offhand_model": "weapon\\gaoren\\wf197_off",
+      "forge_recipe": {
+        "materials": [
+          [50021, 3],
+          [50022, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 130,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50023, 4],
+              [50021, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 145,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20546, 2],
+              [50023, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20546, 3],
+              [20981, 2],
+              [334, 3]
+            ]
+          }
+        },
+        {
+          "attack": 205,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20545, 4],
+              [21867, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 220,
+          "sharpness": [55, 95, 165, 265, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    }
+  ]
+}

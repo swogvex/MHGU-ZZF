@@ -50,6 +50,8 @@ CONVERTER_FILES = (
     "axes/wei_accel.glb",
     "axes/disu_accel.glb",
     "axes/elz_accel.glb",
+    "axes/gao_accel.glb",
+    "axes/yam_accel.glb",
 )
 LICENCES = ("LICENSE", "THIRD_PARTY_NOTICES.md")
 FILES = "zzf-files"  # everything of the zip that the player does not open
@@ -59,6 +61,7 @@ INSTALLER_FILES = (
     "make-player-files.ps1",
     "player-files.sha256",
     "UPDATE-ZZF.bat",
+    "UNINSTALL-ZZF.bat",
 )
 WINDOWS_LLVM = Path(os.environ.get("PROGRAMFILES", r"C:\Program Files")) / "LLVM" / "bin"
 TARGET = "armv7a-none-eabi"
@@ -112,7 +115,7 @@ ICONS = {
 CONTENT = ROOT / "content"
 CONTENT_PATH = "romfs/nativeNX/table"
 QUEST_TEXT = CONTENT / "quest_text"  # tools/prepare_voljang.py writes it into the quest files
-UPDATER = "update-zzf.ps1"
+MOD_SCRIPTS = ("update-zzf.ps1", "uninstall-zzf.ps1")  # the two .bat files run them from the mod
 # A fixed date makes the zip depend on its files only.
 ZIP_DATE = (2026, 1, 1, 0, 0, 0)
 LDFLAGS = ["-shared", "--hash-style=sysv", "-z", "max-page-size=0x1000", "--no-undefined-version"]
@@ -196,7 +199,7 @@ def package(built: dict[str, Path], programs: list[Path], out: Path, ver: str) -
         if src.parent != QUEST_TEXT
     ]
     files.append((f"{mod}/version.txt", f"{ver}\n".encode()))
-    files.append((f"{mod}/{UPDATER}", (INSTALLER / UPDATER).read_bytes()))
+    files += [(f"{mod}/{name}", (INSTALLER / name).read_bytes()) for name in MOD_SCRIPTS]
     files += [(f"{FILES}/{name}", (INSTALLER / name).read_bytes()) for name in INSTALLER_FILES]
     files += [(f"{FILES}/{name}", (ROOT / name).read_bytes()) for name in LICENCES]
     files += [(f"converter/{exe.name}", exe.read_bytes()) for exe in programs]

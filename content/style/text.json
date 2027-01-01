@@ -2924,6 +2924,74 @@
         "chT": "冰牆升起、天空燃燒時，\r\n請留在冰牆與牠之間。\r\n頭和翼怕雷與龍屬性，\r\n尾巴怕火屬性。",
         "chS": "冰墙升起、天空燃烧时，\r\n请留在冰墙与它之间。\r\n头和翼怕雷与龙属性，\r\n尾巴怕火属性。"
       }
+    },
+    {
+      "em": 19,
+      "variant": 2,
+      "name": {
+        "default": "Shen Gaoren",
+        "fre": "Shen Gaoren",
+        "spa": "Shen Gaoren",
+        "ger": "Shen Gaoren",
+        "ita": "Shen Gaoren",
+        "chT": "要塞蟹",
+        "chS": "要塞蟹"
+      },
+      "family": 7,
+      "danger": 6,
+      "capturable": false,
+      "description": {
+        "default": "A colossal crab that wears an elder\r\ndragon's skull as its shell. It walks over\r\nany wall in its way, and the Fort is next.",
+        "fre": "Crabe colossal qui porte en guise de\r\ncoquille le crâne d'un dragon ancien. Il\r\nenjambe tous les murs, et le Fort est\r\nsur son chemin.",
+        "spa": "Cangrejo colosal que lleva como\r\ncaparazón el cráneo de un dragón\r\nanciano. Pasa por encima de cualquier\r\nmuro, y el Fuerte está en su camino.",
+        "ger": "Ein riesiger Krebs, der den Schädel\r\neines Drachenältesten als Panzer trägt.\r\nEr steigt über jede Mauer, und die\r\nFestung liegt auf seinem Weg.",
+        "ita": "Granchio colossale che usa come guscio\r\nil teschio di un drago antico. Scavalca\r\nogni muro, e il Forte è sulla sua\r\nstrada.",
+        "chT": "背負古龍頭骨的巨大螃蟹。\r\n牠會跨過所有的牆壁，\r\n下一個就是要塞。",
+        "chS": "背负古龙头骨的巨大螃蟹。\r\n它会跨过所有的墙壁，\r\n下一个就是要塞。"
+      },
+      "tips": {
+        "default": "Keep hitting the same leg until he falls.\r\nFire hurts him everywhere. The mouth of\r\nthe skull is his weak point, above all to\r\ndragon. Do not let him break the gate!",
+        "fre": "Frappez la même patte jusqu'à sa chute.\r\nLe feu le blesse partout. Son point\r\nfaible est la gueule du crâne, surtout\r\ncontre le dragon. Défendez la porte !",
+        "spa": "Golpea siempre la misma pata hasta que\r\ncaiga. El fuego le duele en todo el\r\ncuerpo. Su punto débil es la boca del\r\ncráneo, sobre todo con draco. ¡Que no\r\nrompa la puerta!",
+        "ger": "Triff immer dasselbe Bein, bis er fällt.\r\nFeuer schadet ihm überall. Seine\r\nSchwachstelle ist das Maul des Schädels,\r\nvor allem gegen Drache. Schütze das Tor!",
+        "ita": "Colpisci sempre la stessa zampa finché\r\nnon cade. Il fuoco lo ferisce ovunque.\r\nIl punto debole è la bocca del teschio,\r\nsoprattutto al drago. Difendi il\r\ncancello!",
+        "chT": "集中攻擊同一隻腳，\r\n就能讓牠倒下。全身怕火。\r\n頭骨的嘴是弱點，\r\n尤其怕龍屬性。\r\n別讓牠破壞大門！",
+        "chS": "集中攻击同一只脚，\r\n就能让它倒下。全身怕火。\r\n头骨的嘴是弱点，\r\n尤其怕龙属性。\r\n别让它破坏大门！"
+      }
+    },
+    {
+      "em": 19,
+      "variant": 3,
+      "name": {
+        "default": "Yama Tsukami",
+        "fre": "Yama Tsukami",
+        "spa": "Yama Tsukami",
+        "ger": "Yama Tsukami",
+        "ita": "Yama Tsukami",
+        "chT": "浮岳龍",
+        "chS": "浮岳龙"
+      },
+      "family": 13,
+      "danger": 6,
+      "capturable": false,
+      "description": {
+        "default": "An elder dragon that floats like a hill\r\ncovered in moss. It drifts up the Ancient\r\nTower and swallows whatever it finds.",
+        "fre": "Dragon ancien qui flotte comme une\r\ncolline couverte de mousse. Il monte le\r\nlong de la Tour ancienne et avale tout\r\nce qu'il trouve.",
+        "spa": "Dragón anciano que flota como una colina\r\ncubierta de musgo. Sube por la Torre\r\nantigua y se traga todo lo que\r\nencuentra.",
+        "ger": "Ein Drachenältester, der wie ein\r\nbemooster Hügel schwebt. Er steigt am\r\nAlten Turm empor und verschlingt alles,\r\nwas er findet.",
+        "ita": "Drago antico che fluttua come una\r\ncollina coperta di muschio. Sale lungo\r\nla Torre antica e inghiotte tutto ciò\r\nche trova.",
+        "chT": "像長滿青苔的山丘一樣\r\n漂浮的古龍。沿著古塔上升，\r\n吞下遇到的一切。",
+        "chS": "像长满青苔的山丘一样\r\n漂浮的古龙。沿着古塔上升，\r\n吞下遇到的一切。"
+      },
+      "tips": {
+        "default": "When he opens his mouth he draws you in to\r\nbite you: run to one side. That same mouth\r\nis where he takes the most damage. Use\r\nfire; water does nothing to him.",
+        "fre": "Quand il ouvre la gueule, il vous aspire\r\npour vous mordre : fuyez sur le côté.\r\nC'est aussi là qu'il souffre le plus.\r\nUtilisez le feu ; l'eau ne lui fait\r\nrien.",
+        "spa": "Cuando abre la boca te aspira para\r\nmorderte: corre hacia un lado. Esa misma\r\nboca es donde más daño recibe. Usa\r\nfuego; el agua no le hace nada.",
+        "ger": "Öffnet er das Maul, saugt er dich ein,\r\num zuzubeißen: Lauf zur Seite. Genau\r\ndort nimmt er den meisten Schaden. Nutze\r\nFeuer; Wasser ist wirkungslos.",
+        "ita": "Quando apre la bocca ti risucchia per\r\nmorderti: corri di lato. Proprio lì\r\nsubisce più danni. Usa il fuoco; l'acqua\r\nnon gli fa nulla.",
+        "chT": "牠張嘴時會把你吸過去咬，\r\n請往旁邊跑。\r\n嘴也是最怕攻擊的部位。\r\n請用火屬性，水屬性無效。",
+        "chS": "它张嘴时会把你吸过去咬，\r\n请往旁边跑。\r\n嘴也是最怕攻击的部位。\r\n请用火属性，水属性无效。"
+      }
     }
   ]
 }

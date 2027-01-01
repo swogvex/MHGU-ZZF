@@ -1,0 +1,515 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\yam_10220_m",
+    "female": "arc\\frontier\\yam_10220_f"
+  },
+  "equipments": [
+    {
+      "id": 10220,
+      "part": 0,
+      "sort_id": 10220,
+      "symbol_color": 2,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Yama Helm",
+        "fre": "Heaume Yama",
+        "spa": "Casco de Yama",
+        "ger": "Yama-Helm",
+        "ita": "Elmo Yama",
+        "chT": "浮岳頭盔",
+        "chS": "浮岳头盔"
+      },
+      "details": {
+        "default": "The guardian of an old temple wore\nthis face. The moss came later.",
+        "fre": "Le gardien d'un vieux temple avait ce\nvisage. La mousse vint après.",
+        "spa": "El guardián de un templo antiguo\ntenía esta cara. El musgo vino luego.",
+        "ger": "Der Wächter eines alten Tempels trug\ndieses Gesicht. Dann kam das Moos.",
+        "ita": "Il guardiano di un vecchio tempio\naveva questo volto. Poi il muschio.",
+        "chT": "古塔的守護者就是這張臉。\n苔蘚是後來才長的。",
+        "chS": "古塔的守护者就是这张脸。\n苔藓是后来才长的。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [0, 3, 3, 0, 0],
+      "slots": 1,
+      "skills": [
+        [115, 3],
+        [135, 2],
+        [111, 2]
+      ],
+      "model": {
+        "male": "armor\\head\\m_10220",
+        "female": "armor\\head\\f_10220"
+      },
+      "forge_recipe": {
+        "materials": [
+          [20588, 3],
+          [20590, 2],
+          [329, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116
+        }
+      ]
+    },
+    {
+      "id": 10220,
+      "part": 1,
+      "sort_id": 10220,
+      "symbol_color": 2,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Yama Mail",
+        "fre": "Cotte Yama",
+        "spa": "Malla de Yama",
+        "ger": "Yama-Harnisch",
+        "ita": "Cotta Yama",
+        "chT": "浮岳鎧甲",
+        "chS": "浮岳铠甲"
+      },
+      "details": {
+        "default": "The guardian of an old temple wore\nthis face. The moss came later.",
+        "fre": "Le gardien d'un vieux temple avait ce\nvisage. La mousse vint après.",
+        "spa": "El guardián de un templo antiguo\ntenía esta cara. El musgo vino luego.",
+        "ger": "Der Wächter eines alten Tempels trug\ndieses Gesicht. Dann kam das Moos.",
+        "ita": "Il guardiano di un vecchio tempio\naveva questo volto. Poi il muschio.",
+        "chT": "古塔的守護者就是這張臉。\n苔蘚是後來才長的。",
+        "chS": "古塔的守护者就是这张脸。\n苔藓是后来才长的。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [0, 3, 3, 0, 0],
+      "slots": 1,
+      "skills": [
+        [115, 3],
+        [135, 2],
+        [111, 2]
+      ],
+      "model": {
+        "male": "armor\\body\\m_10220",
+        "female": "armor\\body\\f_10220"
+      },
+      "forge_recipe": {
+        "materials": [
+          [20590, 3],
+          [20983, 2],
+          [22207, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116
+        }
+      ]
+    },
+    {
+      "id": 10220,
+      "part": 2,
+      "sort_id": 10220,
+      "symbol_color": 2,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Yama Arms",
+        "fre": "Avant-bras Yama",
+        "spa": "Brazales de Yama",
+        "ger": "Yama-Armschienen",
+        "ita": "Parabraccia Yama",
+        "chT": "浮岳腕甲",
+        "chS": "浮岳腕甲"
+      },
+      "details": {
+        "default": "The guardian of an old temple wore\nthis face. The moss came later.",
+        "fre": "Le gardien d'un vieux temple avait ce\nvisage. La mousse vint après.",
+        "spa": "El guardián de un templo antiguo\ntenía esta cara. El musgo vino luego.",
+        "ger": "Der Wächter eines alten Tempels trug\ndieses Gesicht. Dann kam das Moos.",
+        "ita": "Il guardiano di un vecchio tempio\naveva questo volto. Poi il muschio.",
+        "chT": "古塔的守護者就是這張臉。\n苔蘚是後來才長的。",
+        "chS": "古塔的守护者就是这张脸。\n苔藓是后来才长的。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [0, 3, 3, 0, 0],
+      "slots": 1,
+      "skills": [
+        [115, 3],
+        [135, 2],
+        [111, 2]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_10220",
+        "female": "armor\\arm\\f_10220"
+      },
+      "forge_recipe": {
+        "materials": [
+          [20983, 3],
+          [20984, 2],
+          [329, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116
+        }
+      ]
+    },
+    {
+      "id": 10220,
+      "part": 3,
+      "sort_id": 10220,
+      "symbol_color": 2,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Yama Coil",
+        "fre": "Tassette Yama",
+        "spa": "Muslera de Yama",
+        "ger": "Yama-Beinzeug",
+        "ita": "Falda Yama",
+        "chT": "浮岳護裙",
+        "chS": "浮岳护裙"
+      },
+      "details": {
+        "default": "The guardian of an old temple wore\nthis face. The moss came later.",
+        "fre": "Le gardien d'un vieux temple avait ce\nvisage. La mousse vint après.",
+        "spa": "El guardián de un templo antiguo\ntenía esta cara. El musgo vino luego.",
+        "ger": "Der Wächter eines alten Tempels trug\ndieses Gesicht. Dann kam das Moos.",
+        "ita": "Il guardiano di un vecchio tempio\naveva questo volto. Poi il muschio.",
+        "chT": "古塔的守護者就是這張臉。\n苔蘚是後來才長的。",
+        "chS": "古塔的守护者就是这张脸。\n苔藓是后来才长的。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [0, 3, 3, 0, 0],
+      "slots": 1,
+      "skills": [
+        [115, 3],
+        [135, 2],
+        [111, 2]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_10220",
+        "female": "armor\\wst\\f_10220"
+      },
+      "forge_recipe": {
+        "materials": [
+          [20984, 3],
+          [20588, 2],
+          [22207, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116
+        }
+      ]
+    },
+    {
+      "id": 10220,
+      "part": 4,
+      "sort_id": 10220,
+      "symbol_color": 2,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Yama Greaves",
+        "fre": "Grèves Yama",
+        "spa": "Grebas de Yama",
+        "ger": "Yama-Beinschienen",
+        "ita": "Schinieri Yama",
+        "chT": "浮岳護腿",
+        "chS": "浮岳护腿"
+      },
+      "details": {
+        "default": "The guardian of an old temple wore\nthis face. The moss came later.",
+        "fre": "Le gardien d'un vieux temple avait ce\nvisage. La mousse vint après.",
+        "spa": "El guardián de un templo antiguo\ntenía esta cara. El musgo vino luego.",
+        "ger": "Der Wächter eines alten Tempels trug\ndieses Gesicht. Dann kam das Moos.",
+        "ita": "Il guardiano di un vecchio tempio\naveva questo volto. Poi il muschio.",
+        "chT": "古塔的守護者就是這張臉。\n苔蘚是後來才長的。",
+        "chS": "古塔的守护者就是这张脸。\n苔藓是后来才长的。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [0, 3, 3, 0, 0],
+      "slots": 1,
+      "skills": [
+        [115, 3],
+        [135, 2],
+        [111, 2]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_10220",
+        "female": "armor\\leg\\f_10220"
+      },
+      "forge_recipe": {
+        "materials": [
+          [20588, 3],
+          [20590, 2],
+          [329, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116
+        }
+      ]
+    }
+  ]
+}

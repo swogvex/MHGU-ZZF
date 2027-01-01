@@ -50,5 +50,13 @@
   {
     "archive": "elz_accel",
     "parts": [{ "name": "weapon\\elz\\accel", "file": "elz_accel.glb", "kind": "accel-axe", "glow": [1] }]
+  },
+  {
+    "archive": "gao_accel",
+    "parts": [{ "name": "weapon\\gaoren\\accel", "file": "gao_accel.glb", "kind": "accel-axe", "glow": [1] }]
+  },
+  {
+    "archive": "yam_accel",
+    "parts": [{ "name": "weapon\\yama\\accel", "file": "yam_accel.glb", "kind": "accel-axe", "glow": [1] }]
   }
 ]

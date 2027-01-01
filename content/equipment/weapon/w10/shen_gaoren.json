@@ -1,0 +1,116 @@
+{
+  "weapon": 10,
+  "equipments": [
+    {
+      "id": 11018,
+      "rarity": 3,
+      "name": {
+        "default": "Iron Wall Shellking Bow",
+        "fre": "Arc Roi-carapace de fer",
+        "spa": "Arco Rey Coraza de hierro",
+        "ger": "Panzerkönig-Eisenbogen",
+        "ita": "Arco Re Corazza di ferro",
+        "chT": "城塞王弓【鐵壁】",
+        "chS": "城塞王弓【铁壁】"
+      },
+      "details": {
+        "default": "It bends like an iron door. Eat well\nbefore you try to draw it.",
+        "fre": "Il plie comme une porte de fer.\nMangez bien avant de le tendre.",
+        "spa": "Se dobla como una puerta de hierro.\nCome bien antes de tensarlo.",
+        "ger": "Er biegt sich wie ein eisernes Tor.\nIss gut, ehe du ihn spannst.",
+        "ita": "Si piega come una porta di ferro.\nMangia bene prima di tenderlo.",
+        "chT": "拉起來像在彎一扇鐵門。\n請先吃飽再來拉弓。",
+        "chS": "拉起来像在弯一扇铁门。\n请先吃饱再来拉弓。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 76,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\gao_bow",
+      "model": "weapon\\gaoren\\wf664",
+      "offhand_model": "weapon\\gaoren\\wf664_off",
+      "forge_recipe": {
+        "materials": [
+          [50022, 3],
+          [50023, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "defense": 11,
+          "arc_shot": 2,
+          "charge_levels": 3,
+          "charge_shots": [3, 13, 4, 9],
+          "coatings": [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50021, 4],
+              [50022, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "defense": 13,
+          "arc_shot": 2,
+          "charge_levels": 3,
+          "charge_shots": [3, 13, 4, 9],
+          "coatings": [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20981, 2],
+              [50021, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "defense": 14,
+          "arc_shot": 2,
+          "charge_levels": 3,
+          "charge_shots": [3, 13, 4, 9],
+          "coatings": [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20546, 3],
+              [20981, 2],
+              [334, 3]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "defense": 16,
+          "arc_shot": 2,
+          "charge_levels": 3,
+          "charge_shots": [3, 13, 4, 9],
+          "coatings": [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20545, 4],
+              [21867, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 210,
+          "defense": 18,
+          "arc_shot": 2,
+          "charge_levels": 3,
+          "charge_shots": [3, 13, 4, 9],
+          "coatings": [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1],
+          "slots": 1
+        }
+      ]
+    }
+  ]
+}

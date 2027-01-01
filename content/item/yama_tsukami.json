@@ -1,0 +1,212 @@
+{
+  "items": [
+    {
+      "id": 20588,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 11,
+      "icon_color": 2,
+      "name": {
+        "eng": "Yama Tsukami Fin",
+        "fre": "Yama Tsukami : nageoire",
+        "spa": "Aleta de Yama",
+        "ger": "Yama-Flosse",
+        "ita": "Yama: pinna",
+        "chT": "浮岳龍的鰭",
+        "chS": "浮岳龙的鳍"
+      },
+      "description": {
+        "eng": "A soft fin. Birds used to sleep on\nit while he floated.",
+        "fre": "Nageoire douce. Des oiseaux y\ndormaient pendant qu'il flottait.",
+        "spa": "Una aleta blanda. Los pájaros\ndormían encima mientras él flotaba.",
+        "ger": "Eine weiche Flosse. Vögel schliefen\ndarauf, während er schwebte.",
+        "ita": "Una pinna morbida. Gli uccelli ci\ndormivano mentre fluttuava.",
+        "chT": "柔軟的鰭。牠飄浮時鳥兒會睡在上面。",
+        "chS": "柔软的鳍。它飘浮时鸟儿会睡在上面。"
+      }
+    },
+    {
+      "id": 20590,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 22,
+      "icon_color": 4,
+      "name": {
+        "eng": "Yama Tsukami Fluid",
+        "fre": "Yama Tsukami : fluide",
+        "spa": "Fluido de Yama",
+        "ger": "Yama-Flüssigkeit",
+        "ita": "Yama: fluido",
+        "chT": "浮岳龍的體液",
+        "chS": "浮岳龙的体液"
+      },
+      "description": {
+        "eng": "A fluid lighter than air. Keep the\nbottle closed.",
+        "fre": "Fluide plus léger que l'air. Gardez\nbien la bouteille fermée.",
+        "spa": "Un fluido más ligero que el aire.\nGuarda el frasco bien cerrado.",
+        "ger": "Eine Flüssigkeit, leichter als Luft.\nDie Flasche gut verschließen.",
+        "ita": "Un fluido più leggero dell'aria.\nTieni chiusa la bottiglia.",
+        "chT": "比空氣還輕的體液。瓶蓋要蓋緊。",
+        "chS": "比空气还轻的体液。瓶盖要盖紧。"
+      }
+    },
+    {
+      "id": 20983,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 14,
+      "icon_color": 7,
+      "name": {
+        "eng": "Ancient Dragonwood",
+        "fre": "Bois de dragon ancien",
+        "spa": "Madera de dragón",
+        "ger": "Altes Drachenholz",
+        "ita": "Legno di drago antico",
+        "chT": "古龍木",
+        "chS": "古龙木"
+      },
+      "description": {
+        "eng": "Wood that grew on his back for\ncenturies. It still has roots.",
+        "fre": "Bois poussé des siècles sur son dos.\nIl a encore ses racines.",
+        "spa": "Madera que creció siglos sobre su\nlomo. Aún tiene raíces.",
+        "ger": "Holz, das Jahrhunderte auf seinem\nRücken wuchs. Es hat noch Wurzeln.",
+        "ita": "Legno cresciuto per secoli sul suo\ndorso. Ha ancora le radici.",
+        "chT": "在牠背上長了幾百年的木頭。\n還留著根。",
+        "chS": "在它背上长了几百年的木头。\n还留着根。"
+      }
+    },
+    {
+      "id": 20984,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 11,
+      "icon_color": 2,
+      "name": {
+        "eng": "Ancient Dragonmoss",
+        "fre": "Mousse de dragon",
+        "spa": "Musgo de dragón",
+        "ger": "Altes Drachenmoos",
+        "ita": "Muschio di drago",
+        "chT": "古龍苔",
+        "chS": "古龙苔"
+      },
+      "description": {
+        "eng": "Moss from a dragon as big as a hill.\nIt is always damp.",
+        "fre": "Mousse d'un dragon grand comme une\ncolline. Toujours humide.",
+        "spa": "Musgo de un dragón tan grande como\nuna colina. Siempre húmedo.",
+        "ger": "Moos von einem Drachen, groß wie ein\nHügel. Immer feucht.",
+        "ita": "Muschio di un drago grande come una\ncollina. È sempre umido.",
+        "chT": "長在如山巨龍身上的苔。總是濕濕的。",
+        "chS": "长在如山巨龙身上的苔。总是湿湿的。"
+      }
+    },
+    {
+      "id": 22207,
+      "rarity": 6,
+      "max_carry": 99,
+      "sell_price": 5000,
+      "icon_type": 36,
+      "icon_color": 2,
+      "name": {
+        "eng": "Yama Tsukami Proof",
+        "fre": "Preuve de Yama Tsukami",
+        "spa": "Prueba de Yama",
+        "ger": "Yama-Beweis",
+        "ita": "Prova di Yama",
+        "chT": "浮岳龍討伐之證",
+        "chS": "浮岳龙讨伐之证"
+      },
+      "description": {
+        "eng": "Proof of the hunters who climbed the\ntower after a flying hill.",
+        "fre": "Preuve de ceux qui ont suivi une\ncolline volante sur la tour.",
+        "spa": "Prueba de quienes subieron la torre\ndetrás de una colina voladora.",
+        "ger": "Beweis der Jäger, die einem\nfliegenden Hügel den Turm hinauf\nfolgten.",
+        "ita": "Prova di chi ha scalato la torre\ndietro a una collina volante.",
+        "chT": "追著飛天之山登上高塔的獵人之證。",
+        "chS": "追着飞天之山登上高塔的猎人之证。"
+      }
+    },
+    {
+      "id": 50024,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 11,
+      "icon_color": 2,
+      "name": {
+        "eng": "Yama Small Fin",
+        "fre": "Yama : petite nageoire",
+        "spa": "Aleta pequeña de Yama",
+        "ger": "Kleine Yama-Flosse",
+        "ita": "Yama: pinna piccola",
+        "chT": "浮岳龍的小鰭",
+        "chS": "浮岳龙的小鳍"
+      },
+      "description": {
+        "eng": "A small fin, still thin. It trembles\nwhen there is wind.",
+        "fre": "Petite nageoire encore fine. Elle\ntremble quand il y a du vent.",
+        "spa": "Una aleta pequeña y aún fina.\nTiembla cuando hace viento.",
+        "ger": "Eine kleine, noch dünne Flosse. Sie\nzittert, wenn Wind weht.",
+        "ita": "Una pinna piccola e ancora sottile.\nTrema quando c'è vento.",
+        "chT": "還很薄的小鰭。有風時會抖動。",
+        "chS": "还很薄的小鳍。有风时会抖动。"
+      }
+    },
+    {
+      "id": 50025,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 22,
+      "icon_color": 4,
+      "name": {
+        "eng": "Yama Thin Fluid",
+        "fre": "Yama : fluide clair",
+        "spa": "Fluido claro de Yama",
+        "ger": "Klare Yama-Flüssigkeit",
+        "ita": "Yama: fluido chiaro",
+        "chT": "浮岳龍的淡液",
+        "chS": "浮岳龙的淡液"
+      },
+      "description": {
+        "eng": "A clear fluid. One drop makes a\nbottle a little lighter.",
+        "fre": "Fluide clair. Une goutte rend la\nbouteille un peu plus légère.",
+        "spa": "Un fluido claro. Una gota basta para\nque el frasco pese menos.",
+        "ger": "Eine klare Flüssigkeit. Ein Tropfen\nmacht die Flasche leichter.",
+        "ita": "Un fluido chiaro. Una goccia rende\nla bottiglia più leggera.",
+        "chT": "清澈的體液。一滴就能讓瓶子變輕。",
+        "chS": "清澈的体液。一滴就能让瓶子变轻。"
+      }
+    },
+    {
+      "id": 50026,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 14,
+      "icon_color": 7,
+      "name": {
+        "eng": "Dragonwood Twig",
+        "fre": "Brindille de dragon",
+        "spa": "Ramita de dragón",
+        "ger": "Drachenholz-Zweig",
+        "ita": "Ramoscello di drago",
+        "chT": "古龍木的細枝",
+        "chS": "古龙木的细枝"
+      },
+      "description": {
+        "eng": "A green twig from the wood on his\nback. It still flowers.",
+        "fre": "Brindille verte du bois de son dos.\nElle fleurit encore.",
+        "spa": "Una ramita verde del bosque de su\nlomo. Todavía da flores.",
+        "ger": "Ein grüner Zweig vom Wald auf seinem\nRücken. Er blüht noch.",
+        "ita": "Un ramoscello verde del bosco sul\nsuo dorso. Fiorisce ancora.",
+        "chT": "牠背上樹林的綠枝。現在還會開花。",
+        "chS": "它背上树林的绿枝。现在还会开花。"
+      }
+    }
+  ]
+}

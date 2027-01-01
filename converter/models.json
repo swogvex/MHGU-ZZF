@@ -1723,5 +1723,195 @@
       {"name": "armor\\wst\\f_22087", "file": "elz-g_f_waist.glb", "kind": "armour", "hang": ["bone10"]},
       {"name": "armor\\leg\\f_22087", "file": "elz-g_f_legs.glb", "kind": "armour"}
     ]
+  },
+  {
+    "archive": "gao_gs",
+    "parts": [
+      {"name": "weapon\\gaoren\\we527", "file": "we527.glb", "kind": "weapon", "meshes": [0, 1], "glow": [1]},
+      {"name": "weapon\\gaoren\\wg364", "file": "wg364.glb", "kind": "weapon", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "gao_ls",
+    "parts": [
+      {"name": "weapon\\gaoren\\wf197", "file": "wf197.glb", "kind": "weapon", "meshes": [0, 1, 2], "scale": 0.76},
+      {"name": "weapon\\gaoren\\wf197_off", "file": "wf197.glb", "kind": "weapon", "meshes": [3, 4], "scale": 0.76}
+    ]
+  },
+  {
+    "archive": "gao_sns",
+    "parts": [
+      {"name": "weapon\\gaoren\\wf193", "file": "wf193.glb", "kind": "weapon", "meshes": [0], "scale": 0.72},
+      {"name": "weapon\\gaoren\\wf193_off", "file": "wf193.glb", "kind": "weapon", "meshes": [1], "scale": 0.72}
+    ]
+  },
+  {
+    "archive": "gao_db",
+    "parts": [
+      {"name": "weapon\\gaoren\\wf379", "file": "wf379.glb", "kind": "weapon", "meshes": [0], "scale": 0.78},
+      {"name": "weapon\\gaoren\\wf379_off", "file": "wf379.glb", "kind": "weapon", "meshes": [1], "scale": 0.78}
+    ]
+  },
+  {
+    "archive": "gao_horn",
+    "parts": [
+      {"name": "weapon\\gaoren\\we268", "file": "we268.glb", "kind": "hunting-horn", "meshes": [0]},
+      {"name": "weapon\\gaoren\\wf881", "file": "wf881.glb", "kind": "hunting-horn", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "gao_hbg",
+    "parts": [
+      {"name": "weapon\\gaoren\\we303", "file": "we303.glb", "kind": "heavy-bowgun", "groups": [0, 1, 2]},
+      {"name": "weapon\\gaoren\\wf496", "file": "wf496.glb", "kind": "heavy-bowgun", "groups": [0, 1, 2]}
+    ]
+  },
+  {
+    "archive": "gao_bow",
+    "parts": [
+      {"name": "weapon\\gaoren\\wf664", "file": "wf664.glb", "kind": "bow", "meshes": [1, 2]},
+      {"name": "weapon\\gaoren\\wf664_off", "file": "wf664.glb", "kind": "weapon", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "yam_gs",
+    "parts": [
+      {"name": "weapon\\yama\\wg151", "file": "wg151.glb", "kind": "weapon", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "yam_ls",
+    "parts": [
+      {"name": "weapon\\yama\\we250", "file": "we250.glb", "kind": "weapon", "meshes": [0], "scale": 0.76},
+      {"name": "weapon\\yama\\wf884", "file": "wf884.glb", "kind": "weapon", "meshes": [0], "scale": 0.76}
+    ]
+  },
+  {
+    "archive": "yam_sns",
+    "parts": [
+      {"name": "weapon\\yama\\wf557", "file": "wf557.glb", "kind": "weapon", "meshes": [0], "scale": 0.72},
+      {"name": "weapon\\yama\\wf557_off", "file": "wf557.glb", "kind": "weapon", "meshes": [1], "scale": 0.72}
+    ]
+  },
+  {
+    "archive": "yam_hammer",
+    "parts": [
+      {"name": "weapon\\yama\\wf386", "file": "wf386.glb", "kind": "weapon", "meshes": [0], "scale": 0.92}
+    ]
+  },
+  {
+    "archive": "yam_horn",
+    "parts": [
+      {"name": "weapon\\yama\\we269", "file": "we269.glb", "kind": "hunting-horn", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "yam_lance",
+    "parts": [
+      {"name": "weapon\\yama\\wf384", "file": "wf384.glb", "kind": "lance", "meshes": [0], "scale": 0.8},
+      {"name": "weapon\\yama\\wf384_off", "file": "wf384.glb", "kind": "weapon", "meshes": [1]}
+    ]
+  },
+  {
+    "archive": "yam_gl",
+    "parts": [
+      {"name": "weapon\\yama\\we286", "file": "we286.glb", "kind": "gunlance", "meshes": [1, 2, 3]},
+      {"name": "weapon\\yama\\we286_off", "file": "we286.glb", "kind": "weapon", "meshes": [0]},
+      {"name": "weapon\\yama\\wf659", "file": "wf659.glb", "kind": "gunlance", "meshes": [1, 2, 3]},
+      {"name": "weapon\\yama\\wf659_off", "file": "wf659.glb", "kind": "weapon", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "yam_lbg",
+    "parts": [
+      {"name": "weapon\\yama\\wf391", "file": "wf391.glb", "kind": "light-bowgun", "groups": [0, 1, 2]}
+    ]
+  },
+  {
+    "archive": "yam_bow",
+    "parts": [
+      {"name": "weapon\\yama\\we313", "file": "we313.glb", "kind": "bow", "meshes": [3, 4]},
+      {"name": "weapon\\yama\\we313_off", "file": "we313.glb", "kind": "weapon", "meshes": [0]}
+    ]
+  },
+  {
+    "archive": "gao_10216_m",
+    "parts": [
+      {"name": "armor\\head\\m_10216", "file": "gao_m_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\m_10216", "file": "gao_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_10216", "file": "gao_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_10216", "file": "gao_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_10216", "file": "gao_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "gao_10216_f",
+    "parts": [
+      {"name": "armor\\head\\f_10216", "file": "gao_f_head.glb", "kind": "armour", "hang": ["bone04", "bone07"]},
+      {"name": "armor\\body\\f_10216", "file": "gao_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_10216", "file": "gao_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_10216", "file": "gao_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_10216", "file": "gao_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "gao_10217_m",
+    "parts": [
+      {"name": "armor\\head\\m_10217", "file": "gao-g_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_10217", "file": "gao-g_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_10217", "file": "gao-g_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_10217", "file": "gao-g_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_10217", "file": "gao-g_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "gao_10217_f",
+    "parts": [
+      {"name": "armor\\head\\f_10217", "file": "gao-g_f_head.glb", "kind": "armour", "hang": ["bone04", "bone07"]},
+      {"name": "armor\\body\\f_10217", "file": "gao-g_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_10217", "file": "gao-g_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_10217", "file": "gao-g_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_10217", "file": "gao-g_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "yam_10220_m",
+    "parts": [
+      {"name": "armor\\head\\m_10220", "file": "yam_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_10220", "file": "yam_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_10220", "file": "yam_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_10220", "file": "yam_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_10220", "file": "yam_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "yam_10220_f",
+    "parts": [
+      {"name": "armor\\head\\f_10220", "file": "yam_f_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\f_10220", "file": "yam_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_10220", "file": "yam_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_10220", "file": "yam_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_10220", "file": "yam_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "yam_10221_m",
+    "parts": [
+      {"name": "armor\\head\\m_10221", "file": "yam-g_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_10221", "file": "yam-g_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_10221", "file": "yam-g_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_10221", "file": "yam-g_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_10221", "file": "yam-g_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "yam_10221_f",
+    "parts": [
+      {"name": "armor\\head\\f_10221", "file": "yam-g_f_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\f_10221", "file": "yam-g_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_10221", "file": "yam-g_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_10221", "file": "yam-g_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_10221", "file": "yam-g_f_legs.glb", "kind": "armour"}
+    ]
   }
 ]

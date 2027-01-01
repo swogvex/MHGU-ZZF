@@ -588,6 +588,8 @@ mod tests {
             "wei_accel",
             "disu_accel",
             "elz_accel",
+            "gao_accel",
+            "yam_accel",
         ] {
             let data =
                 std::fs::read(format!("{}/axes/{file}.glb", env!("CARGO_MANIFEST_DIR"))).unwrap();

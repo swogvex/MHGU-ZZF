@@ -1,0 +1,518 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\gao_10217_m",
+    "female": "arc\\frontier\\gao_10217_f"
+  },
+  "equipments": [
+    {
+      "id": 10217,
+      "part": 0,
+      "sort_id": 10217,
+      "symbol_color": 9,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Gaoren Gun Cap",
+        "fre": "Calot Gaoren tir",
+        "spa": "Gorro Gaoren Tiro",
+        "ger": "Gaoren-S-Kappe",
+        "ita": "Cappello Gaoren tiro",
+        "chT": "要塞射帽",
+        "chS": "要塞射帽"
+      },
+      "details": {
+        "default": "Plates that do not shake when the\ncannon speaks.",
+        "fre": "Des plaques qui ne tremblent pas\nquand le canon parle.",
+        "spa": "Placas que no tiemblan cuando habla\nel cañón.",
+        "ger": "Platten, die nicht zittern, wenn die\nKanone spricht.",
+        "ita": "Piastre che non tremano quando parla\nil cannone.",
+        "chT": "大砲怒吼時，\n也紋絲不動的甲片。",
+        "chS": "大炮怒吼时，\n也纹丝不动的甲片。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-2, 3, 0, 2, 2],
+      "slots": 1,
+      "skills": [
+        [46, 2],
+        [55, 2],
+        [5, 2]
+      ],
+      "model": {
+        "male": "armor\\head\\m_10217",
+        "female": "armor\\head\\f_10217"
+      },
+      "chain": {
+        "female": "armor\\head\\f_10217"
+      },
+      "forge_recipe": {
+        "materials": [
+          [20545, 3],
+          [20546, 2],
+          [329, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58
+        }
+      ]
+    },
+    {
+      "id": 10217,
+      "part": 1,
+      "sort_id": 10217,
+      "symbol_color": 9,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Gaoren Gun Vest",
+        "fre": "Tunique Gaoren tir",
+        "spa": "Chaleco Gaoren Tiro",
+        "ger": "Gaoren-S-Weste",
+        "ita": "Pettorina Gaoren tiro",
+        "chT": "要塞射輕甲",
+        "chS": "要塞射轻甲"
+      },
+      "details": {
+        "default": "Plates that do not shake when the\ncannon speaks.",
+        "fre": "Des plaques qui ne tremblent pas\nquand le canon parle.",
+        "spa": "Placas que no tiemblan cuando habla\nel cañón.",
+        "ger": "Platten, die nicht zittern, wenn die\nKanone spricht.",
+        "ita": "Piastre che non tremano quando parla\nil cannone.",
+        "chT": "大砲怒吼時，\n也紋絲不動的甲片。",
+        "chS": "大炮怒吼时，\n也纹丝不动的甲片。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-2, 3, 0, 2, 2],
+      "slots": 1,
+      "skills": [
+        [46, 2],
+        [55, 2],
+        [5, 2]
+      ],
+      "model": {
+        "male": "armor\\body\\m_10217",
+        "female": "armor\\body\\f_10217"
+      },
+      "forge_recipe": {
+        "materials": [
+          [20546, 3],
+          [20981, 2],
+          [21867, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58
+        }
+      ]
+    },
+    {
+      "id": 10217,
+      "part": 2,
+      "sort_id": 10217,
+      "symbol_color": 9,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Gaoren Gun Guard",
+        "fre": "Gardes Gaoren tir",
+        "spa": "Guardabr. Gaoren Tiro",
+        "ger": "Gaoren-S-Armschutz",
+        "ita": "Protezioni Gaoren tiro",
+        "chT": "要塞射手甲",
+        "chS": "要塞射手甲"
+      },
+      "details": {
+        "default": "Plates that do not shake when the\ncannon speaks.",
+        "fre": "Des plaques qui ne tremblent pas\nquand le canon parle.",
+        "spa": "Placas que no tiemblan cuando habla\nel cañón.",
+        "ger": "Platten, die nicht zittern, wenn die\nKanone spricht.",
+        "ita": "Piastre che non tremano quando parla\nil cannone.",
+        "chT": "大砲怒吼時，\n也紋絲不動的甲片。",
+        "chS": "大炮怒吼时，\n也纹丝不动的甲片。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-2, 3, 0, 2, 2],
+      "slots": 1,
+      "skills": [
+        [46, 2],
+        [55, 2],
+        [5, 2]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_10217",
+        "female": "armor\\arm\\f_10217"
+      },
+      "forge_recipe": {
+        "materials": [
+          [20981, 3],
+          [20543, 2],
+          [329, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58
+        }
+      ]
+    },
+    {
+      "id": 10217,
+      "part": 3,
+      "sort_id": 10217,
+      "symbol_color": 9,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Gaoren Gun Coat",
+        "fre": "Taille Gaoren tir",
+        "spa": "Cota Gaoren Tiro",
+        "ger": "Gaoren-S-Waffenrock",
+        "ita": "Fiancale Gaoren tiro",
+        "chT": "要塞射護腰",
+        "chS": "要塞射护腰"
+      },
+      "details": {
+        "default": "Plates that do not shake when the\ncannon speaks.",
+        "fre": "Des plaques qui ne tremblent pas\nquand le canon parle.",
+        "spa": "Placas que no tiemblan cuando habla\nel cañón.",
+        "ger": "Platten, die nicht zittern, wenn die\nKanone spricht.",
+        "ita": "Piastre che non tremano quando parla\nil cannone.",
+        "chT": "大砲怒吼時，\n也紋絲不動的甲片。",
+        "chS": "大炮怒吼时，\n也纹丝不动的甲片。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-2, 3, 0, 2, 2],
+      "slots": 1,
+      "skills": [
+        [46, 2],
+        [55, 2],
+        [5, 2]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_10217",
+        "female": "armor\\wst\\f_10217"
+      },
+      "forge_recipe": {
+        "materials": [
+          [20543, 3],
+          [20544, 2],
+          [21867, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58
+        }
+      ]
+    },
+    {
+      "id": 10217,
+      "part": 4,
+      "sort_id": 10217,
+      "symbol_color": 9,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Gaoren Gun Leggings",
+        "fre": "Cuissard Gaoren tir",
+        "spa": "Calzas Gaoren Tiro",
+        "ger": "Gaoren-S-Gamaschen",
+        "ita": "Gambali Gaoren tiro",
+        "chT": "要塞射脛甲",
+        "chS": "要塞射胫甲"
+      },
+      "details": {
+        "default": "Plates that do not shake when the\ncannon speaks.",
+        "fre": "Des plaques qui ne tremblent pas\nquand le canon parle.",
+        "spa": "Placas que no tiemblan cuando habla\nel cañón.",
+        "ger": "Platten, die nicht zittern, wenn die\nKanone spricht.",
+        "ita": "Piastre che non tremano quando parla\nil cannone.",
+        "chT": "大砲怒吼時，\n也紋絲不動的甲片。",
+        "chS": "大炮怒吼时，\n也纹丝不动的甲片。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-2, 3, 0, 2, 2],
+      "slots": 1,
+      "skills": [
+        [46, 2],
+        [55, 2],
+        [5, 2]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_10217",
+        "female": "armor\\leg\\f_10217"
+      },
+      "forge_recipe": {
+        "materials": [
+          [20544, 3],
+          [20545, 2],
+          [329, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58
+        }
+      ]
+    }
+  ]
+}
