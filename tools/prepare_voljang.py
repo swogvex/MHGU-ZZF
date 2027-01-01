@@ -17,6 +17,7 @@ The whites of his skin come down, as in his armour; the reds of his rage stay. T
 shatters gets the colour of stone: Frontier's texture is white and its arena's light tints it.
 Varusaburosu's three quests, in Voljang's volcanic arena, get the same health and attack too. His
 blood and gem stay out of Low Rank.
+Voljang's and Howling Zinogre's thin pieces are seen from behind too, as in Frontier.
 The files are the player's own: neither folder belongs in this repository.
 """
 
@@ -25,7 +26,7 @@ import struct
 import sys
 from pathlib import Path
 
-from fix_weapon_models import ENTRY, fix_archive, stored
+from fix_weapon_models import ENTRY, MATERIALS, both_sides, fix_archive, stored
 
 TEXTS = Path(__file__).resolve().parent.parent / "content" / "quest_text" / "voljang.json"
 PARTS = 0x1BBC291E  # GU's resource types: a monster's parts table (.dtp), a text (.gmd),
@@ -491,6 +492,8 @@ def stony(texture: bytes) -> bytes:
 def change(name: str, kind: int, data: bytes) -> bytes:
     if kind == PARTS and not any(x in name for x in HAVE_SLOTS):
         return reward_breaks(data, BREAKS)
+    if kind == MATERIALS:
+        data = both_sides(name, data)
     if kind == TEXTURE:
         if name == ROCK:
             data = stony(data)

@@ -28,7 +28,7 @@ from functools import partial
 from pathlib import Path
 from typing import NamedTuple
 
-from fix_weapon_models import fix_archive
+from fix_weapon_models import MATERIALS, both_sides, fix_archive
 from prepare_voljang import (
     ALWAYS,
     ATTACK,
@@ -516,6 +516,8 @@ def change(monster: str, name: str, kind: int, data: bytes) -> bytes:
         return reward_breaks(data, INAGAMI_BREAKS)
     if kind == PARTS and monster == "disufiroa":
         return disufiroa_parts(data)
+    if kind == MATERIALS:
+        return both_sides(name, data)
     if kind != CARVES or (monster, LOW) not in CARVED:
         return data
     known = CARVED[monster, LOW].keys() | CARVED.get((monster, G), {}).values() | {0}

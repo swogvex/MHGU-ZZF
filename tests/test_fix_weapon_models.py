@@ -6,14 +6,17 @@ import zlib
 import pytest
 from fix_weapon_models import (
     ALPHA,
+    BOTH,
     CUTOUT,
     ENTRY,
+    FRONT,
     IDENTITY,
     JOINT,
     MATERIALS,
     MODEL,
     ROW,
     SOLID,
+    both_sides,
     cut_out,
     fix_archive,
     fix_model,
@@ -95,3 +98,18 @@ def test_only_the_furry_tonfa_is_cut_out() -> None:
     assert weapon("weapon\\tf01\\tf088\\tf_r088", MATERIALS, materials()) == materials()
     with pytest.raises(ValueError, match="materials"):
         cut_out(materials(CUTOUT))
+
+
+def test_thin_pieces_of_a_monster_are_seen_from_both_sides() -> None:
+    rows = b"".join(struct.pack("<20xI36x", FRONT) for _ in range(24))
+    data = struct.pack("<4s4xI12xI", b"MRL\0", 24, 28) + rows
+    for name in ("em111_00", "em111_00_tail"):
+        made = both_sides(f"enemy\\em111\\em111_00\\mod\\{name}", data)
+        drawn = [struct.unpack_from("<I", made, 28 + 60 * i + 20)[0] for i in range(24)]
+        assert drawn == [FRONT] * 20 + [BOTH] * 4
+    assert both_sides("effect\\frontier_em111_00\\m20", data) == data
+    assert both_sides("enemy\\em110\\em110_09\\mod\\em110_09", data) == data
+    with pytest.raises(ValueError, match="materials"):
+        both_sides("enemy\\em111\\em111_00\\mod\\em111_00", made)
+    with pytest.raises(ValueError, match="materials"):
+        both_sides("enemy\\em210\\em210_00\\mod\\em210_00", data)
