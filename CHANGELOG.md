@@ -40,6 +40,7 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 - The pages of Voljang and Howling Zinogre were in English for players in French, Spanish, German and Italian, and Howling Zinogre's had no danger stars.
 - Some thin pieces of Voljang and Howling Zinogre vanished when seen from behind. Both sides show now, as in Frontier.
 - The sounds of Voljang, Howling Zinogre and Doragyurosu can play together, as in Frontier: only one was allowed at a time, so a footstep could cut a roar or the lightning.
+- **Varusaburosu:** one charge, tail spin or burst no longer hits you twice, his blows end when the move does, he walks around before he sees you, and he notices a first hit from behind (fixes of mhgu-mods of 1 January 2027).
 - The music of the volcanic arena repeats where it should.
 - The area minimaps of the Ancient Ruins' camp and of the volcanic arena show all of their ground: part of it was cut off. In the volcanic arena's camp, your arrow is where you are.
 

@@ -1,5 +1,174 @@
+diff --git a/crates/mhfz-sdk/README.md b/crates/mhfz-sdk/README.md
+index e54662a7..33c7e47a 100644
+--- a/crates/mhfz-sdk/README.md
++++ b/crates/mhfz-sdk/README.md
+@@ -14,7 +14,7 @@
+ | [monster](src/monster.rs) | 在 `mhgu_sdk::monster::when_ready` 回调中用 `mhfz_sdk::monster::register_port` 提交 `MonsterDefinition`，同时启用边境模型粒子渲染。见[迁移指南](../mhgu-sdk/docs/migration.md#怪物服务迁移)。 |
+ | [motion](src/motion.rs) | 把 Frontier 1000、1200、1400 三组片段映射到男女模型共用的 GU LMT 库，并将模型专用槽解码回源片段号。支持任务初始化时预加载、持刀左右回避和公共收刀接入冲刺片段。 |
+ | [sprint](src/sprint.rs) | 每个成员持有一份 `Sprint`，按 `81ECC418` 识别同向双推及第二推方向修正。共用急停和经过 GU 攀爬、落地动作后的恢复规则。 |
+-| [sound](src/sound.rs) | 武器游标 `update_with` 将跨过的请求交给武器选择音库或 GU 地形、防具声音。怪物用 `MonsterAudio` 保存单次出场的音轨进度和标签历史。单库用 `play_monster_event`。双库先按 `next_index()` 处理物种替换，再调用 `MonsterBanks::event`。程序直接触发时区分 `base_at`、`tagged_extra_at` 和 `inherited_extra_at`。仅在实例状态锁内选请求号，释放锁后提交给 GU。见[调用入口](../../docs/reference/sound-requests.md#边境)。 |
++| [sound](src/sound.rs) | 六种极之型用 `Clock::update` 派发武器、公共、模型和可选的男女语音。脚步和防具事件按[当前猎人的地面与装备](../../docs/reference/sound-requests.md#极之型移动音效)播放。自定义音库路由可用 `update_with`。怪物用 `MonsterAudio` 保存单次出场的音轨进度和标签历史。单库用 `play_monster_event`。双库先按 `next_index()` 处理物种替换，再调用 `MonsterBanks::event`。程序直接触发时区分 `base_at`、`tagged_extra_at` 和 `inherited_extra_at`。仅在实例状态锁内选请求号，释放锁后提交给 GU。见[调用入口](../../docs/reference/sound-requests.md#边境)。 |
+ | [effects](src/effects.rs) | `MotionClock` 按 `[当前姿势帧, 下一播放帧)` 扫描特效事件。需要同时处理动作表和程序触发的粒子时，可将 `window` 返回的同一帧区间传给 `motion_events`。`world_pose_angles` 与 `world_pose_angles_inverted` 将取样姿势（含 FZ 模式 2 反转基底）转换为 GU 的世界粒子旋转角。 |
+ | [effects::sharpen](src/effects.rs) | 播放公共片段 413 和穿龙棍 1210 的磨刀火星及完成闪光。武器提供转换后的粒子组，节奏取 MHF-Z 摩擦声与族 21 的触发帧。 |
+ | [effects::ChildClock](src/effects/children.rs) | 以父组出生为零点，每两个源帧按原表顺序派发所有到期的周期子轨。父组退出和子轨寿命终点不再发射。调用者在每次发射时提供当前关节或保存的世界点，并在父组失效或换区时清理时钟。 |
+diff --git a/crates/mhfz-sdk/src/monster/target.rs b/crates/mhfz-sdk/src/monster/target.rs
+index eafa10f0..7afbac6f 100644
+--- a/crates/mhfz-sdk/src/monster/target.rs
++++ b/crates/mhfz-sdk/src/monster/target.rs
+@@ -13,6 +13,8 @@ const SCORE_CAP: f32 = 30000.;
+ /// Species-specific recognition rules outside the DTT sight row.
+ pub struct Perception {
+     pub close_range: f32,
++    /// Upper distances for the +10 and +5 per-tick threat bands (8169C81C).
++    pub proximity: [f32; 2],
+     pub missing_timer: f32,
+ }
+ 
+@@ -67,7 +69,9 @@ impl Tracking {
+     }
+ 
+     pub fn credit_hit(&mut self, slot: u8) {
+-        self.pending_hits |= 1 << slot;
++        if slot < 4 {
++            self.pending_hits |= 1 << slot;
++        }
+     }
+ }
+ 
+@@ -75,6 +79,29 @@ pub fn bearing(from: [f32; 3], to: [f32; 3]) -> Bearing {
+     Bearing::between_xz((from[0], from[2]), (to[0], to[2]))
+ }
+ 
++/// Read one waypoint at a time. The species owns the stride, turning and
++/// network action. A route never supplies a hunter target or a teleport.
++pub fn patrol_goal(ctx: &MonsterContext<'_>, cursor: &mut u8, reach: f32) -> Option<[f32; 3]> {
++    if !ctx.locally_owned() {
++        return None;
++    }
++    let origin = ctx.simulation_position();
++    let (first, count) = ctx.patrol_point(0)?;
++    *cursor %= count;
++    for _ in 0..count {
++        let point = if *cursor == 0 {
++            first
++        } else {
++            ctx.patrol_point(*cursor)?.0
++        };
++        if bearing(origin, point).distance > reach {
++            return Some(point);
++        }
++        *cursor = (*cursor + 1) % count;
++    }
++    None
++}
++
+ /// 8169C6C2 / 8169C5CE for species using GU's own EMC selector.
+ /// Only new discoveries receive the initial threat, capped by GU's BAD44.
+ pub fn engage_all(ctx: &mut MonsterContext<'_>, hunters: &[Option<[f32; 3]>; 4]) -> u8 {
+@@ -158,35 +185,42 @@ pub trait Targeting {
+                 };
+                 let to = bearing(origin, position);
+                 let dy = position[1] - origin[1];
+-                let (in_range, within_height, visible) = match &sight {
+-                    Some(eye) => {
+-                        let range = to.distance <= eye.distance;
+-                        let height = (-eye.below..=eye.above).contains(&dy);
+-                        let visible = range
+-                            && height
+-                            && heading.delta_to(to.yaw).unsigned_abs() <= eye.half_angle;
+-                        (range, height, visible)
+-                    }
+-                    None => (false, false, false),
+-                };
++                let visible = sight.as_ref().is_some_and(|eye| {
++                    to.distance <= eye.distance
++                        && (-eye.below..=eye.above).contains(&dy)
++                        && heading.delta_to(to.yaw).unsigned_abs() <= eye.half_angle
++                });
++                // 8169C81C uses the 3D distance at +2740 independently of the sight cone.
++                let distance_sq = to.distance * to.distance + dy * dy;
++                let [near, far] = Self::PERCEPTION.proximity;
++                let in_range = distance_sq <= far * far;
+                 // 8169BAA6 decays the locked hunter and out-of-range candidates.
+                 if primary || !in_range || hunter.score >= SCORE_CAP {
+                     hunter.score = decayed;
+                 }
+                 let saw = visible && !hunter.in_sight && !in_battle;
+                 let hit = hits & (1 << slot) != 0;
+-                // 825766D4/82577614: distance milestones also build recognition.
+-                let proximity = if to.distance <= 3000. { 5. } else { 2.5 };
++                let proximity = if distance_sq <= near * near { 5. } else { 2.5 };
+                 let score = (if saw { SIGHT_SCORE } else { 0. })
+                     + (if hit { HIT_SCORE } else { 0. })
+                     + if in_range { proximity * frames } else { 0. };
+-                hunter.score = (hunter.score + score).min(SCORE_CAP);
++                // 8168BC9C -> 8169C512: a surprise hit starts combat at full
++                // threat. Ordinary hits in combat keep their normal +3000.
++                if hit && !in_battle && !was_recognized {
++                    hunter.score = SCORE_CAP;
++                    ai.delay = 0.;
++                } else {
++                    hunter.score = (hunter.score + score).min(SCORE_CAP);
++                }
+                 hunter.in_sight = visible;
+                 // Sustained sight keeps an acquired hunter recognized while threat
+                 // decays for target selection. Only the sight edge awards SIGHT_SCORE.
+-                if returning
++                // GU 9DD40 -> C4194 identifies the attacker even out of sight.
++                // HIT_SCORE affects priority, not whether a landed hit is noticed.
++                if hit
++                    || returning
+                     || visible && was_recognized
+-                    || within_height && to.distance <= Self::PERCEPTION.close_range
++                    || distance_sq <= Self::PERCEPTION.close_range * Self::PERCEPTION.close_range
+                     || score > 0. && hunter.score >= RECOGNITION_SCORE
+                 {
+                     hunter.recognition = recognition;
+diff --git a/crates/mhfz-sdk/src/sound.rs b/crates/mhfz-sdk/src/sound.rs
+index d3c9b12c..29397ac7 100644
+--- a/crates/mhfz-sdk/src/sound.rs
++++ b/crates/mhfz-sdk/src/sound.rs
+@@ -1,6 +1,6 @@
+ //! Trigger cues from the converted Frontier sound timeline.
+ use mhgu_sdk::{
+-    hunter::Hunter,
++    hunter::{ContactSound, Hunter},
+     monster::context::MonsterContext,
+     scene::random_u32,
+     sound::Bank,
+@@ -17,8 +17,8 @@ impl Clock {
+         Self { clip: 0, frame: 0. }
+     }
+ 
+-    /// Play authored cues crossed since the last sample. Each record contains
+-    /// a motion frame, bank number and up to four weighted cue alternatives.
++    /// Play crossed cues using the blade, common and model banks, optionally
++    /// followed by male and female voices. Tracks 3 and 4 use GU's live hunter.
+     ///
+     /// # Safety
+     /// The actor must be a live hunter on GU's game thread.
+@@ -35,8 +35,17 @@ impl Clock {
+             let Some(hunter) = Hunter::from_raw(actor) else {
+                 return;
+             };
+-            self.update_with(timeline, clip, frame, first, |bank, cue| {
+-                if let Some(bank) = banks.get(usize::from(bank)) {
++            self.update_with(timeline, clip, frame, first, |track, cue| {
++                let index = match (track, cue) {
++                    (3, _) => return hunter.play_contact_sound(ContactSound::Footstep(cue)),
++                    (4, 0) => return hunter.play_contact_sound(ContactSound::Armour),
++                    (4, 3) => return hunter.play_contact_sound(ContactSound::ArmArmour),
++                    (4, 4) => return hunter.play_contact_sound(ContactSound::WaistArmour),
++                    (2, 32..) => 3 + usize::from(hunter.is_female()),
++                    (0..=2, _) => usize::from(track),
++                    _ => return,
++                };
++                if let Some(bank) = banks.get(index) {
+                     bank.play_hunter(hunter, cue);
+                 }
+             });
 diff --git a/crates/mhgu-resource/src/model.rs b/crates/mhgu-resource/src/model.rs
-index 4463d4e..b0b6cf3 100644
+index 4463d4ea..b0b6cf36 100644
 --- a/crates/mhgu-resource/src/model.rs
 +++ b/crates/mhgu-resource/src/model.rs
 @@ -138,7 +138,14 @@ pub fn encode_draw_groups(
@@ -138,7 +307,7 @@ index 4463d4e..b0b6cf3 100644
      }
  }
 diff --git a/crates/mhgu-resource/src/mrl.rs b/crates/mhgu-resource/src/mrl.rs
-index 2d2d2a4..75eef9d 100644
+index 2d2d2a46..75eef9d5 100644
 --- a/crates/mhgu-resource/src/mrl.rs
 +++ b/crates/mhgu-resource/src/mrl.rs
 @@ -35,9 +35,18 @@ pub struct Material {
@@ -625,7 +794,7 @@ index 2d2d2a4..75eef9d 100644
      }
  }
 diff --git a/crates/mhgu-resource/src/quest.rs b/crates/mhgu-resource/src/quest.rs
-index 635633e..9097c97 100644
+index 635633e8..9097c97b 100644
 --- a/crates/mhgu-resource/src/quest.rs
 +++ b/crates/mhgu-resource/src/quest.rs
 @@ -290,8 +290,7 @@ impl QuestGmd {
@@ -674,7 +843,7 @@ index 635633e..9097c97 100644
          let label = b"questData_0010334";
          let mut raw = vec![0u8; 41 + label.len()];
 diff --git a/crates/mhgu-resource/src/sbc.rs b/crates/mhgu-resource/src/sbc.rs
-index bd09306..cdb882a 100644
+index bd093060..cdb882a3 100644
 --- a/crates/mhgu-resource/src/sbc.rs
 +++ b/crates/mhgu-resource/src/sbc.rs
 @@ -20,6 +20,12 @@ pub const GROUND_STAGE: [u32; 8] = GROUND_STAGE_STONE;
@@ -832,7 +1001,7 @@ index bd09306..cdb882a 100644
                      surface_attr: WALL_SURFACE_ATTR,
                  },
 diff --git a/crates/mhgu-resource/src/stage.rs b/crates/mhgu-resource/src/stage.rs
-index d1866f2..b8be449 100644
+index d1866f29..b8be4498 100644
 --- a/crates/mhgu-resource/src/stage.rs
 +++ b/crates/mhgu-resource/src/stage.rs
 @@ -18,13 +18,17 @@ pub const SCENE_DRAW_LIST: u32 = 0x4c0d_b839;
@@ -1151,11 +1320,141 @@ index d1866f2..b8be449 100644
      #[test]
      fn empty_ips_and_ipl_match_gu_loader_bounds() {
          let ips = empty_item_pop_set(2);
+diff --git a/crates/mhgu-sdk/docs/monsters.md b/crates/mhgu-sdk/docs/monsters.md
+index a5e78a99..fdeac01d 100644
+--- a/crates/mhgu-sdk/docs/monsters.md
++++ b/crates/mhgu-sdk/docs/monsters.md
+@@ -34,6 +34,8 @@
+ 
+ `MonsterContext::base_hunter_sight()` 读取已绑定 DTT 首行的视距、上下高差和水平半视角，表或行指针为空时返回 `None`。`hunter_recognition_frames()` 从 DTB 读取识别时长。两个查询都不修改 GU 的警戒和主目标。
+ 
++`MonsterContext::patrol_point(index)` 只读当前区域的巡逻点和点数。它沿用 GU `5B508 → 8A7FC → 69E6F0` 的路线选择，按 `status + 423` 区分物种路线 0、1 和地图路线 2、3。尚未分配时按 GU 的顺序查物种和地图的 0 号路线。地图号从实体虚表 `+156` 读取。没有匹配表、点数为零、索引越界或坐标无效时返回 `None`。查询不改 EMC 游标、猎人目标或位置，移动、停留、接战和联机同步由调用插件处理。
++
+ `SpeciesIcon::Atlas(tile)` 选择 GU 怪物图集中的 0–195 号格。`SpeciesIcon::Texture { code, path }` 登记独立贴图，`code` 为 1-based `u32`（`>= 197`）：`197..=255` 可直接写入 `EXT` 图标栏，`>= 256` 则在自定义任务清单（`nativeNX/table/quest/**/*.json`）的可选 `icons` 数组（最多 5 项，`null` 保留 `EXT` 原字节，`0` 清空，`1..=196` 走 GU 原生图集，`>= 197` 走扩展贴图）中绑定。将 TEX 放在柜台可直接加载的 `romfs/nativeNX/` 路径下，注册时使用反斜杠并省略扩展名。
+ 
+ 怪物的部位进度由 GU 保存。`MonsterContext::part_break_state(part)` 读取部位 0–7 的硬直次数，`part_break_stage(part)` 读取第二耐久对应的破坏或切断阶段，`break_reaction_part()` 读取本次反应选择的部位。
+@@ -108,6 +110,10 @@ GU 接受动作后在 `76154` 将 `status+417` 置零，包括连续两次进入
+ 
+ 联机时，每台机器在 `on_action_tick` 中按同步动作的标记开关本机攻击通道。每个通道维护独立的命中序号和绑骨形状。GU `16B15C` 的猎人分支按同区、命中履历、无敌时间等条件决定是否进入 `16BB38`。不要用 `locally_owned()` 跳过客机的攻击标记。选招、目标切换和 EMC 续行仍由怪物控制端负责。
+ 
++设置 `MonsterEntity { once_per_hunter: true, ..MonsterEntity::new(&SPECIES) }` 可让单个 HDE 在整个存续期内对同一猎人只结算一次。默认 `false`，按完整物种号匹配。仅当 GU 把该序号写入猎人履历时才记录，未碰到或无敌拒绝后仍可命中。履历被其他 20 次命中覆盖也不会再次结算。主次通道、独立绑骨和世界攻击各自记账，续期、扫掠各段与离散采样保留记录。重开通道或创建另一攻击可再次命中。多段伤害应按段创建独立攻击。此选项不改变 HDS、攻击计时或取消方式。
++
++启用该字段需要 `MonsterCombatV3`（`MCB3`）。仅有 `MCB2` 时，登记会在发布任何实体前返回 `RegisterError::Unavailable("once_per_hunter")`。保持默认值可继续使用旧运行时。
++
+ | 接口 | 用途 |
+ | --- | --- |
+ | `open_attack` | 开启主通道 |
+@@ -164,7 +170,7 @@ GU `CB330` 已为 8 个部位各写入 16 位数据，高 4 位是硬直次数
+ 
+ ### 世界攻击与方向
+ 
+-`MonsterWorldV1` 提供世界、挂接和扫掠接触体的创建、更新与取消。插件继续通过 `MonsterContext` 调用，旧服务兼容规则见[迁移指南](migration.md#运行时-abi-对照)。
++`MonsterWorldV1`（`MWD1`）提供世界、挂接和扫掠接触体的创建、更新与取消，半径调整单独发布 `MWR1`，离散采样与历史姿态提交共用 `MonsterWorldTraceV1`（`MWT1`）。插件统一通过 `MonsterContext` 调用，服务端点说明见[运行时怪物服务](../../../plugins/mhgu-sdk-runtime/docs/monsters.md#怪物服务与兼容)。怪物插件另可用 [`sound::Bank::play_monster`](../src/sound.rs) / `play_monster_at` 通过第 8 类怪物音源提交私有 SRQR 请求。
+ 
+ 物种回调可用 `MonsterContext::spawn_world_attack` 从自己的 HDE 和 HTS 创建独立世界攻击体。HTS 关节位的 `0xffff` 表示世界轴，`0xfffe` 表示按提交的朝向旋转。需要俯仰的调用方可用 `spawn_world_attack_with_pitch(attack, pitch)`，让定向端点先绕局部 X 轴旋转，再应用朝向。角度均以 65536 单位为一周。
+ 
+@@ -176,7 +182,11 @@ GU `CB330` 已为 8 个部位各写入 16 位数据，高 4 位是硬直次数
+ 
+ `spawn_attached_attack(row, elapsed)` 为物种创建带独立寿命的绑骨 HDE 接触体。GU 按场景时钟扣除剩余帧，每次碰撞按本体当前骨骼和部位状态展开 HTS。换动作保留接触地址和命中序号，调用方传入越过起始标记的 GU 帧数。
+ 
+-需要提前结束绑骨判定时，使用 `spawn_attached_attack_with_handle(row, elapsed)`。成功后用返回的句柄调用 `cancel_world_attack(id)`，不影响同一动作的其他判定。运行时不提供句柄接口或创建失败时返回 `None`。旧运行时分别使用 `MAA1` 和 `MAA2` 提供布尔值和句柄。
++`sample_world_sphere(id, position)` 移动并续时已有的世界单球。多次调用按顺序保留各个球心，不连接相邻球心。只在本轮扫描中保留中间点，后续使用最新球心。所有球共用命中序号和历史。无服务、拥有者不符或形状不支持时返回 `false`，可回退到 `sustain_world_attack` 保留最新点。
++
++`spawn_world_attack_at_pose(attack, pitch, owner_yaw)` 用采样时的本体朝向解释 `OwnerAtSpawn`，形状仍用 `attack.yaw` 和 `pitch` 展开。旧运行时沿用提交时的本体朝向。绑骨接触体可通过 `spawn_attached_attack_at_heading(row, elapsed, owner_yaw)` 保留此前采样的朝向，形状跟随实时骨骼。这些能力共用可选的 `MWT1`，原 `MWD1` 的布局和行为保持不变。
++
++需要提前结束绑骨判定时，使用 `spawn_attached_attack_with_handle(row, elapsed)`。成功后用返回的句柄调用 `cancel_world_attack(id)`，不影响同一动作的其他判定。运行时缺少 `MonsterWorldV1` 或创建失败时返回 `None`。
+ 
+ 需要保留粒子句柄的物种可用 [`particle::observe_release`](../src/particle.rs) 订阅原生释放事件。[世界攻击接口](../src/monster/world.rs)
+ 
+@@ -210,6 +220,8 @@ GU `CB330` 已为 8 个部位各写入 16 位数据，高 4 位是硬直次数
+ 
+ `MonsterEntity::ailments` 通过 `MonsterCombatV2` 按完整物种编号登记 `AilmentRules`。配置可调整单次命中蓄积、异常难度倍率、中毒计时、捕获与地面束缚资格。`on_reaction_enter` 在 GU 初始化第 10 组动作及其 DT 计时后调用，内容可通过 `MonsterContext` 读写当前反应或陷阱的剩余帧数。未登记的物种走 GU 原生路径。
+ 
++`MonsterContext::queued_sleep_or_paralysis_threshold()` 在 `9A34C` 消耗剂量前只读检查本次排队的睡眠或麻痹蓄积是否达标。该查询不修改计量、动作或切断资格。实际异常结算仍由 GU 执行。
++
+ GU `C8DDC` 在各端通过 `72128` 递减 `status + 24076`。若完整持续时间从趴地开始，在对应片段切换时调用 `restart_ailment_timer()`。它按当前睡眠、麻痹或气绝标志读取 GU `A28BC`、`A2C04`、`A2F0C` 所用的 DT 行，只恢复计时。未置标志的束缚或缺失的时长行保留原计时。物种自行指定时长时可用 `set_ailment_frames()`。自定义麻痹、气绝动作在转入恢复片段时用 `finish_timed_ailment()` 清理本机仍有效的异常标志。该方法按标志调用原生清理函数，重复调用时不会再次提高已清理异常的耐性。请求下一动作和续行 EMC 交给 SDK 检查控制权。
+ 
+ 原生麻痹和扩展地面束缚都可使用动作 `10:31` 与 `ailment_frames()`。`MonsterContext::is_paralyzed()` 读取 GU `A2C04` 写入的麻痹标志。需要区分两者时，在动作更新中查询该标志。要保留受击方向，在 `on_reaction_enter` 中读取 `damage_reaction_yaw()`，后续的 `9D67C` 会重置它。
+diff --git a/crates/mhgu-sdk/src/combat/collision/mod.rs b/crates/mhgu-sdk/src/combat/collision/mod.rs
+index 72fdf96e..4eb6baa4 100644
+--- a/crates/mhgu-sdk/src/combat/collision/mod.rs
++++ b/crates/mhgu-sdk/src/combat/collision/mod.rs
+@@ -59,6 +59,10 @@ impl<'a> Contact<'a> {
+     pub fn enabled(self) -> bool {
+         self.0.get(CONTACT_ENABLED) != 0
+     }
++    /// GU 168960 assigns a fresh serial when a blade slot is reused.
++    pub fn hit_serial(self) -> u16 {
++        self.0.get(Field::at(52))
++    }
+     /// GU 169D44 records the target category when a contact connects.
+     pub fn struck_monster(self) -> bool {
+         self.0.get::<u8>(Field::at(180)) == 1 && self.0.get::<u32>(Field::at(176)) != 0
 diff --git a/crates/mhgu-sdk/src/monster/context.rs b/crates/mhgu-sdk/src/monster/context.rs
-index 760a10b..37ff5a1 100644
+index 760a10b8..bc95842d 100644
 --- a/crates/mhgu-sdk/src/monster/context.rs
 +++ b/crates/mhgu-sdk/src/monster/context.rs
-@@ -855,6 +855,29 @@ impl<'a> MonsterContext<'a> {
+@@ -758,6 +758,59 @@ impl<'a> MonsterContext<'a> {
+         (from != (x, z)).then(|| crate::geometry::Bearing::between_xz(from, (x, z)).yaw)
+     }
+ 
++    /// Read an indexed waypoint and route length for the current area.
++    /// GU 8A7FC uses the route registered by 5B508 (species 0/1 or map 2/3).
++    /// This read-only query leaves GU's EMC route cursor and target untouched.
++    pub fn patrol_point(&self, index: u8) -> Option<([f32; 3], u8)> {
++        let species = self.actor.get::<u32>(Field::at(30220));
++        if species == 0 {
++            return None;
++        }
++        let route = self.status.get::<u8>(Field::at(423));
++        let stage_table = || {
++            let stage = unsafe { crate::memory::singleton(0x18977a0) }?;
++            Some(stage.get::<u32>(Field::at(1184)))
++        };
++        let lookup = |address: u32, number: u8| {
++            let table = unsafe { Object::at(address) }?;
++            if table.get::<u32>(Field::at(104)) == 0 || table.get::<u32>(Field::at(116)) == 0 {
++                return None;
++            }
++            let vtable = unsafe { Object::at(self.actor.get(Field::at(0))) }?;
++            let method = vtable.get::<u32>(Field::at(156));
++            if method == 0 {
++                return None;
++            }
++            unsafe {
++                let map: unsafe extern "C" fn(u32) -> u32 = core::mem::transmute(method);
++                let find: unsafe extern "C" fn(u32, u32, u32, u32) -> u32 =
++                    core::mem::transmute(entry(0x69e6f0));
++                Object::at(find(
++                    address,
++                    map(self.actor_address()),
++                    self.character().area().into(),
++                    number.into(),
++                ))
++            }
++        };
++        let row = match route {
++            _ if self.actor.get::<u8>(Field::at(46583)) != 0 || route == 255 => {
++                lookup(species, 0).or_else(|| lookup(stage_table()?, 0))
++            }
++            0 | 1 => lookup(species, route),
++            2 | 3 => lookup(stage_table()?, route - 2),
++            _ => None,
++        }?;
++        let count = u8::try_from(row.get::<u32>(Field::at(12))).ok()?;
++        if index >= count {
++            return None;
++        }
++        let points = unsafe { Object::at(row.get(Field::at(24))) }?;
++        let point = unsafe { Object::at(points.get(Field::at(usize::from(index) * 4))) }?;
++        let xyz = point.get::<[f32; 3]>(Field::at(16));
++        xyz.iter().all(|v| v.is_finite()).then_some((xyz, count))
++    }
++
+     /// Segment against the current area's terrain, as queried by GU EMC 0x71.
+     pub fn terrain_blocks_path(&self, from: [f32; 3], to: [f32; 3]) -> Option<bool> {
+         unsafe { crate::memory::singleton(0x21270e0) }?;
+@@ -855,6 +908,29 @@ impl<'a> MonsterContext<'a> {
          }
      }
  
@@ -1185,9 +1484,875 @@ index 760a10b..37ff5a1 100644
      /// Rebase a terrain-independent motion on each peer after GU accepted the action.
      /// Move the previous sample with it so this change of origin creates no velocity.
      /// Ordinary grounded motions use `set_motion_position` and `set_yaw`.
+@@ -941,6 +1017,23 @@ impl<'a> MonsterContext<'a> {
+         self.status.get(Field::at(24076))
+     }
+ 
++    /// Check the queued sleep and paralysis doses before GU 9A34C applies
++    /// them. Mirrors the gauge comparisons in A27C8/A2B10 without mutating
++    /// either gauge. Final action eligibility still belongs to GU.
++    pub fn queued_sleep_or_paralysis_threshold(&self) -> bool {
++        if self.status.get::<u8>(Field::at(24072)) & (1 | 4 | 16) != 0
++            || (930..=932).any(|at| self.status.get::<u8>(Field::at(at)) != 0)
++        {
++            return false;
++        }
++        [(1224, 23702), (1228, 23724)].into_iter().any(|(queue, limit)| {
++            let dose = self.status.get::<i16>(Field::at(queue));
++            let threshold = self.status.get::<i16>(Field::at(limit));
++            let amount = self.status.get::<i16>(Field::at(limit + 2));
++            dose > 0 && threshold > 0 && amount.wrapping_add(dose) >= threshold
++        })
++    }
++
+     /// GU A2C04 sets the paralysis bit. A synthetic ground restraint may
+     /// share its action and countdown without setting this bit.
+     pub fn is_paralyzed(&self) -> bool {
+@@ -1144,7 +1237,7 @@ impl<'a> MonsterContext<'a> {
+         }
+     }
+ 
+-    fn live_attack_channel(&self, channel: AttackChannel) -> Option<Object<'_>> {
++    pub(super) fn live_attack_channel(&self, channel: AttackChannel) -> Option<Object<'_>> {
+         // AttackChannel only indexes GU's two embedded status contacts.
+         let hit = unsafe { self.status.embedded(2456 + 184 * channel as usize) };
+         (hit.get::<u8>(Field::at(5)) != 0).then_some(hit)
+diff --git a/crates/mhgu-sdk/src/monster/direction.rs b/crates/mhgu-sdk/src/monster/direction.rs
+index 3469069e..a96e8fe6 100644
+--- a/crates/mhgu-sdk/src/monster/direction.rs
++++ b/crates/mhgu-sdk/src/monster/direction.rs
+@@ -96,16 +96,25 @@ unsafe extern "C" fn register_rows(
+     len: usize,
+ ) -> bool {
+     let activate = DIRECTIONS.with(|state| {
+-        if state.rules.iter().any(|&(registered, _)| registered == kind) {
++        if state
++            .rules
++            .iter()
++            .any(|&(registered, _)| registered == kind)
++        {
+             return Err(());
+         }
+         let rows = unsafe { core::slice::from_raw_parts(rows, len) };
+         state.rules.push((kind, rows));
+-        Ok(if rows.iter().any(|row| !matches!(row, AttackDirection::Native)) {
+-            state.activate.take()
+-        } else {
+-            None
+-        })
++        Ok(
++            if rows
++                .iter()
++                .any(|row| !matches!(row, AttackDirection::Native))
++            {
++                state.activate.take()
++            } else {
++                None
++            },
++        )
+     });
+     match activate {
+         Ok(Some(activate)) => activate(),
+@@ -116,28 +125,33 @@ unsafe extern "C" fn register_rows(
+ }
+ 
+ unsafe extern "C" fn record_channel_raw(owner: u32, row: u16, raw: u32) {
++    // The existing channel-open service runs even without a direction override.
++    super::world::once::reopen(owner, raw);
+     if let Some(ctx) = unsafe { MonsterContext::from_raw(owner) }
+         && let Some(hit) = unsafe { Contact::from_raw(raw) }
+     {
+-        record(&ctx, row, hit);
++        record(&ctx, row, hit, None);
+     }
+ }
+ 
+-pub(super) fn record(ctx: &MonsterContext<'_>, row: u16, hit: Contact<'_>) {
++pub(super) fn record(ctx: &MonsterContext<'_>, row: u16, hit: Contact<'_>, owner_yaw: Option<u16>) {
+     DIRECTIONS.with(|state| {
+         let raw = hit.as_raw();
+         if let Some(i) = state.contacts.iter().position(|attack| attack.raw == raw) {
+             state.contacts.swap_remove(i);
+         }
+         let kind = ctx.kind();
+-        let rule = state.rules
++        let rule = state
++            .rules
+             .iter()
+             .find(|&&(registered, _)| registered == kind)
+             .and_then(|&(_, rows)| rows.get(usize::from(row)));
+         let heading = match rule {
+-            Some(AttackDirection::OwnerAtSpawn(offset)) => {
+-                Heading::Fixed(ctx.yaw().wrapping_add_signed(*offset))
+-            }
++            Some(AttackDirection::OwnerAtSpawn(offset)) => Heading::Fixed(
++                owner_yaw
++                    .unwrap_or_else(|| ctx.yaw())
++                    .wrapping_add_signed(*offset),
++            ),
+             Some(AttackDirection::RelativeToHunter(offset)) => Heading::HunterOffset(*offset),
+             _ => return,
+         };
+diff --git a/crates/mhgu-sdk/src/monster/registration.rs b/crates/mhgu-sdk/src/monster/registration.rs
+index 2f584536..35de9c12 100644
+--- a/crates/mhgu-sdk/src/monster/registration.rs
++++ b/crates/mhgu-sdk/src/monster/registration.rs
+@@ -11,8 +11,8 @@ use super::{
+     policy::BehaviorProfile,
+     program::BehaviorProgram,
+     services::{
+-        MonsterBehaviorV2, MonsterBehaviorV3, MonsterCombatV1, MonsterCombatV2, MonsterNetworkV1,
+-        MonsterRegistryV1,
++        MonsterBehaviorV2, MonsterBehaviorV3, MonsterCombatV1, MonsterCombatV2, MonsterCombatV3,
++        MonsterNetworkV1, MonsterRegistryV1,
+     },
+     species::{self, MonsterBase, SpeciesDefinition, SpeciesManager, notes::MonsterNote},
+ };
+@@ -46,6 +46,8 @@ pub struct MonsterEntity {
+     pub emc: Option<&'static EmcOverlay>,
+     pub emc_query: Option<EmcQueryFn>,
+     pub directions: Option<&'static [AttackDirection]>,
++    /// Keep each HDE strike's settled hunters until retirement, even after GU history wraps.
++    pub once_per_hunter: bool,
+     pub on_hunter_hit: Option<HunterHitFn>,
+     pub on_damage_queued: Option<DamageQueuedFn>,
+     pub on_damage_credit: Option<DamageCreditFn>,
+@@ -68,6 +70,7 @@ impl MonsterEntity {
+             emc: None,
+             emc_query: None,
+             directions: None,
++            once_per_hunter: false,
+             on_hunter_hit: None,
+             on_damage_queued: None,
+             on_damage_credit: None,
+@@ -116,6 +119,9 @@ impl MonsterEntity {
+         if self.combat.is_some() && MonsterCombatV2::current().is_none() {
+             return Err(RegisterError::Unavailable("combat"));
+         }
++        if self.once_per_hunter && MonsterCombatV3::current().is_none() {
++            return Err(RegisterError::Unavailable("once_per_hunter"));
++        }
+         if self.emc_query.is_some() && MonsterBehaviorV2::query().is_none() {
+             return Err(RegisterError::Unavailable("emc_query"));
+         }
+@@ -191,6 +197,10 @@ impl MonsterEntity {
+         if let Some(rows) = self.directions {
+             check("directions", direction::bind(id, rows))?;
+         }
++        if self.once_per_hunter {
++            let api = MonsterCombatV3::current().ok_or(RegisterError::Unavailable("once_per_hunter"))?;
++            check("once_per_hunter", (api.once_per_hunter)(id))?;
++        }
+         if let Some(hit) = self.on_hunter_hit {
+             check("hunter_hit", hit::bind(id, hit))?;
+         }
+diff --git a/crates/mhgu-sdk/src/monster/services.rs b/crates/mhgu-sdk/src/monster/services.rs
+index 59631bb1..0cb991d9 100644
+--- a/crates/mhgu-sdk/src/monster/services.rs
++++ b/crates/mhgu-sdk/src/monster/services.rs
+@@ -99,6 +99,26 @@ extend!(
+     MonsterCombatV1,
+     hit::CombatHooks
+ );
++/// MCB2 is the frozen prefix. Only clients opting into lifetime hit tracking need MCB3.
++#[repr(C)]
++pub struct MonsterCombatV3 {
++    pub base: MonsterCombatV2,
++    pub once_per_hunter: extern "C" fn(MonsterKind) -> bool,
++}
++
++impl MonsterCombatV3 {
++    const ENDPOINT: Endpoint<Self> = Endpoint::new(c"mhgu::MonsterCombatV3", *b"MCB3");
++
++    /// # Safety
++    /// Publish once from the resident runtime on the serialized init thread.
++    pub unsafe fn publish(&'static self) -> bool {
++        unsafe { self.base.publish() && Self::ENDPOINT.publish(self) }
++    }
++
++    pub(super) fn current() -> Option<&'static Self> {
++        unsafe { Self::ENDPOINT.find_on_game_thread() }
++    }
++}
+ 
+ group!(MonsterNetworkV1, c"mhgu::MonsterNetworkV1", b"MNW1", {
+     replication: network::Service => network::SERVICE,
+diff --git a/crates/mhgu-sdk/src/monster/world.rs b/crates/mhgu-sdk/src/monster/world.rs
+index bb94136c..76dcdab0 100644
+--- a/crates/mhgu-sdk/src/monster/world.rs
++++ b/crates/mhgu-sdk/src/monster/world.rs
+@@ -10,6 +10,8 @@ use crate::{
+ use alloc::vec::Vec;
+ 
+ mod dynamic_collision;
++#[doc(hidden)]
++pub mod once;
+ mod sweep;
+ pub use dynamic_collision::{CollisionResource, DynamicCollisionHandle, DynamicCollisionKind};
+ #[doc(hidden)]
+@@ -80,6 +82,17 @@ const SWEEP_HDE_SERVICE: service::Endpoint<SweepHdeService> =
+ struct SweepHdeService(unsafe extern "C" fn(u32, u32, &[f32; 3]) -> bool);
+ 
+ // Keep both the legacy attack table and MonsterWorldV1 binary compatible.
++// Published separately so MonsterWorldV1 keeps its frozen layout.
++const TRACE_SERVICE: service::Endpoint<MonsterWorldTraceV1> =
++    service::Endpoint::new(c"mhgu::MonsterWorldTraceV1", *b"MWT1");
++
++#[repr(C)]
++struct MonsterWorldTraceV1 {
++    sample: unsafe extern "C" fn(u32, u32, &[f32; 3]) -> bool,
++    create: unsafe extern "C" fn(u32, &WorldAttack, u16, u16) -> u32,
++    attach: unsafe extern "C" fn(u32, u16, f32, u16) -> u32,
++}
++
+ const RADIUS_SERVICE: service::Endpoint<RadiusService> =
+     service::Endpoint::new(c"mhgu::MonsterWorldAttack::Radius", *b"MWR1");
+ #[repr(transparent)]
+@@ -138,6 +151,25 @@ impl MonsterContext<'_> {
+         &mut self,
+         attack: &WorldAttack,
+         pitch: u16,
++    ) -> Option<u32> {
++        self.create_world_attack(attack, pitch, None)
++    }
++    /// Submit a previously sampled pose. OwnerAtSpawn uses the captured
++    /// heading even when the owner has turned since the sample. Older runtimes
++    /// keep their normal live heading. Geometry still uses attack.yaw.
++    pub fn spawn_world_attack_at_pose(
++        &mut self,
++        attack: &WorldAttack,
++        pitch: u16,
++        owner_yaw: u16,
++    ) -> Option<u32> {
++        self.create_world_attack(attack, pitch, Some(owner_yaw))
++    }
++    fn create_world_attack(
++        &self,
++        attack: &WorldAttack,
++        pitch: u16,
++        owner_yaw: Option<u16>,
+     ) -> Option<u32> {
+         if !attack.position.iter().all(|v| v.is_finite())
+             || !attack.scale.is_finite()
+@@ -149,7 +181,11 @@ impl MonsterContext<'_> {
+         {
+             return None;
+         }
+-        let id = if pitch == 0 {
++        let id = if let Some(yaw) = owner_yaw
++            && let Some(trace) = unsafe { TRACE_SERVICE.find_on_game_thread() }
++        {
++            unsafe { (trace.create)(self.actor_address(), attack, pitch, yaw) }
++        } else if pitch == 0 {
+             let s = lookup(|api| api.world, &SERVICE)?;
+             unsafe { (s.create)(self.actor_address(), attack) }
+         } else {
+@@ -177,6 +213,23 @@ impl MonsterContext<'_> {
+         let id = unsafe { (service.0)(self.actor_address(), row, elapsed) };
+         (id != 0).then_some(id)
+     }
++    /// Retain the launch heading for OwnerAtSpawn while using the live
++    /// skeleton for collisions. Older runtimes use the current heading.
++    pub fn spawn_attached_attack_at_heading(
++        &mut self,
++        row: u16,
++        elapsed: f32,
++        owner_yaw: u16,
++    ) -> Option<u32> {
++        let Some(trace) = (unsafe { TRACE_SERVICE.find_on_game_thread() }) else {
++            return self.spawn_attached_attack_with_handle(row, elapsed);
++        };
++        if !elapsed.is_finite() || elapsed < 0. {
++            return None;
++        }
++        let id = unsafe { (trace.attach)(self.actor_address(), row, elapsed, owner_yaw) };
++        (id != 0).then_some(id)
++    }
+     /// Move a retained contact and renew its lifetime without changing its hit serial or delay.
+     pub fn sustain_world_attack(&self, id: u32, position: [f32; 3]) {
+         if position.iter().all(|v| v.is_finite())
+@@ -197,6 +250,14 @@ impl MonsterContext<'_> {
+             && lookup(|api| api.swept, &SWEEP_HDE_SERVICE)
+                 .is_some_and(|s| unsafe { (s.0)(self.actor_address(), id, &position) })
+     }
++    /// Retain each submitted sphere for one collision pass without sweeping
++    /// between centers. The last center persists. All samples share one serial.
++    /// Returns false for unsupported providers or invalid single-sphere handles.
++    pub fn sample_world_sphere(&self, id: u32, position: [f32; 3]) -> bool {
++        position.iter().all(|v| v.is_finite())
++            && unsafe { TRACE_SERVICE.find_on_game_thread() }
++                .is_some_and(|s| unsafe { (s.sample)(self.actor_address(), id, &position) })
++    }
+     /// Set the absolute radius of one live HDE world sphere in game units.
+     /// Keeps its center, timing, serial and hit history. A pending swept path
+     /// must be consumed before resizing, so each leg retains its own geometry.
+@@ -231,17 +292,33 @@ impl MonsterContext<'_> {
+     }
+ }
+ 
++#[derive(Clone, Copy)]
++enum Trace {
++    Sweep([f32; 3]),
++    Sample,
++}
++
++impl Trace {
++    fn shape(self, center: [f32; 3]) -> (u32, [f32; 3], [f32; 3]) {
++        match self {
++            Self::Sweep(from) if from != center => (2, from, center),
++            _ => (1, center, center),
++        }
++    }
++}
++
+ enum Geometry {
+     Attached(usize),
+     SweepSegment {
+-        from: [f32; 3],
++        parent: usize,
++        trace: Trace,
+         to: [f32; 3],
+         radius: f32,
+     },
+     World {
+         position: [f32; 3],
+         shapes: Vec<(u32, [f32; 3], [f32; 3], f32)>,
+-        sweep_from: Option<[f32; 3]>,
++        trace: Option<Trace>,
+     },
+ }
+ impl Geometry {
+@@ -255,6 +332,7 @@ impl Geometry {
+ }
+ struct Slot {
+     id: u32,
++    receivers: once::Receivers,
+     storage: ContactPool,
+     spawn: MonsterSpawn,
+     area: u8,
+@@ -275,6 +353,11 @@ pub unsafe fn publish() {
+     static ATTACHED_HANDLE: AttachedHandleService = AttachedHandleService(create_attached_handle);
+     static PITCHED: PitchedService = PitchedService(create_pitched);
+     static SWEEP_HDE: SweepHdeService = SweepHdeService(keep_swept);
++    static TRACE: MonsterWorldTraceV1 = MonsterWorldTraceV1 {
++        sample,
++        create: create_at_pose,
++        attach: attach_at_heading,
++    };
+     static RADIUS: RadiusService = RadiusService(set_radius);
+     unsafe {
+         PITCHED_SERVICE.publish(&PITCHED);
+@@ -282,6 +365,7 @@ pub unsafe fn publish() {
+         ATTACHED_SERVICE.publish(&ATTACHED);
+         ATTACHED_HANDLE_SERVICE.publish(&ATTACHED_HANDLE);
+         SWEEP_HDE_SERVICE.publish(&SWEEP_HDE);
++        TRACE_SERVICE.publish(&TRACE);
+         RADIUS_SERVICE.publish(&RADIUS);
+         sweep::publish();
+         static API: MonsterWorldV1 = MonsterWorldV1 {
+@@ -297,11 +381,15 @@ pub unsafe fn publish() {
+ }
+ 
+ unsafe extern "C" fn keep(actor: u32, id: u32, pos: &[f32; 3]) {
+-    move_world(actor, id, pos, false);
++    move_world(actor, id, pos, Movement::Replace);
+ }
+ 
+ unsafe extern "C" fn keep_swept(actor: u32, id: u32, pos: &[f32; 3]) -> bool {
+-    move_world(actor, id, pos, true)
++    move_world(actor, id, pos, Movement::Sweep)
++}
++
++unsafe extern "C" fn sample(actor: u32, id: u32, pos: &[f32; 3]) -> bool {
++    pos.iter().all(|x| x.is_finite()) && move_world(actor, id, pos, Movement::Sample)
+ }
+ 
+ extern "C" fn set_radius(actor: u32, id: u32, radius: f32) -> bool {
+@@ -324,7 +412,7 @@ extern "C" fn set_radius(actor: u32, id: u32, radius: f32) -> bool {
+         }
+         let Geometry::World {
+             shapes,
+-            sweep_from: None,
++            trace: None,
+             ..
+         } = &mut slot.geometry
+         else {
+@@ -338,7 +426,14 @@ extern "C" fn set_radius(actor: u32, id: u32, radius: f32) -> bool {
+     })
+ }
+ 
+-fn move_world(actor: u32, id: u32, pos: &[f32; 3], swept: bool) -> bool {
++#[derive(PartialEq)]
++enum Movement {
++    Replace,
++    Sweep,
++    Sample,
++}
++
++fn move_world(actor: u32, id: u32, pos: &[f32; 3], movement: Movement) -> bool {
+     SLOTS.with(|slots| {
+         let Some(index) = slots
+             .iter()
+@@ -354,28 +449,35 @@ fn move_world(actor: u32, id: u32, pos: &[f32; 3], swept: bool) -> bool {
+         let Geometry::World {
+             position,
+             shapes,
+-            sweep_from,
++            trace,
+         } = &mut s.geometry
+         else {
+             return false;
+         };
+-        let previous = if swept {
++        let previous = if movement != Movement::Replace {
++            if movement == Movement::Sample && !owner_is_live(actor, s.spawn, s.area) {
++                return false;
++            }
+             let [(1, center, _, radius)] = shapes.as_slice() else {
+                 return false;
+             };
+-            if *position == *pos {
++            if *position == *pos && (movement == Movement::Sweep || trace.is_some()) {
+                 hit.set_window(hit.delay(), hit.duration().max(10.));
+                 return true;
+             }
+-            sweep_from
+-                .replace(*center)
+-                .map(|from| Geometry::SweepSegment {
+-                    from,
+-                    to: *center,
+-                    radius: *radius,
+-                })
++            let next = if movement == Movement::Sample {
++                Trace::Sample
++            } else {
++                Trace::Sweep(*center)
++            };
++            trace.replace(next).map(|trace| Geometry::SweepSegment {
++                parent: index,
++                trace,
++                to: *center,
++                radius: *radius,
++            })
+         } else {
+-            *sweep_from = None;
++            *trace = None;
+             None
+         };
+         for (_, start, end, _) in shapes {
+@@ -392,7 +494,7 @@ fn move_world(actor: u32, id: u32, pos: &[f32; 3], swept: bool) -> bool {
+             let leg = allocate_slot(slots, id, spawn, area, segment);
+             copy_segment(source, slots[leg].storage.iter().next().unwrap());
+             slots[index].earlier_segments.push(leg);
+-        } else if !swept {
++        } else if movement == Movement::Replace {
+             while let Some(leg) = slots[index].earlier_segments.pop() {
+                 slots[leg].storage.iter().next().unwrap().disable();
+             }
+@@ -401,7 +503,7 @@ fn move_world(actor: u32, id: u32, pos: &[f32; 3], swept: bool) -> bool {
+     })
+ }
+ 
+-// Each native HTS group has one descriptor. Give each additional capsule its
++// Each native HTS group has one descriptor. Give each additional shape its
+ // own scene entry while sharing GU's hit serial and the recorded direction.
+ // 1688C8 releases only +132. The intrusive next link belongs to the destination.
+ fn copy_segment(source: u32, dest: Contact<'_>) {
+@@ -435,6 +537,7 @@ fn allocate_slot(
+     {
+         let s = &mut slots[i];
+         s.id = id;
++        s.receivers.reset();
+         s.spawn = spawn;
+         s.area = area;
+         s.geometry = geometry;
+@@ -445,6 +548,7 @@ fn allocate_slot(
+     }
+     slots.push(Slot {
+         id,
++        receivers: Default::default(),
+         storage: unsafe { ContactPool::new(1) },
+         spawn,
+         area,
+@@ -481,6 +585,7 @@ pub unsafe fn retire(actor: u32) {
+         }
+     });
+     sweep::retire(actor);
++    once::retire(actor);
+     super::direction::retire(actor);
+ }
+ 
+@@ -498,21 +603,52 @@ fn owner_is_live(owner: u32, spawn: MonsterSpawn, area: u8) -> bool {
+ }
+ 
+ unsafe extern "C" fn create(actor: u32, attack: &WorldAttack) -> u32 {
+-    spawn_contact(actor, attack.row, attack.elapsed, Some((attack, 0)))
++    spawn_contact(actor, attack.row, attack.elapsed, Some((attack, 0)), None)
+ }
+ unsafe extern "C" fn create_pitched(actor: u32, attack: &WorldAttack, pitch: u16) -> u32 {
+-    spawn_contact(actor, attack.row, attack.elapsed, Some((attack, pitch)))
++    spawn_contact(
++        actor,
++        attack.row,
++        attack.elapsed,
++        Some((attack, pitch)),
++        None,
++    )
+ }
+ 
+ unsafe extern "C" fn create_attached(actor: u32, row: u16, elapsed: f32) -> bool {
+-    spawn_contact(actor, row, elapsed, None) != 0
++    spawn_contact(actor, row, elapsed, None, None) != 0
+ }
+ 
+ unsafe extern "C" fn create_attached_handle(actor: u32, row: u16, elapsed: f32) -> u32 {
+-    spawn_contact(actor, row, elapsed, None)
++    spawn_contact(actor, row, elapsed, None, None)
+ }
+ 
+-fn spawn_contact(actor: u32, row: u16, elapsed: f32, world: Option<(&WorldAttack, u16)>) -> u32 {
++unsafe extern "C" fn attach_at_heading(actor: u32, row: u16, elapsed: f32, yaw: u16) -> u32 {
++    spawn_contact(actor, row, elapsed, None, Some(yaw))
++}
++
++unsafe extern "C" fn create_at_pose(
++    actor: u32,
++    attack: &WorldAttack,
++    pitch: u16,
++    owner_yaw: u16,
++) -> u32 {
++    spawn_contact(
++        actor,
++        attack.row,
++        attack.elapsed,
++        Some((attack, pitch)),
++        Some(owner_yaw),
++    )
++}
++
++fn spawn_contact(
++    actor: u32,
++    row: u16,
++    elapsed: f32,
++    world: Option<(&WorldAttack, u16)>,
++    owner_yaw: Option<u16>,
++) -> u32 {
+     let Some(ctx) = (unsafe { MonsterContext::from_raw(actor) }) else {
+         return 0;
+     };
+@@ -545,7 +681,13 @@ fn spawn_contact(actor: u32, row: u16, elapsed: f32, world: Option<(&WorldAttack
+         Geometry::Attached(count)
+     };
+     SLOTS.with(|slots| {
+-        let index = allocate_slot(slots, next_id(), ctx.spawn(), ctx.character().area(), geometry);
++        let index = allocate_slot(
++            slots,
++            next_id(),
++            ctx.spawn(),
++            ctx.character().area(),
++            geometry,
++        );
+         let s = &mut slots[index];
+         let hit = s.storage.iter().next().unwrap();
+         let init: unsafe extern "C" fn(u32, u32, u32, u32, u32, u32, u32, u32) =
+@@ -591,7 +733,7 @@ fn spawn_contact(actor: u32, row: u16, elapsed: f32, world: Option<(&WorldAttack
+         if !hit.enabled() {
+             return 0;
+         }
+-        super::direction::record(&ctx, row, hit);
++        super::direction::record(&ctx, row, hit, owner_yaw);
+         s.id
+     })
+ }
+@@ -645,7 +787,7 @@ fn world_geometry(
+     Some(Geometry::World {
+         position: center,
+         shapes,
+-        sweep_from: None,
++        trace: None,
+     })
+ }
+ 
+@@ -732,23 +874,18 @@ pub unsafe fn expand(raw: u32) -> Option<u32> {
+             unsafe { ((raw + 28) as *mut u32).write(64) };
+             return Some(0);
+         }
+-        if let Geometry::SweepSegment { from, to, radius } = slot.geometry {
+-            unsafe { Contact::submit_world_shape(manager, 2, from, to, radius) };
++        if let Geometry::SweepSegment { trace, to, radius, .. } = slot.geometry {
++            let (kind, start, end) = trace.shape(to);
++            unsafe { Contact::submit_world_shape(manager, kind, start, end, radius) };
+             return Some(1);
+         }
+-        let Geometry::World {
+-            shapes, sweep_from, ..
+-        } = &slot.geometry
+-        else {
++        let Geometry::World { shapes, trace, .. } = &slot.geometry else {
+             // The hook's original 1696FC transforms the current owner bones
+             // and applies the native broken-part gates.
+             return None;
+         };
+         for &(kind, start, end, radius) in shapes {
+-            let (kind, start, end) = match sweep_from {
+-                Some(from) if *from != start => (2, *from, start),
+-                _ => (kind, start, end),
+-            };
++            let (kind, start, end) = trace.map_or((kind, start, end), |leg| leg.shape(start));
+             unsafe {
+                 crate::combat::collision::Contact::submit_world_shape(
+                     manager, kind, start, end, radius,
+@@ -807,8 +944,8 @@ pub unsafe fn finish_hde_sweeps() {
+         }
+         for slot in slots {
+             slot.earlier_segments.clear();
+-            if let Geometry::World { sweep_from, .. } = &mut slot.geometry {
+-                *sweep_from = None;
++            if let Geometry::World { trace, .. } = &mut slot.geometry {
++                *trace = None;
+             } else if matches!(slot.geometry, Geometry::SweepSegment { .. }) {
+                 slot.storage.iter().next().unwrap().disable();
+             }
+diff --git a/crates/mhgu-sdk/src/monster/world/once.rs b/crates/mhgu-sdk/src/monster/world/once.rs
+new file mode 100644
+index 00000000..9462e340
+--- /dev/null
++++ b/crates/mhgu-sdk/src/monster/world/once.rs
+@@ -0,0 +1,231 @@
++//! Extend GU's 20-entry hunter history only for registered HDE lifetimes.
++use super::{Contact, Field, Geometry, MonsterContext, MonsterSpawn, Object, SLOTS, Shared, Vec};
++use crate::monster::{MonsterKind, context::AttackChannel};
++use alloc::collections::BTreeMap;
++use core::sync::atomic::{AtomicBool, AtomicU32, Ordering};
++
++static ENABLED: AtomicBool = AtomicBool::new(false);
++// All valid large kinds fit in 12 bits, including the variant.
++static KINDS: [AtomicU32; 4096 / 32] = [const { AtomicU32::new(0) }; 4096 / 32];
++
++pub extern "C" fn register(kind: MonsterKind) -> bool {
++    if !kind.is_valid_large() || !crate::service::on_game_thread() {
++        return false;
++    }
++    let id = usize::from(kind.get());
++    KINDS[id / 32].fetch_or(1 << (id % 32), Ordering::Relaxed);
++    ENABLED.store(true, Ordering::Release);
++    true
++}
++
++#[derive(Clone, Copy, PartialEq, Eq)]
++struct Hunter {
++    actor: u32,
++    generation: u32,
++}
++
++#[derive(Default)]
++pub(super) struct Receivers(Vec<Hunter>);
++
++impl Receivers {
++    pub(super) fn reset(&mut self) {
++        self.0.clear();
++    }
++
++    fn remember(&mut self, hunter: Hunter) {
++        if let Some(old) = self.0.iter_mut().find(|h| h.actor == hunter.actor) {
++            *old = hunter;
++        } else {
++            self.0.push(hunter);
++        }
++    }
++}
++
++struct Channel {
++    owner: u32,
++    raw: u32,
++    spawn: MonsterSpawn,
++    area: u8,
++    serial: u16,
++    id: u32,
++    receivers: Receivers,
++}
++
++static CHANNELS: Shared<Vec<Channel>> = Shared::new(Vec::new());
++static NEXT_CHANNEL: AtomicU32 = AtomicU32::new(1);
++
++// Pool cells never move or leave SLOTS. Index each address once, lazily,
++// so many contacts do not require a full pool scan per hunter per pass.
++fn pool_index(slots: &[super::Slot], raw: u32) -> Option<usize> {
++    static INDEX: Shared<BTreeMap<u32, usize>> = Shared::new(BTreeMap::new());
++    INDEX.with(|index| {
++        for (i, slot) in slots.iter().enumerate().skip(index.len()) {
++            index.insert(slot.storage.iter().next().unwrap().as_raw(), i);
++        }
++        index.get(&raw).copied()
++    })
++}
++
++pub(super) fn retire(owner: u32) {
++    if ENABLED.load(Ordering::Acquire) {
++        CHANNELS.with(|entries| entries.retain(|e| e.owner != owner));
++    }
++}
++
++pub(in crate::monster) fn reopen(owner: u32, raw: u32) {
++    if ENABLED.load(Ordering::Acquire) {
++        CHANNELS.with(|entries| {
++            if let Some(e) = entries
++                .iter_mut()
++                .find(|e| e.owner == owner && e.raw == raw)
++            {
++                e.serial = u16::MAX;
++                e.id = 0;
++                e.receivers.reset();
++            }
++        });
++    }
++}
++
++// Never keep a reference or lock across GU dispatch. A callback can cancel
++// and reuse a slot, including reopening a channel after the serial wrapped.
++enum Strike {
++    Channel(u32),
++    Independent(usize, u32),
++}
++
++impl Strike {
++    fn lookup(hit: Contact<'_>, ctx: &MonsterContext<'_>, hunter: Hunter) -> Option<(Self, bool)> {
++        let owner = hit.owner_address();
++        let raw = hit.as_raw();
++        let spawn = ctx.spawn();
++        let area = ctx.character().area();
++        let serial = hit.hit_serial();
++        if [AttackChannel::Primary, AttackChannel::Secondary]
++            .into_iter()
++            .any(|c| ctx.live_attack_channel(c).is_some_and(|h| h.addr() == raw))
++        {
++            return CHANNELS.with(|entries| {
++                if let Some(e) = entries
++                    .iter_mut()
++                    .find(|e| e.owner == owner && e.raw == raw)
++                {
++                    if e.spawn != spawn || e.area != area || e.serial != serial {
++                        e.spawn = spawn;
++                        e.area = area;
++                        e.serial = serial;
++                        e.id = NEXT_CHANNEL.fetch_add(1, Ordering::Relaxed);
++                        e.receivers.reset();
++                    }
++                    return Some((Self::Channel(e.id), e.receivers.0.contains(&hunter)));
++                }
++                let id = NEXT_CHANNEL.fetch_add(1, Ordering::Relaxed);
++                entries.push(Channel {
++                    owner,
++                    raw,
++                    spawn,
++                    area,
++                    serial,
++                    id,
++                    receivers: Receivers::default(),
++                });
++                Some((Self::Channel(id), false))
++            });
++        }
++        SLOTS.with(|slots| {
++            let i = pool_index(slots, raw)?;
++            let index = match slots[i].geometry {
++                Geometry::SweepSegment { parent, .. } => parent,
++                _ => i,
++            };
++            let s = slots.get(index)?;
++            let main = s.storage.iter().next().unwrap();
++            (s.id == slots[i].id
++                && s.spawn == spawn
++                && s.area == area
++                && main.owner_address() == owner
++                && main.hit_serial() == serial
++                && main.enabled())
++            .then(|| {
++                (
++                    Self::Independent(index, s.id),
++                    s.receivers.0.contains(&hunter),
++                )
++            })
++        })
++    }
++
++    fn remember(self, hunter: Hunter) {
++        match self {
++            Self::Channel(id) => CHANNELS.with(|entries| {
++                if let Some(e) = entries.iter_mut().find(|e| e.id == id) {
++                    e.receivers.remember(hunter);
++                }
++            }),
++            Self::Independent(i, id) => SLOTS.with(|slots| {
++                if let Some(s) = slots.get_mut(i).filter(|s| s.id == id) {
++                    s.receivers.remember(hunter);
++                }
++            }),
++        }
++    }
++}
++
++/// # Safety
++/// Only during 16BB38 with its live contact and hunter on the game thread.
++pub unsafe fn resolve(
++    raw: u32,
++    actor: u32,
++    generation: impl FnOnce() -> u32,
++    native: impl FnOnce() -> u32,
++) -> u32 {
++    if !ENABLED.load(Ordering::Acquire) {
++        return native();
++    }
++    let (Some(hit), Some(target)) = (unsafe { Contact::from_raw(raw) }, unsafe {
++        Object::at(actor)
++    }) else {
++        return native();
++    };
++    if hit.0.get::<u32>(Field::at(16)) != 1
++        || hit.0.get::<u8>(Field::at(109)) != 2
++        || !hit.enabled()
++        || hit.hit_serial() == u16::MAX
++    {
++        return native();
++    }
++    let owner = hit.owner_address();
++    if crate::entity::roster::slot_of(owner).is_none() {
++        return native();
++    }
++    let Some(ctx) = (unsafe { MonsterContext::from_raw(owner) }) else {
++        return native();
++    };
++    let id = usize::from(ctx.kind().get());
++    if id >= 4096 || KINDS[id / 32].load(Ordering::Relaxed) & (1 << (id % 32)) == 0 {
++        return native();
++    }
++    let hunter = Hunter {
++        actor,
++        generation: generation(),
++    };
++    let Some((strike, seen)) = Strike::lookup(hit, &ctx, hunter) else {
++        return native();
++    };
++    if seen {
++        return 0;
++    }
++    // 170758 writes the serial into the old cursor slot and advances modulo
++    // 20. Neither a shape overlap nor 16BB38's return value proves acceptance.
++    const CURSOR: Field<u8> = Field::at(12776);
++    let before = target.get(CURSOR);
++    let serial = hit.hit_serial();
++    let result = native();
++    if before < 20
++        && target.get(CURSOR) != before
++        && target.get::<u16>(Field::at(12778 + 2 * usize::from(before))) == serial
++    {
++        strike.remember(hunter);
++    }
++    result
++}
 diff --git a/crates/mhgu-sdk/src/quest/castle.rs b/crates/mhgu-sdk/src/quest/castle.rs
 new file mode 100644
-index 0000000..7876f52
+index 00000000..7876f52c
 --- /dev/null
 +++ b/crates/mhgu-sdk/src/quest/castle.rs
 @@ -0,0 +1,28 @@
@@ -1220,7 +2385,7 @@ index 0000000..7876f52
 +    }
 +}
 diff --git a/crates/mhgu-sdk/src/quest/mod.rs b/crates/mhgu-sdk/src/quest/mod.rs
-index fbd0946..1d4f3da 100644
+index fbd09460..1d4f3da6 100644
 --- a/crates/mhgu-sdk/src/quest/mod.rs
 +++ b/crates/mhgu-sdk/src/quest/mod.rs
 @@ -5,6 +5,8 @@
@@ -1232,9 +2397,21 @@ index fbd0946..1d4f3da 100644
  #[cfg(all(target_arch = "arm", target_endian = "little"))]
  pub mod intro;
  
+diff --git a/plugins/em007_11-varusaburosu/src/target.rs b/plugins/em007_11-varusaburosu/src/target.rs
+index 96c6690c..e68d2cc1 100644
+--- a/plugins/em007_11-varusaburosu/src/target.rs
++++ b/plugins/em007_11-varusaburosu/src/target.rs
+@@ -7,6 +7,7 @@ pub struct Target;
+ impl Targeting for Target {
+     const PERCEPTION: Perception = Perception {
+         close_range: 300.,
++        proximity: [1000., 8000.],
+         missing_timer: 3600.,
+     };
+ 
 diff --git a/plugins/em019_02-shen-gaoren/.cargo/config.toml b/plugins/em019_02-shen-gaoren/.cargo/config.toml
 new file mode 100644
-index 0000000..81150ee
+index 00000000..81150ee9
 --- /dev/null
 +++ b/plugins/em019_02-shen-gaoren/.cargo/config.toml
 @@ -0,0 +1,7 @@
@@ -1247,7 +2424,7 @@ index 0000000..81150ee
 +json-target-spec = true
 diff --git a/plugins/em019_02-shen-gaoren/.gitignore b/plugins/em019_02-shen-gaoren/.gitignore
 new file mode 100644
-index 0000000..7df1b55
+index 00000000..7df1b558
 --- /dev/null
 +++ b/plugins/em019_02-shen-gaoren/.gitignore
 @@ -0,0 +1,3 @@
@@ -1256,7 +2433,7 @@ index 0000000..7df1b55
 +/*.nro
 diff --git a/plugins/em019_02-shen-gaoren/Cargo.lock b/plugins/em019_02-shen-gaoren/Cargo.lock
 new file mode 100644
-index 0000000..35b3f78
+index 00000000..35b3f78d
 --- /dev/null
 +++ b/plugins/em019_02-shen-gaoren/Cargo.lock
 @@ -0,0 +1,222 @@
@@ -1484,7 +2661,7 @@ index 0000000..35b3f78
 +]
 diff --git a/plugins/em019_02-shen-gaoren/Cargo.toml b/plugins/em019_02-shen-gaoren/Cargo.toml
 new file mode 100644
-index 0000000..f513e62
+index 00000000..f513e623
 --- /dev/null
 +++ b/plugins/em019_02-shen-gaoren/Cargo.toml
 @@ -0,0 +1,14 @@
@@ -1504,7 +2681,7 @@ index 0000000..f513e62
 +mhgu-forge = "1.5.0"
 diff --git a/plugins/em019_02-shen-gaoren/armv7a-none-eabi.json b/plugins/em019_02-shen-gaoren/armv7a-none-eabi.json
 new file mode 100644
-index 0000000..a76131c
+index 00000000..a76131cb
 --- /dev/null
 +++ b/plugins/em019_02-shen-gaoren/armv7a-none-eabi.json
 @@ -0,0 +1,31 @@
@@ -1542,7 +2719,7 @@ index 0000000..a76131c
 \ No newline at end of file
 diff --git a/plugins/em019_02-shen-gaoren/assets/Cargo.lock b/plugins/em019_02-shen-gaoren/assets/Cargo.lock
 new file mode 100644
-index 0000000..4a533c2
+index 00000000..4a533c23
 --- /dev/null
 +++ b/plugins/em019_02-shen-gaoren/assets/Cargo.lock
 @@ -0,0 +1,675 @@
@@ -2223,7 +3400,7 @@ index 0000000..4a533c2
 +checksum = "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b"
 diff --git a/plugins/em019_02-shen-gaoren/assets/Cargo.toml b/plugins/em019_02-shen-gaoren/assets/Cargo.toml
 new file mode 100644
-index 0000000..0f76f8d
+index 00000000..0f76f8d4
 --- /dev/null
 +++ b/plugins/em019_02-shen-gaoren/assets/Cargo.toml
 @@ -0,0 +1,10 @@
@@ -2239,7 +3416,7 @@ index 0000000..0f76f8d
 +
 diff --git a/plugins/em019_02-shen-gaoren/assets/src/main.rs b/plugins/em019_02-shen-gaoren/assets/src/main.rs
 new file mode 100644
-index 0000000..23c99ee
+index 00000000..23c99eeb
 --- /dev/null
 +++ b/plugins/em019_02-shen-gaoren/assets/src/main.rs
 @@ -0,0 +1,106 @@
@@ -2351,7 +3528,7 @@ index 0000000..23c99ee
 +}
 diff --git a/plugins/em019_02-shen-gaoren/build.rs b/plugins/em019_02-shen-gaoren/build.rs
 new file mode 100644
-index 0000000..9050b98
+index 00000000..9050b981
 --- /dev/null
 +++ b/plugins/em019_02-shen-gaoren/build.rs
 @@ -0,0 +1,11 @@
@@ -2368,7 +3545,7 @@ index 0000000..9050b98
 +}
 diff --git a/plugins/em019_02-shen-gaoren/gathering.json b/plugins/em019_02-shen-gaoren/gathering.json
 new file mode 100644
-index 0000000..959a51e
+index 00000000..959a51ed
 --- /dev/null
 +++ b/plugins/em019_02-shen-gaoren/gathering.json
 @@ -0,0 +1,32 @@
@@ -2406,7 +3583,7 @@ index 0000000..959a51e
 +}
 diff --git a/plugins/em019_02-shen-gaoren/link/switch32.ld b/plugins/em019_02-shen-gaoren/link/switch32.ld
 new file mode 100644
-index 0000000..3295614
+index 00000000..32956141
 --- /dev/null
 +++ b/plugins/em019_02-shen-gaoren/link/switch32.ld
 @@ -0,0 +1,183 @@
@@ -2595,7 +3772,7 @@ index 0000000..3295614
 +}
 diff --git a/plugins/em019_02-shen-gaoren/package.py b/plugins/em019_02-shen-gaoren/package.py
 new file mode 100644
-index 0000000..b59381c
+index 00000000..b59381c6
 --- /dev/null
 +++ b/plugins/em019_02-shen-gaoren/package.py
 @@ -0,0 +1,14 @@
@@ -2615,7 +3792,7 @@ index 0000000..b59381c
 +    package_monster(ROOT, TITLES, map_id=82, area=5, spawn=(-7600.0, -267.0, -4500.0), castle=100)
 diff --git a/plugins/em019_02-shen-gaoren/port.toml b/plugins/em019_02-shen-gaoren/port.toml
 new file mode 100644
-index 0000000..e5d22a9
+index 00000000..e5d22a98
 --- /dev/null
 +++ b/plugins/em019_02-shen-gaoren/port.toml
 @@ -0,0 +1,7 @@
@@ -2628,7 +3805,7 @@ index 0000000..e5d22a9
 +base_hp = 7000
 diff --git a/plugins/em019_02-shen-gaoren/quest.json b/plugins/em019_02-shen-gaoren/quest.json
 new file mode 100644
-index 0000000..cc81a5f
+index 00000000..cc81a5f2
 --- /dev/null
 +++ b/plugins/em019_02-shen-gaoren/quest.json
 @@ -0,0 +1,10 @@
@@ -2644,7 +3821,7 @@ index 0000000..cc81a5f
 +}
 diff --git a/plugins/em019_02-shen-gaoren/rust-toolchain.toml b/plugins/em019_02-shen-gaoren/rust-toolchain.toml
 new file mode 100644
-index 0000000..f70d225
+index 00000000..f70d2254
 --- /dev/null
 +++ b/plugins/em019_02-shen-gaoren/rust-toolchain.toml
 @@ -0,0 +1,3 @@
@@ -2653,7 +3830,7 @@ index 0000000..f70d225
 +components = ["rust-src"]
 diff --git a/plugins/em019_02-shen-gaoren/src/combat.rs b/plugins/em019_02-shen-gaoren/src/combat.rs
 new file mode 100644
-index 0000000..0efe7d6
+index 00000000..0efe7d6c
 --- /dev/null
 +++ b/plugins/em019_02-shen-gaoren/src/combat.rs
 @@ -0,0 +1,309 @@
@@ -2968,7 +4145,7 @@ index 0000000..0efe7d6
 +}
 diff --git a/plugins/em019_02-shen-gaoren/src/fight.rs b/plugins/em019_02-shen-gaoren/src/fight.rs
 new file mode 100644
-index 0000000..9a5f9fe
+index 00000000..9a5f9fe7
 --- /dev/null
 +++ b/plugins/em019_02-shen-gaoren/src/fight.rs
 @@ -0,0 +1,293 @@
@@ -3267,7 +4444,7 @@ index 0000000..9a5f9fe
 +}
 diff --git a/plugins/em019_02-shen-gaoren/src/lib.rs b/plugins/em019_02-shen-gaoren/src/lib.rs
 new file mode 100644
-index 0000000..fc9d85e
+index 00000000..fc9d85ee
 --- /dev/null
 +++ b/plugins/em019_02-shen-gaoren/src/lib.rs
 @@ -0,0 +1,259 @@
@@ -3532,7 +4709,7 @@ index 0000000..fc9d85e
 +}
 diff --git a/plugins/em019_02-shen-gaoren/src/marks.rs b/plugins/em019_02-shen-gaoren/src/marks.rs
 new file mode 100644
-index 0000000..9435697
+index 00000000..94356975
 --- /dev/null
 +++ b/plugins/em019_02-shen-gaoren/src/marks.rs
 @@ -0,0 +1,59 @@
@@ -3597,7 +4774,7 @@ index 0000000..9435697
 +}
 diff --git a/plugins/em019_02-shen-gaoren/src/network.rs b/plugins/em019_02-shen-gaoren/src/network.rs
 new file mode 100644
-index 0000000..33adfd1
+index 00000000..33adfd1f
 --- /dev/null
 +++ b/plugins/em019_02-shen-gaoren/src/network.rs
 @@ -0,0 +1,129 @@
@@ -3732,7 +4909,7 @@ index 0000000..33adfd1
 +}
 diff --git a/plugins/em019_02-shen-gaoren/src/route.rs b/plugins/em019_02-shen-gaoren/src/route.rs
 new file mode 100644
-index 0000000..3e9eb8e
+index 00000000..3e9eb8e4
 --- /dev/null
 +++ b/plugins/em019_02-shen-gaoren/src/route.rs
 @@ -0,0 +1,244 @@
@@ -3982,7 +5159,7 @@ index 0000000..3e9eb8e
 +];
 diff --git a/plugins/em019_03-yama-tsukami/.cargo/config.toml b/plugins/em019_03-yama-tsukami/.cargo/config.toml
 new file mode 100644
-index 0000000..81150ee
+index 00000000..81150ee9
 --- /dev/null
 +++ b/plugins/em019_03-yama-tsukami/.cargo/config.toml
 @@ -0,0 +1,7 @@
@@ -3995,7 +5172,7 @@ index 0000000..81150ee
 +json-target-spec = true
 diff --git a/plugins/em019_03-yama-tsukami/.gitignore b/plugins/em019_03-yama-tsukami/.gitignore
 new file mode 100644
-index 0000000..7df1b55
+index 00000000..7df1b558
 --- /dev/null
 +++ b/plugins/em019_03-yama-tsukami/.gitignore
 @@ -0,0 +1,3 @@
@@ -4004,7 +5181,7 @@ index 0000000..7df1b55
 +/*.nro
 diff --git a/plugins/em019_03-yama-tsukami/Cargo.lock b/plugins/em019_03-yama-tsukami/Cargo.lock
 new file mode 100644
-index 0000000..d0519a8
+index 00000000..d0519a81
 --- /dev/null
 +++ b/plugins/em019_03-yama-tsukami/Cargo.lock
 @@ -0,0 +1,222 @@
@@ -4232,7 +5409,7 @@ index 0000000..d0519a8
 +]
 diff --git a/plugins/em019_03-yama-tsukami/Cargo.toml b/plugins/em019_03-yama-tsukami/Cargo.toml
 new file mode 100644
-index 0000000..7a48cad
+index 00000000..7a48cad3
 --- /dev/null
 +++ b/plugins/em019_03-yama-tsukami/Cargo.toml
 @@ -0,0 +1,14 @@
@@ -4252,7 +5429,7 @@ index 0000000..7a48cad
 +mhgu-forge = "1.5.0"
 diff --git a/plugins/em019_03-yama-tsukami/armv7a-none-eabi.json b/plugins/em019_03-yama-tsukami/armv7a-none-eabi.json
 new file mode 100644
-index 0000000..a76131c
+index 00000000..a76131cb
 --- /dev/null
 +++ b/plugins/em019_03-yama-tsukami/armv7a-none-eabi.json
 @@ -0,0 +1,31 @@
@@ -4290,7 +5467,7 @@ index 0000000..a76131c
 \ No newline at end of file
 diff --git a/plugins/em019_03-yama-tsukami/assets/Cargo.lock b/plugins/em019_03-yama-tsukami/assets/Cargo.lock
 new file mode 100644
-index 0000000..233f79e
+index 00000000..233f79e1
 --- /dev/null
 +++ b/plugins/em019_03-yama-tsukami/assets/Cargo.lock
 @@ -0,0 +1,675 @@
@@ -4971,7 +6148,7 @@ index 0000000..233f79e
 +checksum = "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b"
 diff --git a/plugins/em019_03-yama-tsukami/assets/Cargo.toml b/plugins/em019_03-yama-tsukami/assets/Cargo.toml
 new file mode 100644
-index 0000000..494b92e
+index 00000000..494b92e4
 --- /dev/null
 +++ b/plugins/em019_03-yama-tsukami/assets/Cargo.toml
 @@ -0,0 +1,10 @@
@@ -4987,7 +6164,7 @@ index 0000000..494b92e
 +
 diff --git a/plugins/em019_03-yama-tsukami/assets/src/main.rs b/plugins/em019_03-yama-tsukami/assets/src/main.rs
 new file mode 100644
-index 0000000..b9d5d32
+index 00000000..b9d5d32b
 --- /dev/null
 +++ b/plugins/em019_03-yama-tsukami/assets/src/main.rs
 @@ -0,0 +1,94 @@
@@ -5087,7 +6264,7 @@ index 0000000..b9d5d32
 +}
 diff --git a/plugins/em019_03-yama-tsukami/build.rs b/plugins/em019_03-yama-tsukami/build.rs
 new file mode 100644
-index 0000000..9050b98
+index 00000000..9050b981
 --- /dev/null
 +++ b/plugins/em019_03-yama-tsukami/build.rs
 @@ -0,0 +1,11 @@
@@ -5104,7 +6281,7 @@ index 0000000..9050b98
 +}
 diff --git a/plugins/em019_03-yama-tsukami/gathering.json b/plugins/em019_03-yama-tsukami/gathering.json
 new file mode 100644
-index 0000000..e7dab90
+index 00000000..e7dab90d
 --- /dev/null
 +++ b/plugins/em019_03-yama-tsukami/gathering.json
 @@ -0,0 +1,27 @@
@@ -5137,7 +6314,7 @@ index 0000000..e7dab90
 +}
 diff --git a/plugins/em019_03-yama-tsukami/link/switch32.ld b/plugins/em019_03-yama-tsukami/link/switch32.ld
 new file mode 100644
-index 0000000..3295614
+index 00000000..32956141
 --- /dev/null
 +++ b/plugins/em019_03-yama-tsukami/link/switch32.ld
 @@ -0,0 +1,183 @@
@@ -5326,7 +6503,7 @@ index 0000000..3295614
 +}
 diff --git a/plugins/em019_03-yama-tsukami/package.py b/plugins/em019_03-yama-tsukami/package.py
 new file mode 100644
-index 0000000..5280a1c
+index 00000000..5280a1cd
 --- /dev/null
 +++ b/plugins/em019_03-yama-tsukami/package.py
 @@ -0,0 +1,14 @@
@@ -5346,7 +6523,7 @@ index 0000000..5280a1c
 +    package_monster(ROOT, TITLES, map_id=83, area=6, spawn=(-5334.0, -2619.0, 2567.0))
 diff --git a/plugins/em019_03-yama-tsukami/port.toml b/plugins/em019_03-yama-tsukami/port.toml
 new file mode 100644
-index 0000000..88db11c
+index 00000000..88db11c2
 --- /dev/null
 +++ b/plugins/em019_03-yama-tsukami/port.toml
 @@ -0,0 +1,7 @@
@@ -5359,7 +6536,7 @@ index 0000000..88db11c
 +base_hp = 7000
 diff --git a/plugins/em019_03-yama-tsukami/quest.json b/plugins/em019_03-yama-tsukami/quest.json
 new file mode 100644
-index 0000000..1442825
+index 00000000..14428251
 --- /dev/null
 +++ b/plugins/em019_03-yama-tsukami/quest.json
 @@ -0,0 +1,10 @@
@@ -5375,7 +6552,7 @@ index 0000000..1442825
 +}
 diff --git a/plugins/em019_03-yama-tsukami/rust-toolchain.toml b/plugins/em019_03-yama-tsukami/rust-toolchain.toml
 new file mode 100644
-index 0000000..f70d225
+index 00000000..f70d2254
 --- /dev/null
 +++ b/plugins/em019_03-yama-tsukami/rust-toolchain.toml
 @@ -0,0 +1,3 @@
@@ -5384,7 +6561,7 @@ index 0000000..f70d225
 +components = ["rust-src"]
 diff --git a/plugins/em019_03-yama-tsukami/src/bugs.rs b/plugins/em019_03-yama-tsukami/src/bugs.rs
 new file mode 100644
-index 0000000..1c8a8c0
+index 00000000..1c8a8c0b
 --- /dev/null
 +++ b/plugins/em019_03-yama-tsukami/src/bugs.rs
 @@ -0,0 +1,215 @@
@@ -5605,7 +6782,7 @@ index 0000000..1c8a8c0
 +}
 diff --git a/plugins/em019_03-yama-tsukami/src/combat.rs b/plugins/em019_03-yama-tsukami/src/combat.rs
 new file mode 100644
-index 0000000..25adee8
+index 00000000..25adee8e
 --- /dev/null
 +++ b/plugins/em019_03-yama-tsukami/src/combat.rs
 @@ -0,0 +1,201 @@
@@ -5812,7 +6989,7 @@ index 0000000..25adee8
 +}
 diff --git a/plugins/em019_03-yama-tsukami/src/fight.rs b/plugins/em019_03-yama-tsukami/src/fight.rs
 new file mode 100644
-index 0000000..d01ba97
+index 00000000..d01ba978
 --- /dev/null
 +++ b/plugins/em019_03-yama-tsukami/src/fight.rs
 @@ -0,0 +1,407 @@
@@ -6225,7 +7402,7 @@ index 0000000..d01ba97
 +}
 diff --git a/plugins/em019_03-yama-tsukami/src/lib.rs b/plugins/em019_03-yama-tsukami/src/lib.rs
 new file mode 100644
-index 0000000..210d97f
+index 00000000..210d97f1
 --- /dev/null
 +++ b/plugins/em019_03-yama-tsukami/src/lib.rs
 @@ -0,0 +1,245 @@
@@ -6476,7 +7653,7 @@ index 0000000..210d97f
 +}
 diff --git a/plugins/em019_03-yama-tsukami/src/marks.rs b/plugins/em019_03-yama-tsukami/src/marks.rs
 new file mode 100644
-index 0000000..91c3797
+index 00000000..91c3797e
 --- /dev/null
 +++ b/plugins/em019_03-yama-tsukami/src/marks.rs
 @@ -0,0 +1,36 @@
@@ -6518,7 +7695,7 @@ index 0000000..91c3797
 +}
 diff --git a/plugins/em019_03-yama-tsukami/src/network.rs b/plugins/em019_03-yama-tsukami/src/network.rs
 new file mode 100644
-index 0000000..e65e13e
+index 00000000..e65e13ef
 --- /dev/null
 +++ b/plugins/em019_03-yama-tsukami/src/network.rs
 @@ -0,0 +1,127 @@
@@ -6651,7 +7828,7 @@ index 0000000..e65e13e
 +}
 diff --git a/plugins/em019_03-yama-tsukami/src/route.rs b/plugins/em019_03-yama-tsukami/src/route.rs
 new file mode 100644
-index 0000000..f613e5f
+index 00000000..f613e5f4
 --- /dev/null
 +++ b/plugins/em019_03-yama-tsukami/src/route.rs
 @@ -0,0 +1,365 @@
@@ -7020,8 +8197,32 @@ index 0000000..f613e5f
 +    }
 +    last.1
 +}
+diff --git a/plugins/em110-supremacy-doragyurosu/src/target.rs b/plugins/em110-supremacy-doragyurosu/src/target.rs
+index 7a5c5fa3..4de4f7c7 100644
+--- a/plugins/em110-supremacy-doragyurosu/src/target.rs
++++ b/plugins/em110-supremacy-doragyurosu/src/target.rs
+@@ -7,6 +7,7 @@ pub struct Target;
+ impl Targeting for Target {
+     const PERCEPTION: Perception = Perception {
+         close_range: 1000.,
++        proximity: [3000., 5000.],
+         missing_timer: 0.,
+     };
+ 
+diff --git a/plugins/em111-voljang/src/target.rs b/plugins/em111-voljang/src/target.rs
+index 60079c27..a0f7646f 100644
+--- a/plugins/em111-voljang/src/target.rs
++++ b/plugins/em111-voljang/src/target.rs
+@@ -7,6 +7,7 @@ pub struct Target;
+ impl Targeting for Target {
+     const PERCEPTION: Perception = Perception {
+         close_range: 300.,
++        proximity: [1200., 5000.],
+         missing_timer: 3600.,
+     };
+ 
 diff --git a/plugins/frontier-maps/src/lib.rs b/plugins/frontier-maps/src/lib.rs
-index 10626d8..d975703 100644
+index 10626d89..d9757036 100644
 --- a/plugins/frontier-maps/src/lib.rs
 +++ b/plugins/frontier-maps/src/lib.rs
 @@ -9,21 +9,158 @@ struct Map {
@@ -7199,7 +8400,7 @@ index 10626d8..d975703 100644
  extern "C" fn register() {
      let Some(stage) = StageManager::current() else {
 diff --git a/plugins/mhgu-sdk-runtime/docs/equipment.md b/plugins/mhgu-sdk-runtime/docs/equipment.md
-index e97d7f7..06a639a 100644
+index e97d7f74..06a639ac 100644
 --- a/plugins/mhgu-sdk-runtime/docs/equipment.md
 +++ b/plugins/mhgu-sdk-runtime/docs/equipment.md
 @@ -183,7 +183,7 @@ SDK 在 GU 存档对象的更新入口 `3E6434` 读取角色加载和保存的
@@ -7212,7 +8413,7 @@ index e97d7f7..06a639a 100644
  角色存档版本仍为 `2`。V1 和早期 V2 的 `weapons` 数组在读取时忽略，下次成功保存时移除。旧数组中的扩展风格选择不迁移，首次读档沿用 GU 的原版风格和当前狩技。组合上单独保存的风格、狩技和 SP 标记不受影响。
  
 diff --git a/plugins/mhgu-sdk-runtime/src/bgm.rs b/plugins/mhgu-sdk-runtime/src/bgm.rs
-index f689dc9..3e36bca 100644
+index f689dc9c..3e36bca3 100644
 --- a/plugins/mhgu-sdk-runtime/src/bgm.rs
 +++ b/plugins/mhgu-sdk-runtime/src/bgm.rs
 @@ -45,7 +45,8 @@ unsafe fn load_stqr(entry: &mut BgmEntry) -> Option<u32> {
@@ -7241,7 +8442,7 @@ index f689dc9..3e36bca 100644
      // Only intercept normal quest scenes where bank 4 (+6800) is otherwise unused.
 diff --git a/plugins/mhgu-sdk-runtime/src/drink.rs b/plugins/mhgu-sdk-runtime/src/drink.rs
 new file mode 100644
-index 0000000..e88db77
+index 00000000..e88db77e
 --- /dev/null
 +++ b/plugins/mhgu-sdk-runtime/src/drink.rs
 @@ -0,0 +1,162 @@
@@ -7408,7 +8609,7 @@ index 0000000..e88db77
 +    forge::install_hook!(base, bind_tracks);
 +}
 diff --git a/plugins/mhgu-sdk-runtime/src/equipment/effects/builtin.rs b/plugins/mhgu-sdk-runtime/src/equipment/effects/builtin.rs
-index beb51b8..e9a7fa4 100644
+index beb51b88..e9a7fa49 100644
 --- a/plugins/mhgu-sdk-runtime/src/equipment/effects/builtin.rs
 +++ b/plugins/mhgu-sdk-runtime/src/equipment/effects/builtin.rs
 @@ -10,8 +10,7 @@ use mhgu_sdk::{
@@ -7511,7 +8712,7 @@ index beb51b8..e9a7fa4 100644
      if !active {
          let to_stop = PARTICLE_STATES.with(|states| {
 diff --git a/plugins/mhgu-sdk-runtime/src/equipment/grid.rs b/plugins/mhgu-sdk-runtime/src/equipment/grid.rs
-index 12db928..f7bd9d3 100644
+index 12db9281..f7bd9d31 100644
 --- a/plugins/mhgu-sdk-runtime/src/equipment/grid.rs
 +++ b/plugins/mhgu-sdk-runtime/src/equipment/grid.rs
 @@ -210,7 +210,11 @@ fn populate(owner: u32, panel: u32, view: View) {
@@ -7567,7 +8768,7 @@ index 12db928..f7bd9d3 100644
              } else {
                  let equipment = inventory::local_equipment();
 diff --git a/plugins/mhgu-sdk-runtime/src/equipment/grid/reserve.rs b/plugins/mhgu-sdk-runtime/src/equipment/grid/reserve.rs
-index 20af409..668a44c 100644
+index 20af4096..668a44cd 100644
 --- a/plugins/mhgu-sdk-runtime/src/equipment/grid/reserve.rs
 +++ b/plugins/mhgu-sdk-runtime/src/equipment/grid/reserve.rs
 @@ -234,13 +234,20 @@ pub(super) fn order(p: u32, g: &Grid) -> alloc::vec::Vec<usize> {
@@ -7594,7 +8795,7 @@ index 20af409..668a44c 100644
                  let sort = native.map_or(w.equipment, |n| n.sort_id);
                  (0, category(class), sort, Reverse(w.upgrade), i as u16)
 diff --git a/plugins/mhgu-sdk-runtime/src/equipment/layout.rs b/plugins/mhgu-sdk-runtime/src/equipment/layout.rs
-index ea210fe..53a3380 100644
+index ea210fef..53a33804 100644
 --- a/plugins/mhgu-sdk-runtime/src/equipment/layout.rs
 +++ b/plugins/mhgu-sdk-runtime/src/equipment/layout.rs
 @@ -21,8 +21,8 @@ pub(crate) fn set_count(data: &CharacterData) -> u32 {
@@ -7736,7 +8937,7 @@ index ea210fe..53a3380 100644
          cells.swap(1, 999);
          store(&mut bag, &cells, native);
 diff --git a/plugins/mhgu-sdk-runtime/src/equipment/manifest.rs b/plugins/mhgu-sdk-runtime/src/equipment/manifest.rs
-index 00ee26f..20c903c 100644
+index 00ee26f6..20c903ce 100644
 --- a/plugins/mhgu-sdk-runtime/src/equipment/manifest.rs
 +++ b/plugins/mhgu-sdk-runtime/src/equipment/manifest.rs
 @@ -93,7 +93,7 @@ pub(crate) enum JsonText {
@@ -8880,7 +10081,7 @@ index 00ee26f..20c903c 100644
          let valid_gs = br#"{
            "weapon": 0,
 diff --git a/plugins/mhgu-sdk-runtime/src/equipment/mod.rs b/plugins/mhgu-sdk-runtime/src/equipment/mod.rs
-index 8460396..2a39905 100644
+index 84603961..2a39905c 100644
 --- a/plugins/mhgu-sdk-runtime/src/equipment/mod.rs
 +++ b/plugins/mhgu-sdk-runtime/src/equipment/mod.rs
 @@ -2,11 +2,11 @@
@@ -9669,7 +10870,7 @@ index 8460396..2a39905 100644
          unsafe { model::prepare_native_part(actor, slot, part) }
      }
 diff --git a/plugins/mhgu-sdk-runtime/src/equipment/model.rs b/plugins/mhgu-sdk-runtime/src/equipment/model.rs
-index 906a593..f684431 100644
+index 906a593b..f6844311 100644
 --- a/plugins/mhgu-sdk-runtime/src/equipment/model.rs
 +++ b/plugins/mhgu-sdk-runtime/src/equipment/model.rs
 @@ -25,7 +25,11 @@ pub(super) fn gu_weapon_native_model_limit(kind: u8) -> u32 {
@@ -9891,7 +11092,7 @@ index 906a593..f684431 100644
  }
  
 diff --git a/plugins/mhgu-sdk-runtime/src/equipment/scanner.rs b/plugins/mhgu-sdk-runtime/src/equipment/scanner.rs
-index cc68de7..bef4525 100644
+index cc68de71..bef45258 100644
 --- a/plugins/mhgu-sdk-runtime/src/equipment/scanner.rs
 +++ b/plugins/mhgu-sdk-runtime/src/equipment/scanner.rs
 @@ -1,10 +1,9 @@
@@ -10027,7 +11228,7 @@ index cc68de7..bef4525 100644
                          "Duplicate pending extended weapon id {} in {rel_subpath}",
                          ew.equipment.id.get()
 diff --git a/plugins/mhgu-sdk-runtime/src/equipment/schema.rs b/plugins/mhgu-sdk-runtime/src/equipment/schema.rs
-index b9b1fc8..c691db5 100644
+index b9b1fc84..c691db5c 100644
 --- a/plugins/mhgu-sdk-runtime/src/equipment/schema.rs
 +++ b/plugins/mhgu-sdk-runtime/src/equipment/schema.rs
 @@ -1,13 +1,6 @@
@@ -10146,7 +11347,7 @@ index b9b1fc8..c691db5 100644
              .resolve_with_templates(&auto_tpl, |n| n == "mhgu:bladescale")
              .unwrap()
 diff --git a/plugins/mhgu-sdk-runtime/src/equipment/sets.rs b/plugins/mhgu-sdk-runtime/src/equipment/sets.rs
-index 5a58b05..9b75e51 100644
+index 5a58b051..9b75e512 100644
 --- a/plugins/mhgu-sdk-runtime/src/equipment/sets.rs
 +++ b/plugins/mhgu-sdk-runtime/src/equipment/sets.rs
 @@ -139,7 +139,10 @@ pub(crate) unsafe fn preview(slot: u32, equipment: u32) -> Option<&'static Entry
@@ -10178,7 +11379,7 @@ index 5a58b05..9b75e51 100644
                      choose_style(weapon, saved_style(style, weapon));
                      // 146560 has already installed this set's own slots and SP.
 diff --git a/plugins/mhgu-sdk-runtime/src/equipment/tables.rs b/plugins/mhgu-sdk-runtime/src/equipment/tables.rs
-index ef9c292..89d4a0f 100644
+index ef9c2923..89d4a0f1 100644
 --- a/plugins/mhgu-sdk-runtime/src/equipment/tables.rs
 +++ b/plugins/mhgu-sdk-runtime/src/equipment/tables.rs
 @@ -85,11 +85,31 @@ pub(super) const WEAPON_TABLES: [WeaponTableDesc; NATIVE_WEAPON_COUNT] = [
@@ -10869,7 +12070,7 @@ index ef9c292..89d4a0f 100644
              row_ptr,
              135,
 diff --git a/plugins/mhgu-sdk-runtime/src/equipment/text.rs b/plugins/mhgu-sdk-runtime/src/equipment/text.rs
-index 06761d4..9a3c51d 100644
+index 06761d42..9a3c51d1 100644
 --- a/plugins/mhgu-sdk-runtime/src/equipment/text.rs
 +++ b/plugins/mhgu-sdk-runtime/src/equipment/text.rs
 @@ -41,7 +41,9 @@ static TEXTS: Shared<TextStore> = Shared::new(TextStore {
@@ -10896,7 +12097,7 @@ index 06761d4..9a3c51d 100644
              let sub = index % 6;
              if let Some(ptr) = TEXTS.with(|t| {
 diff --git a/plugins/mhgu-sdk-runtime/src/equipment/traits/builtin.rs b/plugins/mhgu-sdk-runtime/src/equipment/traits/builtin.rs
-index 37bec29..df0fbed 100644
+index 37bec29d..df0fbed9 100644
 --- a/plugins/mhgu-sdk-runtime/src/equipment/traits/builtin.rs
 +++ b/plugins/mhgu-sdk-runtime/src/equipment/traits/builtin.rs
 @@ -5,7 +5,10 @@ use alloc::{boxed::Box, collections::BTreeMap};
@@ -10963,7 +12164,7 @@ index 37bec29..df0fbed 100644
  const CLOSE_COATING_SCHEMA: &[ParamField] =
      &[ParamField::optional(c"upgrade_existing_only", ParamType::Bool).with_default_bool(false)];
 diff --git a/plugins/mhgu-sdk-runtime/src/equipment/wide.rs b/plugins/mhgu-sdk-runtime/src/equipment/wide.rs
-index e5af14f..3ac5e66 100644
+index e5af14fd..3ac5e669 100644
 --- a/plugins/mhgu-sdk-runtime/src/equipment/wide.rs
 +++ b/plugins/mhgu-sdk-runtime/src/equipment/wide.rs
 @@ -3,11 +3,11 @@
@@ -11046,7 +12247,7 @@ index e5af14f..3ac5e66 100644
          offhand: w.secondary_model.map(keep),
          pwl: w.pwl,
 diff --git a/plugins/mhgu-sdk-runtime/src/ground_hold.rs b/plugins/mhgu-sdk-runtime/src/ground_hold.rs
-index 544ac8a..90a641b 100644
+index 544ac8a5..90a641b6 100644
 --- a/plugins/mhgu-sdk-runtime/src/ground_hold.rs
 +++ b/plugins/mhgu-sdk-runtime/src/ground_hold.rs
 @@ -20,9 +20,10 @@ const HOLD_SHIFT: u32 = 20;
@@ -11064,7 +12265,7 @@ index 544ac8a..90a641b 100644
          return false;
      }
 diff --git a/plugins/mhgu-sdk-runtime/src/item/manifest.rs b/plugins/mhgu-sdk-runtime/src/item/manifest.rs
-index 29faf44..b9332c1 100644
+index 29faf441..b9332c18 100644
 --- a/plugins/mhgu-sdk-runtime/src/item/manifest.rs
 +++ b/plugins/mhgu-sdk-runtime/src/item/manifest.rs
 @@ -196,7 +196,9 @@ pub fn parse_manifest_bytes(bytes: &[u8]) -> Result<Vec<ParsedItem>, String> {
@@ -11091,7 +12292,7 @@ index 29faf44..b9332c1 100644
  
      #[test]
 diff --git a/plugins/mhgu-sdk-runtime/src/item/mod.rs b/plugins/mhgu-sdk-runtime/src/item/mod.rs
-index 62bbfb1..bef364a 100644
+index 62bbfb1d..bef364ae 100644
 --- a/plugins/mhgu-sdk-runtime/src/item/mod.rs
 +++ b/plugins/mhgu-sdk-runtime/src/item/mod.rs
 @@ -81,7 +81,6 @@ mod runtime {
@@ -11139,7 +12340,7 @@ index 62bbfb1..bef364a 100644
  #[cfg(all(target_arch = "arm", target_endian = "little"))]
  fn install_box_hooks(base: u32) {
 diff --git a/plugins/mhgu-sdk-runtime/src/lib.rs b/plugins/mhgu-sdk-runtime/src/lib.rs
-index 0b8f9f0..2e0310a 100644
+index 0b8f9f0a..2e0310a8 100644
 --- a/plugins/mhgu-sdk-runtime/src/lib.rs
 +++ b/plugins/mhgu-sdk-runtime/src/lib.rs
 @@ -2,6 +2,8 @@
@@ -11187,7 +12388,7 @@ index 0b8f9f0..2e0310a 100644
          crate::stage::install();
 diff --git a/plugins/mhgu-sdk-runtime/src/localization.rs b/plugins/mhgu-sdk-runtime/src/localization.rs
 new file mode 100644
-index 0000000..597ebd8
+index 00000000..597ebd8b
 --- /dev/null
 +++ b/plugins/mhgu-sdk-runtime/src/localization.rs
 @@ -0,0 +1,245 @@
@@ -11437,7 +12638,7 @@ index 0000000..597ebd8
 +    CODES[language()]
 +}
 diff --git a/plugins/mhgu-sdk-runtime/src/monster.rs b/plugins/mhgu-sdk-runtime/src/monster.rs
-index e7c040e..d3c8d79 100644
+index e7c040e1..c2099b18 100644
 --- a/plugins/mhgu-sdk-runtime/src/monster.rs
 +++ b/plugins/mhgu-sdk-runtime/src/monster.rs
 @@ -8,6 +8,7 @@ use core::{
@@ -11710,7 +12911,34 @@ index e7c040e..d3c8d79 100644
              list.push(callback);
          }
      });
-@@ -1334,6 +1490,7 @@ pub(super) fn install(base: u32) {
+@@ -1307,19 +1463,22 @@ static DESTROY_SERVICE: DestroyServiceV1 = DestroyServiceV1 {
+ pub(super) fn install(base: u32) {
+     use mhgu_sdk::monster::{
+         direction,
+-        services::{MonsterBehaviorV2, MonsterBehaviorV3, MonsterCombatV1, MonsterCombatV2},
++        services::{MonsterBehaviorV2, MonsterBehaviorV3, MonsterCombatV1, MonsterCombatV2, MonsterCombatV3},
+     };
+     damage::publish();
+     network::install();
+     unsafe {
+-        static COMBAT: MonsterCombatV2 = MonsterCombatV2 {
+-            base: MonsterCombatV1 {
++        static COMBAT: MonsterCombatV3 = MonsterCombatV3 {
++            base: MonsterCombatV2 {
++                base: MonsterCombatV1 {
+                 hit: &HIT_SERVICE,
+                 damage: &DAMAGE_SERVICE,
+                 ailments: &crate::monster_ailments::SERVICE,
+                 directions: &direction::API,
++                },
++                register: crate::species::response::register_combat,
+             },
+-            register: crate::species::response::register_combat,
++            once_per_hunter: mhgu_sdk::monster::world::once::register,
+         };
+         COMBAT.publish();
+         static BEHAVIOR: MonsterBehaviorV3 = MonsterBehaviorV3 {
+@@ -1334,6 +1493,7 @@ pub(super) fn install(base: u32) {
      }
      forge::install_hook!(base, action_dispatch);
      forge::install_hook!(base, enemy_update);
@@ -11720,7 +12948,7 @@ index e7c040e..d3c8d79 100644
      forge::install_hook!(base, enemy_dtor);
 diff --git a/plugins/mhgu-sdk-runtime/src/monster/calm.rs b/plugins/mhgu-sdk-runtime/src/monster/calm.rs
 new file mode 100644
-index 0000000..b47a385
+index 00000000..b47a385c
 --- /dev/null
 +++ b/plugins/mhgu-sdk-runtime/src/monster/calm.rs
 @@ -0,0 +1,973 @@
@@ -12699,7 +13927,7 @@ index 0000000..b47a385
 +}
 diff --git a/plugins/mhgu-sdk-runtime/src/monster/entrance.rs b/plugins/mhgu-sdk-runtime/src/monster/entrance.rs
 new file mode 100644
-index 0000000..b11694d
+index 00000000..b11694d9
 --- /dev/null
 +++ b/plugins/mhgu-sdk-runtime/src/monster/entrance.rs
 @@ -0,0 +1,391 @@
@@ -13095,7 +14323,7 @@ index 0000000..b11694d
 +    ctx.request_action(action, mode);
 +}
 diff --git a/plugins/mhgu-sdk-runtime/src/monster_rewards/manifest.rs b/plugins/mhgu-sdk-runtime/src/monster_rewards/manifest.rs
-index 7ed7971..605b79b 100644
+index 7ed79719..605b79b9 100644
 --- a/plugins/mhgu-sdk-runtime/src/monster_rewards/manifest.rs
 +++ b/plugins/mhgu-sdk-runtime/src/monster_rewards/manifest.rs
 @@ -83,9 +83,7 @@ pub(crate) fn compile_row(
@@ -13238,7 +14466,7 @@ index 7ed7971..605b79b 100644
          for entry in std::fs::read_dir(&dir).expect("examples/monster_reward directory") {
              let path = entry.unwrap().path();
 diff --git a/plugins/mhgu-sdk-runtime/src/monster_rewards/mod.rs b/plugins/mhgu-sdk-runtime/src/monster_rewards/mod.rs
-index edbc9e1..9666d3e 100644
+index edbc9e17..9666d3ee 100644
 --- a/plugins/mhgu-sdk-runtime/src/monster_rewards/mod.rs
 +++ b/plugins/mhgu-sdk-runtime/src/monster_rewards/mod.rs
 @@ -12,9 +12,7 @@ pub(crate) mod manifest;
@@ -13264,7 +14492,7 @@ index edbc9e1..9666d3e 100644
                      return 2;
 diff --git a/plugins/mhgu-sdk-runtime/src/palicos.rs b/plugins/mhgu-sdk-runtime/src/palicos.rs
 new file mode 100644
-index 0000000..a121422
+index 00000000..a121422b
 --- /dev/null
 +++ b/plugins/mhgu-sdk-runtime/src/palicos.rs
 @@ -0,0 +1,338 @@
@@ -13608,7 +14836,7 @@ index 0000000..a121422
 +}
 diff --git a/plugins/mhgu-sdk-runtime/src/palicos/loot.rs b/plugins/mhgu-sdk-runtime/src/palicos/loot.rs
 new file mode 100644
-index 0000000..23b86c0
+index 00000000..23b86c0f
 --- /dev/null
 +++ b/plugins/mhgu-sdk-runtime/src/palicos/loot.rs
 @@ -0,0 +1,469 @@
@@ -14082,7 +15310,7 @@ index 0000000..23b86c0
 +    }
 +}
 diff --git a/plugins/mhgu-sdk-runtime/src/quest/capacity.rs b/plugins/mhgu-sdk-runtime/src/quest/capacity.rs
-index 842243d..fbe9b9a 100644
+index 842243d7..fbe9b9ac 100644
 --- a/plugins/mhgu-sdk-runtime/src/quest/capacity.rs
 +++ b/plugins/mhgu-sdk-runtime/src/quest/capacity.rs
 @@ -123,22 +123,19 @@ unsafe fn is_quest_cleared_native(base: u32, quest_id: u32) -> bool {
@@ -14221,7 +15449,7 @@ index 842243d..fbe9b9a 100644
      original!(mgr, quest_id)
  }
 diff --git a/plugins/mhgu-sdk-runtime/src/quest/flags.rs b/plugins/mhgu-sdk-runtime/src/quest/flags.rs
-index a65ea31..4acfbec 100644
+index a65ea318..4acfbec6 100644
 --- a/plugins/mhgu-sdk-runtime/src/quest/flags.rs
 +++ b/plugins/mhgu-sdk-runtime/src/quest/flags.rs
 @@ -175,6 +175,13 @@ unsafe fn set_quest_extra(save_bits: u32, quest_id: u32, value: u32) -> u32 {
@@ -14246,7 +15474,7 @@ index a65ea31..4acfbec 100644
      }
  }
 diff --git a/plugins/mhgu-sdk-runtime/src/quest/intro.rs b/plugins/mhgu-sdk-runtime/src/quest/intro.rs
-index 76b3ee5..817c058 100644
+index 76b3ee56..817c0587 100644
 --- a/plugins/mhgu-sdk-runtime/src/quest/intro.rs
 +++ b/plugins/mhgu-sdk-runtime/src/quest/intro.rs
 @@ -403,7 +403,7 @@ unsafe fn scene() -> Option<&'static Intro> {
@@ -14259,7 +15487,7 @@ index 76b3ee5..817c058 100644
          let network: u32 = read(forge::mem::text_addr(), 0x18843f0);
          network != 0 && gu!(0x227ba8, network) != 0
 diff --git a/plugins/mhgu-sdk-runtime/src/quest/manifest.rs b/plugins/mhgu-sdk-runtime/src/quest/manifest.rs
-index 2b68777..d4444a5 100644
+index 2b68777f..d4444a5e 100644
 --- a/plugins/mhgu-sdk-runtime/src/quest/manifest.rs
 +++ b/plugins/mhgu-sdk-runtime/src/quest/manifest.rs
 @@ -151,10 +151,7 @@ pub fn parse_manifest_bytes(bytes: &[u8]) -> Result<Vec<ParsedQuest>, String> {
@@ -14340,7 +15568,7 @@ index 2b68777..d4444a5 100644
          }
      }
 diff --git a/plugins/mhgu-sdk-runtime/src/quest/mod.rs b/plugins/mhgu-sdk-runtime/src/quest/mod.rs
-index 3fdfba7..49d80b8 100644
+index 3fdfba7c..49d80b84 100644
 --- a/plugins/mhgu-sdk-runtime/src/quest/mod.rs
 +++ b/plugins/mhgu-sdk-runtime/src/quest/mod.rs
 @@ -16,7 +16,7 @@ mod capacity;
@@ -14413,7 +15641,7 @@ index 3fdfba7..49d80b8 100644
 +#[cfg(all(target_arch = "arm", target_endian = "little"))]
 +pub(crate) use runtime::{install, manifest_icons, player_start_area, scan_romfs};
 diff --git a/plugins/mhgu-sdk-runtime/src/save/fs.rs b/plugins/mhgu-sdk-runtime/src/save/fs.rs
-index b65b494..3928f16 100644
+index b65b4941..3928f163 100644
 --- a/plugins/mhgu-sdk-runtime/src/save/fs.rs
 +++ b/plugins/mhgu-sdk-runtime/src/save/fs.rs
 @@ -109,16 +109,6 @@ pub(super) fn write_in_place(path: &CStr, bytes: &[u8]) -> Result<()> {
@@ -14446,7 +15674,7 @@ index b65b494..3928f16 100644
      if count <= 0 {
          return Ok(Some(Vec::new()));
 diff --git a/plugins/mhgu-sdk-runtime/src/save/native.rs b/plugins/mhgu-sdk-runtime/src/save/native.rs
-index d77c826..d49d8f5 100644
+index d77c826c..d49d8f5b 100644
 --- a/plugins/mhgu-sdk-runtime/src/save/native.rs
 +++ b/plugins/mhgu-sdk-runtime/src/save/native.rs
 @@ -33,37 +33,26 @@ fn path(slot: u8, suffix: &str) -> CString {
@@ -14559,7 +15787,7 @@ index d77c826..d49d8f5 100644
          error!("mhgu-sdk: failed to save new character data slot={slot}: {reason}");
 diff --git a/plugins/mhgu-sdk-runtime/src/species/card.rs b/plugins/mhgu-sdk-runtime/src/species/card.rs
 new file mode 100644
-index 0000000..7ede381
+index 00000000..7ede3813
 --- /dev/null
 +++ b/plugins/mhgu-sdk-runtime/src/species/card.rs
 @@ -0,0 +1,162 @@
@@ -14726,7 +15954,7 @@ index 0000000..7ede381
 +    forge::install_hook!(base, draw_page);
 +}
 diff --git a/plugins/mhgu-sdk-runtime/src/species/custom.rs b/plugins/mhgu-sdk-runtime/src/species/custom.rs
-index 08c5b8d..9ce78d1 100644
+index 08c5b8dd..9ce78d1f 100644
 --- a/plugins/mhgu-sdk-runtime/src/species/custom.rs
 +++ b/plugins/mhgu-sdk-runtime/src/species/custom.rs
 @@ -214,7 +214,9 @@ unsafe fn rank_points(manager: u32, row: u32) -> u32 {
@@ -14741,7 +15969,7 @@ index 08c5b8d..9ce78d1 100644
      }
      if group == 3 {
 diff --git a/plugins/mhgu-sdk-runtime/src/species/mod.rs b/plugins/mhgu-sdk-runtime/src/species/mod.rs
-index 8c9aadc..c9420af 100644
+index 8c9aadc9..c9420af3 100644
 --- a/plugins/mhgu-sdk-runtime/src/species/mod.rs
 +++ b/plugins/mhgu-sdk-runtime/src/species/mod.rs
 @@ -14,6 +14,7 @@ use mhgu_sdk::{
@@ -14797,7 +16025,7 @@ index 8c9aadc..c9420af 100644
      }
      result
 diff --git a/plugins/mhgu-sdk-runtime/src/species/notes.rs b/plugins/mhgu-sdk-runtime/src/species/notes.rs
-index c3be13d..63e730b 100644
+index c3be13df..63e730b0 100644
 --- a/plugins/mhgu-sdk-runtime/src/species/notes.rs
 +++ b/plugins/mhgu-sdk-runtime/src/species/notes.rs
 @@ -1,7 +1,8 @@
@@ -14986,7 +16214,7 @@ index c3be13d..63e730b 100644
          };
          let record = crate::species::player_record(row.kind.get().into()).unwrap_or_default();
 diff --git a/plugins/mhgu-sdk-runtime/src/species/spawn.rs b/plugins/mhgu-sdk-runtime/src/species/spawn.rs
-index aa0ea1d..caa9815 100644
+index aa0ea1d7..caa9815f 100644
 --- a/plugins/mhgu-sdk-runtime/src/species/spawn.rs
 +++ b/plugins/mhgu-sdk-runtime/src/species/spawn.rs
 @@ -41,8 +41,10 @@ impl SpeciesActor {
@@ -15014,7 +16242,7 @@ index aa0ea1d..caa9815 100644
              unsafe { core::mem::transmute(base + 0x7cbdb4) };
          let find: unsafe extern "C" fn(u32) -> usize =
 diff --git a/plugins/mhgu-sdk-runtime/src/stage.rs b/plugins/mhgu-sdk-runtime/src/stage.rs
-index b5ed62e..e87b727 100644
+index b5ed62ee..e87b727e 100644
 --- a/plugins/mhgu-sdk-runtime/src/stage.rs
 +++ b/plugins/mhgu-sdk-runtime/src/stage.rs
 @@ -5,13 +5,14 @@
@@ -15949,7 +17177,7 @@ index b5ed62e..e87b727 100644
      rc
  }
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/guild.rs b/plugins/mhgu-sdk-runtime/src/weapon/guild.rs
-index 97546c9..e88fd42 100644
+index 97546c9e..e88fd42d 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/guild.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/guild.rs
 @@ -1,5 +1,6 @@
@@ -16057,7 +17285,7 @@ index 97546c9..e88fd42 100644
          let out = if max_extra > stock_max && tab <= 3 {
              // Allow the native legend and zoom logic to see the largest value
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/hud.rs b/plugins/mhgu-sdk-runtime/src/weapon/hud.rs
-index 8e09e91..b6e6ebf 100644
+index 8e09e91f..b6e6ebfb 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/hud.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/hud.rs
 @@ -87,6 +87,10 @@ unsafe fn group(layout: u32, index: u32) -> u32 {
@@ -16116,7 +17344,7 @@ index 8e09e91..b6e6ebf 100644
          let extended = unsafe { style::controlled_entry(local_hunter()) }
              .is_some_and(|entry| entry.kind.is_some());
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/icon.rs b/plugins/mhgu-sdk-runtime/src/weapon/icon.rs
-index d8c9ff6..f592e62 100644
+index d8c9ff64..f592e621 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/icon.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/icon.rs
 @@ -177,9 +177,15 @@ unsafe fn room_icon(panel: u32, group: u32, part: u32) -> Option<u8> {
@@ -16164,7 +17392,7 @@ index d8c9ff6..f592e62 100644
                      }
                  } else if bound != 0 && read(bound) == PRIVATE_DESCRIPTOR {
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/icon/overhead.rs b/plugins/mhgu-sdk-runtime/src/weapon/icon/overhead.rs
-index bf53335..7c757d1 100644
+index bf533359..7c757d15 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/icon/overhead.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/icon/overhead.rs
 @@ -1,5 +1,5 @@
@@ -16175,7 +17403,7 @@ index bf53335..7c757d1 100644
  use core::ffi::{CStr, c_char};
  use mhgu_sdk::sync::Shared;
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/inventory.rs b/plugins/mhgu-sdk-runtime/src/weapon/inventory.rs
-index ebc8004..cbd68d4 100644
+index ebc80041..cbd68d42 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/inventory.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/inventory.rs
 @@ -3,16 +3,23 @@ use super::{
@@ -16428,7 +17656,7 @@ index ebc8004..cbd68d4 100644
          profile::equipment_weapon(equipment)
      }
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/menu.rs b/plugins/mhgu-sdk-runtime/src/weapon/menu.rs
-index af664dc..720f369 100644
+index af664dc3..720f369b 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/menu.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/menu.rs
 @@ -1,18 +1,18 @@
@@ -16708,7 +17936,7 @@ index af664dc..720f369 100644
      forge::install_hook!(base, equipment_name);
      forge::install_hook!(base, equipment_overview);
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/mod.rs b/plugins/mhgu-sdk-runtime/src/weapon/mod.rs
-index 55e3154..40f559a 100644
+index 55e3154a..40f559a4 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/mod.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/mod.rs
 @@ -1,6 +1,6 @@
@@ -16736,7 +17964,7 @@ index 55e3154..40f559a 100644
      party::install();
      quest_equipment::install(base);
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/model.rs b/plugins/mhgu-sdk-runtime/src/weapon/model.rs
-index 5754b22..4394c63 100644
+index 5754b225..4394c636 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/model.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/model.rs
 @@ -8,8 +8,8 @@ use mhgu_sdk::{character::Character, hunter};
@@ -16901,7 +18129,7 @@ index 5754b22..4394c63 100644
          if secondary {
              let manager = read(forge::mem::text_addr() + 0x1885b58);
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/model/part_motion.rs b/plugins/mhgu-sdk-runtime/src/weapon/model/part_motion.rs
-index fd446bc..e4a478f 100644
+index fd446bc2..e4a478f9 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/model/part_motion.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/model/part_motion.rs
 @@ -1,12 +1,12 @@
@@ -16929,7 +18157,7 @@ index fd446bc..e4a478f 100644
          }
          let motion = gu!(0x53a058, actor);
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/model/parts.rs b/plugins/mhgu-sdk-runtime/src/weapon/model/parts.rs
-index ae49bf9..c6c3e71 100644
+index ae49bf92..c6c3e71e 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/model/parts.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/model/parts.rs
 @@ -1,5 +1,5 @@
@@ -17152,7 +18380,7 @@ index ae49bf9..c6c3e71 100644
          // Request the retail resources if the expanded request failed or the
          // displayed slot changed. Stage 2 waits for those tickets as usual.
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/profile.rs b/plugins/mhgu-sdk-runtime/src/weapon/profile.rs
-index b0b545b..92db2d2 100644
+index b0b545b0..92db2d21 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/profile.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/profile.rs
 @@ -1,13 +1,13 @@
@@ -17438,7 +18666,7 @@ index b0b545b..92db2d2 100644
      crate::weapon::party::clear(None);
      ROOM.with(|room| room.fill(RoomSlot::default()));
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/profile/native.rs b/plugins/mhgu-sdk-runtime/src/weapon/profile/native.rs
-index e6285f4..a154336 100644
+index e6285f43..a154336c 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/profile/native.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/profile/native.rs
 @@ -1,12 +1,15 @@
@@ -17779,7 +19007,7 @@ index e6285f4..a154336 100644
 -    crate::equipment::wide::enabled()
 -}
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/quest_equipment.rs b/plugins/mhgu-sdk-runtime/src/weapon/quest_equipment.rs
-index 775e4d1..2cf0e77 100644
+index 775e4d16..2cf0e777 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/quest_equipment.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/quest_equipment.rs
 @@ -21,7 +21,11 @@ impl Equipment {
@@ -17817,7 +19045,7 @@ index 775e4d1..2cf0e77 100644
  
  struct Creation {
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/records.rs b/plugins/mhgu-sdk-runtime/src/weapon/records.rs
-index c24120a..d8ed149 100644
+index c24120a9..d8ed1496 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/records.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/records.rs
 @@ -25,22 +25,30 @@ impl DisplayEquipment {
@@ -17917,7 +19145,7 @@ index c24120a..d8ed149 100644
          })
  }
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/resource.rs b/plugins/mhgu-sdk-runtime/src/weapon/resource.rs
-index 61e30c9..d19d916 100644
+index 61e30c9b..d19d9161 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/resource.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/resource.rs
 @@ -4,7 +4,18 @@ use alloc::collections::BTreeMap;
@@ -18019,7 +19247,7 @@ index 61e30c9..d19d916 100644
  fn status(ptr: u32) -> Load {
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/skills.rs b/plugins/mhgu-sdk-runtime/src/weapon/skills.rs
 new file mode 100644
-index 0000000..1b48da7
+index 00000000..1b48da7d
 --- /dev/null
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/skills.rs
 @@ -0,0 +1,83 @@
@@ -18107,7 +19335,7 @@ index 0000000..1b48da7
 +    forge::install_hook!(base, offensive_guard);
 +}
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/stats.rs b/plugins/mhgu-sdk-runtime/src/weapon/stats.rs
-index 86c0431..7968501 100644
+index 86c04315..7968501e 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/stats.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/stats.rs
 @@ -1,6 +1,6 @@
@@ -18196,7 +19424,7 @@ index 86c0431..7968501 100644
      u32::from(
          ranged
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/style/archive.rs b/plugins/mhgu-sdk-runtime/src/weapon/style/archive.rs
-index a892997..311e17a 100644
+index a892997b..311e17a0 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/style/archive.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/style/archive.rs
 @@ -164,10 +164,7 @@ fn mount(
@@ -18236,7 +19464,7 @@ index a892997..311e17a 100644
      }
      if !path.is_null() && !ROUTES.load(Acquire).is_null() && !LOADING.load(Relaxed) {
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/style/commands.rs b/plugins/mhgu-sdk-runtime/src/weapon/style/commands.rs
-index aa1330a..a492944 100644
+index aa1330ad..a492944f 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/style/commands.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/style/commands.rs
 @@ -67,7 +67,13 @@ impl Binding {
@@ -18265,7 +19493,7 @@ index aa1330a..a492944 100644
      true
  }
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/style/effect.rs b/plugins/mhgu-sdk-runtime/src/weapon/style/effect.rs
-index 15b0fbc..b1e48ca 100644
+index 15b0fbc5..b1e48ca9 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/style/effect.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/style/effect.rs
 @@ -232,7 +232,8 @@ unsafe fn draw_unit_batched(unit: u32, context: u32, base: u32) {
@@ -18299,7 +19527,7 @@ index 15b0fbc..b1e48ca 100644
                          unsafe { draw_unit_batched(unit, ctx, base) };
                      }
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/style/guard.rs b/plugins/mhgu-sdk-runtime/src/weapon/style/guard.rs
-index 0016a39..e051924 100644
+index 0016a395..d433a0fd 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/style/guard.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/style/guard.rs
 @@ -111,7 +111,9 @@ unsafe fn hit_sound(
@@ -18335,8 +19563,22 @@ index 0016a39..e051924 100644
      }
  }
  
+@@ -170,7 +176,12 @@ unsafe fn hunter_collision(manager: u32, hit: u32, actor: u32) -> u32 {
+     };
+     let previous = INCOMING.swap(&mut context, Relaxed);
+     let value = unsafe {
+-        mhgu_sdk::monster::world::resolve_hunter(manager, hit, || original!(manager, hit, actor))
++        mhgu_sdk::monster::world::once::resolve(
++            hit,
++            actor,
++            || crate::weapon::party::find(actor).map_or(0, |m| m.generation),
++            || mhgu_sdk::monster::world::resolve_hunter(manager, hit, || original!(manager, hit, actor)),
++        )
+     };
+     INCOMING.store(previous, Relaxed);
+     value
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/style/manual.rs b/plugins/mhgu-sdk-runtime/src/weapon/style/manual.rs
-index 3ad6cbf..97e140a 100644
+index 3ad6cbff..97e140a4 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/style/manual.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/style/manual.rs
 @@ -1,7 +1,8 @@
@@ -18522,7 +19764,7 @@ index 3ad6cbf..97e140a 100644
      ))
      .unwrap();
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/style/menu.rs b/plugins/mhgu-sdk-runtime/src/weapon/style/menu.rs
-index b7a6b10..d332581 100644
+index b7a6b107..d332581c 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/style/menu.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/style/menu.rs
 @@ -1,6 +1,7 @@
@@ -18571,7 +19813,7 @@ index b7a6b10..d332581 100644
          native_menu(true, || gu!(0x286318, actor));
          let mut equipped = 0;
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/style/mod.rs b/plugins/mhgu-sdk-runtime/src/weapon/style/mod.rs
-index 14c8ccc..2424328 100644
+index 14c8cccf..2424328f 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/style/mod.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/style/mod.rs
 @@ -1,5 +1,6 @@
@@ -18656,7 +19898,7 @@ index 14c8ccc..2424328 100644
      }
      original!(manager, weapon, art)
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/style/multiplayer.rs b/plugins/mhgu-sdk-runtime/src/weapon/style/multiplayer.rs
-index 6ee57df..9fbe43c 100644
+index 6ee57df1..9fbe43ca 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/style/multiplayer.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/style/multiplayer.rs
 @@ -215,9 +215,7 @@ unsafe fn unpack_action(packet: u32, actor: u32) -> u32 {
@@ -18671,7 +19913,7 @@ index 6ee57df..9fbe43c 100644
                  .filter(|entry| entry.multiplayer.sheathe().is_some())
                  .map(|entry| PeerSheathe {
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/style/multiplayer/position.rs b/plugins/mhgu-sdk-runtime/src/weapon/style/multiplayer/position.rs
-index abdda93..215c295 100644
+index abdda938..215c2957 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/style/multiplayer/position.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/style/multiplayer/position.rs
 @@ -70,8 +70,7 @@ fn event_receiver(entry: &Entry) -> Option<remote::ReceivePositionEvent> {
@@ -18719,7 +19961,7 @@ index abdda93..215c295 100644
          flags |= unsafe { action_extension(actor, entry, sample.action) }.unwrap_or(0);
      }
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/style/world_contact.rs b/plugins/mhgu-sdk-runtime/src/weapon/style/world_contact.rs
-index 87e2b13..302fa7b 100644
+index 87e2b13b..302fa7bc 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/style/world_contact.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/style/world_contact.rs
 @@ -55,7 +55,9 @@ extern "C" fn bind_cut_priority(id: u32, select: CutPriority) -> bool {
@@ -18749,7 +19991,7 @@ index 87e2b13..302fa7b 100644
      }
      static IMPACT: world_contact::ImpactService = world_contact::ImpactService(bind_impact);
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/trade/menu.rs b/plugins/mhgu-sdk-runtime/src/weapon/trade/menu.rs
-index a100247..7f726cb 100644
+index a1002474..7f726cbf 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/trade/menu.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/trade/menu.rs
 @@ -1,9 +1,10 @@
@@ -18774,7 +20016,7 @@ index a100247..7f726cb 100644
  }
  
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/trade/menu/native.rs b/plugins/mhgu-sdk-runtime/src/weapon/trade/menu/native.rs
-index ba1b3ad..1fb1a93 100644
+index ba1b3ad2..1fb1a932 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/trade/menu/native.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/trade/menu/native.rs
 @@ -35,9 +35,9 @@ pub(super) fn preview_pose(id: u16) -> (u16, u16) {
@@ -18839,7 +20081,7 @@ index ba1b3ad..1fb1a93 100644
      0
  }
 diff --git a/plugins/mhgu-sdk-runtime/src/weapon/trade/menu/upgrade.rs b/plugins/mhgu-sdk-runtime/src/weapon/trade/menu/upgrade.rs
-index 937204a..1115588 100644
+index 937204a2..1115588e 100644
 --- a/plugins/mhgu-sdk-runtime/src/weapon/trade/menu/upgrade.rs
 +++ b/plugins/mhgu-sdk-runtime/src/weapon/trade/menu/upgrade.rs
 @@ -259,6 +259,14 @@ pub(super) unsafe fn details(owner: u32, item: WeaponInstance) -> u32 {
@@ -18858,7 +20100,7 @@ index 937204a..1115588 100644
              show(owner, 5, dst);
          } else {
 diff --git a/tools/frontier_monster.py b/tools/frontier_monster.py
-index d9ebd7c..39d3e8c 100644
+index d9ebd7cb..39d3e8c5 100644
 --- a/tools/frontier_monster.py
 +++ b/tools/frontier_monster.py
 @@ -59,7 +59,7 @@ def source_species(stem):
@@ -18881,7 +20123,7 @@ index d9ebd7c..39d3e8c 100644
  
          for actor in roster:
 diff --git a/tools/frontier_quest.py b/tools/frontier_quest.py
-index 83c7c39..b2f7639 100644
+index 83c7c39f..b2f7639d 100644
 --- a/tools/frontier_quest.py
 +++ b/tools/frontier_quest.py
 @@ -9,7 +9,7 @@ BOSS_SET = 0x2553701D
@@ -18951,7 +20193,7 @@ index 83c7c39..b2f7639 100644
                  if missing:
                      raise ValueError(f"missing link(s) {sorted(missing)}")
 diff --git a/tools/mhfz-monster-port/src/appearance.rs b/tools/mhfz-monster-port/src/appearance.rs
-index 6ffc304..0ddbac8 100644
+index 6ffc3044..0ddbac84 100644
 --- a/tools/mhfz-monster-port/src/appearance.rs
 +++ b/tools/mhfz-monster-port/src/appearance.rs
 @@ -179,6 +179,8 @@ pub(super) struct Layout {
@@ -18987,7 +20229,7 @@ index 6ffc304..0ddbac8 100644
                      let key = rule.condition(phases)?;
                      let next = u16::try_from(group_count + extra.len())?;
 diff --git a/tools/mhfz-monster-port/src/combat.rs b/tools/mhfz-monster-port/src/combat.rs
-index 77b6871..71c9016 100644
+index 77b68719..71c90164 100644
 --- a/tools/mhfz-monster-port/src/combat.rs
 +++ b/tools/mhfz-monster-port/src/combat.rs
 @@ -54,6 +54,27 @@ impl LegacyStrikes {
@@ -19036,7 +20278,7 @@ index 77b6871..71c9016 100644
                  && (id < 118 || !body && matches!(id, 121 | 126 | 127) && flags == 0 && mask == 0),
              "unsupported FZ volume joint {id} type {} flags {flags:#06x}",
 diff --git a/tools/mhfz-monster-port/src/effects.rs b/tools/mhfz-monster-port/src/effects.rs
-index fa70f79..ba72d78 100644
+index fa70f797..ba72d78e 100644
 --- a/tools/mhfz-monster-port/src/effects.rs
 +++ b/tools/mhfz-monster-port/src/effects.rs
 @@ -213,9 +213,10 @@ pub(super) fn convert(
@@ -19062,7 +20304,7 @@ index fa70f79..ba72d78 100644
          names.push_str(&append(&mut compiler, rig, vita)?);
      }
 diff --git a/tools/mhfz-monster-port/src/lib.rs b/tools/mhfz-monster-port/src/lib.rs
-index b4c0f2a..eb49dd0 100644
+index b4c0f2a4..eb49dd00 100644
 --- a/tools/mhfz-monster-port/src/lib.rs
 +++ b/tools/mhfz-monster-port/src/lib.rs
 @@ -521,6 +521,7 @@ fn build(
@@ -19074,7 +20316,7 @@ index b4c0f2a..eb49dd0 100644
          mrl::animate_opacity(&mut material, index, keys)?;
      }
 diff --git a/tools/mhfz-monster-port/src/sound.rs b/tools/mhfz-monster-port/src/sound.rs
-index 267c91f..19c5d9f 100644
+index 267c91f7..19c5d9fa 100644
 --- a/tools/mhfz-monster-port/src/sound.rs
 +++ b/tools/mhfz-monster-port/src/sound.rs
 @@ -43,7 +43,16 @@ pub(super) fn convert(
@@ -19096,7 +20338,7 @@ index 267c91f..19c5d9f 100644
          monster,
          data,
 diff --git a/tools/mhfz-resource/src/stage.rs b/tools/mhfz-resource/src/stage.rs
-index c782f19..6f26a1a 100644
+index c782f19e..6f26a1a1 100644
 --- a/tools/mhfz-resource/src/stage.rs
 +++ b/tools/mhfz-resource/src/stage.rs
 @@ -727,9 +727,29 @@ impl StagePac {
@@ -19133,7 +20375,7 @@ index c782f19..6f26a1a 100644
  
          Ok(Self {
 diff --git a/tools/mhfz-stage-port/Cargo.lock b/tools/mhfz-stage-port/Cargo.lock
-index d333a71..dd1dfc9 100644
+index d333a716..dd1dfc91 100644
 --- a/tools/mhfz-stage-port/Cargo.lock
 +++ b/tools/mhfz-stage-port/Cargo.lock
 @@ -8,56 +8,6 @@ version = "2.0.1"
@@ -19355,7 +20597,7 @@ index d333a71..dd1dfc9 100644
  
  [[package]]
 diff --git a/tools/mhfz-stage-port/Cargo.toml b/tools/mhfz-stage-port/Cargo.toml
-index c7b8a93..d6e4934 100644
+index c7b8a936..d6e4934c 100644
 --- a/tools/mhfz-stage-port/Cargo.toml
 +++ b/tools/mhfz-stage-port/Cargo.toml
 @@ -6,7 +6,6 @@ publish = false
@@ -19367,7 +20609,7 @@ index c7b8a93..d6e4934 100644
  mhfz-resource = { path = "../mhfz-resource" }
  mhgu-resource = { path = "../../crates/mhgu-resource" }
 diff --git a/tools/mhfz-stage-port/README.md b/tools/mhfz-stage-port/README.md
-index fbec93a..a987624 100644
+index fbec93a9..a987624a 100644
 --- a/tools/mhfz-stage-port/README.md
 +++ b/tools/mhfz-stage-port/README.md
 @@ -1,41 +1,23 @@
@@ -19432,7 +20674,7 @@ index fbec93a..a987624 100644
 +The formats are those of [mhfz-resource](../mhfz-resource/README.md) and [mhgu-resource](../../crates/mhgu-resource).
 diff --git a/tools/mhfz-stage-port/src/light.rs b/tools/mhfz-stage-port/src/light.rs
 new file mode 100644
-index 0000000..22c2936
+index 00000000..22c29360
 --- /dev/null
 +++ b/tools/mhfz-stage-port/src/light.rs
 @@ -0,0 +1,157 @@
@@ -19594,7 +20836,7 @@ index 0000000..22c2936
 +    }
 +}
 diff --git a/tools/mhfz-stage-port/src/main.rs b/tools/mhfz-stage-port/src/main.rs
-index 6e35653..65a8e0f 100644
+index 6e35653b..65a8e0f6 100644
 --- a/tools/mhfz-stage-port/src/main.rs
 +++ b/tools/mhfz-stage-port/src/main.rs
 @@ -1,15 +1,20 @@
