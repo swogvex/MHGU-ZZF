@@ -613,3 +613,93 @@ Puedes romperle la cabeza y las alas, y cortarle la cola.
 | Armadura, para los dos cuerpos | Rango | Pensada para |
 |---|---|---|
 | Disu (cuerpo a cuerpo y a distancia) | G | Afinidad y daño crítico, con protección cuerpo a cuerpo y evasiones más largas a distancia |
+
+## Shen Gaoren
+
+<img src="assets/monsters/shen_gaoren.png" width="96" align="right" alt="">
+
+Un cangrejo colosal que carga con el cráneo de un dragón anciano y pasa por encima de los muros camino del Fuerte. **En ZZF desde la 0.8.0.**
+
+**Misiones**
+
+| Misión | Dónde | Objetivo | Se abre |
+|---|---|---|---|
+| **Un cangrejo en la puerta** | Campamento de cazadores 3★ | Abate un Shen Gaoren | Con las misiones de campamento de 3★ |
+| **Patas que mueven el Fuerte** | Campamento de cazadores 7★ | Abate un Shen Gaoren | Con RC 7 |
+
+No se puede capturar. En Frontier no tiene rango G, y ZZF no se lo añade.
+
+**El asedio:** avanza por el desfiladero hasta la puerta, y si la puerta cae, la misión fracasa. Carga los cañones con las balas de la caja del campamento y usa el matadragones. Golpea siempre la misma pata hasta que caiga: su punto débil está dentro de la boca del cráneo, sobre todo con Draco.
+
+**Dónde vive:** en el Fuerte de Frontier, con su propio campamento.
+
+**Materiales**
+
+| Rango bajo | Rango alto |
+|---|---|
+| Caparazón fino, astilla de pata y punta de garra de Gaoren | Caparazón, espina, pinza, garra, coraza y prueba de Gaoren |
+
+**Equipo:** el propio de Frontier, siete tipos de arma de puro ataque, sin elemento; todas menos la espada larga suben la defensa. Cada arma va del rango bajo al final del rango alto; las que llevan flecha toman ahí su segundo aspecto.
+
+| Arma | Tipo |
+|---|---|
+| Capricho de Gaoren → Rey Coraza Indestructible | Gran espada |
+| Filo duro Rey Coraza | Espada larga |
+| Fortaleza Infalible | Espada y escudo |
+| Gemelas Rey Coraza | Espadas dobles |
+| Campana de Gaoren → Gran caracola "Fuerza" | Cornamusa |
+| Fuego de Gaoren → Rey Coraza Gran Estrella | Ballesta pesada |
+| Arco Rey Coraza de hierro | Arco |
+
+**Bastión de Brasa** es su Accel Axe, una hoja de placas de caparazón con las púas del cráneo en el lomo, que también sube la defensa. Es un diseño propio de ZZF: Frontier no tiene ninguna Accel Axe.
+
+| Armadura, para los dos cuerpos | Rango | Pensada para |
+|---|---|---|
+| Gaoren (cuerpo a cuerpo) | Alto | Guardia, y protección contra temblores y rugidos |
+| Gaoren Tiro (a distancia) | Alto | Menos retroceso, más proyectiles de fragmentación y protección contra rugidos |
+
+## Yama Tsukami
+
+<img src="assets/monsters/yama_tsukami.png" width="96" align="right" alt="">
+
+Un dragón anciano que flota como una colina cubierta de musgo y se traga todo lo que encuentra. **En ZZF desde la 0.8.0.**
+
+**Misiones**
+
+| Misión | Dónde | Objetivo | Se abre |
+|---|---|---|---|
+| **La colina que echó a volar** | Campamento de cazadores 3★ | Abate un Yama Tsukami | Con las misiones de campamento de 3★ |
+| **La montaña que desciende** | Campamento de cazadores 7★ | Abate un Yama Tsukami | Con RC 7 |
+
+No se puede capturar. En Frontier no tiene rango G, y ZZF no se lo añade.
+
+**Cuando abre la boca,** te aspira para morderte: corre hacia un lado. Esa misma boca es donde más daño recibe. Usa Fuego; el Agua no le hace nada.
+
+**Dónde vive:** en la Torre antigua de Frontier, que sube hasta la cima, con su propio campamento.
+
+**Materiales**
+
+| Rango bajo | Rango alto |
+|---|---|
+| Aleta pequeña de Yama, fluido claro de Yama y ramita de dragón | Aleta, fluido y prueba de Yama, madera de dragón y musgo de dragón |
+
+**Equipo:** el propio de Frontier, nueve tipos de arma. Las de cuerpo a cuerpo tienen Parálisis y el arco, Trueno. Cada arma va del rango bajo al final del rango alto; las que llevan flecha toman ahí su segundo aspecto.
+
+| Arma | Tipo |
+|---|---|
+| Pico Flotante "Rashomon" | Gran espada |
+| Espada larga dracomadera → Pico Flotante "Blanca" | Espada larga |
+| Daga Shangri-La | Espada y escudo |
+| Daruma Fuerte Celeste | Martillo |
+| Cuerno dracomadera | Cornamusa |
+| Loto Sukhavati | Lanza |
+| Lanza pist. dracomadera → Lanza pist. País de Hadas | Lanza pistola |
+| Ballesta Pico Flotante | Ballesta ligera |
+| Arco Dragón "Eclipse" | Arco |
+
+**Llamada de la Montaña** es su Accel Axe, una caracola sagrada que se abre en un filo de nácar, con Parálisis. Es un diseño propio de ZZF: Frontier no tiene ninguna Accel Axe.
+
+| Armadura, para los dos cuerpos | Rango | Pensada para |
+|---|---|---|
+| Yama (cuerpo a cuerpo) | Alto | Protección divina, suerte en las recompensas y localizar al monstruo |
+| Yama Tiro (a distancia) | Alto | Protección divina, más proyectiles normales y recarga más rápida |

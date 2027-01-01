@@ -613,3 +613,93 @@ You can break its head and wings, and cut its tail.
 | Armour set, for both bodies | Rank | Made for |
 |---|---|---|
 | Disu (Blademaster and Gunner) | G | Affinity and critical damage, with protection for Blademasters and longer evades for Gunners |
+
+## Shen Gaoren
+
+<img src="assets/monsters/shen_gaoren.png" width="96" align="right" alt="">
+
+A colossal crab that carries the skull of an elder dragon and walks over the walls on its way to the Fort. **In ZZF since 0.8.0.**
+
+**Quests**
+
+| Quest | Where | Goal | Opens |
+|---|---|---|---|
+| **A Crab at the Gate** | Hunters Hub 3★ | Slay a Shen Gaoren | With the 3★ Hub quests |
+| **Giant Legs Shake the Fort** | Hunters Hub 7★ | Slay a Shen Gaoren | At HR 7 |
+
+It cannot be captured. Frontier has no G Rank of it, and ZZF adds none.
+
+**The siege:** it marches through the gorge up to the gate, and the quest fails if the gate falls. Load the cannons with the balls from the camp's crate and use the dragonator. Hit the same leg until it falls: its weak point is inside the mouth of the skull, above all to Dragon.
+
+**Where it lives:** in Frontier's Fort, with its own camp.
+
+**Materials**
+
+| Low Rank | High Rank |
+|---|---|
+| Gaoren Thin Shell, Leg Shard and Claw Tip | Shen Gaoren Shell, Spine, Pincer, Claw, Carapace and Proof |
+
+**Gear:** Frontier's own, seven weapon classes of pure attack, without an element; all but the Long Sword raise your defence. Each weapon goes from Low Rank to the end of High Rank; those with an arrow become their second look there.
+
+| Weapon | Type |
+|---|---|
+| Gaoren's Hobby → Indestructive Shellking | Great Sword |
+| Shellking Hardsword | Long Sword |
+| Unfailing Fortress | Sword and Shield |
+| Shellking Adamant Twins | Dual Blades |
+| Gaoren Bell → Great Shell Horn "Power" | Hunting Horn |
+| Gaoren's Fire → Giant Star Shellking | Heavy Bowgun |
+| Iron Wall Shellking Bow | Bow |
+
+**Ember Bastion** is its Accel Axe, a blade of shell plates with the skull's spikes on its back, which also raises your defence. It is ZZF's own design: Frontier has no Accel Axe.
+
+| Armour set, for both bodies | Rank | Made for |
+|---|---|---|
+| Gaoren (Blademaster) | High | Guard, and protection from tremors and roars |
+| Gaoren Gun (Gunner) | High | Less recoil, more Crag shots and protection from roars |
+
+## Yama Tsukami
+
+<img src="assets/monsters/yama_tsukami.png" width="96" align="right" alt="">
+
+An elder dragon that floats like a hill covered in moss and swallows whatever it finds. **In ZZF since 0.8.0.**
+
+**Quests**
+
+| Quest | Where | Goal | Opens |
+|---|---|---|---|
+| **The Hill That Flew Away** | Hunters Hub 3★ | Slay a Yama Tsukami | With the 3★ Hub quests |
+| **Descending Peak** | Hunters Hub 7★ | Slay a Yama Tsukami | At HR 7 |
+
+It cannot be captured. Frontier has no G Rank of it, and ZZF adds none.
+
+**When it opens its mouth,** it draws you in to bite you: run to one side. That same mouth is where it takes the most damage. Use Fire; Water does nothing to it.
+
+**Where it lives:** in Frontier's Ancient Tower, which it climbs to the top, with its own camp.
+
+**Materials**
+
+| Low Rank | High Rank |
+|---|---|
+| Yama Small Fin, Yama Thin Fluid and Dragonwood Twig | Yama Tsukami Fin, Fluid and Proof, Ancient Dragonwood and Ancient Dragonmoss |
+
+**Gear:** Frontier's own, nine weapon classes. The melee ones have Paralysis and the bow has Thunder. Each weapon goes from Low Rank to the end of High Rank; those with an arrow become their second look there.
+
+| Weapon | Type |
+|---|---|
+| Floating Peak "Rashomon" | Great Sword |
+| Dragonwood Long Sword → Floating Peak LS "White" | Long Sword |
+| Shangri-La Dagger | Sword and Shield |
+| Sky Fortress Daruma | Hammer |
+| Spirit Dragonwood Horn | Hunting Horn |
+| Sukhavati Lotus | Lance |
+| Dragonwood Gunlance → Fairyland Gunspear | Gunlance |
+| Floating Peak Gun | Light Bowgun |
+| Dragon Bow "Eclipse" | Bow |
+
+**Call of the Mountain** is its Accel Axe, a sacred conch that opens into an edge of mother-of-pearl, with Paralysis. It is ZZF's own design: Frontier has no Accel Axe.
+
+| Armour set, for both bodies | Rank | Made for |
+|---|---|---|
+| Yama (Blademaster) | High | Divine protection, luck with the rewards and finding the monster |
+| Yama Gun (Gunner) | High | Divine protection, more Normal shots and faster reloading |

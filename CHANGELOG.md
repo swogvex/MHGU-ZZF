@@ -27,6 +27,12 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 - **Two maps for them:** World's End and the top of the Ancient Tower, with their camps.
 - **Their gear, from Frontier:** twelve weapons and four armour sets, all G Rank. Elzelion's have the Ice element, and its dual blades Fire too; Disufiroa's have Fire.
 - **Horns of Zero and Frozen Pyre**, the Accel Axes of Elzelion and Disufiroa, of ZZF's own design: two curled horn blades, one burning and one freezing, with Ice; and a great horn of carved ice over black scales that burn with blue flame, with Fire. `MAKE-PLAYER-FILES.bat` makes them too.
+- **Shen Gaoren and Yama Tsukami from Frontier**, in four hunts of one monster each: Low Rank (Hub 3★) and High Rank (Hub 7★) for each, and no G Rank, as there. Shen Gaoren marches over your head to the gate of the Fort: stop it with the cannons, the dragonator and blows to its legs, or the gate falls and the quest fails. Yama Tsukami floats up the Ancient Tower to its top, draws you in with its breath and brings Great Thunderbugs. In each rank its quests and carves give materials of that rank.
+- **Hunter's Notes** for both, in every language, with what hurts each one most (their sizes stay in %: their length is not known).
+- **Two maps for them:** the Fort, with its gate, cannons and dragonator, and the whole climb of the Ancient Tower, with their camps.
+- **Their gear, from Frontier:** 21 weapons, from Low Rank to the end of High Rank, and four High Rank armour sets. Shen Gaoren's weapons have no element and, except for the Long Sword, raise your defence; Yama Tsukami's melee ones have Paralysis, and its bow Thunder.
+- **Ember Bastion and Call of the Mountain**, the Accel Axes of Shen Gaoren and Yama Tsukami, of ZZF's own design: a blade of shell plates with the skull's spikes on its back, and a sacred conch that opens into an edge of mother-of-pearl, with Paralysis. `MAKE-PLAYER-FILES.bat` makes them too.
+- **`UNINSTALL-ZZF.bat`** takes ZZF out and keeps your saves, so that your ZZF gear is back if you install it again.
 
 ### Fixed
 
