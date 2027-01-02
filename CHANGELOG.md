@@ -41,6 +41,11 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 - Some thin pieces of Voljang and Howling Zinogre vanished when seen from behind. Both sides show now, as in Frontier.
 - The sounds of Voljang, Howling Zinogre and Doragyurosu can play together, as in Frontier: only one was allowed at a time, so a footstep could cut a roar or the lightning.
 - **Varusaburosu:** one charge, tail spin or burst no longer hits you twice, his blows end when the move does, he walks around before he sees you, and he notices a first hit from behind (fixes of mhgu-mods of 1 January 2027).
+- **Varusaburosu** throws up earth and dust when he digs in. He used to sink into the ground without a trace.
+- **Howling Zinogre, Voljang and Doragyurosu** notice a hit from behind and walk around before they see you; the blows of Howling Zinogre land as they should (fixes of mhgu-mods of 1 January 2027).
+- **The weapons with an Extreme style** (fixes of mhgu-mods too): the gunlance's shells and ignitions count every shelling level, drawing and sheathing look right, the long sword no longer swings its blade when you sheathe it standing, and footsteps and armour can be heard as you move with the weapon out.
+- The shockwave of the Magnet Spike and Tonfa's charged EX thrust counts your Artillery skill.
+- The Ancient Ruins and the Fortress Ruins have Frontier's own light and fog, and the ground and walls of every Frontier map are shaded closer to the original.
 - The music of the volcanic arena repeats where it should.
 - The area minimaps of the Ancient Ruins' camp and of the volcanic arena show all of their ground: part of it was cut off. In the volcanic arena's camp, your arrow is where you are.
 
