@@ -11,14 +11,14 @@ body:
     id: zzf
     attributes:
       label: ZZF version
-      placeholder: "0.7.0"
+      placeholder: "0.7.29"
     validations:
       required: true
   - type: input
     id: versions
     attributes:
-      label: Recomp version (and Magnet Spike's and Definitive Edition's, for ZZF 0.1.0)
-      placeholder: "Recomp 0.24.2"
+      label: Recomp version, and your phone's model on Android
+      placeholder: "MHGU Recomp 0.24.2 on Windows, or GU Native 1.2.1 on a Pixel 8"
     validations:
       required: true
   - type: dropdown
@@ -51,7 +51,7 @@ body:
     id: log
     attributes:
       label: log.txt
-      description: Drag the file here or paste the lines around the problem.
+      description: Drag the file here or paste the lines around the problem. On Android, hold the game's icon and choose Share log.
       render: text
   - type: checkboxes
     id: save
