@@ -13,7 +13,7 @@ ZZF añade al juego y nunca sustituye un archivo del juego base. Va por su cuent
 | Pieza | Versión | Estado |
 |---|---|:-:|
 | MHGU | 1.4.0, build `FB08F1D20FD1204FE7070672777F869B` | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
-| MHGU Recomp | 0.24.2 | ![probado](https://img.shields.io/badge/-test%20bench-f5b93a?style=flat-square) |
+| MHGU Recomp | 0.24.2 (también, una caza entera en la 0.25.6) | ![probado](https://img.shields.io/badge/-test%20bench-f5b93a?style=flat-square) |
 | Archivos del jugador | los 1568 archivos que ZZF no puede incluir ([INSTALL.es.md](INSTALL.es.md), apartado 2); SHA-256 en [`player-files.sha256`](installer/player-files.sha256) | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | GU Native (khorne), Android | 1.2.1, con la app de ZZF 1.1.0 | ![probado](https://img.shields.io/badge/-simulated%20phone-f5b93a?style=flat-square) |
 | SDK de MHGU | mhgu-mods `bb7437a` con los cambios de ZZF (`sdk/zzf.patch`), en el zip de ZZF | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
