@@ -25,13 +25,14 @@ Each entry is one archive, with one or more parts:
 | `meshes` | Which meshes of the file to use, counting from 0. Without it, all |
 | `scale` | Size, 1 by default |
 | `glow` | Which of the meshes used shine and pulse, counting from 0 |
+| `flow` | The light of `glow` moves instead of pulsing. A whole number: the frames drawn one below another that fill the texture's height. Under 1: the share of the height it slides down |
 | `groups` | For bowguns, one number for each mesh used: 0 always shown, 1 only with the long barrel, 2 only with the silencer or shield |
 | `cape` | The bone a hanging cape is tied to |
 | `hang` | Armour pieces that swing by their own bones (hair, tassets, wings): the first bone of each |
 | `dim` | Lowers the light tones of the textures, from 0 to 0.5 (white loses that share; dark tones stay), for models that MHGU's light burns out |
 | `raise` | Curves that lift the edge of a sheath, in centimetres along the blade |
 
-The joints it knows are those of Monster Hunter Frontier's models. `accel-axe` is for own designs, like the fifteen in [`axes`](axes): nodes whose names end in `lever`, `drum`, `lid` and `pistons` move, the rest stays fixed.
+The joints it knows are those of Monster Hunter Frontier's models. `accel-axe` is for own designs, like the sixteen in [`axes`](axes): nodes whose names end in `lever`, `drum`, `lid` and `pistons` move, the rest stays fixed.
 
 ## Build it
 
@@ -66,10 +67,11 @@ Cada entrada es un archivo, con una o varias partes:
 | `meshes` | Qué mallas del archivo se usan, contando desde 0. Si no está, todas |
 | `scale` | Tamaño, 1 si no se dice nada |
 | `glow` | Cuáles de las mallas usadas brillan y laten, contando desde 0 |
+| `flow` | La luz de `glow` se mueve en vez de latir. Un número entero: los fotogramas dibujados uno debajo de otro que llenan el alto de la textura. Menos de 1: la parte del alto que baja deslizándose |
 | `groups` | Para ballestas, un número por cada malla usada: 0 se ve siempre, 1 solo con el cañón largo, 2 solo con el silenciador o el escudo |
 | `cape` | El hueso del que cuelga una capa |
 | `hang` | Piezas de armadura que se balancean con sus propios huesos (pelo, faldones, alas): el primer hueso de cada una |
 | `dim` | Baja los tonos claros de las texturas, de 0 a 0.5 (el blanco pierde esa parte; los oscuros se quedan), para modelos que la luz de MHGU quema |
 | `raise` | Curvas que levantan el borde de una funda, en centímetros a lo largo de la hoja |
 
-Conoce las articulaciones de los modelos de Monster Hunter Frontier. `accel-axe` es para diseños propios, como los quince de [`axes`](axes): se mueven los nodos cuyo nombre acaba en `lever`, `drum`, `lid` y `pistons`, y el resto queda fijo.
+Conoce las articulaciones de los modelos de Monster Hunter Frontier. `accel-axe` es para diseños propios, como los dieciséis de [`axes`](axes): se mueven los nodos cuyo nombre acaba en `lever`, `drum`, `lid` y `pistons`, y el resto queda fijo.

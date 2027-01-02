@@ -5,7 +5,10 @@ use glam::{Mat4, Vec2, Vec3};
 use mhgu_resource::{
     arc::{self, Asset},
     model::{Bone, MeshGroup, SkinLayers, Vertex, encode_layered_skin},
-    mrl::{self, SkinBlend},
+    mrl::{
+        self, SkinBlend,
+        animation::{self, Animation, Interpolation, Track, UvSet},
+    },
     tex,
 };
 use std::{
@@ -97,11 +100,11 @@ impl Game {
             .unpack()
     }
 
-    /// One archive with several models: name, model and the meshes that glow.
-    pub fn archive(&self, models: Vec<(String, Raw, Vec<usize>)>) -> Result<Vec<u8>> {
+    /// One archive with several models: name, model, the meshes that glow and how their light moves.
+    pub fn archive(&self, models: Vec<(String, Raw, Vec<usize>, Option<f32>)>) -> Result<Vec<u8>> {
         let mut assets = Vec::new();
-        for (name, raw, glow) in models {
-            assets.extend(convert(&name, raw, &glow, self).context(name.clone())?);
+        for (name, raw, glow, flow) in models {
+            assets.extend(convert(&name, raw, &glow, flow, self).context(name.clone())?);
         }
         assets.sort_by_key(|a| match a.kind {
             arc::TEXTURE => 0,
@@ -209,7 +212,40 @@ fn chain(pieces: &[Hanging]) -> Vec<u8> {
     out
 }
 
-fn convert(name: &str, raw: Raw, glow: &[usize], game: &Game) -> Result<Vec<Asset>> {
+/// Light that moves as Frontier draws it: over `flow` frames that fill the texture's height, one below
+/// another, or sliding down that share of the height when it is under 1. 30 steps make a second.
+fn moving(flow: f32) -> Result<Animation> {
+    let at = |v: f32| [0., v, 1., 1., 0.];
+    let (interpolation, keys) = if flow < 1. {
+        (Interpolation::Linear, vec![(0, at(0.)), (64, at(flow))])
+    } else {
+        let frames = (0..flow as u32).map(|i| (i * 4, at(i as f32 / flow)));
+        (Interpolation::Step, frames.collect())
+    };
+    ensure!(
+        flow > 0. && (flow < 1. || flow.fract() == 0. && (2. ..=64.).contains(&flow)),
+        "models.json: flow is a share of the texture under 1 or a number of frames from 2 to 64"
+    );
+    Ok(Animation {
+        name: 0,
+        duration: if flow < 1. { 64 } else { flow as u32 * 4 },
+        looping: true,
+        auto_play: true,
+        tracks: vec![Track::Uv {
+            set: UvSet::First,
+            interpolation,
+            keys,
+        }],
+    })
+}
+
+fn convert(
+    name: &str,
+    raw: Raw,
+    glow: &[usize],
+    flow: Option<f32>,
+    game: &Game,
+) -> Result<Vec<Asset>> {
     let Raw {
         parts,
         hanging,
@@ -329,7 +365,12 @@ fn convert(name: &str, raw: Raw, glow: &[usize], game: &Game) -> Result<Vec<Asse
         Some(&maps),
     )?;
     for &g in glow {
-        mrl::animate_opacity(&mut data, g as u32, &[(0, 0.25), (60, 0.9), (120, 0.25)])?;
+        match flow {
+            Some(flow) => animation::attach(&mut data, g, 0, &[moving(flow)?])?,
+            None => {
+                mrl::animate_opacity(&mut data, g as u32, &[(0, 0.25), (60, 0.9), (120, 0.25)])?
+            }
+        }
     }
     mrl::show_backfaces(&mut data)?;
     if let Some(i) = arms {
@@ -422,5 +463,18 @@ mod tests {
             .map(|i| u32::from_le_bytes(data[220 + 96 * i..][..4].try_into().unwrap()))
             .collect();
         assert_eq!(first, [0x10014, 21, 22, 0x10017, 24, 25]);
+    }
+
+    #[test]
+    fn light_moves_by_frames_or_slides() {
+        let keys = |flow| match moving(flow).unwrap().tracks.pop() {
+            Some(Track::Uv { keys, .. }) => keys,
+            _ => unreachable!(),
+        };
+        let frames = keys(16.);
+        assert_eq!(frames.len(), 16);
+        assert_eq!(frames[15], (60, [0., 15. / 16., 1., 1., 0.]));
+        assert_eq!(keys(0.25)[1], (64, [0., 0.25, 1., 1., 0.]));
+        assert!([0., 1., 2.5, 65.].iter().all(|&f| moving(f).is_err()));
     }
 }

@@ -38,6 +38,7 @@ fn convert(entry: &Value, models: &Path, game: &gu::Game) -> Result<Vec<u8>> {
             name.to_owned(),
             build().with_context(|| file.to_owned())?,
             glow,
+            part["flow"].as_f64().map(|f| f as f32),
         ));
     }
     game.archive(parts)
