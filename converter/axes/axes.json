@@ -58,5 +58,9 @@
   {
     "archive": "yam_accel",
     "parts": [{ "name": "weapon\\yama\\accel", "file": "yam_accel.glb", "kind": "accel-axe", "glow": [1] }]
+  },
+  {
+    "archive": "zer_accel",
+    "parts": [{ "name": "weapon\\zeru\\accel", "file": "zer_accel.glb", "kind": "accel-axe", "glow": [1] }]
   }
 ]

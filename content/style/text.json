@@ -2992,6 +2992,39 @@
         "chT": "牠張嘴時會把你吸過去咬，\r\n請往旁邊跑。\r\n嘴也是最怕攻擊的部位。\r\n請用火屬性，水屬性無效。",
         "chS": "它张嘴时会把你吸过去咬，\r\n请往旁边跑。\r\n嘴也是最怕攻击的部位。\r\n请用火属性，水属性无效。"
       }
+    },
+    {
+      "em": 122,
+      "name": {
+        "default": "Zerureusu",
+        "fre": "Zerureusu",
+        "spa": "Zerureusu",
+        "ger": "Zerureusu",
+        "ita": "Zerureusu",
+        "chT": "輝界龍",
+        "chS": "辉界龙"
+      },
+      "family": 11,
+      "danger": 6,
+      "capturable": false,
+      "description": {
+        "default": "A wyvern with white wings that gathers the\r\nlight of the sun and throws it as rays. He\r\nlives on top of the Ancient Tower, close\r\nto the sky.",
+        "fre": "Wyverne aux ailes blanches qui rassemble\r\nla lumière du soleil et la lance en\r\nrayons. Il vit au sommet de la Tour\r\nantique, près du ciel.",
+        "spa": "Wyvern de alas blancas que junta la luz\r\ndel sol y la lanza en forma de rayos.\r\nVive en la cima de la Torre antigua,\r\ncerca del cielo.",
+        "ger": "Ein Wyvern mit weißen Flügeln, der das\r\nSonnenlicht sammelt und als Strahlen\r\nverschießt. Er lebt auf der Spitze des\r\nAlten Turms, nahe am Himmel.",
+        "ita": "Viverna dalle ali bianche che raccoglie\r\nla luce del sole e la lancia in raggi.\r\nVive in cima alla Torre antica, vicino\r\nal cielo.",
+        "chT": "擁有白色翅膀的飛龍。\r\n牠收集陽光，再化為光線射出。\r\n住在離天空很近的古塔頂端。",
+        "chS": "拥有白色翅膀的飞龙。\r\n它收集阳光，再化为光线射出。\r\n住在离天空很近的古塔顶端。"
+      },
+      "tips": {
+        "default": "Dragon hurts him most. Fire and thunder do\r\nnothing. Strike his head and tail with\r\nblades and his wings with shots. Traps do\r\nnot hold him. When he shines, do not stay\r\nin front of him.",
+        "fre": "Le dragon le blesse le plus. Le feu et\r\nla foudre ne lui font rien. Lames : tête\r\net queue. Tirs : ailes. Les pièges ne le\r\nretiennent pas. S'il brille, ne restez\r\npas devant.",
+        "spa": "El draco es lo que más le duele. El\r\nfuego y el rayo no le hacen nada. Corta\r\nla cabeza y la cola, y dispara a las\r\nalas. Las trampas no lo sujetan. Si\r\nbrilla, no te quedes delante.",
+        "ger": "Drache schadet ihm am meisten. Feuer und\r\nDonner wirken nicht. Klingen: Kopf und\r\nSchweif. Schüsse: Flügel. Fallen halten\r\nihn nicht. Leuchtet er, steh nicht vor\r\nihm.",
+        "ita": "Il drago è ciò che lo ferisce di più.\r\nFuoco e tuono non gli fanno nulla. Lame\r\nsu testa e coda, colpi sulle ali. Le\r\ntrappole non lo fermano. Se brilla, non\r\nstargli davanti.",
+        "chT": "最怕龍屬性，火和雷完全無效。\r\n近戰請打頭和尾巴，\r\n遠程請射翅膀。\r\n陷阱對牠沒用。\r\n牠發光時，別站在牠前面。",
+        "chS": "最怕龙属性，火和雷完全无效。\r\n近战请打头和尾巴，\r\n远程请射翅膀。\r\n陷阱对它没用。\r\n它发光时，别站在它前面。"
+      }
     }
   ]
 }

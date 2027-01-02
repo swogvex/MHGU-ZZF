@@ -1913,5 +1913,124 @@
       {"name": "armor\\wst\\f_10221", "file": "yam-g_f_waist.glb", "kind": "armour"},
       {"name": "armor\\leg\\f_10221", "file": "yam-g_f_legs.glb", "kind": "armour"}
     ]
+  },
+  {
+    "archive": "zeru_gs",
+    "parts": [
+      {"name": "weapon\\zeru\\wh209", "file": "wh209.glb", "kind": "weapon", "meshes": [0, 1], "glow": [1], "flow": 0.24}
+    ]
+  },
+  {
+    "archive": "zeru_ls",
+    "parts": [
+      {"name": "weapon\\zeru\\wh211", "file": "wh211.glb", "kind": "weapon", "meshes": [0, 1, 6], "scale": 0.76, "glow": [2], "flow": 16},
+      {"name": "weapon\\zeru\\wh211_off", "file": "wh211.glb", "kind": "weapon", "meshes": [3, 8], "scale": 0.76, "glow": [1], "flow": 16}
+    ]
+  },
+  {
+    "archive": "zeru_sns",
+    "parts": [
+      {"name": "weapon\\zeru\\wh205", "file": "wh205.glb", "kind": "weapon", "meshes": [0, 1], "scale": 0.72, "glow": [1], "flow": 0.27},
+      {"name": "weapon\\zeru\\wh205_off", "file": "wh205.glb", "kind": "weapon", "meshes": [2, 3], "scale": 0.72, "glow": [1], "flow": 0.27}
+    ]
+  },
+  {
+    "archive": "zeru_db",
+    "parts": [
+      {"name": "weapon\\zeru\\wh207", "file": "wh207.glb", "kind": "weapon", "meshes": [0, 1], "scale": 0.78, "glow": [1], "flow": 0.22},
+      {"name": "weapon\\zeru\\wh207_off", "file": "wh207.glb", "kind": "weapon", "meshes": [2, 3], "scale": 0.78, "glow": [1], "flow": 0.22}
+    ]
+  },
+  {
+    "archive": "zeru_hammer",
+    "parts": [
+      {"name": "weapon\\zeru\\wh590", "file": "wh590.glb", "kind": "weapon", "meshes": [0, 1], "scale": 0.92, "glow": [1], "flow": 0.2}
+    ]
+  },
+  {
+    "archive": "zeru_horn",
+    "parts": [
+      {"name": "weapon\\zeru\\wh219", "file": "wh219.glb", "kind": "hunting-horn", "meshes": [0, 1], "glow": [1], "flow": 0.22}
+    ]
+  },
+  {
+    "archive": "zeru_lance",
+    "parts": [
+      {"name": "weapon\\zeru\\wh213", "file": "wh213.glb", "kind": "lance", "meshes": [0, 1], "scale": 0.8, "glow": [1], "flow": 0.23},
+      {"name": "weapon\\zeru\\wh213_off", "file": "wh213.glb", "kind": "weapon", "meshes": [2, 3], "glow": [1], "flow": 0.23}
+    ]
+  },
+  {
+    "archive": "zeru_gl",
+    "parts": [
+      {"name": "weapon\\zeru\\wh215", "file": "wh215.glb", "kind": "gunlance", "meshes": [1, 2, 3, 5, 6], "glow": [3, 4], "flow": 16},
+      {"name": "weapon\\zeru\\wh215_off", "file": "wh215.glb", "kind": "weapon", "meshes": [0, 4], "glow": [1], "flow": 16}
+    ]
+  },
+  {
+    "archive": "zeru_tonfa",
+    "parts": [
+      {"name": "weapon\\zeru\\wi006", "file": "wi006.glb", "kind": "tonfa", "meshes": [0, 1], "glow": [1], "flow": 0.21},
+      {"name": "weapon\\zeru\\wi006_off", "file": "wi006.glb", "kind": "tonfa", "meshes": [2, 3], "glow": [1], "flow": 0.21}
+    ]
+  },
+  {
+    "archive": "zeru_lbg",
+    "parts": [
+      {"name": "weapon\\zeru\\wh221", "file": "wh221.glb", "kind": "light-bowgun", "groups": [0, 1, 2, 0, 1], "glow": [3, 4], "flow": 16}
+    ]
+  },
+  {
+    "archive": "zeru_hbg",
+    "parts": [
+      {"name": "weapon\\zeru\\wh223", "file": "wh223.glb", "kind": "heavy-bowgun", "groups": [0, 1, 2, 0, 1], "glow": [3, 4], "flow": 16}
+    ]
+  },
+  {
+    "archive": "zeru_bow",
+    "parts": [
+      {"name": "weapon\\zeru\\wh225", "file": "wh225.glb", "kind": "bow", "meshes": [1, 2, 3, 4, 6], "glow": [4], "flow": 16},
+      {"name": "weapon\\zeru\\wh225_off", "file": "wh225.glb", "kind": "weapon", "meshes": [0, 5], "glow": [1], "flow": 16}
+    ]
+  },
+  {
+    "archive": "zeru_14860_m",
+    "parts": [
+      {"name": "armor\\head\\m_14860", "file": "zeru_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_14860", "file": "zeru_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_14860", "file": "zeru_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_14860", "file": "zeru_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_14860", "file": "zeru_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "zeru_14860_f",
+    "parts": [
+      {"name": "armor\\head\\f_14860", "file": "zeru_f_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\f_14860", "file": "zeru_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_14860", "file": "zeru_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_14860", "file": "zeru_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_14860", "file": "zeru_f_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "zeru_14865_m",
+    "parts": [
+      {"name": "armor\\head\\m_14865", "file": "zeru-g_m_head.glb", "kind": "armour"},
+      {"name": "armor\\body\\m_14865", "file": "zeru-g_m_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\m_14865", "file": "zeru-g_m_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\m_14865", "file": "zeru-g_m_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\m_14865", "file": "zeru-g_m_legs.glb", "kind": "armour"}
+    ]
+  },
+  {
+    "archive": "zeru_14865_f",
+    "parts": [
+      {"name": "armor\\head\\f_14865", "file": "zeru-g_f_head.glb", "kind": "armour", "hang": ["bone04"]},
+      {"name": "armor\\body\\f_14865", "file": "zeru-g_f_chest.glb", "kind": "armour"},
+      {"name": "armor\\arm\\f_14865", "file": "zeru-g_f_arms.glb", "kind": "armour"},
+      {"name": "armor\\wst\\f_14865", "file": "zeru-g_f_waist.glb", "kind": "armour"},
+      {"name": "armor\\leg\\f_14865", "file": "zeru-g_f_legs.glb", "kind": "armour"}
+    ]
   }
 ]

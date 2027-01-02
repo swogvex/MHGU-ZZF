@@ -1,11 +1,11 @@
-"""Make the quests of 0.8.0's monsters from the player's own files.
+"""Make the quests of 0.7.29's monsters from the player's own files.
 
 usage: python prepare_four.py <a pack's nativeNX folder> <player-files nativeNX folder> <output>
 
 Run it once for each pack: the one of Inagami, Hyujikiki, Toa Tesukatora and
-Keoaruboru, the one of the three Espinas, Disufiroa's, and what sdk/zzf.patch builds for Shen Gaoren
-and for Yama Tsukami: one High Rank quest each, and ZZF adds the Low Rank one. Only the quests of
-that pack are made.
+Keoaruboru, the one of the three Espinas, Disufiroa's, and what ZZF's patches in sdk build for Shen
+Gaoren, for Yama Tsukami and for Zerureusu: one High Rank quest each, and ZZF adds the other ranks.
+Only the quests of that pack are made.
 The first one has seven quests, High and G Rank only, with Chinese texts. ZZF adds seven:
 each monster in Low Rank and the last three in High Rank. The second folder is ZZF's own player
 files: from Varusaburosu's quests come the texts the game writes in each language and what the blue
@@ -145,6 +145,9 @@ QUESTS = {
     11020042: Quest(11020042, "shen_gaoren", HIGH, 48, 82, 1, (2000, 19200, 1920, 1000)),
     11020046: Quest(11020045, "yama_tsukami", LOW, 17, 22, 100, (1500, 15000, 1500, 840)),
     11020045: Quest(11020045, "yama_tsukami", HIGH, 48, 82, 1, (2000, 19200, 1920, 1000)),
+    11020048: Quest(11020049, "zerureusu", LOW, 7, 22, 100, (1300, 12900, 1290, 700)),
+    11020049: Quest(11020049, "zerureusu", HIGH, 22, 82, 1, (1800, 18000, 1800, 1000)),
+    11020050: Quest(11020049, "zerureusu", G, 107, 108, 97, HARD_PAY, 14),
 }
 ARCHIVES = {
     "inagami": "em129_00",
@@ -158,9 +161,11 @@ ARCHIVES = {
     "elzelion": "em166_00",
     "shen_gaoren": "em019_02",
     "yama_tsukami": "em019_03",
+    "zerureusu": "em122_00",
 }
 NO_PACK = "elzelion"  # its archive comes from its own converter, and its quests from Disufiroa's
 G1, G1_REWARDS = 11, bytes((60, 75, 34))  # G-star 1, and what its quests say at 165
+G4 = 14
 SPECIES = 32, BOSSES  # where a quest's data names its monster
 # Where they wait: map, area and position. Frontier's area of the tower for the orange Espinas is
 # not known
@@ -286,6 +291,25 @@ PAID: dict[tuple[str, int], tuple[Row, ...]] = {
         (20983, 1, 21),
         (20984, 1, 21),
     ),
+    ("zerureusu", LOW): ((50027, 1, 40), (50028, 1, 36), (50029, 1, 24)),
+    ("zerureusu", HIGH): (
+        (28175, 1, 12),
+        (28142, 1, 26),
+        (28143, 1, 24),
+        (28144, 1, 14),
+        (28149, 1, 12),
+        (28148, 1, 9),
+        (28145, 1, 3),
+    ),
+    ("zerureusu", G): (
+        (28134, 1, 28),
+        (28135, 1, 26),
+        (28141, 1, 14),
+        (28140, 1, 13),
+        (28138, 1, 13),
+        (28136, 1, 4),
+        (28137, 1, 2),
+    ),
     ("keoaruboru", G): ((29680, 1, 40), (29681, 1, 40), (29682, 1, 17), (29683, 1, 3)),
     **{
         (monster, rank): tuple(
@@ -343,6 +367,8 @@ CARVED: dict[tuple[str, int], dict[int, int]] = {
     },
     ("shen_gaoren", LOW): {20543: 50021, 20544: 50022, 20545: 50023, 20546: 50023, 20981: 50021},
     ("yama_tsukami", LOW): {20588: 50024, 20590: 50025, 20983: 50026, 20984: 50024},
+    ("zerureusu", LOW): {28142: 50027, 28143: 50028, 28144: 50029, 28145: 50029, 28146: 50028},
+    ("zerureusu", G): {number: number for number in (28134, 28135, 28136, 28137, 28138)},
     ("keoaruboru", LOW): {29680: 50013, 29681: 50014, 29682: 50015, 29683: 50016, 29684: 50014},
     ("keoaruboru", HIGH): {29680: 50017, 29681: 50018, 29682: 50017, 29683: 50019, 29684: 50018},
     **{
@@ -435,7 +461,7 @@ def quest_data(data: bytes, number: int, model: bytes) -> bytes:
     out = bytearray(data)
     struct.pack_into("<I", out, QUEST_ID, number)
     out[MAP] %= NIGHT
-    if quest.rank != G:
+    if quest.rank != G or quest.star == G4:  # or its source is of High Rank
         for at, size in RANK_BYTES:
             out[at : at + size] = model[at : at + size]
         out[BOSSES + 12] = model[BOSSES + 12]  # and the monster's own row

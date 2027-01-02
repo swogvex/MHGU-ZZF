@@ -57,7 +57,7 @@ def test_every_weapon_has_its_own_id_and_text_in_every_language() -> None:
     # game classes: 10000 + Frontier's number (Heavy Bowgun, Dual Blades, Long Sword, Horn, Axe)
     voljang = [13530, 24735, 24741, 24750, 24756]
     # ZZF's numbers: an Accel Axe per monster, two of Doragyurosu's, three thorn long swords
-    own = [*range(50400, 50420)]
+    own = [*range(50400, 50421)]
     doragyurosu = [
         *(10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917),
         *(14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300, 24690),
@@ -74,8 +74,11 @@ def test_every_weapon_has_its_own_id_and_text_in_every_language() -> None:
     elzelion = [13859, *range(25872, 25877)]
     giants = [10720, 16783, 14113, 14109, 14394, 10316, 15899, 10101, 10877, 11018]  # Shen Gaoren
     giants += [16423, 10049, 15817, 14859, 14519, 10317, 14565, 10138, 15351, 10828, 10088]  # Yama
+    light = [*range(19685, 19692), 19708, 12092, 12097, 12102, 21602]  # Zerureusu
     g_rank = disufiroa + elzelion
-    classes = sorted(voljang + doragyurosu + varusaburosu + block + espinas + g_rank + giants)
+    classes = sorted(
+        voljang + doragyurosu + varusaburosu + block + espinas + g_rank + giants + light
+    )
     assert sorted(ids) == prototypes + classes + tonfas + magnet_spikes + own
 
 
@@ -212,6 +215,7 @@ NEW_WEAPONS = {  # monster: how many weapons
     "hyujikiki": 11,
     "toa_tesukatora": 5,
     "keoaruboru": 5,
+    "zerureusu": 13,
 }
 G_WEAPONS = {"disufiroa": 7, "elzelion": 7}  # monsters met only in G Rank
 HIGH_WEAPONS = {"shen_gaoren": 11, "yama_tsukami": 12}  # Low and High Rank: theirs stop there
@@ -463,8 +467,10 @@ def test_frontier_armour_has_whole_sets_of_its_ranks() -> None:
         ("shen_gaoren_gunner", 10217, True, [10] * 3, 7),
         ("yama_tsukami_blademaster", 10220, False, [10, 10, 15], 7),
         ("yama_tsukami_gunner", 10221, True, [10] * 3, 7),
+        ("zerureusu_blademaster", 14860, False, [10] * 3, 7),
+        ("zerureusu_gunner", 14865, True, [10] * 3, 7),
     )
-    born_in_high = ("veldora", "inagami_blademaster", "inagami_gunner", *HIGH_WEAPONS)
+    born_in_high = ("veldora", "inagami_blademaster", "inagami_gunner", "zerureusu", *HIGH_WEAPONS)
     for name, number, gunner, skills, limit in sets:
         path = CONTENT / "equipment" / "armor" / f"{name}.json"
         parts = json.loads(path.read_text(encoding="utf-8"))["equipments"]
@@ -762,6 +768,7 @@ def test_every_new_monster_has_its_page_in_every_language() -> None:
         *((111, 0), (57, 11), (110, 9), (129, 0), (150, 0), (160, 0), (210, 0)),
         *((180, 15), (181, 15), (190, 15), (166, 0), (107, 0)),
         *((19, 2), (19, 3)),
+        (122, 0),
     ]
     for note in file["notes"]:
         assert note["family"] in range(15) and note["danger"] in range(1, 9)

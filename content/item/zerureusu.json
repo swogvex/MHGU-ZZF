@@ -1,0 +1,524 @@
+{
+  "items": [
+    {
+      "id": 28134,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7800,
+      "icon_type": 11,
+      "icon_color": 4,
+      "name": {
+        "eng": "Zeru Shard",
+        "fre": "Zeru : écaille fine",
+        "spa": "Escama fina de Zeru",
+        "ger": "Feine Zeru-Schuppe",
+        "ita": "Zeru: scaglia fine",
+        "chT": "輝界龍的上鱗",
+        "chS": "辉界龙的上鳞"
+      },
+      "description": {
+        "eng": "A fine scale. In the sun you cannot\ntell it from a flame.",
+        "fre": "Écaille fine. Au soleil, on la prend\npour une flamme.",
+        "spa": "Una escama fina. Al sol parece una\nllama.",
+        "ger": "Eine feine Schuppe. In der Sonne\nwirkt sie wie eine Flamme.",
+        "ita": "Una scaglia fine. Al sole sembra una\nfiamma.",
+        "chT": "細緻的鱗片。在陽光下就像火焰。",
+        "chS": "细致的鳞片。在阳光下就像火焰。"
+      }
+    },
+    {
+      "id": 28135,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7800,
+      "icon_type": 12,
+      "icon_color": 4,
+      "name": {
+        "eng": "Zeru Cortex",
+        "fre": "Zeru : carapace dure",
+        "spa": "Coraza de Zeru",
+        "ger": "Feiner Zeru-Panzer",
+        "ita": "Zeru: corazza",
+        "chT": "輝界龍的堅殼",
+        "chS": "辉界龙的坚壳"
+      },
+      "description": {
+        "eng": "A fine shell. Smiths wear dark\nglasses to work it.",
+        "fre": "Carapace fine. Les forgerons la\ntravaillent lunettes au nez.",
+        "spa": "Un caparazón fino. Los herreros usan\ngafas para trabajarlo.",
+        "ger": "Ein feiner Panzer. Schmiede tragen\ndabei dunkle Brillen.",
+        "ita": "Un guscio fine. I fabbri lo lavorano\ncon gli occhiali scuri.",
+        "chT": "精良的甲殼。\n鐵匠得戴上墨鏡才能加工。",
+        "chS": "精良的甲壳。\n铁匠得戴上墨镜才能加工。"
+      }
+    },
+    {
+      "id": 28136,
+      "rarity": 8,
+      "max_carry": 99,
+      "sell_price": 14000,
+      "icon_type": 22,
+      "icon_color": 0,
+      "name": {
+        "eng": "Zeru Marrow",
+        "fre": "Zeru : moelle",
+        "spa": "Médula de Zeru",
+        "ger": "Zeru-Mark",
+        "ita": "Zeru: midollo",
+        "chT": "輝界龍的髓液",
+        "chS": "辉界龙的髓液"
+      },
+      "description": {
+        "eng": "Warm marrow, full of light. One drop\nlights a whole house.",
+        "fre": "Moelle chaude, pleine de lumière.\nUne goutte éclaire une maison.",
+        "spa": "Médula tibia, llena de luz. Una gota\nilumina una casa entera.",
+        "ger": "Warmes Mark voller Licht. Ein\nTropfen erhellt ein ganzes Haus.",
+        "ita": "Midollo tiepido e pieno di luce. Una\ngoccia illumina una casa.",
+        "chT": "充滿光的溫熱髓液。\n一滴就能照亮整間屋子。",
+        "chS": "充满光的温热髓液。\n一滴就能照亮整间屋子。"
+      }
+    },
+    {
+      "id": 28137,
+      "rarity": 8,
+      "max_carry": 99,
+      "sell_price": 14000,
+      "icon_type": 28,
+      "icon_color": 0,
+      "name": {
+        "eng": "Zeru Sapphire",
+        "fre": "Zeru : saphir",
+        "spa": "Zafiro de Zeru",
+        "ger": "Zeru-Saphir",
+        "ita": "Zeru: zaffiro",
+        "chT": "輝界龍的天玉",
+        "chS": "辉界龙的天玉"
+      },
+      "description": {
+        "eng": "All his light in one stone. Night\nnever comes near it.",
+        "fre": "Toute sa lumière dans une pierre. La\nnuit n'ose pas approcher.",
+        "spa": "Toda su luz en una sola piedra. La\nnoche no se acerca a ella.",
+        "ger": "All sein Licht in einem Stein. Die\nNacht kommt ihm nie nahe.",
+        "ita": "Tutta la sua luce in una pietra. La\nnotte non si avvicina.",
+        "chT": "所有的光都在這顆玉裡。\n黑夜不敢靠近。",
+        "chS": "所有的光都在这颗玉里。\n黑夜不敢靠近。"
+      }
+    },
+    {
+      "id": 28138,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7800,
+      "icon_type": 13,
+      "icon_color": 4,
+      "name": {
+        "eng": "Zeru Lash",
+        "fre": "Zeru : queue tranchante",
+        "spa": "Cola afilada de Zeru",
+        "ger": "Scharfer Zeru-Schweif",
+        "ita": "Zeru: coda affilata",
+        "chT": "輝界龍的銳尾",
+        "chS": "辉界龙的锐尾"
+      },
+      "description": {
+        "eng": "The sharp end of the tail. Keep it\nin a long box.",
+        "fre": "Le bout tranchant de la queue. À\nranger dans une longue boîte.",
+        "spa": "La punta afilada de la cola.\nGuárdala en una caja larga.",
+        "ger": "Das scharfe Ende des Schweifs. In\neiner langen Kiste lagern.",
+        "ita": "La punta affilata della coda.\nTienila in una scatola lunga.",
+        "chT": "尾巴銳利的末端。請收在長箱子裡。",
+        "chS": "尾巴锐利的末端。请收在长箱子里。"
+      }
+    },
+    {
+      "id": 28139,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7800,
+      "icon_type": 10,
+      "icon_color": 4,
+      "name": {
+        "eng": "Zeru Blunt Horn",
+        "fre": "Zeru : corne émoussée",
+        "spa": "Cuerno romo de Zeru",
+        "ger": "Stumpfes Zeru-Horn",
+        "ita": "Zeru: corno smussato",
+        "chT": "輝界龍的鈍角",
+        "chS": "辉界龙的钝角"
+      },
+      "description": {
+        "eng": "A horn worn down by light. It still\nburns to the touch.",
+        "fre": "Corne usée par la lumière. Elle\nbrûle encore les doigts.",
+        "spa": "Un cuerno gastado por la luz.\nTodavía quema al tocarlo.",
+        "ger": "Ein Horn, vom Licht abgenutzt. Es\nbrennt noch in der Hand.",
+        "ita": "Un corno consumato dalla luce.\nScotta ancora al tatto.",
+        "chT": "被光磨鈍的角。摸起來還是會燙手。",
+        "chS": "被光磨钝的角。摸起来还是会烫手。"
+      }
+    },
+    {
+      "id": 28140,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7800,
+      "icon_type": 11,
+      "icon_color": 9,
+      "name": {
+        "eng": "Zeru Light Wing",
+        "fre": "Zeru : aile de lumière",
+        "spa": "Ala de luz de Zeru",
+        "ger": "Zeru-Lichtflügel",
+        "ita": "Zeru: ala di luce",
+        "chT": "輝界龍的光翼",
+        "chS": "辉界龙的光翼"
+      },
+      "description": {
+        "eng": "A piece of wing. By day it opens,\nand at night it folds.",
+        "fre": "Morceau d'aile. Le jour il s'ouvre,\nla nuit il se plie.",
+        "spa": "Un trozo de ala. De día se abre y de\nnoche se pliega.",
+        "ger": "Ein Stück Flügel. Am Tag geht es\nauf, nachts faltet es sich.",
+        "ita": "Un pezzo d'ala. Di giorno si apre,\ndi notte si piega.",
+        "chT": "翅膀的一部分。白天展開，晚上收起。",
+        "chS": "翅膀的一部分。白天展开，晚上收起。"
+      }
+    },
+    {
+      "id": 28141,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7800,
+      "icon_type": 10,
+      "icon_color": 1,
+      "name": {
+        "eng": "Zeru Shineclaw",
+        "fre": "Zeru : griffe vive",
+        "spa": "Garra viva de Zeru",
+        "ger": "Helle Zeru-Klaue",
+        "ita": "Zeru: artiglio vivo",
+        "chT": "輝界龍的尖爪",
+        "chS": "辉界龙的尖爪"
+      },
+      "description": {
+        "eng": "A claw so bright that its shadow is\neasier to see.",
+        "fre": "Griffe si brillante qu'on voit mieux\nson ombre qu'elle.",
+        "spa": "Una garra tan brillante que se ve\nmejor su sombra que ella.",
+        "ger": "Eine so helle Klaue, dass man ihren\nSchatten besser sieht.",
+        "ita": "Un artiglio così lucente che se ne\nvede meglio l'ombra.",
+        "chT": "太過耀眼的爪。影子反而看得更清楚。",
+        "chS": "太过耀眼的爪。影子反而看得更清楚。"
+      }
+    },
+    {
+      "id": 28142,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 11,
+      "icon_color": 0,
+      "name": {
+        "eng": "Zeru Scale",
+        "fre": "Zeru : écaille",
+        "spa": "Escama de Zeru",
+        "ger": "Zeru-Schuppe",
+        "ita": "Zeru: scaglia",
+        "chT": "輝界龍的鱗",
+        "chS": "辉界龙的鳞"
+      },
+      "description": {
+        "eng": "A white scale. Hunters once used\nthem as mirrors.",
+        "fre": "Écaille blanche. Les chasseurs s'en\nservaient de miroir.",
+        "spa": "Una escama blanca. Antes los\ncazadores la usaban de espejo.",
+        "ger": "Eine weiße Schuppe. Jäger nutzten\nsie einst als Spiegel.",
+        "ita": "Una scaglia bianca. I cacciatori la\nusavano come specchio.",
+        "chT": "白色的鱗片。從前的獵人拿它當鏡子。",
+        "chS": "白色的鳞片。从前的猎人拿它当镜子。"
+      }
+    },
+    {
+      "id": 28143,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 12,
+      "icon_color": 0,
+      "name": {
+        "eng": "Zeru Shell",
+        "fre": "Zeru : carapace",
+        "spa": "Caparazón de Zeru",
+        "ger": "Zeru-Panzer",
+        "ita": "Zeru: guscio",
+        "chT": "輝界龍的甲殼",
+        "chS": "辉界龙的甲壳"
+      },
+      "description": {
+        "eng": "A hard white shell. It keeps the\nwarmth of the sun.",
+        "fre": "Carapace blanche et dure. Elle garde\nla chaleur du soleil.",
+        "spa": "Un caparazón blanco y duro. Guarda\nel calor del sol.",
+        "ger": "Ein harter weißer Panzer. Er hält\ndie Wärme der Sonne.",
+        "ita": "Un guscio bianco e duro. Conserva il\ncalore del sole.",
+        "chT": "又白又硬的甲殼。留著太陽的溫度。",
+        "chS": "又白又硬的甲壳。留着太阳的温度。"
+      }
+    },
+    {
+      "id": 28144,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 22,
+      "icon_color": 4,
+      "name": {
+        "eng": "Zeru Gleam",
+        "fre": "Zeru : lueur",
+        "spa": "Brillo de Zeru",
+        "ger": "Zeru-Schein",
+        "ita": "Zeru: bagliore",
+        "chT": "輝界龍的光液",
+        "chS": "辉界龙的光液"
+      },
+      "description": {
+        "eng": "Light that flows like water. Do not\nlook into the jar.",
+        "fre": "Une lumière qui coule comme l'eau.\nNe regardez pas dans le bocal.",
+        "spa": "Luz que fluye como el agua. No mires\ndentro del frasco.",
+        "ger": "Licht, das wie Wasser fließt. Nicht\nin das Glas schauen.",
+        "ita": "Luce che scorre come acqua. Non\nguardare nel vasetto.",
+        "chT": "像水一樣流動的光。請別往瓶子裡看。",
+        "chS": "像水一样流动的光。请别往瓶子里看。"
+      }
+    },
+    {
+      "id": 28145,
+      "rarity": 6,
+      "max_carry": 99,
+      "sell_price": 5000,
+      "icon_type": 28,
+      "icon_color": 4,
+      "name": {
+        "eng": "Zeru Plate",
+        "fre": "Zeru : plaque",
+        "spa": "Placa de Zeru",
+        "ger": "Zeru-Platte",
+        "ita": "Zeru: placca",
+        "chT": "輝界龍的逆鱗",
+        "chS": "辉界龙的逆鳞"
+      },
+      "description": {
+        "eng": "A rare plate that glows by itself,\neven in a closed box.",
+        "fre": "Plaque rare qui brille seule, même\ndans une boîte fermée.",
+        "spa": "Una placa rara que brilla sola,\nhasta en una caja cerrada.",
+        "ger": "Eine seltene Platte. Sie leuchtet\nselbst in einer Kiste.",
+        "ita": "Una placca rara che brilla da sola,\nanche in una scatola.",
+        "chT": "稀有的鱗片。關在箱子裡也會發光。",
+        "chS": "稀有的鳞片。关在箱子里也会发光。"
+      }
+    },
+    {
+      "id": 28146,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 13,
+      "icon_color": 0,
+      "name": {
+        "eng": "Zeru Tail",
+        "fre": "Zeru : queue",
+        "spa": "Cola de Zeru",
+        "ger": "Zeru-Schweif",
+        "ita": "Zeru: coda",
+        "chT": "輝界龍的尾巴",
+        "chS": "辉界龙的尾巴"
+      },
+      "description": {
+        "eng": "A tail that cuts the air. It leaves\na line of light.",
+        "fre": "Queue qui fend l'air. Elle laisse un\ntrait de lumière.",
+        "spa": "Una cola que corta el aire. Deja una\nlínea de luz.",
+        "ger": "Ein Schweif, der die Luft\nzerschneidet. Er zieht eine\nLichtspur.",
+        "ita": "Una coda che taglia l'aria. Lascia\nuna linea di luce.",
+        "chT": "能劃開空氣的尾巴。會留下一道光。",
+        "chS": "能划开空气的尾巴。会留下一道光。"
+      }
+    },
+    {
+      "id": 28147,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 10,
+      "icon_color": 0,
+      "name": {
+        "eng": "Zeru Horn",
+        "fre": "Zeru : corne",
+        "spa": "Cuerno de Zeru",
+        "ger": "Zeru-Horn",
+        "ita": "Zeru: corno",
+        "chT": "輝界龍的角",
+        "chS": "辉界龙的角"
+      },
+      "description": {
+        "eng": "He gathers light in this horn before\nhe strikes.",
+        "fre": "Il y rassemble la lumière avant de\nfrapper.",
+        "spa": "En este cuerno junta la luz antes de\natacar.",
+        "ger": "In diesem Horn sammelt er Licht,\nbevor er angreift.",
+        "ita": "In questo corno raccoglie la luce\nprima di colpire.",
+        "chT": "牠攻擊之前，會先把光聚在角上。",
+        "chS": "它攻击之前，会先把光聚在角上。"
+      }
+    },
+    {
+      "id": 28148,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 10,
+      "icon_color": 4,
+      "name": {
+        "eng": "Zeru Talon",
+        "fre": "Zeru : serre",
+        "spa": "Uña de Zeru",
+        "ger": "Zeru-Kralle",
+        "ita": "Zeru: artiglio alare",
+        "chT": "輝界龍的翼爪",
+        "chS": "辉界龙的翼爪"
+      },
+      "description": {
+        "eng": "A talon of the wing. It is as sharp\nas a ray of light.",
+        "fre": "Serre de l'aile. Aussi tranchante\nqu'un rayon de lumière.",
+        "spa": "Una uña del ala. Corta como un rayo\nde luz.",
+        "ger": "Eine Kralle des Flügels. Scharf wie\nein Lichtstrahl.",
+        "ita": "Un artiglio dell'ala. Affilato come\nun raggio di luce.",
+        "chT": "翅膀上的爪子。像光線一樣銳利。",
+        "chS": "翅膀上的爪子。像光线一样锐利。"
+      }
+    },
+    {
+      "id": 28149,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 10,
+      "icon_color": 9,
+      "name": {
+        "eng": "Zeru Claw",
+        "fre": "Zeru : griffe",
+        "spa": "Garra de Zeru",
+        "ger": "Zeru-Klaue",
+        "ita": "Zeru: artiglio",
+        "chT": "輝界龍的爪",
+        "chS": "辉界龙的爪"
+      },
+      "description": {
+        "eng": "A claw of the foot. Ruins all over\nthe tower have its marks.",
+        "fre": "Griffe de la patte. Toute la tour en\nporte les marques.",
+        "spa": "Una garra de la pata. Toda la torre\ntiene sus marcas.",
+        "ger": "Eine Klaue des Fußes. Der ganze Turm\nträgt ihre Spuren.",
+        "ita": "Un artiglio della zampa. Tutta la\ntorre ne porta i segni.",
+        "chT": "腳上的爪子。古塔到處都有它的痕跡。",
+        "chS": "脚上的爪子。古塔到处都有它的痕迹。"
+      }
+    },
+    {
+      "id": 28175,
+      "rarity": 6,
+      "max_carry": 99,
+      "sell_price": 5000,
+      "icon_type": 36,
+      "icon_color": 0,
+      "name": {
+        "eng": "Zerureusu Proof",
+        "fre": "Preuve de Zerureusu",
+        "spa": "Prueba de Zerureusu",
+        "ger": "Zerureusu-Beweis",
+        "ita": "Prova di Zerureusu",
+        "chT": "輝界龍討伐之證",
+        "chS": "辉界龙讨伐之证"
+      },
+      "description": {
+        "eng": "Proof of the hunters who did not\nclose their eyes.",
+        "fre": "Preuve des chasseurs qui n'ont pas\nfermé les yeux.",
+        "spa": "Prueba de los cazadores que no\ncerraron los ojos.",
+        "ger": "Beweis der Jäger, die ihre Augen\nnicht schlossen.",
+        "ita": "Prova dei cacciatori che non hanno\nchiuso gli occhi.",
+        "chT": "從未閉上雙眼的獵人之證。",
+        "chS": "从未闭上双眼的猎人之证。"
+      }
+    },
+    {
+      "id": 50027,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 11,
+      "icon_color": 0,
+      "name": {
+        "eng": "Zeru Soft Scale",
+        "fre": "Zeru : écaille tendre",
+        "spa": "Escama tierna de Zeru",
+        "ger": "Weiche Zeru-Schuppe",
+        "ita": "Zeru: scaglia tenera",
+        "chT": "輝界龍的軟鱗",
+        "chS": "辉界龙的软鳞"
+      },
+      "description": {
+        "eng": "A scale of a young one. It shines a\nlittle under the bed.",
+        "fre": "Écaille d'un jeune. Elle brille un\npeu sous le lit.",
+        "spa": "Una escama de uno joven. Brilla un\npoco debajo de la cama.",
+        "ger": "Die Schuppe eines Jungtiers. Unter\ndem Bett leuchtet sie leicht.",
+        "ita": "Scaglia di un giovane. Brilla un po'\nsotto il letto.",
+        "chT": "年輕輝界龍的鱗。\n在床底下會微微發光。",
+        "chS": "年轻辉界龙的鳞。\n在床底下会微微发光。"
+      }
+    },
+    {
+      "id": 50028,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 12,
+      "icon_color": 0,
+      "name": {
+        "eng": "Zeru Thin Shell",
+        "fre": "Zeru : carapace fine",
+        "spa": "Caparazón fino de Zeru",
+        "ger": "Dünner Zeru-Panzer",
+        "ita": "Zeru: guscio sottile",
+        "chT": "輝界龍的薄殼",
+        "chS": "辉界龙的薄壳"
+      },
+      "description": {
+        "eng": "So thin that you can see a candle\nthrough it.",
+        "fre": "Si fine qu'on voit une bougie au\ntravers.",
+        "spa": "Tan fino que se ve una vela a través\nde él.",
+        "ger": "So dünn, dass man eine Kerze\nhindurch sieht.",
+        "ita": "Così sottile che si vede una candela\nattraverso.",
+        "chT": "薄得能看見另一邊的燭光。",
+        "chS": "薄得能看见另一边的烛光。"
+      }
+    },
+    {
+      "id": 50029,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 22,
+      "icon_color": 4,
+      "name": {
+        "eng": "Zeru Faint Gleam",
+        "fre": "Zeru : faible lueur",
+        "spa": "Brillo tenue de Zeru",
+        "ger": "Schwacher Zeru-Schein",
+        "ita": "Zeru: bagliore lieve",
+        "chT": "輝界龍的微光",
+        "chS": "辉界龙的微光"
+      },
+      "description": {
+        "eng": "A little light in a jar. It is\nenough to read at night.",
+        "fre": "Un peu de lumière en bocal. Assez\npour lire la nuit.",
+        "spa": "Un poco de luz en un frasco. Basta\npara leer de noche.",
+        "ger": "Etwas Licht im Glas. Es reicht, um\nnachts zu lesen.",
+        "ita": "Un po' di luce in un vasetto. Basta\nper leggere di notte.",
+        "chT": "裝在瓶裡的微光。夠晚上看書用了。",
+        "chS": "装在瓶里的微光。够晚上看书用了。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "weapon": 11,
+  "equipments": [
+    {
+      "id": 19686,
+      "rarity": 3,
+      "name": {
+        "default": "Zeru Storms",
+        "fre": "Orages de Zeru",
+        "spa": "Duales de Zeru",
+        "ger": "Zeru-Stürme",
+        "ita": "Tempeste di Zeru",
+        "chT": "輝界雙劍",
+        "chS": "辉界双剑"
+      },
+      "details": {
+        "default": "Two rays that fell on the same night.\nApart, each one looks for the other.",
+        "fre": "Deux rayons tombés la même nuit.\nSéparés, ils se cherchent.",
+        "spa": "Dos rayos que cayeron la misma noche.\nSeparados, se buscan el uno al otro.",
+        "ger": "Zwei Strahlen aus derselben Nacht.\nGetrennt suchen sie einander.",
+        "ita": "Due raggi caduti la stessa notte.\nSeparati, si cercano a vicenda.",
+        "chT": "同一晚落下的兩道光。\n分開時，會互相尋找。",
+        "chS": "同一晚落下的两道光。\n分开时，会互相寻找。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 3,
+      "sound_request": 49,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\zeru_db",
+      "model": "weapon\\zeru\\wh207",
+      "offhand_model": "weapon\\zeru\\wh207_off",
+      "forge_recipe": {
+        "materials": [
+          [50027, 3],
+          [50028, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 0,
+          "element_value": 12,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50029, 4],
+              [50027, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 0,
+          "element_value": 14,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [28146, 2],
+              [50028, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 0,
+          "element_value": 16,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28147, 3],
+              [28149, 2],
+              [28175, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 0,
+          "element_value": 18,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28139, 3],
+              [28148, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 250,
+          "affinity": 0,
+          "element_value": 22,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28140, 4],
+              [28134, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 275,
+          "affinity": 0,
+          "element_value": 24,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28135, 2],
+              [28137, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 300,
+          "affinity": 0,
+          "element_value": 26,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

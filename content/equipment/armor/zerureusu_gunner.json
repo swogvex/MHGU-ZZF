@@ -1,0 +1,668 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\zeru_14865_m",
+    "female": "arc\\frontier\\zeru_14865_f"
+  },
+  "equipments": [
+    {
+      "id": 14865,
+      "part": 0,
+      "sort_id": 14865,
+      "symbol_color": 4,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Altera Gun Cap",
+        "fre": "Calot Altera tir",
+        "spa": "Gorro Altera Tiro",
+        "ger": "Altera-S-Kappe",
+        "ita": "Cappello Altera tiro",
+        "chT": "輝界射帽",
+        "chS": "辉界射帽"
+      },
+      "details": {
+        "default": "It shades your eyes from the sun.\nYour own light is another matter.",
+        "fre": "Il protège les yeux du soleil.\nPas de votre propre lumière.",
+        "spa": "Te protege los ojos del sol.\nDe tu propia luz ya no tanto.",
+        "ger": "Sie schützt die Augen vor der Sonne.\nVor deinem eigenen Licht nicht.",
+        "ita": "Protegge gli occhi dal sole.\nDalla tua stessa luce, molto meno.",
+        "chT": "能替眼睛擋住太陽。\n至於你自己的光，就沒辦法了。",
+        "chS": "能替眼睛挡住太阳。\n至于你自己的光，就没办法了。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [0, -3, 2, 0, -3],
+      "slots": 1,
+      "skills": [
+        [70, 2],
+        [67, 2],
+        [45, 2]
+      ],
+      "model": {
+        "male": "armor\\head\\m_14865",
+        "female": "armor\\head\\f_14865"
+      },
+      "chain": {
+        "female": "armor\\head\\f_14865"
+      },
+      "forge_recipe": {
+        "materials": [
+          [28144, 3],
+          [28148, 2],
+          [329, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 28,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 32,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 36,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 40,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 46,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 48,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 50,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28134, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28135, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28138, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 14865,
+      "part": 1,
+      "sort_id": 14865,
+      "symbol_color": 4,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Altera Gun Vest",
+        "fre": "Tunique Altera tir",
+        "spa": "Chaleco Altera Tiro",
+        "ger": "Altera-S-Weste",
+        "ita": "Pettorina Altera tiro",
+        "chT": "輝界射輕甲",
+        "chS": "辉界射轻甲"
+      },
+      "details": {
+        "default": "Thin and light, so that the recoil\npasses through like a ray.",
+        "fre": "Fine et légère : le recul la traverse\ncomme un rayon.",
+        "spa": "Fino y ligero: el retroceso lo\natraviesa como un rayo de luz.",
+        "ger": "Dünn und leicht: Der Rückstoß geht\nhindurch wie ein Strahl.",
+        "ita": "Sottile e leggera: il rinculo la\nattraversa come un raggio.",
+        "chT": "又薄又輕。\n後座力會像光一樣穿過去。",
+        "chS": "又薄又轻。\n后座力会像光一样穿过去。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [0, -3, 2, 0, -3],
+      "slots": 1,
+      "skills": [
+        [70, 2],
+        [67, 2],
+        [45, 2]
+      ],
+      "model": {
+        "male": "armor\\body\\m_14865",
+        "female": "armor\\body\\f_14865"
+      },
+      "forge_recipe": {
+        "materials": [
+          [28146, 3],
+          [28149, 2],
+          [28175, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 28,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 32,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 36,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 40,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 46,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 48,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 50,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28134, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28135, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28138, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 14865,
+      "part": 2,
+      "sort_id": 14865,
+      "symbol_color": 4,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Altera Gun Guard",
+        "fre": "Gardes Altera tir",
+        "spa": "Guardabr. Altera Tiro",
+        "ger": "Altera-S-Armschutz",
+        "ita": "Protezioni Altera tiro",
+        "chT": "輝界射手甲",
+        "chS": "辉界射手甲"
+      },
+      "details": {
+        "default": "Load in the dark without a lamp.\nYour fingers are the lamp.",
+        "fre": "Rechargez dans le noir sans lampe.\nVos doigts servent de lampe.",
+        "spa": "Recarga a oscuras y sin lámpara.\nTus dedos son la lámpara.",
+        "ger": "Lade im Dunkeln ohne Lampe nach.\nDeine Finger sind die Lampe.",
+        "ita": "Ricarica al buio senza lampada.\nLe tue dita sono la lampada.",
+        "chT": "在黑暗中也能裝填。\n你的手指就是燈。",
+        "chS": "在黑暗中也能装填。\n你的手指就是灯。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [0, -3, 2, 0, -3],
+      "slots": 1,
+      "skills": [
+        [70, 2],
+        [67, 2],
+        [45, 2]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_14865",
+        "female": "armor\\arm\\f_14865"
+      },
+      "forge_recipe": {
+        "materials": [
+          [28147, 3],
+          [28142, 2],
+          [329, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 28,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 32,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 36,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 40,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 46,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 48,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 50,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28134, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28135, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28138, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 14865,
+      "part": 3,
+      "sort_id": 14865,
+      "symbol_color": 4,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Altera Gun Coat",
+        "fre": "Taille Altera tir",
+        "spa": "Cota Altera Tiro",
+        "ger": "Altera-S-Waffenrock",
+        "ita": "Fiancale Altera tiro",
+        "chT": "輝界射護腰",
+        "chS": "辉界射护腰"
+      },
+      "details": {
+        "default": "Made for long waits on high towers.\nThe wind goes around it.",
+        "fre": "Faite pour attendre en haut des tours.\nLe vent la contourne.",
+        "spa": "Hecha para esperar en torres altas.\nEl viento la rodea y sigue.",
+        "ger": "Für langes Warten auf hohen Türmen.\nDer Wind macht einen Bogen darum.",
+        "ita": "Fatto per attendere su torri alte.\nIl vento gli gira intorno.",
+        "chT": "為了在高塔上等待而做。\n風會繞過它。",
+        "chS": "为了在高塔上等待而做。\n风会绕过它。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [0, -3, 2, 0, -3],
+      "slots": 1,
+      "skills": [
+        [70, 2],
+        [67, 2],
+        [45, 2]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_14865",
+        "female": "armor\\wst\\f_14865"
+      },
+      "forge_recipe": {
+        "materials": [
+          [28148, 3],
+          [28143, 2],
+          [28145, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 28,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 32,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 36,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 40,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 46,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 48,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 50,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28134, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28135, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28138, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 14865,
+      "part": 4,
+      "sort_id": 14865,
+      "symbol_color": 4,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Altera Gun Leggings",
+        "fre": "Cuissard Altera tir",
+        "spa": "Calzas Altera Tiro",
+        "ger": "Altera-S-Gamaschen",
+        "ita": "Gambali Altera tiro",
+        "chT": "輝界射脛甲",
+        "chS": "辉界射胫甲"
+      },
+      "details": {
+        "default": "So light that the floor forgets you.\nMonsters do not, sadly.",
+        "fre": "Si légères que le sol vous oublie.\nPas les monstres, hélas.",
+        "spa": "Tan ligeras que el suelo te olvida.\nLos monstruos, por desgracia, no.",
+        "ger": "So leicht, dass der Boden dich\nvergisst. Monster leider nicht.",
+        "ita": "Così leggeri che il suolo ti scorda.\nI mostri, purtroppo, no.",
+        "chT": "輕得連地板都會忘記你。\n可惜魔物不會。",
+        "chS": "轻得连地板都会忘记你。\n可惜魔物不会。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [0, -3, 2, 0, -3],
+      "slots": 1,
+      "skills": [
+        [70, 2],
+        [67, 2],
+        [45, 2]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_14865",
+        "female": "armor\\leg\\f_14865"
+      },
+      "forge_recipe": {
+        "materials": [
+          [28149, 3],
+          [28144, 2],
+          [329, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 28,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 32,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 36,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 40,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 46,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 48,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 50,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28134, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28135, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28138, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

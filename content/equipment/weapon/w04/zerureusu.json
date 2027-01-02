@@ -1,0 +1,169 @@
+{
+  "weapon": 4,
+  "equipments": [
+    {
+      "id": 12092,
+      "rarity": 3,
+      "name": {
+        "default": "Zeru Scream",
+        "fre": "Cri de Zeru",
+        "spa": "Ballesta pes. de Zeru",
+        "ger": "Zeru-Schrei",
+        "ita": "Grido di Zeru",
+        "chT": "輝界重弩",
+        "chS": "辉界重弩"
+      },
+      "details": {
+        "default": "The light arrives first and the\nscream arrives when it is over.",
+        "fre": "La lumière arrive d'abord, et le cri\nquand tout est fini.",
+        "spa": "Primero llega la luz. El grito llega\ncuando ya ha terminado todo.",
+        "ger": "Erst kommt das Licht. Der Schrei\nkommt, wenn alles vorbei ist.",
+        "ita": "Prima arriva la luce. Il grido arriva\nquando è già tutto finito.",
+        "chT": "光先到。\n叫聲傳來時，一切都結束了。",
+        "chS": "光先到。\n叫声传来时，一切都结束了。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 26,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\zeru_hbg",
+      "model": "weapon\\zeru\\wh223",
+      "forge_recipe": {
+        "materials": [
+          [50029, 3],
+          [50027, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 140,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [18, 6, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [4, 4, 4, 3, 3, 3, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50028, 4],
+              [50029, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 155,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [18, 6, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [5, 5, 5, 4, 4, 4, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [28143, 2],
+              [50027, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [18, 6, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [6, 6, 6, 4, 4, 4, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28144, 3],
+              [28147, 2],
+              [28145, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 220,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [18, 6, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [6, 7, 6, 5, 5, 5, 0, 0, 0, 2, 0, 0, 2, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28138, 3],
+              [28146, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 280,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [18, 6, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [7, 8, 7, 5, 5, 5, 0, 0, 0, 2, 0, 0, 2, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28139, 4],
+              [28141, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 315,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [18, 6, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [8, 9, 8, 6, 6, 6, 0, 0, 0, 2, 0, 0, 2, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28134, 2],
+              [28136, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 340,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [18, 6, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [8, 9, 8, 6, 6, 6, 0, 0, 0, 2, 0, 0, 2, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

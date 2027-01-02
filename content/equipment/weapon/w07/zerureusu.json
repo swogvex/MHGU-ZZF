@@ -1,0 +1,143 @@
+{
+  "weapon": 7,
+  "equipments": [
+    {
+      "id": 19688,
+      "rarity": 3,
+      "name": {
+        "default": "Zeru Flow",
+        "fre": "Flux de Zeru",
+        "spa": "Katana de Zeru",
+        "ger": "Zeru-Strom",
+        "ita": "Flusso di Zeru",
+        "chT": "輝界太刀",
+        "chS": "辉界太刀"
+      },
+      "details": {
+        "default": "Light runs along its edge like water.\nThe sheath is there to let you sleep.",
+        "fre": "La lumière y coule comme l'eau.\nLe fourreau permet de dormir.",
+        "spa": "La luz corre por el filo como agua.\nLa vaina está para dejarte dormir.",
+        "ger": "Licht fließt wie Wasser die Schneide\nentlang. Die Scheide lässt dich ruhen.",
+        "ita": "La luce scorre sul filo come acqua.\nIl fodero serve a lasciarti dormire.",
+        "chT": "光像水一樣流過刀刃。\n有了刀鞘，晚上才睡得著。",
+        "chS": "光像水一样流过刀刃。\n有了刀鞘，晚上才睡得着。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 3,
+      "sound_request": 47,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\zeru_ls",
+      "model": "weapon\\zeru\\wh211",
+      "offhand_model": "weapon\\zeru\\wh211_off",
+      "forge_recipe": {
+        "materials": [
+          [50028, 3],
+          [50029, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 0,
+          "element_value": 19,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50027, 4],
+              [50028, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 0,
+          "element_value": 22,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [28143, 2],
+              [50029, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 0,
+          "element_value": 26,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28144, 3],
+              [28147, 2],
+              [28175, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 0,
+          "element_value": 29,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28135, 3],
+              [28146, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 0,
+          "element_value": 36,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28138, 4],
+              [28140, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 285,
+          "affinity": 0,
+          "element_value": 39,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28141, 2],
+              [28137, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 0,
+          "element_value": 42,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

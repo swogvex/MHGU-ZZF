@@ -1,0 +1,139 @@
+{
+  "weapon": 18,
+  "archive": "arc\\frontier\\zer_accel",
+  "equipments": [
+    {
+      "id": 50420,
+      "rarity": 3,
+      "name": {
+        "default": "Skylight Halberd",
+        "fre": "Hallebarde céleste",
+        "spa": "Alabarda Celestial",
+        "ger": "Himmelslicht",
+        "ita": "Alabarda celeste",
+        "chT": "輝界加速斧",
+        "chS": "辉界加速斧"
+      },
+      "details": {
+        "default": "Two points of light, one above the\nother. The sky keeps its distance.",
+        "fre": "Deux pointes de lumière superposées.\nLe ciel garde ses distances.",
+        "spa": "Dos puntas de luz, una sobre otra.\nEl cielo guarda las distancias.",
+        "ger": "Zwei Spitzen aus Licht übereinander.\nDer Himmel hält lieber Abstand.",
+        "ita": "Due punte di luce, una sull'altra.\nIl cielo si tiene a distanza.",
+        "chT": "兩道光刃重疊在一起。\n天空也要退避三分。",
+        "chS": "两道光刃重叠在一起。\n天空也要退避三分。"
+      },
+      "price": 3000,
+      "element": 3,
+      "model": "weapon\\zeru\\accel",
+      "forge_recipe": {
+        "materials": [
+          [50028, 4],
+          [50027, 3],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 10,
+          "element_value": 15,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50029, 4],
+              [50028, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 10,
+          "element_value": 17,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [28143, 3],
+              [50028, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 10,
+          "element_value": 20,
+          "sharpness": [55, 100, 175, 285, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [28143, 3],
+              [28149, 2],
+              [28147, 2],
+              [28145, 1]
+            ]
+          }
+        },
+        {
+          "attack": 205,
+          "affinity": 10,
+          "element_value": 23,
+          "sharpness": [55, 100, 175, 280, 340, 450, 450],
+          "sharpness_level": 7,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28134, 4],
+              [28143, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 15,
+          "element_value": 26,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28135, 5],
+              [28141, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 290,
+          "affinity": 15,
+          "element_value": 29,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28136, 2],
+              [28137, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 320,
+          "affinity": 20,
+          "element_value": 34,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

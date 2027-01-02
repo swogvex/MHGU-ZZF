@@ -1,0 +1,157 @@
+{
+  "weapon": 10,
+  "equipments": [
+    {
+      "id": 12102,
+      "rarity": 3,
+      "name": {
+        "default": "Zeru Archer",
+        "fre": "Archer de Zeru",
+        "spa": "Arco de Zeru",
+        "ger": "Zeru-Schütze",
+        "ita": "Arciere di Zeru",
+        "chT": "輝界弓",
+        "chS": "辉界弓"
+      },
+      "details": {
+        "default": "Its string is a line of light. Arrows\nland before you let them go.",
+        "fre": "Sa corde est un trait de lumière. Les\nflèches arrivent avant le tir.",
+        "spa": "Su cuerda es una línea de luz. Las\nflechas llegan antes de soltarlas.",
+        "ger": "Die Sehne ist ein Strich aus Licht.\nPfeile treffen vor dem Loslassen.",
+        "ita": "La corda è una linea di luce. Le\nfrecce arrivano prima del tiro.",
+        "chT": "弓弦是一條光線。\n還沒放手，箭就已經到了。",
+        "chS": "弓弦是一条光线。\n还没放手，箭就已经到了。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 3,
+      "sound_request": 30,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\zeru_bow",
+      "model": "weapon\\zeru\\wh225",
+      "offhand_model": "weapon\\zeru\\wh225_off",
+      "forge_recipe": {
+        "materials": [
+          [50028, 3],
+          [50029, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 130,
+          "affinity": 0,
+          "element_value": 13,
+          "charge_levels": 3,
+          "arc_shot": 2,
+          "charge_shots": [7, 7, 13, 3],
+          "coatings": [1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50027, 4],
+              [50028, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 145,
+          "affinity": 0,
+          "element_value": 15,
+          "charge_levels": 3,
+          "arc_shot": 2,
+          "charge_shots": [7, 7, 13, 3],
+          "coatings": [1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [28146, 2],
+              [50029, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 185,
+          "affinity": 0,
+          "element_value": 17,
+          "charge_levels": 3,
+          "arc_shot": 2,
+          "charge_shots": [7, 7, 13, 3],
+          "coatings": [1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28147, 3],
+              [28149, 2],
+              [28145, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 205,
+          "affinity": 0,
+          "element_value": 20,
+          "charge_levels": 3,
+          "arc_shot": 2,
+          "charge_shots": [7, 7, 13, 3],
+          "coatings": [1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28140, 3],
+              [28148, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 265,
+          "affinity": 0,
+          "element_value": 24,
+          "charge_levels": 3,
+          "arc_shot": 2,
+          "charge_shots": [7, 7, 13, 3],
+          "coatings": [1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28141, 4],
+              [28135, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 295,
+          "affinity": 0,
+          "element_value": 26,
+          "charge_levels": 4,
+          "arc_shot": 2,
+          "charge_shots": [7, 7, 13, 3],
+          "coatings": [1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28138, 2],
+              [28136, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 320,
+          "affinity": 0,
+          "element_value": 28,
+          "charge_levels": 4,
+          "arc_shot": 2,
+          "charge_shots": [7, 7, 13, 3],
+          "coatings": [1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1],
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

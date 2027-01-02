@@ -1,0 +1,141 @@
+{
+  "weapon": 17,
+  "equipments": [
+    {
+      "id": 21602,
+      "rarity": 3,
+      "name": {
+        "default": "Zeru Wings",
+        "fre": "Ailes de Zeru",
+        "spa": "Tonfa de Zeru",
+        "ger": "Zeru-Schwingen",
+        "ita": "Ali di Zeru",
+        "chT": "輝界穿龍棍",
+        "chS": "辉界穿龙棍"
+      },
+      "details": {
+        "default": "Put them on and your arms feel light.\nYour feet soon follow.",
+        "fre": "Avec elles, les bras sont légers. Les\npieds suivent bientôt.",
+        "spa": "Te las pones y los brazos no pesan.\nPronto tampoco pesan los pies.",
+        "ger": "Damit werden die Arme leicht. Die\nFüße folgen bald.",
+        "ita": "Le indossi e le braccia non pesano.\nPresto nemmeno i piedi.",
+        "chT": "戴上後，手臂變得很輕。\n雙腳很快也會離地。",
+        "chS": "戴上后，手臂变得很轻。\n双脚很快也会离地。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 3,
+      "archive": "arc\\frontier\\zeru_tonfa",
+      "model": "weapon\\zeru\\wi006",
+      "offhand_model": "weapon\\zeru\\wi006_off",
+      "forge_recipe": {
+        "materials": [
+          [50029, 3],
+          [50027, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 130,
+          "affinity": 0,
+          "element_value": 11,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50028, 4],
+              [50029, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 145,
+          "affinity": 0,
+          "element_value": 13,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [28147, 2],
+              [50027, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 0,
+          "element_value": 15,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28148, 3],
+              [28142, 2],
+              [28175, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 0,
+          "element_value": 17,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28141, 3],
+              [28149, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 260,
+          "affinity": 0,
+          "element_value": 20,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28134, 4],
+              [28138, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 290,
+          "affinity": 0,
+          "element_value": 22,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28139, 2],
+              [28137, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 315,
+          "affinity": 0,
+          "element_value": 24,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

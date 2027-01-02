@@ -52,6 +52,7 @@ CONVERTER_FILES = (
     "axes/elz_accel.glb",
     "axes/gao_accel.glb",
     "axes/yam_accel.glb",
+    "axes/zer_accel.glb",
 )
 LICENCES = ("LICENSE", "THIRD_PARTY_NOTICES.md")
 FILES = "zzf-files"  # everything of the zip that the player does not open
@@ -107,6 +108,7 @@ ICONS = {
     "keoaruboru.png": "romfs/nativeNX/GUI/frontier/species/em160_00.tex",
     "disufiroa.png": "romfs/nativeNX/GUI/frontier/species/em107_00.tex",
     "elzelion.png": "romfs/nativeNX/GUI/frontier/species/em166_00.tex",
+    "zerureusu.png": "romfs/nativeNX/GUI/frontier/species/em122_00.tex",
     "espinas.png": "romfs/nativeNX/GUI/frontier/species/em180_15.tex",
     "orange_espinas.png": "romfs/nativeNX/GUI/frontier/species/em181_15.tex",
     "white_espinas.png": "romfs/nativeNX/GUI/frontier/species/em190_15.tex",
