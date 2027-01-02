@@ -20,12 +20,12 @@ UPDATE
   If mhgurecomp.ini says "Updates = Off", change it to "Ask" first.
 
 ANDROID
-  The .bat files do not work on a phone. Install ZZF on a PC and copy the finished folder, mods\MHGU-ZZF,
-  into the app's "mods" folder. To update, close the game, delete the old MHGU-ZZF and copy the new one.
-  Steps and example folders: https://github.com/swogvex/MHGU-ZZF/blob/main/INSTALL.md#android
+  You do not need this zip or a PC: install ZZF.apk, from the same release page, and tap its golden button.
+  Steps: https://github.com/swogvex/MHGU-ZZF/blob/main/INSTALL.md#android
 
 REMOVE IT
-  Never just delete the mod folder: follow https://github.com/swogvex/MHGU-ZZF/blob/main/UNINSTALL.md
+  Double-click UNINSTALL-ZZF.bat, next to mhgurecomp.exe. Your ZZF gear stays in your save for another day.
+  Never just delete the mod folder: https://github.com/swogvex/MHGU-ZZF/blob/main/UNINSTALL.md
 
 WHAT IS IN THIS ZIP
   INSTALL-ZZF.bat   installs ZZF

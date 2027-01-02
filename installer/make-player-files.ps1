@@ -1,4 +1,4 @@
-# Makes some of the player files (player-files.sha256) on the player's own PC: ZZF's fifteen Accel Axes, from the player's
+# Makes some of the player files (player-files.sha256) on the player's own PC: ZZF's sixteen Accel Axes, from the player's
 # MHGU, and the Frontier maps, from the player's MHGU and Frontier client. Both games are only read.
 param(
     [string]$RecompDir = '',   # the folder with mhgurecomp.exe; default: the folder of MAKE-PLAYER-FILES.bat, else asked
