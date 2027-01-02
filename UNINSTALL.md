@@ -1,54 +1,32 @@
 <div align="center">
 
-# Uninstall safely
+# Uninstall
 
 **English** · [Español](UNINSTALL.es.md)
 
 </div>
 
+**You do not have to sell or delete anything.** Your ZZF weapons, armour and materials stay in your save and are back if you install ZZF again.
+
+| | How |
+|---|---|
+| **Windows** | Close the game and open **`UNINSTALL-ZZF.bat`**, next to `mhgurecomp.exe` |
+| **Android** | Close the game. In ZZF's app: **Options and help > Remove ZZF** |
+
+- **ZZF 0.7.0 or older?** It has no uninstaller: [update](INSTALL.md) first, then uninstall.
+- **Leave the small `MHGU-ZZF` folder in `mods`.** It holds one file, and with it the game opens a save that has ZZF gear.
+- **Do not sell what the box shows as unavailable:** that is your ZZF gear.
+- On Windows, what was taken out is in `zzf-backups\<date-time>`. Delete it when you like.
+
 > [!CAUTION]
-> The game without ZZF cannot read ZZF gear. Removing the ZZF folder while you wear, store or keep ZZF gear in an equipment set **makes the game crash or the hunter fail to load**.
+> Never delete the ZZF folder by hand: with ZZF gear in the save, **the game crashes or the hunter does not load**. Did it happen? Install ZZF again and the hunter is back.
 
-> [!NOTE]
-> ZZF 0.1.0 adds no gear and changes nothing in your save. To remove it, close the game, delete the `MHGU-DE-ZZF` folder from `mods\` and remove its line from `mods\load_order.txt`. The ways below are for the versions that add gear.
+## Take out every trace
 
-> [!NOTE]
-> **On Android** the ways below are the same, with the `mods` folder and the save folder of your app ([where they are](INSTALL.md#android)).
+To go on without that small folder, or to play [Definitive Edition](https://github.com/Scrimas/MHGU-Definitive-Edition#install) again, you need a save from **before** ZZF:
 
-## Pick one way
+1. Close the game and remove ZZF as above.
+2. Delete `MHGU-ZZF` from `mods` and its line from `mods\load_order.txt`.
+3. Put your old `system` and `system_backup` back in the save folder, and move every `mhgu-sdk-*` file out of it. What you did after that copy is lost.
 
-| Way | When | What you keep |
-|---|---|---|
-| **A · Restore a backup** | You have a backup from before ZZF | Everything up to the backup; progress after it is lost |
-| **B · Clean up first** | You want to keep your progress | What fits in the base game: not ZZF gear, nor anything past its limits (step 4) |
-| **C · Uninstall tool** | From the version that ships it | Same as B, done for you, with a backup first |
-
-### A · Restore a backup
-
-1. Close the game.
-2. Remove the `MHGU-ZZF` folder from `mods\` and its line from `mods\load_order.txt`.
-3. Put your backed-up `system` and `system_backup` back in your save folder, and move every `mhgu-sdk-*` file out of it.
-
-### B · Clean up first
-
-With ZZF **still installed**:
-
-1. Equip a weapon and armour from the base game.
-2. Delete every equipment set that uses ZZF gear, and undo any ZZF look you put on another piece of armour.
-3. Sell all ZZF weapons and armour from the Equipment Box.
-4. Go back within the base game's limits: 99 of each item per slot, 2300 item slots, 2000 pieces of equipment and 40 equipment sets. The game without ZZF does not see what is past them.
-5. Save, close the game, then remove the `MHGU-ZZF` folder and its line in `load_order.txt`.
-
-The files `mhgu-sdk-<slot>.json` in the save folder hold what ZZF adds: keep them if you plan to come back, and always back them up and restore them together with `system`. Recomp's own backups do not include them.
-
-### C · Uninstall tool
-
-ZZF will ship a tool that makes the backup and removes ZZF gear for you. Until then, use A or B.
-
-## Folders the installer left
-
-`INSTALL-ZZF.bat` keeps what it replaced in `zzf-backups\<date-time>`, next to `mhgurecomp.exe`. To go back to what you had before an install, close the game, delete the new `MHGU-ZZF` folder from `mods\` and move what is in that backup folder into `mods\`. Otherwise you can delete it. Delete `UPDATE-ZZF.bat` too.
-
-## Going back to Definitive Edition
-
-ZZF and Definitive Edition never run together. To play Definitive Edition again, uninstall ZZF first (way A or B), then install [Definitive Edition](https://github.com/Scrimas/MHGU-Definitive-Edition#install).
+ZZF 0.1.0 added no gear: just delete its `MHGU-DE-ZZF` folder.

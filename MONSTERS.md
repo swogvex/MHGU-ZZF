@@ -191,7 +191,7 @@ You can break its horns, and cut its tail once it has 30% of its health or less.
 
 <img src="assets/monsters/inagami.png" width="96" align="right" alt="">
 
-An elder dragon as old as its forest, which makes the bamboo grow at its call and puts hunters to sleep. **In ZZF since 0.8.0.**
+An elder dragon as old as its forest, which makes the bamboo grow at its call and puts hunters to sleep. **In ZZF since 0.7.29.**
 
 **Quests**
 
@@ -241,7 +241,7 @@ Breaking its head and legs and cutting its tail give more of them.
 
 <img src="assets/monsters/hyujikiki.png" width="96" align="right" alt="">
 
-A flying wyvern covered in needles, which it sheds, throws and drives into the ground, and which raises tornadoes. **In ZZF since 0.8.0.**
+A flying wyvern covered in needles, which it sheds, throws and drives into the ground, and which raises tornadoes. **In ZZF since 0.7.29.**
 
 **Quests**
 
@@ -289,7 +289,7 @@ You can break its back, jaw and claws, and cut its tail.
 
 <img src="assets/monsters/toa_tesukatora.png" width="96" align="right" alt="">
 
-An ancient elder dragon of the polar sea, whose breath brings the blizzard and raises pillars of ice. **In ZZF since 0.8.0.**
+An ancient elder dragon of the polar sea, whose breath brings the blizzard and raises pillars of ice. **In ZZF since 0.7.29.**
 
 **Quests**
 
@@ -331,7 +331,7 @@ You can break its horns and wings, and cut its tail.
 
 <img src="assets/monsters/keoaruboru.png" width="96" align="right" alt="">
 
-A colossal elder dragon with a burning mountain on its back, which marches on the wall of the Interceptor Base. **In ZZF since 0.8.0.**
+A colossal elder dragon with a burning mountain on its back, which marches on the wall of the Interceptor Base. **In ZZF since 0.7.29.**
 
 **Quests**
 
@@ -374,7 +374,7 @@ You can break its horns, claws and back, and cut its tail.
 
 <img src="assets/monsters/espinas.png" width="96" align="right" alt="">
 
-A green flying wyvern full of thorns that sleeps through almost anything. Hit it enough and it wakes up, with fire, poison and paralysis. **In ZZF since 0.8.0.**
+A green flying wyvern full of thorns that sleeps through almost anything. Hit it enough and it wakes up, with fire, poison and paralysis. **In ZZF since 0.7.29.**
 
 **Quests**
 
@@ -428,7 +428,7 @@ You can break its head, wings, back and body, and cut its tail.
 
 <img src="assets/monsters/orange_espinas.png" width="96" align="right" alt="">
 
-A cousin of the green one: faster, hotter and with an acid that eats your defence. **In ZZF since 0.8.0.**
+A cousin of the green one: faster, hotter and with an acid that eats your defence. **In ZZF since 0.7.29.**
 
 **Quests**
 
@@ -480,7 +480,7 @@ You can break its head, wings, back and body, and cut its tail.
 
 <img src="assets/monsters/white_espinas.png" width="96" align="right" alt="">
 
-The rarest of the three, white and purple, which sleeps on the highest peak and wakes up in flames. **In ZZF since 0.8.0.**
+The rarest of the three, white and purple, which sleeps on the highest peak and wakes up in flames. **In ZZF since 0.7.29.**
 
 **Quests**
 
@@ -531,7 +531,7 @@ You can break its head, wings, back and body, and cut its tail.
 
 <img src="assets/monsters/elzelion.png" width="96" align="right" alt="">
 
-A white elder dragon that burns on one side and freezes on the other. **In ZZF since 0.8.0.**
+A white elder dragon that burns on one side and freezes on the other. **In ZZF since 0.7.29.**
 
 **Quests**
 
@@ -574,7 +574,7 @@ You can break its head, its horns and both front claws, and cut its tail.
 
 <img src="assets/monsters/disufiroa.png" width="96" align="right" alt="">
 
-The dragon of frozen flame. When it wakes up in earnest, the moon turns red. **In ZZF since 0.8.0.**
+The dragon of frozen flame. When it wakes up in earnest, the moon turns red. **In ZZF since 0.7.29.**
 
 **Quests**
 
@@ -618,7 +618,7 @@ You can break its head and wings, and cut its tail.
 
 <img src="assets/monsters/shen_gaoren.png" width="96" align="right" alt="">
 
-A colossal crab that carries the skull of an elder dragon and walks over the walls on its way to the Fort. **In ZZF since 0.8.0.**
+A colossal crab that carries the skull of an elder dragon and walks over the walls on its way to the Fort. **In ZZF since 0.7.29.**
 
 **Quests**
 
@@ -662,7 +662,7 @@ It cannot be captured. Frontier has no G Rank of it, and ZZF adds none.
 
 <img src="assets/monsters/yama_tsukami.png" width="96" align="right" alt="">
 
-An elder dragon that floats like a hill covered in moss and swallows whatever it finds. **In ZZF since 0.8.0.**
+An elder dragon that floats like a hill covered in moss and swallows whatever it finds. **In ZZF since 0.7.29.**
 
 **Quests**
 
@@ -703,3 +703,53 @@ It cannot be captured. Frontier has no G Rank of it, and ZZF adds none.
 |---|---|---|
 | Yama (Blademaster) | High | Divine protection, luck with the rewards and finding the monster |
 | Yama Gun (Gunner) | High | Divine protection, more Normal shots and faster reloading |
+
+## Zerureusu
+
+<img src="assets/monsters/zerureusu.png" width="96" align="right" alt="">
+
+A pale wyvern that gathers light in its wings and throws it in rays and bursts. **In ZZF since 0.7.29.**
+
+**Quests**
+
+| Quest | Where | Goal | Opens |
+|---|---|---|---|
+| **Wings of Light** | Hunters Hub 3★ | Slay a Zerureusu | With the 3★ Hub quests |
+| **Urgent: Zerureusu** | Hunters Hub 7★ | Slay a Zerureusu | At HR 7 |
+| **Lancer of the Sky** | Hunters' Pub G★4 | Slay a Zerureusu | At HR 12, with the G★4 quests |
+
+It cannot be captured.
+
+**When its wings light up,** do not stay in front of it: rays and balls of light come next. Its tail can be cut. Use Dragon; Fire and Thunder do nothing to it, and traps do not hold it.
+
+**Where it lives:** on the top of Frontier's Ancient Tower, in one area.
+
+**Materials**
+
+| Low Rank | High Rank | G Rank |
+|---|---|---|
+| Zeru Soft Scale, Thin Shell and Faint Gleam | Zeru Scale, Shell, Gleam, Plate, Tail, Horn, Talon and Claw, and Zerureusu Proof | Zeru Shard, Cortex, Marrow, Sapphire, Lash, Blunt Horn, Light Wing and Shineclaw |
+
+**Gear:** Frontier's own, twelve weapon classes, all with a moving light as there. Frontier gives them Light, an element MHGU does not have: here it is Thunder. Each weapon goes from Low Rank to the end of G Rank.
+
+| Weapon | Type |
+|---|---|
+| Zeru Render | Great Sword |
+| Zeru Flow | Long Sword |
+| Zeru Cutter | Sword and Shield |
+| Zeru Storms | Dual Blades |
+| Zeru Basher | Hammer |
+| Zeru Note | Hunting Horn |
+| Zeru Drill | Lance |
+| Zeru Bomber | Gunlance |
+| Zeru Wings | Tonfa |
+| Zeru Murmur | Light Bowgun |
+| Zeru Scream | Heavy Bowgun |
+| Zeru Archer | Bow |
+
+**Skylight Halberd** is its Accel Axe, two points of cut crystal held in a silver frame, with Thunder. It is ZZF's own design: Frontier has no Accel Axe.
+
+| Armour set, for both bodies | Rank | Made for |
+|---|---|---|
+| Altera (Blademaster) | High | More affinity, better sharpness and attacks that do not bounce |
+| Altera Gun (Gunner) | High | More affinity, more shots per load and faster reloading |

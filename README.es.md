@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/branding/logo.png" width="560" alt="Monster Hunter Generations Ultimate ZZF Hunting Legacy"></p>
 <p align="center"><b>Monster Hunter Frontier, dentro de Generations Ultimate</b></p>
-<p align="center"><img src="https://img.shields.io/badge/status-pre--alpha-orange" alt="Estado: pre-alfa"> <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue" alt="Licencia: GPL-3.0-or-later"></a> <img src="https://img.shields.io/badge/MHGU-1.4.0-c0392b" alt="MHGU 1.4.0"> <img src="https://img.shields.io/badge/runs%20on-MHGU%20PC%20Recomp-555" alt="Funciona en MHGU PC Recomp"> <a href="https://github.com/swogvex/MHGU-ZZF/actions/workflows/ci.yml?query=branch%3Amain"><img src="https://github.com/swogvex/MHGU-ZZF/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"></a> <a href="https://discord.gg/Gqjgq5bZWg"><img src="https://img.shields.io/badge/Discord-entrar-5865F2" alt="Entra en el servidor de Discord"></a></p>
+<p align="center"><a href="https://github.com/swogvex/MHGU-ZZF/releases/latest"><img src="https://img.shields.io/github/v/release/swogvex/MHGU-ZZF?label=versi%C3%B3n&color=c0392b" alt="Última versión"></a> <a href="https://github.com/swogvex/MHGU-ZZF/releases"><img src="https://img.shields.io/github/downloads/swogvex/MHGU-ZZF/total?label=descargas&color=c0392b" alt="Descargas"></a> <img src="https://img.shields.io/badge/MHGU-Switch%20v1.4-c0392b" alt="MHGU 1.4.0"> <a href="#instalar"><img src="https://img.shields.io/badge/funciona%20en-PC%20%7C%20Android-c0392b" alt="Funciona en PC y Android"></a> <a href="https://github.com/morerokk/MHGURecomp"><img src="https://img.shields.io/badge/Recomp-morerokk-c0392b" alt="MHGU Recomp, morerokk"></a> <a href="https://github.com/khorne-hub/gu-native"><img src="https://img.shields.io/badge/Recomp-khorne-c0392b" alt="GU Native, khorne"></a> <br><img src="https://img.shields.io/badge/estado-prealfa-d35400" alt="Estado: prealfa"> <a href="https://github.com/swogvex/MHGU-ZZF/actions/workflows/ci.yml?query=branch%3Amain"><img src="https://img.shields.io/github/actions/workflow/status/swogvex/MHGU-ZZF/ci.yml?branch=main&label=CI" alt="Comprobaciones automáticas"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/licencia-GPL--3.0-2c3e50" alt="Licencia: GPL-3.0-or-later"></a> <a href="https://discord.gg/Gqjgq5bZWg"><img src="https://img.shields.io/badge/Discord-entrar-5865F2" alt="Entra en el servidor de Discord"></a></p>
 <p align="center"><a href="README.md">English</a> · <b>Español</b></p>
 <p align="center"><a href="#cómo-funciona">Cómo funciona</a> · <a href="#monstruos">Monstruos</a> · <a href="#nuevas-formas-de-cazar">Armas y estilos</a> · <a href="#instalar">Instalar</a> · <a href="#hoja-de-ruta">Hoja de ruta</a> · <a href="#colaborar">Colaborar</a></p>
 
@@ -27,7 +27,7 @@ La 0.1.0 fue un primer paso dentro de otro mod. Ahora ZZF es un mod propio:
 |---|---|---|
 | **Necesita** | Definitive Edition y el Magnet Spike + Tonfa de 403JT | Ninguno de los dos: ZZF funciona sin ellos, nunca a su lado |
 | **Construido sobre** | Definitive Edition | [mhgu-mods](https://github.com/super-wzk/mhgu-mods), con cambios propios de ZZF |
-| **Añade** | Nada todavía, solo una línea en `log.txt` | Quince monstruos, catorce mapas, tres tipos de arma, seis estilos, equipo y misiones |
+| **Añade** | Nada todavía, solo una línea en `log.txt` | Dieciséis monstruos, catorce mapas, tres tipos de arma, seis estilos, equipo y misiones |
 | **Se instala** | A mano, tercero en el orden de carga | Con `INSTALL-ZZF.bat`, todo en una carpeta |
 | **Se actualiza** | A mano | Con `UPDATE-ZZF.bat` |
 
@@ -52,6 +52,7 @@ Para pasar de la 0.1.0: [Si vienes de Definitive Edition](INSTALL.es.md#si-viene
 <a href="MONSTERS.es.md#disufiroa"><img src="assets/readme/cards/disufiroa.png" width="94" height="110" alt="Disufiroa"></a>
 <a href="MONSTERS.es.md#shen-gaoren"><img src="assets/readme/cards/shen_gaoren.png" width="94" height="110" alt="Shen Gaoren"></a>
 <a href="MONSTERS.es.md#yama-tsukami"><img src="assets/readme/cards/yama_tsukami.png" width="94" height="110" alt="Yama Tsukami"></a>
+<a href="MONSTERS.es.md#zerureusu"><img src="assets/readme/cards/zerureusu.png" width="94" height="110" alt="Zerureusu"></a>
 </p>
 
 Cada monstruo llega completo, con sus misiones, materiales, equipo y Notas de cazador. Los detalles están en **[MONSTERS.es.md](MONSTERS.es.md)**.
@@ -60,7 +61,7 @@ Frontier se abre junto al juego base y crece con él:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/way-up-dark.es.svg">
-  <img src="assets/readme/way-up-light.es.svg" width="100%" alt="El camino. Frontier se abre junto al juego base: Frontier Bajo desde Campamento 3 estrellas, doce monstruos; Frontier Alto con el rango alto, trece monstruos en Campamento 7 estrellas; Frontier G con el rango G, trece de G1 a G4; Supremacía y Zenith tras G4, previsto">
+  <img src="assets/readme/way-up-light.es.svg" width="100%" alt="El camino. Frontier se abre junto al juego base: Frontier Bajo desde Campamento 3 estrellas, trece monstruos; Frontier Alto con el rango alto, catorce monstruos en Campamento 7 estrellas; Frontier G con el rango G, catorce de G1 a G4; Supremacía y Zenith tras G4, previsto">
 </picture>
 
 ## Nuevas formas de cazar
@@ -75,14 +76,14 @@ Frontier se abre junto al juego base y crece con él:
 ## Instalar
 
 1. Instala **MHGU Recomp** con tu propia copia de MHGU 1.4.0.
-2. Consigue los **archivos del jugador** (más abajo).
-3. Extrae el zip de ZZF, abre **`INSTALL-ZZF.bat`** y a jugar.
+2. **En PC:** consigue los **archivos del jugador** (más abajo), extrae el zip de ZZF, abre **`INSTALL-ZZF.bat`** y a jugar.
+3. **En Android:** instala **`ZZF.apk`**, de la [última versión](../../releases/latest), y pulsa el botón dorado. No hace falta PC.
 
 **El DLC gratuito se añade solo:** MHGU Recomp pone en la partida las 125 misiones de evento, los 40 desafíos y los lotes de objetos. No hay que descargar ni añadir nada.
 
 Todos los pasos están en **[INSTALL.es.md](INSTALL.es.md)**, y las versiones probadas en [COMPATIBILITY.es.md](COMPATIBILITY.es.md).
 
-**En Android** los `.bat` no funcionan: la carpeta de ZZF se copia a mano en `mods`, para instalar y para actualizar. Los pasos, con carpetas de ejemplo, están en [INSTALL.es.md](INSTALL.es.md#android).
+**En Android,** la app funciona con MHGU Recomp y con GU Native, el de khorne, que tiene botones en la pantalla: [pasos](INSTALL.es.md#android).
 
 ### Archivos del jugador: dos opciones
 
@@ -96,14 +97,14 @@ Las versiones de ZZF no llevan archivos de Capcom, así que los archivos del jug
 En los dos casos, el juego tiene que ser una copia propia.
 
 > [!WARNING]
-> - **Haz primero una copia de tu partida.** Quita ZZF solo con [UNINSTALL.es.md](UNINSTALL.es.md): borrar la carpeta mientras llevas, guardas o tienes equipo de ZZF en un set de equipo hace que el juego se cierre o que el cazador no cargue.
+> - **Haz primero una copia de tu partida.** Para quitar ZZF usa [su desinstalador](UNINSTALL.es.md), nunca borrando la carpeta: tu equipo de ZZF se queda guardado en la partida para otro día.
 > - **En línea:** todo el grupo necesita las mismas versiones de Recomp y ZZF, y los mismos archivos del jugador.
 
 ## Hoja de ruta
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/roadmap-dark.es.svg">
-  <img src="assets/readme/roadmap-light.es.svg" width="100%" alt="Hoja de ruta. Hecho: de la 0.1 a la 0.4 los cimientos, 0.5.0 Voljang con tres tipos de arma y seis estilos, 0.6.0 primeros mapas, misiones y armas nuevas, 0.7.0 dos monstruos más, dos mapas y cazas de rango bajo. Siguiente: 0.8.0 y siguientes Mezeporta y más monstruos. Previsto: 1.0.0 el viaje completo">
+  <img src="assets/readme/roadmap-light.es.svg" width="100%" alt="Hoja de ruta. Hecho: de la 0.1 a la 0.4 los cimientos, 0.5.0 Voljang con tres tipos de arma y seis estilos, 0.6.0 primeros mapas, misiones y armas nuevas, 0.7.0 dos monstruos más, dos mapas y cazas de rango bajo, 0.7.29 doce monstruos más, diez mapas y la app de Android. Siguiente: 0.8.0 y siguientes Mezeporta y más monstruos. Previsto: 1.0.0 el viaje completo">
 </picture>
 
 Una versión solo sale después de la prueba en el juego a **30 y 60 FPS**, las comprobaciones automáticas y una revisión que intenta romperla. Lo que trajo cada una está en el [CHANGELOG](CHANGELOG.md) (en inglés).

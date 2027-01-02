@@ -61,8 +61,14 @@ PATH. The first build takes about six minutes. CI does not build it:
 python tools/build_sdk.py                     # writes build/sdk/mhgu-sdk.nro, frontier_maps.nro and zzf-maps.exe
 ```
 
-To change the SDK, edit the clone in `build/sdk/mhgu-mods` and run `git add -N . && git diff > ../../../sdk/zzf.patch`
-there before building again: the tool resets the clone.
+To change the SDK, edit the clone in `build/sdk/mhgu-mods` and save both patches from there before building again: the
+tool resets the clone.
+
+```bash
+git add -N .
+git diff -- . ':!plugins/em122-zerureusu' > ../../../sdk/zzf.patch
+git diff -- plugins/em122-zerureusu > ../../../sdk/zerureusu.patch
+```
 
 To try it, run `python tools/build_plugin.py --package`, extract the zip, put your own `player-files` folder next to its
 `INSTALL-ZZF.bat` and run it ([INSTALL.md](INSTALL.md)). The bench install must not have Definitive Edition.

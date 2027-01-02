@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/branding/logo.png" width="560" alt="Monster Hunter Generations Ultimate ZZF Hunting Legacy"></p>
 <p align="center"><b>Monster Hunter Frontier, brought into Generations Ultimate</b></p>
-<p align="center"><img src="https://img.shields.io/badge/status-pre--alpha-orange" alt="Status: pre-alpha"> <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue" alt="License: GPL-3.0-or-later"></a> <img src="https://img.shields.io/badge/MHGU-1.4.0-c0392b" alt="MHGU 1.4.0"> <img src="https://img.shields.io/badge/runs%20on-MHGU%20PC%20Recomp-555" alt="Runs on MHGU PC Recomp"> <a href="https://github.com/swogvex/MHGU-ZZF/actions/workflows/ci.yml?query=branch%3Amain"><img src="https://github.com/swogvex/MHGU-ZZF/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"></a> <a href="https://discord.gg/Gqjgq5bZWg"><img src="https://img.shields.io/badge/Discord-join-5865F2" alt="Join the Discord server"></a></p>
+<p align="center"><a href="https://github.com/swogvex/MHGU-ZZF/releases/latest"><img src="https://img.shields.io/github/v/release/swogvex/MHGU-ZZF?label=version&color=c0392b" alt="Latest version"></a> <a href="https://github.com/swogvex/MHGU-ZZF/releases"><img src="https://img.shields.io/github/downloads/swogvex/MHGU-ZZF/total?label=downloads&color=c0392b" alt="Downloads"></a> <img src="https://img.shields.io/badge/MHGU-Switch%20v1.4-c0392b" alt="MHGU 1.4.0"> <a href="#install"><img src="https://img.shields.io/badge/runs%20on-PC%20%7C%20Android-c0392b" alt="Runs on PC and Android"></a> <a href="https://github.com/morerokk/MHGURecomp"><img src="https://img.shields.io/badge/Recomp-morerokk-c0392b" alt="MHGU Recomp, morerokk"></a> <a href="https://github.com/khorne-hub/gu-native"><img src="https://img.shields.io/badge/Recomp-khorne-c0392b" alt="GU Native, khorne"></a> <br><img src="https://img.shields.io/badge/status-pre--alpha-d35400" alt="Status: pre-alpha"> <a href="https://github.com/swogvex/MHGU-ZZF/actions/workflows/ci.yml?query=branch%3Amain"><img src="https://img.shields.io/github/actions/workflow/status/swogvex/MHGU-ZZF/ci.yml?branch=main&label=CI" alt="Automatic checks"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-2c3e50" alt="License: GPL-3.0-or-later"></a> <a href="https://discord.gg/Gqjgq5bZWg"><img src="https://img.shields.io/badge/Discord-join-5865F2" alt="Join the Discord server"></a></p>
 <p align="center"><b>English</b> · <a href="README.es.md">Español</a></p>
 <p align="center"><a href="#how-it-works">How it works</a> · <a href="#monsters">Monsters</a> · <a href="#new-ways-to-hunt">Weapons and styles</a> · <a href="#install">Install</a> · <a href="#roadmap">Roadmap</a> · <a href="#contributing">Contributing</a></p>
 
@@ -27,7 +27,7 @@ Version 0.1.0 was a first step inside another mod. ZZF is now a mod of its own:
 |---|---|---|
 | **Needs** | Definitive Edition and 403JT's Magnet Spike + Tonfa | Neither: ZZF runs without them, never beside them |
 | **Built on** | Definitive Edition | [mhgu-mods](https://github.com/super-wzk/mhgu-mods), with ZZF's own changes |
-| **Adds** | Nothing yet, only a line in `log.txt` | Fifteen monsters, fourteen maps, three weapon types, six styles, gear and quests |
+| **Adds** | Nothing yet, only a line in `log.txt` | Sixteen monsters, fourteen maps, three weapon types, six styles, gear and quests |
 | **Installed** | By hand, third in the load order | `INSTALL-ZZF.bat`, everything in one folder |
 | **Updated** | By hand | `UPDATE-ZZF.bat` |
 
@@ -52,6 +52,7 @@ Moving from 0.1.0: [Coming from Definitive Edition](INSTALL.md#coming-from-defin
 <a href="MONSTERS.md#disufiroa"><img src="assets/readme/cards/disufiroa.png" width="94" height="110" alt="Disufiroa"></a>
 <a href="MONSTERS.md#shen-gaoren"><img src="assets/readme/cards/shen_gaoren.png" width="94" height="110" alt="Shen Gaoren"></a>
 <a href="MONSTERS.md#yama-tsukami"><img src="assets/readme/cards/yama_tsukami.png" width="94" height="110" alt="Yama Tsukami"></a>
+<a href="MONSTERS.md#zerureusu"><img src="assets/readme/cards/zerureusu.png" width="94" height="110" alt="Zerureusu"></a>
 </p>
 
 Each monster comes complete, with its quests, materials, gear and Hunter's Notes. The details are in **[MONSTERS.md](MONSTERS.md)**.
@@ -60,7 +61,7 @@ Frontier opens beside the base game and grows with it:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/way-up-dark.svg">
-  <img src="assets/readme/way-up-light.svg" width="100%" alt="The way up. Frontier opens beside the base game: Frontier Low from Hub 3-star, twelve monsters; Frontier High with High Rank, thirteen monsters at Hub 7-star; Frontier G with G Rank, thirteen monsters from G1 to G4; Supremacy and Zenith after G4, planned">
+  <img src="assets/readme/way-up-light.svg" width="100%" alt="The way up. Frontier opens beside the base game: Frontier Low from Hub 3-star, thirteen monsters; Frontier High with High Rank, fourteen monsters at Hub 7-star; Frontier G with G Rank, fourteen monsters from G1 to G4; Supremacy and Zenith after G4, planned">
 </picture>
 
 ## New ways to hunt
@@ -75,14 +76,14 @@ Frontier opens beside the base game and grows with it:
 ## Install
 
 1. Install **MHGU Recomp** with your own copy of MHGU 1.4.0.
-2. Get the **player files** (below).
-3. Extract ZZF's zip, open **`INSTALL-ZZF.bat`** and play.
+2. **On PC:** get the **player files** (below), extract ZZF's zip, open **`INSTALL-ZZF.bat`** and play.
+3. **On Android:** install **`ZZF.apk`** from the [latest release](../../releases/latest) and tap the golden button. No PC needed.
 
 **The free DLC comes by itself:** MHGU Recomp puts the 125 event quests, the 40 challenge quests and the item packs in your save. There is nothing to download or add.
 
 Every step is in **[INSTALL.md](INSTALL.md)**, and the tested versions in [COMPATIBILITY.md](COMPATIBILITY.md).
 
-**On Android** the `.bat` files do not work: you copy ZZF's folder into the app's `mods` by hand, to install and to update. The steps, with example folders, are in [INSTALL.md](INSTALL.md#android).
+**On Android,** the app works with MHGU Recomp and with khorne's GU Native, which has buttons on the screen: [steps](INSTALL.md#android).
 
 ### Player files: two ways
 
@@ -96,14 +97,14 @@ ZZF's releases hold no Capcom files, so the player files come separately:
 Either way, the game itself has to be your own copy.
 
 > [!WARNING]
-> - **Back up your save first.** Remove ZZF only with [UNINSTALL.md](UNINSTALL.md): deleting the folder while you wear, store or keep ZZF gear in an equipment set makes the game crash or the hunter fail to load.
+> - **Back up your save first.** To remove ZZF, use [its uninstaller](UNINSTALL.md), never by deleting the folder: your ZZF gear stays in your save for another day.
 > - **Online:** everyone in the group needs the same versions of Recomp and ZZF, and the same player files.
 
 ## Roadmap
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/roadmap-dark.svg">
-  <img src="assets/readme/roadmap-light.svg" width="100%" alt="Roadmap. Done: 0.1 to 0.4 foundations, 0.5.0 Voljang with three weapon types and six styles, 0.6.0 first maps, new quests and weapons, 0.7.0 two new monsters, two maps and Low Rank hunts. Next: 0.8.0 and later Mezeporta and more monsters. Planned: 1.0.0 the full journey">
+  <img src="assets/readme/roadmap-light.svg" width="100%" alt="Roadmap. Done: 0.1 to 0.4 foundations, 0.5.0 Voljang with three weapon types and six styles, 0.6.0 first maps, new quests and weapons, 0.7.0 two new monsters, two maps and Low Rank hunts, 0.7.29 twelve more monsters, ten maps and the Android app. Next: 0.8.0 and later Mezeporta and more monsters. Planned: 1.0.0 the full journey">
 </picture>
 
 A version ships only after the in-game test at **30 and 60 FPS**, the automatic checks and a review that tries to break it. What each one brought is in the [CHANGELOG](CHANGELOG.md).

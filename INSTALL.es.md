@@ -74,8 +74,8 @@ Solo los necesitas una vez: las actualizaciones aprovechan los que ya están ins
 - **Aura de Doragyurosu despierto**, que sin esto se ve como placas negras: necesita `python -m pip install numpy==2.5.5` y va después de `prepare_voljang.py`, sobre el archivo que ese deja en player-files: `python fix_aura.py <carpeta nativeNX de player-files>/arc/enemy/em110_09.arc <el mismo archivo>`.
 - **Modelos de Tonfas y Magnet Spikes:** el [Magnet Spike + Tonfa](https://github.com/403JT/MHGURecomp-Magnet-Spike) v0.5.2 de 403JT. Ejecuta `python fix_weapon_models.py <carpeta de 403JT> <carpeta de player-files>` una vez con `arc\weapon\tf01` y otra con `arc\weapon\w05`.
 - **Misiones:** ese mismo comando crea también las misiones propias de Howling Zinogre, Doragyurosu y Varusaburosu, las cacerías con varios monstruos y la de la arena volcánica.
-- **Los catorce mapas de Frontier, Volja Kaldera, Rayo aullante, Segadora del Trueno Oscuro, Grilletes de Brasa, Abanico del Sueño, Cola Erizada, Glaciar Partido, Cumbre Despierta, Rosen Dorn, Kaktus Dorn, Perle Dorn, Cuernos del Cero, Pira Helada, Bastión de Brasa y Llamada de la Montaña:** extrae el zip de ZZF y haz doble clic en `MAKE-PLAYER-FILES.bat`. Te pide la carpeta de MHGU Recomp y la de Monster Hunter Frontier (la que tiene `dat`, o `Client` dentro), solo las lee y deja los archivos, ya comprobados, en `player-files`. Los mapas necesitan tu propio cliente de Frontier; las quince Accel Axe no: pulsa Intro sin escribir ninguna carpeta para crear solo las hachas. ¿Vas a actualizar con `UPDATE-ZZF.bat`? Copia antes esa carpeta `player-files` junto a `mhgurecomp.exe`.
-- **Inagami, Hyujikiki, Toa Tesukatora y Keoaruboru, los tres Espinas y Disufiroa:** parten de tres paquetes de archivos ya convertidos que no son de ZZF y que ZZF no puede publicar, uno para los cuatro primeros, otro para los Espinas y otro para Disufiroa. Con cada paquete, copia a player-files sus archivos que estén en la lista, ejecuta `python prepare_four.py <carpeta nativeNX del paquete> <carpeta nativeNX de player-files> <carpeta nueva>`, que crea sus misiones, textos y recompensas, y copia la carpeta nueva encima de player-files. El paquete de Disufiroa crea también las misiones de Elzelion y arregla los sonidos de los dos: ten antes `arc/enemy/em166_00.arc` en player-files, y necesita un paso más para el Fin del mundo, cuando `MAKE-PLAYER-FILES.bat` ya ha creado los mapas: `python prepare_disufiroa.py <carpeta nativeNX del paquete> <carpeta nativeNX de player-files> <carpeta nueva>`, que también se copia encima de player-files. Los demás archivos propios de Elzelion no tienen una herramienta así, y los de Shen Gaoren y Yama Tsukami tampoco, salvo sus mapas y sus Accel Axe: su código está en `sdk/zzf.patch`. Sin todo esto, usa la página de archivos.
+- **Los catorce mapas de Frontier, Volja Kaldera, Rayo aullante, Segadora del Trueno Oscuro, Grilletes de Brasa, Abanico del Sueño, Cola Erizada, Glaciar Partido, Cumbre Despierta, Rosen Dorn, Kaktus Dorn, Perle Dorn, Cuernos del Cero, Pira Helada, Bastión de Brasa, Llamada de la Montaña y Alabarda Celestial:** extrae el zip de ZZF y haz doble clic en `MAKE-PLAYER-FILES.bat`. Te pide la carpeta de MHGU Recomp y la de Monster Hunter Frontier (la que tiene `dat`, o `Client` dentro), solo las lee y deja los archivos, ya comprobados, en `player-files`. Los mapas necesitan tu propio cliente de Frontier; las dieciséis Accel Axe no: pulsa Intro sin escribir ninguna carpeta para crear solo las hachas. ¿Vas a actualizar con `UPDATE-ZZF.bat`? Copia antes esa carpeta `player-files` junto a `mhgurecomp.exe`.
+- **Inagami, Hyujikiki, Toa Tesukatora y Keoaruboru, los tres Espinas y Disufiroa:** parten de tres paquetes de archivos ya convertidos que no son de ZZF y que ZZF no puede publicar, uno para los cuatro primeros, otro para los Espinas y otro para Disufiroa. Con cada paquete, copia a player-files sus archivos que estén en la lista, ejecuta `python prepare_four.py <carpeta nativeNX del paquete> <carpeta nativeNX de player-files> <carpeta nueva>`, que crea sus misiones, textos y recompensas, y copia la carpeta nueva encima de player-files. El paquete de Disufiroa crea también las misiones de Elzelion y arregla los sonidos de los dos: ten antes `arc/enemy/em166_00.arc` en player-files, y necesita un paso más para el Fin del mundo, cuando `MAKE-PLAYER-FILES.bat` ya ha creado los mapas: `python prepare_disufiroa.py <carpeta nativeNX del paquete> <carpeta nativeNX de player-files> <carpeta nueva>`, que también se copia encima de player-files. Los demás archivos propios de Elzelion no tienen una herramienta así, y los de Shen Gaoren, Yama Tsukami y Zerureusu tampoco, salvo sus mapas y sus Accel Axe: su código está en `sdk/zzf.patch` y `sdk/zerureusu.patch`. Sin todo esto, usa la página de archivos.
 - **Equipo de los monstruos:** tus propios modelos, convertidos en archivos del juego con el [conversor de modelos](converter/README.md#conversor-de-modelos-de-zzf) de ZZF.
 
 ## 3. ZZF
@@ -110,7 +110,7 @@ Cierra el juego y haz doble clic en `UPDATE-ZZF.bat`, que el instalador deja jun
 Lee antes las notas de la versión: dicen si necesita otro Recomp o archivos del jugador nuevos. Los archivos nuevos van en una carpeta `player-files` junto a `mhgurecomp.exe`; si faltan o son antiguos, el actualizador se detiene, te dice cuáles son y no cambia nada. Si haces tú los archivos del jugador, deja ahí tus copias en cada actualización.
 
 > [!IMPORTANT]
-> - **Desde la 0.7.0 o anterior: necesitas los archivos del jugador nuevos** (ocho mapas más, nueve monstruos, sus misiones y su equipo, y algunos archivos cambiados). Pon primero la carpeta `player-files` nueva y después abre `UPDATE-ZZF.bat`.
+> - **Desde la 0.7.0 o anterior: necesitas los archivos del jugador nuevos** (doce monstruos, diez mapas, sus misiones y su equipo, y algunos archivos cambiados). Pon primero la carpeta `player-files` nueva y después abre `UPDATE-ZZF.bat`.
 > - **Desde la 0.6.0 o anterior**, actualiza también MHGU Recomp a la versión de [COMPATIBILITY.es.md](COMPATIBILITY.es.md): lo hace `mhgurecomp-updater.exe`, que conserva tus carpetas `mods` y `data`. Si en `mhgurecomp.ini` pone `Updates = Off`, cámbialo antes a `Ask`: con `Off` solo abre el juego.
 
 **¿Se cortó una actualización a medias?** (un apagón, la ventana cerrada) No abras el juego todavía: actualiza antes a mano, como se explica abajo.
@@ -119,65 +119,43 @@ También puedes actualizar a mano: extrae el zip nuevo en una carpeta nueva y ab
 
 ## Android
 
-ZZF se hace y se prueba en Windows, pero también hay jugadores que lo usan en Android, con una aplicación de MHGU Recomp. Ahí los `.bat` no funcionan: la carpeta de ZZF se pone a mano.
+**La app de ZZF** instala, actualiza, repara y quita ZZF. Sin PC y sin buscar carpetas.
 
-**Antes de empezar:** el juego ya tiene que abrirse en tu móvil o tableta sin ZZF. Sigue la guía de la aplicación que uses, como [la de MHGU Recomp](https://github.com/morerokk/MHGURecomp#android) (en inglés).
+**Necesitas:** que el juego (MHGU 1.4.0) ya se abra en tu móvil con [MHGU Recomp](https://github.com/morerokk/MHGURecomp#android) o con [GU Native, el de khorne](https://github.com/khorne-hub/gu-native), wifi y unos 2 GB libres.
 
-### 1. Consigue la carpeta `MHGU-ZZF` completa
+1. **Solo con GU Native, antes de ZZF:** en el juego, engranaje > *System > Your game > Save folder > Use khorne-ports (sync)*. ¿Ya juegas ahí con ZZF? Sáltate este paso y lee antes [dónde están los archivos](#android).
+2. Descarga **`ZZF.apk`** de la [última versión](https://github.com/swogvex/MHGU-ZZF/releases/latest) y ábrelo. Si el móvil lo pide, permite las apps de ese origen.
+3. Abre la app y pulsa **Dar permiso**. Después conéctala: *Conectar la app* en la [página de archivos](#2-tus-archivos-del-jugador), o copia ahí el enlace de ZZF y usa *Opciones y ayuda > Pegar el enlace de ZZF*.
+4. Cierra el juego del todo y pulsa **Instalar ZZF**. Al terminar, el mismo botón dorado abre el juego.
 
-Lleva ZZF **y** los archivos del jugador: 423 archivos en la 0.7.0, unos 190 MB. Hay dos formas:
+**Actualizar:** pega el enlace de la versión nueva, cierra el juego y pulsa **Actualizar**. Solo baja lo que ha cambiado y nunca toca tu partida.
 
-- **Hacerla en un PC con Windows:** instala o actualiza ZZF ahí, como arriba. El instalador comprueba todos los archivos y deja la carpeta lista en `mods\MHGU-ZZF`, dentro de tu carpeta de MHGU Recomp.
-- **Descargarla ya hecha:** la descarga completa de la [página de archivos](#2-tus-archivos-del-jugador) ya la trae, en `Game/mods/MHGU-ZZF`.
-
-No montes la carpeta a mano con el zip de ZZF y `player-files`: el instalador también ajusta la Accel Axe, y sin ese paso la tuya funcionaría distinta a la de los demás.
-
-### 2. Busca la carpeta `mods`
-
-Depende de dónde guarde el juego tu aplicación. Son ejemplos; las tuyas pueden llamarse de otra forma:
-
-| Dónde está el juego | Dónde va ZZF |
+| En *Opciones y ayuda* | Para |
 |---|---|
-| En una carpeta tuya | `Almacenamiento interno/MHGU/mods/MHGU-ZZF` |
-| En una carpeta de la tarjeta SD | `Tarjeta SD/MHGU/mods/MHGU-ZZF` |
-| En la carpeta de la aplicación | `Almacenamiento interno/Android/data/<nombre de la aplicación>/files/mods/MHGU-ZZF` |
+| **Exportar / Importar partida** | Una copia de tus cazadores **y** de tu equipo de ZZF, en `Documents/ZZF-partidas`. El *Export save* del juego deja fuera el equipo de ZZF |
+| **Mis archivos** | Saber dónde están tu partida, las copias y los registros |
+| **Reparar ZZF**, **Jugar solo con ZZF** | Si el juego falla o choca con otro mod |
+| **Quitar ZZF** | Mira [UNINSTALL.es.md](UNINSTALL.es.md) |
 
-En una carpeta tuya, `mods` está junto a `exefs` y `romfs`. Si no existe, créala, en minúsculas. Bien puesta, queda así:
+<details>
+<summary><b>Dónde están los archivos</b></summary>
 
-```text
-MHGU/
-├─ exefs/
-├─ romfs/                  el juego: nunca copies ZZF aquí
-└─ mods/
-   └─ MHGU-ZZF/
-      ├─ version.txt
-      └─ romfs/
-         └─ nativeNX/
-```
+| | Partida | Copias | Registros |
+|---|---|---|---|
+| **App de ZZF** | | `Documents/ZZF-partidas` | |
+| **GU Native (khorne)** | `khorne-ports/MHGU` | `Documents/MHGU/backups` | `Documents/MHGU/logs` |
+| **MHGU Recomp** | `save/save_0`, en la carpeta que elegiste | `save/backups` (sin el equipo de ZZF) | `log.txt` y `crash-log.txt`, en esa carpeta |
 
-En las versiones recientes de Android, el gestor de archivos del móvil no puede abrir `Android/data`. Conecta el móvil a un PC con un cable USB y elige *Transferencia de archivos*, o usa el botón de la propia aplicación para importar un mod, si lo tiene.
+¿Ya jugabas con ZZF en el de khorne **sin** *Use khorne-ports*? No lo actives directamente: dejaría fuera tu equipo de ZZF. Exporta antes con la app de ZZF y luego importa esa copia.
+</details>
 
-### 3. Instala
+<details>
+<summary><b>A mano, sin la app</b></summary>
 
-1. Cierra el juego del todo y copia tu carpeta de partida entera en un sitio seguro. Es la que se llama `save_0`, o la que tiene el archivo `system`; la guía de la aplicación dice dónde está.
-2. ¿Tienes Definitive Edition o el Magnet Spike + Tonfa de 403JT? Nunca funcionan junto a ZZF. Con ellos todavía puestos, equípate un arma y una armadura del juego base, borra los sets que usen su equipo, vende sus armas y guarda. Después, sácalos de `mods`.
-3. Copia `MHGU-ZZF` dentro de `mods` y espera a que termine la copia.
-4. Si en `mods` hay un `load_order.txt`, tiene que llevar una línea que diga `MHGU-ZZF`. Si tu aplicación tiene una página de mods, comprueba que ZZF esté activado.
-5. Abre el juego. Si la pantalla de título muestra el logo de ZZF, funciona.
+Instala o actualiza ZZF en un PC y copia la carpeta ya terminada, `mods/MHGU-ZZF`, entera, en la carpeta `mods` de tu Recomp (junto a `exefs` y `romfs`). Antes, cierra el juego y copia tu partida; borra la `MHGU-ZZF` antigua antes de copiar la nueva, y no abras el juego entre una cosa y otra.
+</details>
 
-### Actualizar en Android
-
-1. Lee las notas de la versión y consigue la carpeta `MHGU-ZZF` nueva y completa, como en el paso 1.
-2. Cierra el juego del todo y copia tu carpeta de partida entera en un sitio seguro.
-3. Borra la `MHGU-ZZF` antigua de `mods` y copia la nueva en su lugar. Reemplazar los archivos también sirve, pero deja dentro lo que la versión nueva haya retirado.
-4. Abre el juego.
-
-> [!WARNING]
-> - **No abras el juego entre borrar la carpeta antigua y copiar la nueva:** sin ZZF, un cazador que lleve su equipo hace que el juego se cierre, o no carga.
-> - **No dejes la copia antigua dentro de `mods`,** ni con otro nombre: el juego podría cargar las dos.
-> - **El equipo de ZZF está en los archivos `mhgu-sdk-*` de la carpeta de partida,** junto a `system` y `system_backup`. El botón de una aplicación para exportar o importar la partida puede dejarlos fuera: copia la carpeta entera.
-
-Algunas aplicaciones de Android no traen el DLC gratuito del juego; su guía dice cómo añadirlo. Si algo falla, pide ayuda con el `log.txt` de la aplicación y di qué aplicación y qué móvil usas.
+**¿Algo ha fallado?** No vuelvas a abrir el juego. Deja el dedo sobre su icono, elige *Share log* («Compartir registro») y envíalo con el modelo de tu móvil ([dónde preguntar](SUPPORT.md)).
 
 ## Usar otra partida
 

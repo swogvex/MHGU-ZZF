@@ -4,6 +4,10 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 
 ## [Unreleased]
 
+## [0.7.29] - 2027-01-02
+
+Twelve more monsters, ten more maps and an app that installs ZZF on Android. **This version needs new player files.**
+
 ### Added
 
 - **Four Frontier monsters:** Inagami, Hyujikiki, Toa Tesukatora and Keoaruboru, in 14 hunts of one monster each: one in Low Rank (Hub 3★) and one in High Rank (Hub 7★) for each, and Frontier's six in G Rank (Pub G★3 and G★4). In each rank its quests, carves and breaks give materials of that rank.
@@ -32,6 +36,10 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 - **Two maps for them:** the Fort, with its gate, cannons and dragonator, and the whole climb of the Ancient Tower, with their camps.
 - **Their gear, from Frontier:** 21 weapons, from Low Rank to the end of High Rank, and four High Rank armour sets. Shen Gaoren's weapons have no element and, except for the Long Sword, raise your defence; Yama Tsukami's melee ones have Paralysis, and its bow Thunder.
 - **Ember Bastion and Call of the Mountain**, the Accel Axes of Shen Gaoren and Yama Tsukami, of ZZF's own design: a blade of shell plates with the skull's spikes on its back, and a sacred conch that opens into an edge of mother-of-pearl, with Paralysis. `MAKE-PLAYER-FILES.bat` makes them too.
+- **Zerureusu from Frontier**, in three hunts alone: "Wings of Light" (Hub 3★), "Urgent: Zerureusu" (Hub 7★) and "Lancer of the Sky" (G★4), on the top of the Ancient Tower. It gathers light in its wings and throws it in rays, balls and bursts. Its quests, carves and breaks give materials of each rank, and it has its page in the Hunter's Notes.
+- **Its gear, from Frontier:** twelve weapons, from Low Rank to the end of G Rank, whose light moves as in Frontier, and two armour sets. Frontier's Light element is Thunder here.
+- **Skylight Halberd**, Zerureusu's Accel Axe, of ZZF's own design: two points of cut crystal in a silver frame, with Thunder. `MAKE-PLAYER-FILES.bat` makes it too.
+- **ZZF for Android** (`ZZF.apk`): installs, updates, repairs and removes ZZF on the phone, with no PC, on MHGU Recomp and on khorne's GU Native. It also exports and imports your whole save, ZZF gear included. In English and Spanish.
 - **`UNINSTALL-ZZF.bat`** takes ZZF out and keeps your saves, so that your ZZF gear is back if you install it again.
 
 ### Fixed

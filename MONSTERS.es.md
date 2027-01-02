@@ -191,7 +191,7 @@ Puedes romperle los cuernos, y cortarle la cola cuando le queda un 30 % de vida 
 
 <img src="assets/monsters/inagami.png" width="96" align="right" alt="">
 
-Un dragón anciano tan viejo como su bosque, que hace brotar el bambú y duerme a los cazadores. **En ZZF desde la 0.8.0.**
+Un dragón anciano tan viejo como su bosque, que hace brotar el bambú y duerme a los cazadores. **En ZZF desde la 0.7.29.**
 
 **Misiones**
 
@@ -241,7 +241,7 @@ Romperle la cabeza y las patas y cortarle la cola da más.
 
 <img src="assets/monsters/hyujikiki.png" width="96" align="right" alt="">
 
-Un wyvern volador cubierto de agujas, que suelta, lanza y clava en el suelo, y que levanta tornados. **En ZZF desde la 0.8.0.**
+Un wyvern volador cubierto de agujas, que suelta, lanza y clava en el suelo, y que levanta tornados. **En ZZF desde la 0.7.29.**
 
 **Misiones**
 
@@ -289,7 +289,7 @@ Puedes romperle el lomo, la mandíbula y las garras, y cortarle la cola.
 
 <img src="assets/monsters/toa_tesukatora.png" width="96" align="right" alt="">
 
-Un antiguo dragón anciano del mar polar, cuyo aliento trae la ventisca y levanta pilares de hielo. **En ZZF desde la 0.8.0.**
+Un antiguo dragón anciano del mar polar, cuyo aliento trae la ventisca y levanta pilares de hielo. **En ZZF desde la 0.7.29.**
 
 **Misiones**
 
@@ -331,7 +331,7 @@ Puedes romperle los cuernos y las alas, y cortarle la cola.
 
 <img src="assets/monsters/keoaruboru.png" width="96" align="right" alt="">
 
-Un dragón anciano colosal con una montaña ardiente en el lomo, que avanza hacia el muro de la Base de intercepción. **En ZZF desde la 0.8.0.**
+Un dragón anciano colosal con una montaña ardiente en el lomo, que avanza hacia el muro de la Base de intercepción. **En ZZF desde la 0.7.29.**
 
 **Misiones**
 
@@ -374,7 +374,7 @@ Puedes romperle los cuernos, las garras y el lomo, y cortarle la cola.
 
 <img src="assets/monsters/espinas.png" width="96" align="right" alt="">
 
-Un wyvern volador verde lleno de espinas que duerme pase lo que pase. Si le pegas lo bastante, despierta con fuego, veneno y parálisis. **En ZZF desde la 0.8.0.**
+Un wyvern volador verde lleno de espinas que duerme pase lo que pase. Si le pegas lo bastante, despierta con fuego, veneno y parálisis. **En ZZF desde la 0.7.29.**
 
 **Misiones**
 
@@ -428,7 +428,7 @@ Puedes romperle la cabeza, las alas, el lomo y el cuerpo, y cortarle la cola.
 
 <img src="assets/monsters/orange_espinas.png" width="96" align="right" alt="">
 
-Un primo del verde: más rápido, más ardiente y con un ácido que se come tu defensa. **En ZZF desde la 0.8.0.**
+Un primo del verde: más rápido, más ardiente y con un ácido que se come tu defensa. **En ZZF desde la 0.7.29.**
 
 **Misiones**
 
@@ -480,7 +480,7 @@ Puedes romperle la cabeza, las alas, el lomo y el cuerpo, y cortarle la cola.
 
 <img src="assets/monsters/white_espinas.png" width="96" align="right" alt="">
 
-El más raro de los tres, blanco y morado, que duerme en la cima más alta y despierta entre llamas. **En ZZF desde la 0.8.0.**
+El más raro de los tres, blanco y morado, que duerme en la cima más alta y despierta entre llamas. **En ZZF desde la 0.7.29.**
 
 **Misiones**
 
@@ -531,7 +531,7 @@ Puedes romperle la cabeza, las alas, el lomo y el cuerpo, y cortarle la cola.
 
 <img src="assets/monsters/elzelion.png" width="96" align="right" alt="">
 
-Un dragón anciano blanco que arde por un lado y se hiela por el otro. **En ZZF desde la 0.8.0.**
+Un dragón anciano blanco que arde por un lado y se hiela por el otro. **En ZZF desde la 0.7.29.**
 
 **Misiones**
 
@@ -574,7 +574,7 @@ Puedes romperle la cabeza, los cuernos y las dos garras delanteras, y cortarle l
 
 <img src="assets/monsters/disufiroa.png" width="96" align="right" alt="">
 
-El dragón de la llama helada. Cuando despierta de verdad, la luna se vuelve roja. **En ZZF desde la 0.8.0.**
+El dragón de la llama helada. Cuando despierta de verdad, la luna se vuelve roja. **En ZZF desde la 0.7.29.**
 
 **Misiones**
 
@@ -618,7 +618,7 @@ Puedes romperle la cabeza y las alas, y cortarle la cola.
 
 <img src="assets/monsters/shen_gaoren.png" width="96" align="right" alt="">
 
-Un cangrejo colosal que carga con el cráneo de un dragón anciano y pasa por encima de los muros camino del Fuerte. **En ZZF desde la 0.8.0.**
+Un cangrejo colosal que carga con el cráneo de un dragón anciano y pasa por encima de los muros camino del Fuerte. **En ZZF desde la 0.7.29.**
 
 **Misiones**
 
@@ -662,7 +662,7 @@ No se puede capturar. En Frontier no tiene rango G, y ZZF no se lo añade.
 
 <img src="assets/monsters/yama_tsukami.png" width="96" align="right" alt="">
 
-Un dragón anciano que flota como una colina cubierta de musgo y se traga todo lo que encuentra. **En ZZF desde la 0.8.0.**
+Un dragón anciano que flota como una colina cubierta de musgo y se traga todo lo que encuentra. **En ZZF desde la 0.7.29.**
 
 **Misiones**
 
@@ -703,3 +703,53 @@ No se puede capturar. En Frontier no tiene rango G, y ZZF no se lo añade.
 |---|---|---|
 | Yama (cuerpo a cuerpo) | Alto | Protección divina, suerte en las recompensas y localizar al monstruo |
 | Yama Tiro (a distancia) | Alto | Protección divina, más proyectiles normales y recarga más rápida |
+
+## Zerureusu
+
+<img src="assets/monsters/zerureusu.png" width="96" align="right" alt="">
+
+Un wyvern pálido que junta luz en las alas y la lanza en rayos y estallidos. **En ZZF desde la 0.7.29.**
+
+**Misiones**
+
+| Misión | Dónde | Objetivo | Se abre |
+|---|---|---|---|
+| **Alas de luz** | Campamento de cazadores 3★ | Abate un Zerureusu | Con las misiones de campamento de 3★ |
+| **Urgente: Zerureusu** | Campamento de cazadores 7★ | Abate un Zerureusu | Con RC 7 |
+| **Lancero del cielo** | Taberna de cazadores G★4 | Abate un Zerureusu | Con RC 12, junto a las misiones de G★4 |
+
+No se puede capturar.
+
+**Cuando se le encienden las alas,** no te quedes delante: después vienen rayos y bolas de luz. Se le puede cortar la cola. Usa Draco; el Fuego y el Trueno no le hacen nada, y las trampas no lo sujetan.
+
+**Dónde vive:** en la cima de la Torre antigua de Frontier, en una sola zona.
+
+**Materiales**
+
+| Rango bajo | Rango alto | Rango G |
+|---|---|---|
+| Escama tierna, caparazón fino y brillo tenue de Zeru | Escama, caparazón, brillo, placa, cola, cuerno, uña y garra de Zeru, y prueba de Zerureusu | Escama fina, coraza, médula, zafiro, cola afilada, cuerno romo, ala de luz y garra viva de Zeru |
+
+**Equipo:** el propio de Frontier, doce tipos de arma, todas con luz en movimiento como allí. Frontier les da Luz, un elemento que MHGU no tiene: aquí es Trueno. Cada arma va del rango bajo al final del rango G.
+
+| Arma | Tipo |
+|---|---|
+| Mandoble de Zeru | Gran espada |
+| Katana de Zeru | Espada larga |
+| Espada de Zeru | Espada y escudo |
+| Duales de Zeru | Espadas dobles |
+| Martillo de Zeru | Martillo |
+| Cornamusa de Zeru | Cornamusa |
+| Lanza de Zeru | Lanza |
+| Lanza pist. de Zeru | Lanza pistola |
+| Tonfa de Zeru | Tonfas |
+| Ballesta lig. de Zeru | Ballesta ligera |
+| Ballesta pes. de Zeru | Ballesta pesada |
+| Arco de Zeru | Arco |
+
+**Alabarda Celestial** es su Accel Axe, dos puntas de cristal tallado en un marco de plata, con Trueno. Es un diseño propio de ZZF: Frontier no tiene ninguna Accel Axe.
+
+| Armadura, para los dos cuerpos | Rango | Pensada para |
+|---|---|---|
+| Altera (cuerpo a cuerpo) | Alto | Más afinidad, mejor afilado y ataques que no rebotan |
+| Altera Tiro (a distancia) | Alto | Más afinidad, más disparos por carga y recarga más rápida |

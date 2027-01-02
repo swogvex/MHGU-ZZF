@@ -14,7 +14,8 @@ ZZF añade al juego y nunca sustituye un archivo del juego base. Va por su cuent
 |---|---|:-:|
 | MHGU | 1.4.0, build `FB08F1D20FD1204FE7070672777F869B` | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | MHGU Recomp | 0.24.2 | ![probado](https://img.shields.io/badge/-test%20bench-f5b93a?style=flat-square) |
-| Archivos del jugador | los 1518 archivos que ZZF no puede incluir ([INSTALL.es.md](INSTALL.es.md), apartado 2); SHA-256 en [`player-files.sha256`](installer/player-files.sha256) | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
+| Archivos del jugador | los 1568 archivos que ZZF no puede incluir ([INSTALL.es.md](INSTALL.es.md), apartado 2); SHA-256 en [`player-files.sha256`](installer/player-files.sha256) | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
+| GU Native (khorne), Android | 1.2.1, con la app de ZZF 1.1.0 | ![probado](https://img.shields.io/badge/-simulated%20phone-f5b93a?style=flat-square) |
 | SDK de MHGU | mhgu-mods `bb7437a` con los cambios de ZZF (`sdk/zzf.patch`), en el zip de ZZF | ![obligatorio](https://img.shields.io/badge/-required-c0392b?style=flat-square) |
 | Magnet Spike + Tonfa (403JT) | ninguna | ![no compatible](https://img.shields.io/badge/-not%20compatible-555?style=flat-square) |
 | MHGU Definitive Edition | ninguna | ![no compatible](https://img.shields.io/badge/-not%20compatible-555?style=flat-square) |
@@ -28,7 +29,7 @@ ZZF se queda en estas versiones a propósito: solo pasa a una nueva después de 
 
 **En línea.** Todos los jugadores de una sala necesitan las mismas versiones de Recomp y ZZF y los mismos archivos del jugador. Los mapas y las cacerías nuevos desde la 0.6.0 aún no se han jugado en línea: cualquier informe ayuda.
 
-**Vida de los monstruos.** Está ajustada para el valor normal de MHGU Recomp, `HubHP = 1.5` (`[Village Quests]` en `mhgurecomp.ini`), que también afecta a Puños de fuego, El león que se tragó el sol, las tres misiones de Howling Zinogre solo, las tres de Doragyurosu y las tres de Varusaburosu. La forja bajo las nubes, las cacerías de dos o tres monstruos y las de Inagami, Hyujikiki, Toa Tesukatora, Keoaruboru, los tres Espinas, Elzelion, Disufiroa, Shen Gaoren y Yama Tsukami no dependen de él. Con otro valor, el monstruo tendrá más o menos vida de la prevista; en una sala cuenta el valor del anfitrión.
+**Vida de los monstruos.** Está ajustada para el valor normal de MHGU Recomp, `HubHP = 1.5` (`[Village Quests]` en `mhgurecomp.ini`), que también afecta a Puños de fuego, El león que se tragó el sol, las tres misiones de Howling Zinogre solo, las tres de Doragyurosu y las tres de Varusaburosu. La forja bajo las nubes, las cacerías de dos o tres monstruos y las de Inagami, Hyujikiki, Toa Tesukatora, Keoaruboru, los tres Espinas, Elzelion, Disufiroa, Shen Gaoren, Yama Tsukami y Zerureusu no dependen de él. Con otro valor, el monstruo tendrá más o menos vida de la prevista; en una sala cuenta el valor del anfitrión.
 
 **Idioma.** Los nombres, descripciones, listas de controles y avisos de caza de las armas y estilos de ZZF están en todos los idiomas que tiene MHGU, y siguen siempre el idioma de la partida ([INSTALL.es.md](INSTALL.es.md)). El francés, alemán, italiano y chino aún no los ha revisado nadie que los hable como lengua materna. Las líneas de ZZF en `log.txt` siempre salen en inglés.
 
@@ -54,14 +55,15 @@ ZZF se queda en estas versiones a propósito: solo pasa a una nueva después de 
 | Equipo de Disufiroa | armas 11905, 19021, 19046, 19072, 21599 y 22840, y la Accel Axe propia de ZZF, 50416; armaduras 14227 y 14230 |
 | Equipo de Shen Gaoren | armas 10101, 10316, 10720, 10877, 11018, 14109, 14113, 14394, 15899 y 16783, y la Accel Axe propia de ZZF, 50418; armaduras 10216 y 10217 |
 | Equipo de Yama Tsukami | armas 10049, 10088, 10138, 10317, 10828, 14519, 14565, 14859, 15351, 15817 y 16423, y la Accel Axe propia de ZZF, 50419; armaduras 10220 y 10221 |
+| Equipo de Zerureusu | armas 12092, 12097, 12102, 19685, 19686, 19687, 19688, 19689, 19690, 19691, 19708 y 21602, y la Accel Axe propia de ZZF, 50420; armaduras 14860 y 14865 |
 | Mapas | 70 (Ruinas antiguas), 71 (Ruinas del fuerte), 72 (arena volcánica), 73 (Cima del bosque), 74 (Gran bosque), 75 (Torre antigua), 76 (Fin del mundo), 77 (Bosque de bambú), 78 (Tierras altas), 79 (Mar polar), 80 (Base de intercepción), 81 (cima de la Torre antigua), 82 (el Fuerte) y 83 (la Torre antigua entera) |
-| Misiones | 11000001 a 11000003, 11000007 a 11000009 y 11000011 a 11000015, y las propias de ZZF, 11020011, 11020013 y 11020016 a 11020043, 11020045 y 11020046; y 11021101, 11021102, 11021736, 11023318, 11025485, 11025884 y 11026043 |
+| Misiones | 11000001 a 11000003, 11000007 a 11000009 y 11000011 a 11000015, y las propias de ZZF, 11020011, 11020013 y 11020016 a 11020043, 11020045, 11020046 y 11020048 a 11020050; y 11021101, 11021102, 11021736, 11023318, 11025485, 11025884 y 11026043 |
 | Estilos Extreme | estilos 10 a 15: gran espada, espadas dobles, espada larga, hacha espada, espada y escudo, lanza pistola |
 
-Salvo las armas, los mapas y las misiones propios de ZZF y el equipo de los monstruos, son los números de mhgu-mods, así que en ellos sus partidas y las de ZZF coinciden. mhgu-mods solo no conoce el equipo propio de ZZF: no juegues sin ZZF una partida que lo tenga. Las armas y los objetos se guardan en la carpeta de partidas en `mhgu-sdk-<hueco>.json`, junto a la partida del juego; las armaduras van en la propia partida del juego, así que sigue [UNINSTALL.es.md](UNINSTALL.es.md) antes de quitar ZZF.
+Salvo las armas, los mapas y las misiones propios de ZZF y el equipo de los monstruos, son los números de mhgu-mods, así que en ellos sus partidas y las de ZZF coinciden. mhgu-mods solo no conoce el equipo propio de ZZF: no juegues sin ZZF una partida que lo tenga. Las armas y los objetos se guardan en la carpeta de partidas en `mhgu-sdk-<hueco>.json`, junto a la partida del juego; las armaduras van en la propia partida del juego, así que quita ZZF con su [desinstalador](UNINSTALL.es.md).
 
 ## Sin probar
 
-**Android:** hay jugadores que usan ZZF ahí, pero no entra en las pruebas de cada versión. Los pasos están en [INSTALL.es.md](INSTALL.es.md#android).
+**Android:** la app de ZZF está probada en un móvil simulado, con GU Native, el de khorne. Las cacerías de cada versión solo se prueban en Windows. Pasos: [INSTALL.es.md](INSTALL.es.md#android).
 
 Emuladores, una Switch real y mods distintos de los de arriba. Los informes son bienvenidos: [abre una incidencia](https://github.com/swogvex/MHGU-ZZF/issues/new?template=bug_report.yml) con tu lista completa de mods y tu `log.txt`.
