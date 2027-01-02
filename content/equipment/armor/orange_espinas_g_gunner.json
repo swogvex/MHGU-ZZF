@@ -1,0 +1,533 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\espinas_41609_m",
+    "female": "arc\\frontier\\espinas_41609_f"
+  },
+  "equipments": [
+    {
+      "id": 41609,
+      "part": 0,
+      "sort_id": 41609,
+      "symbol_color": 1,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Espinas B G Cap",
+        "fre": "Calot Espinas B G",
+        "spa": "Gorro de Espinas B G",
+        "ger": "Espinas-B-G-Kappe",
+        "ita": "Cappello Espinas B G",
+        "chT": "棘茶龍G帽",
+        "chS": "棘茶龙G帽"
+      },
+      "details": {
+        "default": "Every spine on the sleeve marks a good\nshot. There is room for more.",
+        "fre": "Chaque épine marque un bon tir. Il\nreste encore de la place.",
+        "spa": "Cada púa de la manga cuenta un buen\ndisparo. Todavía caben más.",
+        "ger": "Jeder Stachel zählt einen guten\nSchuss. Für mehr ist noch Platz.",
+        "ita": "Ogni aculeo segna un buon colpo. C'è\nancora posto per altri.",
+        "chT": "袖上每根刺都代表漂亮的一槍。\n還有位置。",
+        "chS": "袖上每根刺都代表漂亮的一枪。\n还有位置。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [0, -2, -1, 3, 1],
+      "slots": 1,
+      "skills": [
+        [70, 5],
+        [188, 3]
+      ],
+      "model": {
+        "male": "armor\\head\\m_41609",
+        "female": "armor\\head\\f_41609"
+      },
+      "chain": {
+        "female": "armor\\head\\f_41609"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43521, 3],
+          [43522, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 74,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 79,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 83,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 87,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 91,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43522, 1]
+            ]
+          }
+        },
+        {
+          "defense": 95,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43520, 1]
+            ]
+          }
+        },
+        {
+          "defense": 99,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41609,
+      "part": 1,
+      "sort_id": 41609,
+      "symbol_color": 1,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Espinas B G Vest",
+        "fre": "Tunique Espinas B G",
+        "spa": "Chaleco de Espinas B G",
+        "ger": "Espinas-B-G-Weste",
+        "ita": "Pettorina Espinas B G",
+        "chT": "棘茶龍G輕甲",
+        "chS": "棘茶龙G轻甲"
+      },
+      "details": {
+        "default": "Every spine on the sleeve marks a good\nshot. There is room for more.",
+        "fre": "Chaque épine marque un bon tir. Il\nreste encore de la place.",
+        "spa": "Cada púa de la manga cuenta un buen\ndisparo. Todavía caben más.",
+        "ger": "Jeder Stachel zählt einen guten\nSchuss. Für mehr ist noch Platz.",
+        "ita": "Ogni aculeo segna un buon colpo. C'è\nancora posto per altri.",
+        "chT": "袖上每根刺都代表漂亮的一槍。\n還有位置。",
+        "chS": "袖上每根刺都代表漂亮的一枪。\n还有位置。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [0, -2, -1, 3, 1],
+      "slots": 1,
+      "skills": [
+        [70, 5],
+        [188, 3]
+      ],
+      "model": {
+        "male": "armor\\body\\m_41609",
+        "female": "armor\\body\\f_41609"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43523, 3],
+          [43524, 2],
+          [43520, 1],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 74,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 79,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 83,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 87,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 91,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43522, 1]
+            ]
+          }
+        },
+        {
+          "defense": 95,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43520, 1]
+            ]
+          }
+        },
+        {
+          "defense": 99,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41609,
+      "part": 2,
+      "sort_id": 41609,
+      "symbol_color": 1,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Espinas B G Guard",
+        "fre": "Gardes Espinas B G",
+        "spa": "Guardabr. de Espinas B G",
+        "ger": "Espinas-B-G-Armschutz",
+        "ita": "Protezioni Espinas B G",
+        "chT": "棘茶龍G手甲",
+        "chS": "棘茶龙G手甲"
+      },
+      "details": {
+        "default": "Every spine on the sleeve marks a good\nshot. There is room for more.",
+        "fre": "Chaque épine marque un bon tir. Il\nreste encore de la place.",
+        "spa": "Cada púa de la manga cuenta un buen\ndisparo. Todavía caben más.",
+        "ger": "Jeder Stachel zählt einen guten\nSchuss. Für mehr ist noch Platz.",
+        "ita": "Ogni aculeo segna un buon colpo. C'è\nancora posto per altri.",
+        "chT": "袖上每根刺都代表漂亮的一槍。\n還有位置。",
+        "chS": "袖上每根刺都代表漂亮的一枪。\n还有位置。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [0, -2, -1, 3, 1],
+      "slots": 1,
+      "skills": [
+        [70, 5],
+        [188, 3]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_41609",
+        "female": "armor\\arm\\f_41609"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43525, 3],
+          [43526, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 74,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 79,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 83,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 87,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 91,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43522, 1]
+            ]
+          }
+        },
+        {
+          "defense": 95,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43520, 1]
+            ]
+          }
+        },
+        {
+          "defense": 99,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41609,
+      "part": 3,
+      "sort_id": 41609,
+      "symbol_color": 1,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Espinas B G Coat",
+        "fre": "Taille Espinas B G",
+        "spa": "Cota de Espinas B G",
+        "ger": "Espinas-B-G-Waffenrock",
+        "ita": "Fiancale Espinas B G",
+        "chT": "棘茶龍G護腰",
+        "chS": "棘茶龙G护腰"
+      },
+      "details": {
+        "default": "Every spine on the sleeve marks a good\nshot. There is room for more.",
+        "fre": "Chaque épine marque un bon tir. Il\nreste encore de la place.",
+        "spa": "Cada púa de la manga cuenta un buen\ndisparo. Todavía caben más.",
+        "ger": "Jeder Stachel zählt einen guten\nSchuss. Für mehr ist noch Platz.",
+        "ita": "Ogni aculeo segna un buon colpo. C'è\nancora posto per altri.",
+        "chT": "袖上每根刺都代表漂亮的一槍。\n還有位置。",
+        "chS": "袖上每根刺都代表漂亮的一枪。\n还有位置。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [0, -2, -1, 3, 1],
+      "slots": 1,
+      "skills": [
+        [70, 5],
+        [188, 3]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_41609",
+        "female": "armor\\wst\\f_41609"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43527, 3],
+          [43528, 2],
+          [43520, 1],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 74,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 79,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 83,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 87,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 91,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43522, 1]
+            ]
+          }
+        },
+        {
+          "defense": 95,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43520, 1]
+            ]
+          }
+        },
+        {
+          "defense": 99,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41609,
+      "part": 4,
+      "sort_id": 41609,
+      "symbol_color": 1,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Espinas B G Leggings",
+        "fre": "Cuissard Espinas B G",
+        "spa": "Calzas de Espinas B G",
+        "ger": "Espinas-B-G-Gamaschen",
+        "ita": "Gambali Espinas B G",
+        "chT": "棘茶龍G脛甲",
+        "chS": "棘茶龙G胫甲"
+      },
+      "details": {
+        "default": "Every spine on the sleeve marks a good\nshot. There is room for more.",
+        "fre": "Chaque épine marque un bon tir. Il\nreste encore de la place.",
+        "spa": "Cada púa de la manga cuenta un buen\ndisparo. Todavía caben más.",
+        "ger": "Jeder Stachel zählt einen guten\nSchuss. Für mehr ist noch Platz.",
+        "ita": "Ogni aculeo segna un buon colpo. C'è\nancora posto per altri.",
+        "chT": "袖上每根刺都代表漂亮的一槍。\n還有位置。",
+        "chS": "袖上每根刺都代表漂亮的一枪。\n还有位置。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [0, -2, -1, 3, 1],
+      "slots": 1,
+      "skills": [
+        [70, 5],
+        [188, 3]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_41609",
+        "female": "armor\\leg\\f_41609"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43529, 3],
+          [43530, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 74,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 79,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 83,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 87,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 91,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43522, 1]
+            ]
+          }
+        },
+        {
+          "defense": 95,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43520, 1]
+            ]
+          }
+        },
+        {
+          "defense": 99,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

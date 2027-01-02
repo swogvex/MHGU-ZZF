@@ -1,0 +1,665 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\zeru_14860_m",
+    "female": "arc\\frontier\\zeru_14860_f"
+  },
+  "equipments": [
+    {
+      "id": 14860,
+      "part": 0,
+      "sort_id": 14860,
+      "symbol_color": 4,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Altera Helm",
+        "fre": "Heaume Altera",
+        "spa": "Casco Altera",
+        "ger": "Altera-Helm",
+        "ita": "Elmo Altera",
+        "chT": "輝界頭盔",
+        "chS": "辉界头盔"
+      },
+      "details": {
+        "default": "The plume is a ray of light.\nIt stays up even in the rain.",
+        "fre": "Le panache est un rayon de lumière.\nMême la pluie ne le couche pas.",
+        "spa": "El penacho es un rayo de luz.\nSigue en pie hasta bajo la lluvia.",
+        "ger": "Der Federbusch ist ein Lichtstrahl.\nSelbst Regen drückt ihn nicht nieder.",
+        "ita": "Il pennacchio è un raggio di luce.\nResta dritto anche sotto la pioggia.",
+        "chT": "頭上的羽飾是一道光。\n下雨時也不會塌。",
+        "chS": "头上的羽饰是一道光。\n下雨时也不会塌。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [0, -3, 2, 0, -3],
+      "slots": 1,
+      "skills": [
+        [70, 2],
+        [35, 2],
+        [37, 2]
+      ],
+      "model": {
+        "male": "armor\\head\\m_14860",
+        "female": "armor\\head\\f_14860"
+      },
+      "forge_recipe": {
+        "materials": [
+          [28142, 3],
+          [28146, 2],
+          [329, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 56,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 80,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 96,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 100,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28134, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28135, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28138, 1]
+            ]
+          }
+        },
+        {
+          "defense": 128,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 14860,
+      "part": 1,
+      "sort_id": 14860,
+      "symbol_color": 4,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Altera Mail",
+        "fre": "Cotte Altera",
+        "spa": "Malla Altera",
+        "ger": "Altera-Harnisch",
+        "ita": "Cotta Altera",
+        "chT": "輝界鎧甲",
+        "chS": "辉界铠甲"
+      },
+      "details": {
+        "default": "White plates that hold the daylight.\nThey are still warm at midnight.",
+        "fre": "Des plaques blanches pleines de jour.\nEncore tièdes à minuit.",
+        "spa": "Placas blancas que guardan el día.\nA medianoche siguen tibias.",
+        "ger": "Weiße Platten, die den Tag bewahren.\nUm Mitternacht sind sie noch warm.",
+        "ita": "Piastre bianche che tengono il giorno.\nA mezzanotte sono ancora tiepide.",
+        "chT": "白色的甲片留住了白天。\n到了半夜還是溫的。",
+        "chS": "白色的甲片留住了白天。\n到了半夜还是温的。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [0, -3, 2, 0, -3],
+      "slots": 1,
+      "skills": [
+        [70, 2],
+        [35, 2],
+        [37, 2]
+      ],
+      "model": {
+        "male": "armor\\body\\m_14860",
+        "female": "armor\\body\\f_14860"
+      },
+      "forge_recipe": {
+        "materials": [
+          [28143, 3],
+          [28147, 2],
+          [28175, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 56,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 80,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 96,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 100,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28134, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28135, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28138, 1]
+            ]
+          }
+        },
+        {
+          "defense": 128,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 14860,
+      "part": 2,
+      "sort_id": 14860,
+      "symbol_color": 4,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Altera Arms",
+        "fre": "Avant-bras Altera",
+        "spa": "Brazales Altera",
+        "ger": "Altera-Armschienen",
+        "ita": "Parabraccia Altera",
+        "chT": "輝界腕甲",
+        "chS": "辉界腕甲"
+      },
+      "details": {
+        "default": "Your hands leave a trail of light.\nHiding is now out of the question.",
+        "fre": "Vos mains laissent une trace de\nlumière. Impossible de se cacher.",
+        "spa": "Tus manos dejan un rastro de luz.\nEsconderse ya no es posible.",
+        "ger": "Deine Hände ziehen eine Lichtspur.\nVerstecken geht damit nicht mehr.",
+        "ita": "Le mani lasciano una scia di luce.\nNascondersi non è più possibile.",
+        "chT": "雙手會留下一道光。\n從此再也躲不起來了。",
+        "chS": "双手会留下一道光。\n从此再也躲不起来了。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [0, -3, 2, 0, -3],
+      "slots": 1,
+      "skills": [
+        [70, 2],
+        [35, 2],
+        [37, 2]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_14860",
+        "female": "armor\\arm\\f_14860"
+      },
+      "forge_recipe": {
+        "materials": [
+          [28144, 3],
+          [28148, 2],
+          [329, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 56,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 80,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 96,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 100,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28134, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28135, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28138, 1]
+            ]
+          }
+        },
+        {
+          "defense": 128,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 14860,
+      "part": 3,
+      "sort_id": 14860,
+      "symbol_color": 4,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Altera Coil",
+        "fre": "Tassette Altera",
+        "spa": "Muslera Altera",
+        "ger": "Altera-Beinzeug",
+        "ita": "Falda Altera",
+        "chT": "輝界護裙",
+        "chS": "辉界护裙"
+      },
+      "details": {
+        "default": "It opens like wings when you run.\nPeople below will look up.",
+        "fre": "Elle s'ouvre comme des ailes quand on\ncourt. En bas, on lève les yeux.",
+        "spa": "Se abre como unas alas cuando corres.\nLos de abajo levantan la vista.",
+        "ger": "Beim Laufen öffnet es sich wie\nFlügel. Unten schaut man auf.",
+        "ita": "Si apre come ali quando corri.\nChi sta sotto alza lo sguardo.",
+        "chT": "跑起來會像翅膀一樣展開。\n下面的人都會抬頭看。",
+        "chS": "跑起来会像翅膀一样展开。\n下面的人都会抬头看。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [0, -3, 2, 0, -3],
+      "slots": 1,
+      "skills": [
+        [70, 2],
+        [35, 2],
+        [37, 2]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_14860",
+        "female": "armor\\wst\\f_14860"
+      },
+      "forge_recipe": {
+        "materials": [
+          [28146, 3],
+          [28149, 2],
+          [28145, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 56,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 80,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 96,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 100,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28134, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28135, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28138, 1]
+            ]
+          }
+        },
+        {
+          "defense": 128,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 14860,
+      "part": 4,
+      "sort_id": 14860,
+      "symbol_color": 4,
+      "rarity": 6,
+      "price": 8000,
+      "name": {
+        "default": "Altera Greaves",
+        "fre": "Grèves Altera",
+        "spa": "Grebas Altera",
+        "ger": "Altera-Beinschienen",
+        "ita": "Schinieri Altera",
+        "chT": "輝界護腿",
+        "chS": "辉界护腿"
+      },
+      "details": {
+        "default": "Each step shines on the ground.\nYou never lose your way back.",
+        "fre": "Chaque pas brille au sol.\nOn retrouve toujours le chemin.",
+        "spa": "Cada paso brilla en el suelo.\nNunca pierdes el camino de vuelta.",
+        "ger": "Jeder Schritt leuchtet am Boden.\nDen Rückweg findet man immer.",
+        "ita": "Ogni passo brilla sul terreno.\nNon perdi mai la via del ritorno.",
+        "chT": "每一步都會在地上發光。\n永遠不會迷路。",
+        "chS": "每一步都会在地上发光。\n永远不会迷路。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [0, -3, 2, 0, -3],
+      "slots": 1,
+      "skills": [
+        [70, 2],
+        [35, 2],
+        [37, 2]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_14860",
+        "female": "armor\\leg\\f_14860"
+      },
+      "forge_recipe": {
+        "materials": [
+          [28147, 3],
+          [28142, 2],
+          [329, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 56,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 64,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 80,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 96,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 100,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28134, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28135, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [28138, 1]
+            ]
+          }
+        },
+        {
+          "defense": 128,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

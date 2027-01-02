@@ -1,0 +1,678 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\espinas_41602_m",
+    "female": "arc\\frontier\\espinas_41602_f"
+  },
+  "equipments": [
+    {
+      "id": 41602,
+      "part": 0,
+      "sort_id": 41602,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espinas Cap",
+        "fre": "Calot Espinas",
+        "spa": "Gorro de Espinas",
+        "ger": "Espinas-Kappe",
+        "ita": "Cappello Espinas",
+        "chT": "棘龍帽",
+        "chS": "棘龙帽"
+      },
+      "details": {
+        "default": "One shoulder carries a whole horn. The\nother one aims.",
+        "fre": "Une épaule porte la corne entière.\nL'autre sert à viser.",
+        "spa": "Un hombro lleva un cuerno entero. El\notro sirve para apuntar.",
+        "ger": "Eine Schulter trägt ein ganzes Horn.\nDie andere zielt.",
+        "ita": "Una spalla porta un corno intero.\nL'altra serve a mirare.",
+        "chT": "一邊肩膀扛著整支角，\n另一邊負責瞄準。",
+        "chS": "一边肩膀扛着整支角，\n另一边负责瞄准。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [3, 1, 4, 0, 0],
+      "slots": 1,
+      "skills": [
+        [70, 3],
+        [1, 2],
+        [45, 2]
+      ],
+      "model": {
+        "male": "armor\\head\\m_41602",
+        "female": "armor\\head\\f_41602"
+      },
+      "chain": {
+        "female": "armor\\head\\f_41602"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21050, 3],
+          [23720, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21052, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21050, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43502, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43504, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41602,
+      "part": 1,
+      "sort_id": 41602,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espinas Vest",
+        "fre": "Tunique Espinas",
+        "spa": "Chaleco de Espinas",
+        "ger": "Espinas-Weste",
+        "ita": "Pettorina Espinas",
+        "chT": "棘龍輕甲",
+        "chS": "棘龙轻甲"
+      },
+      "details": {
+        "default": "One shoulder carries a whole horn. The\nother one aims.",
+        "fre": "Une épaule porte la corne entière.\nL'autre sert à viser.",
+        "spa": "Un hombro lleva un cuerno entero. El\notro sirve para apuntar.",
+        "ger": "Eine Schulter trägt ein ganzes Horn.\nDie andere zielt.",
+        "ita": "Una spalla porta un corno intero.\nL'altra serve a mirare.",
+        "chT": "一邊肩膀扛著整支角，\n另一邊負責瞄準。",
+        "chS": "一边肩膀扛着整支角，\n另一边负责瞄准。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [3, 1, 4, 0, 0],
+      "slots": 1,
+      "skills": [
+        [70, 3],
+        [1, 2],
+        [45, 2]
+      ],
+      "model": {
+        "male": "armor\\body\\m_41602",
+        "female": "armor\\body\\f_41602"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21052, 3],
+          [21050, 2],
+          [21051, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21052, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21050, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43502, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43504, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41602,
+      "part": 2,
+      "sort_id": 41602,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espinas Guard",
+        "fre": "Gardes Espinas",
+        "spa": "Guardabr. de Espinas",
+        "ger": "Espinas-Armschutz",
+        "ita": "Protezioni Espinas",
+        "chT": "棘龍手甲",
+        "chS": "棘龙手甲"
+      },
+      "details": {
+        "default": "One shoulder carries a whole horn. The\nother one aims.",
+        "fre": "Une épaule porte la corne entière.\nL'autre sert à viser.",
+        "spa": "Un hombro lleva un cuerno entero. El\notro sirve para apuntar.",
+        "ger": "Eine Schulter trägt ein ganzes Horn.\nDie andere zielt.",
+        "ita": "Una spalla porta un corno intero.\nL'altra serve a mirare.",
+        "chT": "一邊肩膀扛著整支角，\n另一邊負責瞄準。",
+        "chS": "一边肩膀扛着整支角，\n另一边负责瞄准。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [3, 1, 4, 0, 0],
+      "slots": 1,
+      "skills": [
+        [70, 3],
+        [1, 2],
+        [45, 2]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_41602",
+        "female": "armor\\arm\\f_41602"
+      },
+      "forge_recipe": {
+        "materials": [
+          [23720, 3],
+          [21052, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21052, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21050, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43502, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43504, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41602,
+      "part": 3,
+      "sort_id": 41602,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espinas Coat",
+        "fre": "Taille Espinas",
+        "spa": "Cota de Espinas",
+        "ger": "Espinas-Waffenrock",
+        "ita": "Fiancale Espinas",
+        "chT": "棘龍護腰",
+        "chS": "棘龙护腰"
+      },
+      "details": {
+        "default": "One shoulder carries a whole horn. The\nother one aims.",
+        "fre": "Une épaule porte la corne entière.\nL'autre sert à viser.",
+        "spa": "Un hombro lleva un cuerno entero. El\notro sirve para apuntar.",
+        "ger": "Eine Schulter trägt ein ganzes Horn.\nDie andere zielt.",
+        "ita": "Una spalla porta un corno intero.\nL'altra serve a mirare.",
+        "chT": "一邊肩膀扛著整支角，\n另一邊負責瞄準。",
+        "chS": "一边肩膀扛着整支角，\n另一边负责瞄准。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [3, 1, 4, 0, 0],
+      "slots": 1,
+      "skills": [
+        [70, 3],
+        [1, 2],
+        [45, 2]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_41602",
+        "female": "armor\\wst\\f_41602"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21050, 3],
+          [23720, 2],
+          [21051, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21052, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21050, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43502, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43504, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41602,
+      "part": 4,
+      "sort_id": 41602,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espinas Leggings",
+        "fre": "Cuissard Espinas",
+        "spa": "Calzas de Espinas",
+        "ger": "Espinas-Gamaschen",
+        "ita": "Gambali Espinas",
+        "chT": "棘龍脛甲",
+        "chS": "棘龙胫甲"
+      },
+      "details": {
+        "default": "One shoulder carries a whole horn. The\nother one aims.",
+        "fre": "Une épaule porte la corne entière.\nL'autre sert à viser.",
+        "spa": "Un hombro lleva un cuerno entero. El\notro sirve para apuntar.",
+        "ger": "Eine Schulter trägt ein ganzes Horn.\nDie andere zielt.",
+        "ita": "Una spalla porta un corno intero.\nL'altra serve a mirare.",
+        "chT": "一邊肩膀扛著整支角，\n另一邊負責瞄準。",
+        "chS": "一边肩膀扛着整支角，\n另一边负责瞄准。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [3, 1, 4, 0, 0],
+      "slots": 1,
+      "skills": [
+        [70, 3],
+        [1, 2],
+        [45, 2]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_41602",
+        "female": "armor\\leg\\f_41602"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21052, 3],
+          [21050, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21052, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21050, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43502, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43504, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "weapon": 12,
+  "equipments": [
+    {
+      "id": 10317,
+      "rarity": 3,
+      "name": {
+        "default": "Spirit Dragonwood Horn",
+        "fre": "Cor bois de dragon",
+        "spa": "Cuerno dracomadera",
+        "ger": "Drachenholz-Horn",
+        "ita": "Corno dracolegno",
+        "chT": "龍木笛【靈】",
+        "chS": "龙木笛【灵】"
+      },
+      "details": {
+        "default": "Blow it and hear the wind between the\nclouds where he lived.",
+        "fre": "Soufflez : on entend le vent des\nnuages où il vivait.",
+        "spa": "Sopla y oirás el viento entre las\nnubes donde vivía.",
+        "ger": "Blas hinein und hör den Wind aus den\nWolken, in denen er lebte.",
+        "ita": "Soffia e sentirai il vento fra le\nnuvole dove viveva.",
+        "chT": "吹響它，就能聽見\n牠所住的雲間之風。",
+        "chS": "吹响它，就能听见\n它所住的云间之风。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 7,
+      "sound_request": 40,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\yam_horn",
+      "model": "weapon\\yama\\we269",
+      "forge_recipe": {
+        "materials": [
+          [50025, 3],
+          [50026, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 115,
+          "element_value": 10,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "music_type": 10,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50024, 4],
+              [50025, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 130,
+          "element_value": 12,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "music_type": 10,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20588, 2],
+              [50024, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 160,
+          "element_value": 13,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "music_type": 10,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20590, 3],
+              [20983, 2],
+              [334, 3]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "element_value": 14,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "music_type": 10,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20588, 4],
+              [22207, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "element_value": 16,
+          "sharpness": [55, 95, 165, 265, 365, 450, 450],
+          "sharpness_level": 8,
+          "music_type": 10,
+          "slots": 1
+        }
+      ]
+    }
+  ]
+}

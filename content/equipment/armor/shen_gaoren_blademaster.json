@@ -1,0 +1,519 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\gao_10216_m",
+    "female": "arc\\frontier\\gao_10216_f"
+  },
+  "equipments": [
+    {
+      "id": 10216,
+      "part": 0,
+      "sort_id": 10216,
+      "symbol_color": 9,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Gaoren Helm",
+        "fre": "Heaume Gaoren",
+        "spa": "Casco de Gaoren",
+        "ger": "Gaoren-Helm",
+        "ita": "Elmo Gaoren",
+        "chT": "要塞蟹頭盔",
+        "chS": "要塞蟹头盔"
+      },
+      "details": {
+        "default": "Armour built like a wall. Doors are\nthe only thing it cannot pass.",
+        "fre": "Une armure bâtie comme un mur. Seules\nles portes l'arrêtent.",
+        "spa": "Armadura hecha como una muralla. Lo\núnico difícil es pasar las puertas.",
+        "ger": "Gebaut wie eine Mauer. Nur durch\nTüren kommt man schlecht.",
+        "ita": "Armatura fatta come un muro. Solo le\nporte sono un problema.",
+        "chT": "如城牆般的鎧甲。\n唯一過不去的是門。",
+        "chS": "如城墙般的铠甲。\n唯一过不去的是门。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-4, 3, -1, 3, 2],
+      "slots": 1,
+      "skills": [
+        [85, 3],
+        [7, 3],
+        [5, 2]
+      ],
+      "model": {
+        "male": "armor\\head\\m_10216",
+        "female": "armor\\head\\f_10216"
+      },
+      "chain": {
+        "male": "armor\\head\\m_10216",
+        "female": "armor\\head\\f_10216"
+      },
+      "forge_recipe": {
+        "materials": [
+          [20543, 3],
+          [20544, 2],
+          [329, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116
+        }
+      ]
+    },
+    {
+      "id": 10216,
+      "part": 1,
+      "sort_id": 10216,
+      "symbol_color": 9,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Gaoren Mail",
+        "fre": "Cotte Gaoren",
+        "spa": "Malla de Gaoren",
+        "ger": "Gaoren-Harnisch",
+        "ita": "Cotta Gaoren",
+        "chT": "要塞蟹鎧甲",
+        "chS": "要塞蟹铠甲"
+      },
+      "details": {
+        "default": "Armour built like a wall. Doors are\nthe only thing it cannot pass.",
+        "fre": "Une armure bâtie comme un mur. Seules\nles portes l'arrêtent.",
+        "spa": "Armadura hecha como una muralla. Lo\núnico difícil es pasar las puertas.",
+        "ger": "Gebaut wie eine Mauer. Nur durch\nTüren kommt man schlecht.",
+        "ita": "Armatura fatta come un muro. Solo le\nporte sono un problema.",
+        "chT": "如城牆般的鎧甲。\n唯一過不去的是門。",
+        "chS": "如城墙般的铠甲。\n唯一过不去的是门。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-4, 3, -1, 3, 2],
+      "slots": 1,
+      "skills": [
+        [85, 3],
+        [7, 3],
+        [5, 2]
+      ],
+      "model": {
+        "male": "armor\\body\\m_10216",
+        "female": "armor\\body\\f_10216"
+      },
+      "forge_recipe": {
+        "materials": [
+          [20544, 3],
+          [20545, 2],
+          [21867, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116
+        }
+      ]
+    },
+    {
+      "id": 10216,
+      "part": 2,
+      "sort_id": 10216,
+      "symbol_color": 9,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Gaoren Arms",
+        "fre": "Avant-bras Gaoren",
+        "spa": "Brazales de Gaoren",
+        "ger": "Gaoren-Armschienen",
+        "ita": "Parabraccia Gaoren",
+        "chT": "要塞蟹腕甲",
+        "chS": "要塞蟹腕甲"
+      },
+      "details": {
+        "default": "Armour built like a wall. Doors are\nthe only thing it cannot pass.",
+        "fre": "Une armure bâtie comme un mur. Seules\nles portes l'arrêtent.",
+        "spa": "Armadura hecha como una muralla. Lo\núnico difícil es pasar las puertas.",
+        "ger": "Gebaut wie eine Mauer. Nur durch\nTüren kommt man schlecht.",
+        "ita": "Armatura fatta come un muro. Solo le\nporte sono un problema.",
+        "chT": "如城牆般的鎧甲。\n唯一過不去的是門。",
+        "chS": "如城墙般的铠甲。\n唯一过不去的是门。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-4, 3, -1, 3, 2],
+      "slots": 1,
+      "skills": [
+        [85, 3],
+        [7, 3],
+        [5, 2]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_10216",
+        "female": "armor\\arm\\f_10216"
+      },
+      "forge_recipe": {
+        "materials": [
+          [20545, 3],
+          [20546, 2],
+          [329, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116
+        }
+      ]
+    },
+    {
+      "id": 10216,
+      "part": 3,
+      "sort_id": 10216,
+      "symbol_color": 9,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Gaoren Coil",
+        "fre": "Tassette Gaoren",
+        "spa": "Muslera de Gaoren",
+        "ger": "Gaoren-Beinzeug",
+        "ita": "Falda Gaoren",
+        "chT": "要塞蟹護裙",
+        "chS": "要塞蟹护裙"
+      },
+      "details": {
+        "default": "Armour built like a wall. Doors are\nthe only thing it cannot pass.",
+        "fre": "Une armure bâtie comme un mur. Seules\nles portes l'arrêtent.",
+        "spa": "Armadura hecha como una muralla. Lo\núnico difícil es pasar las puertas.",
+        "ger": "Gebaut wie eine Mauer. Nur durch\nTüren kommt man schlecht.",
+        "ita": "Armatura fatta come un muro. Solo le\nporte sono un problema.",
+        "chT": "如城牆般的鎧甲。\n唯一過不去的是門。",
+        "chS": "如城墙般的铠甲。\n唯一过不去的是门。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-4, 3, -1, 3, 2],
+      "slots": 1,
+      "skills": [
+        [85, 3],
+        [7, 3],
+        [5, 2]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_10216",
+        "female": "armor\\wst\\f_10216"
+      },
+      "forge_recipe": {
+        "materials": [
+          [20546, 3],
+          [20981, 2],
+          [21867, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116
+        }
+      ]
+    },
+    {
+      "id": 10216,
+      "part": 4,
+      "sort_id": 10216,
+      "symbol_color": 9,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Gaoren Greaves",
+        "fre": "Grèves Gaoren",
+        "spa": "Grebas de Gaoren",
+        "ger": "Gaoren-Beinschienen",
+        "ita": "Schinieri Gaoren",
+        "chT": "要塞蟹護腿",
+        "chS": "要塞蟹护腿"
+      },
+      "details": {
+        "default": "Armour built like a wall. Doors are\nthe only thing it cannot pass.",
+        "fre": "Une armure bâtie comme un mur. Seules\nles portes l'arrêtent.",
+        "spa": "Armadura hecha como una muralla. Lo\núnico difícil es pasar las puertas.",
+        "ger": "Gebaut wie eine Mauer. Nur durch\nTüren kommt man schlecht.",
+        "ita": "Armatura fatta come un muro. Solo le\nporte sono un problema.",
+        "chT": "如城牆般的鎧甲。\n唯一過不去的是門。",
+        "chS": "如城墙般的铠甲。\n唯一过不去的是门。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-4, 3, -1, 3, 2],
+      "slots": 1,
+      "skills": [
+        [85, 3],
+        [7, 3],
+        [5, 2]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_10216",
+        "female": "armor\\leg\\f_10216"
+      },
+      "forge_recipe": {
+        "materials": [
+          [20981, 3],
+          [20543, 2],
+          [329, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116
+        }
+      ]
+    }
+  ]
+}

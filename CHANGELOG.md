@@ -4,6 +4,59 @@ All notable changes to ZZF are listed here, newest first. The format follows [Ke
 
 ## [Unreleased]
 
+## [0.7.29] - 2027-01-02
+
+Twelve more monsters, ten more maps and an app that installs ZZF on Android. **This version needs new player files.**
+
+### Added
+
+- **Four Frontier monsters:** Inagami, Hyujikiki, Toa Tesukatora and Keoaruboru, in 14 hunts of one monster each: one in Low Rank (Hub 3★) and one in High Rank (Hub 7★) for each, and Frontier's six in G Rank (Pub G★3 and G★4). In each rank its quests, carves and breaks give materials of that rank.
+- **Their four maps:** the Bamboo Forest, the Highlands, the Polar Sea and the Interceptor Base, with their camps. In the Interceptor Base, Keoaruboru marches on the wall: you have ballistae, cannons and a dragonator, and the quest fails if the fort falls. The rope ladder of its camp can be climbed.
+- **Their gear, from Frontier:** 36 weapons and ten armour sets. Every weapon goes from Low Rank to the end of G Rank; Keoaruboru's have the Fire element, the melee ones of Inagami Sleep and those of Toa Tesukatora Ice; most of Hyujikiki's have high affinity. Inagami has an armour for High Rank and another for G Rank; the other three are G Rank.
+- **Autumn Dream Fan**, Inagami's Accel Axe, of ZZF's own design: an open war fan with the Sleep element, from Low Rank to the end of G Rank. `MAKE-PLAYER-FILES.bat` makes it too.
+- **Curled Bristletail**, Hyujikiki's Accel Axe, of ZZF's own design: a curled tail of steel quills with high affinity, from Low Rank to the end of G Rank. `MAKE-PLAYER-FILES.bat` makes it too.
+- **Riven Glacier**, Toa Tesukatora's Accel Axe, of ZZF's own design: a glacier split in two with the Ice element, from Low Rank to the end of G Rank. `MAKE-PLAYER-FILES.bat` makes it too.
+- **Waking Peak**, Keoaruboru's Accel Axe, of ZZF's own design: three hooves of burning rock under a pair of antlers, tied with the sacred rope, with the Fire element, from Low Rank to the end of G Rank. `MAKE-PLAYER-FILES.bat` makes it too.
+- **Hunter's Notes** for the four new monsters, in every language, with their size in centimetres and crowns (Keoaruboru's stays in %: its length is not known). The notices of Keoaruboru's siege are in every language too.
+- **Hyujikiki and Keoaruboru have their Frontier entrance:** when they discover you, they turn to you and play their own animation before the first attack.
+- **Three Espinas from Frontier**, the green, the orange and the white one, in 12 hunts of one monster each: Low Rank (Hub 3★), High Rank (Hub 7★) and G Rank (Pub G★3 and G★4) for each. They sleep until you wake them. In each rank its quests, carves and breaks give materials of that rank.
+- **Two maps for them:** the Great Forest and the Ancient Tower, each with all its areas, its camp, vines to climb and gathering points. The white one is on the Great Forest Peak.
+- **Their gear, from Frontier:** 78 weapons, 18 armour sets and three masks. Most weapons have two looks: the first goes from Low to High Rank and becomes the second in G Rank. The green one's bring Poison and high affinity, the orange one's Fire and the highest affinity, and the white one's Fire and the highest attack; the dual blades of these two have Fire and Poison. The first green set also comes in red, blue and yellow cloth.
+- **Rosen Dorn, Kaktus Dorn and Perle Dorn**, the Accel Axes of the green, the orange and the white Espinas, of ZZF's own design: one giant rose thorn of crystal hung from a spiked tail, in the colours of each, with Poison, Fire and Fire, from Low Rank to the end of G Rank. `MAKE-PLAYER-FILES.bat` makes them too.
+- **Before the fight**, Hyujikiki and Toa Tesukatora walk around, stop, look about and react to the noise you make, as in Frontier.
+- **The three Espinas, once awake,** can stand, turn to one side or growl at a noise, and can greet you with one of Frontier's gestures when they find you again, calm or angry. The green one wakes with its own leap: it takes off and lands a little further on.
+- **Hunter's Notes** for the three Espinas, in every language, with what hurts each one most and their size in centimetres and crowns. Their names are in every language too.
+- **Elzelion and Disufiroa from Frontier**, in five hunts of one monster each, only in G Rank as there: Elzelion from G★1 and Disufiroa at G★4, each with a much stronger version. Their quests, carves and breaks give their own materials. The moon turns red when Disufiroa wakes up in earnest. As there, Disufiroa turns to the hunter and roars before its first attack, and Elzelion looks up at a noise.
+- **Hunter's Notes** for both, in every language, with what hurts each part and Disufiroa's size in centimetres and crowns (Elzelion's stays in %: its length is not known).
+- **Two maps for them:** World's End and the top of the Ancient Tower, with their camps.
+- **Their gear, from Frontier:** twelve weapons and four armour sets, all G Rank. Elzelion's have the Ice element, and its dual blades Fire too; Disufiroa's have Fire.
+- **Horns of Zero and Frozen Pyre**, the Accel Axes of Elzelion and Disufiroa, of ZZF's own design: two curled horn blades, one burning and one freezing, with Ice; and a great horn of carved ice over black scales that burn with blue flame, with Fire. `MAKE-PLAYER-FILES.bat` makes them too.
+- **Shen Gaoren and Yama Tsukami from Frontier**, in four hunts of one monster each: Low Rank (Hub 3★) and High Rank (Hub 7★) for each, and no G Rank, as there. Shen Gaoren marches over your head to the gate of the Fort: stop it with the cannons, the dragonator and blows to its legs, or the gate falls and the quest fails. Yama Tsukami floats up the Ancient Tower to its top, draws you in with its breath and brings Great Thunderbugs. In each rank its quests and carves give materials of that rank.
+- **Hunter's Notes** for both, in every language, with what hurts each one most (their sizes stay in %: their length is not known).
+- **Two maps for them:** the Fort, with its gate, cannons and dragonator, and the whole climb of the Ancient Tower, with their camps.
+- **Their gear, from Frontier:** 21 weapons, from Low Rank to the end of High Rank, and four High Rank armour sets. Shen Gaoren's weapons have no element and, except for the Long Sword, raise your defence; Yama Tsukami's melee ones have Paralysis, and its bow Thunder.
+- **Ember Bastion and Call of the Mountain**, the Accel Axes of Shen Gaoren and Yama Tsukami, of ZZF's own design: a blade of shell plates with the skull's spikes on its back, and a sacred conch that opens into an edge of mother-of-pearl, with Paralysis. `MAKE-PLAYER-FILES.bat` makes them too.
+- **Zerureusu from Frontier**, in three hunts alone: "Wings of Light" (Hub 3★), "Urgent: Zerureusu" (Hub 7★) and "Lancer of the Sky" (G★4), on the top of the Ancient Tower. It gathers light in its wings and throws it in rays, balls and bursts. Its quests, carves and breaks give materials of each rank, and it has its page in the Hunter's Notes.
+- **Its gear, from Frontier:** twelve weapons, from Low Rank to the end of G Rank, whose light moves as in Frontier, and two armour sets. Frontier's Light element is Thunder here.
+- **Skylight Halberd**, Zerureusu's Accel Axe, of ZZF's own design: two points of cut crystal in a silver frame, with Thunder. `MAKE-PLAYER-FILES.bat` makes it too.
+- **ZZF for Android** (`ZZF.apk`): installs, updates, repairs and removes ZZF on the phone, with no PC, on MHGU Recomp and on khorne's GU Native. It also exports and imports your whole save, ZZF gear included. In English and Spanish.
+- **`UNINSTALL-ZZF.bat`** takes ZZF out and keeps your saves, so that your ZZF gear is back if you install it again.
+
+### Fixed
+
+- Doragyurosu had no page in the Hunter's Notes. Hunt it once, or have hunted it before, and it is there.
+- The pages of Voljang and Howling Zinogre were in English for players in French, Spanish, German and Italian, and Howling Zinogre's had no danger stars.
+- Some thin pieces of Voljang and Howling Zinogre vanished when seen from behind. Both sides show now, as in Frontier.
+- The sounds of Voljang, Howling Zinogre and Doragyurosu can play together, as in Frontier: only one was allowed at a time, so a footstep could cut a roar or the lightning.
+- **Varusaburosu:** one charge, tail spin or burst no longer hits you twice, his blows end when the move does, he walks around before he sees you, and he notices a first hit from behind (fixes of mhgu-mods of 1 January 2027).
+- **Varusaburosu** throws up earth and dust when he digs in. He used to sink into the ground without a trace.
+- **Howling Zinogre, Voljang and Doragyurosu** notice a hit from behind and walk around before they see you; the blows of Howling Zinogre land as they should (fixes of mhgu-mods of 1 January 2027).
+- **The weapons with an Extreme style** (fixes of mhgu-mods too): the gunlance's shells and ignitions count every shelling level, drawing and sheathing look right, the long sword no longer swings its blade when you sheathe it standing, and footsteps and armour can be heard as you move with the weapon out.
+- The shockwave of the Magnet Spike and Tonfa's charged EX thrust counts your Artillery skill.
+- The Ancient Ruins and the Fortress Ruins have Frontier's own light and fog, and the ground and walls of every Frontier map are shaded closer to the original.
+- The music of the volcanic arena repeats where it should.
+- The area minimaps of the Ancient Ruins' camp and of the volcanic arena show all of their ground: part of it was cut off. In the volcanic arena's camp, your arrow is where you are.
+
 ## [0.7.0] - 2026-12-29
 
 Two new monsters, two new maps and the first Low Rank hunts. **This version needs new player files:** put them in a `player-files` folder next to `mhgurecomp.exe` before you update, or the updater stops and changes nothing.

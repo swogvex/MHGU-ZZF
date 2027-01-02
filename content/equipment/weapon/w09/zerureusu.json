@@ -1,0 +1,151 @@
+{
+  "weapon": 9,
+  "equipments": [
+    {
+      "id": 19690,
+      "rarity": 3,
+      "name": {
+        "default": "Zeru Bomber",
+        "fre": "Bombarde de Zeru",
+        "spa": "Lanza pist. de Zeru",
+        "ger": "Zeru-Bomber",
+        "ita": "Bombarda di Zeru",
+        "chT": "輝界銃槍",
+        "chS": "辉界铳枪"
+      },
+      "details": {
+        "default": "The shells leave no smoke, only a\nwhite spot that lasts all day.",
+        "fre": "Les obus ne laissent pas de fumée,\njuste une tache blanche aux yeux.",
+        "spa": "Sus cañonazos no dejan humo, solo una\nmancha blanca que dura todo el día.",
+        "ger": "Die Schüsse geben keinen Rauch, nur\neinen weißen Fleck im Auge.",
+        "ita": "I colpi non fanno fumo, solo una\nmacchia bianca che dura un giorno.",
+        "chT": "砲擊沒有煙，\n只在眼裡留下一整天的白點。",
+        "chS": "炮击没有烟，\n只在眼里留下一整天的白点。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 3,
+      "sound_request": 44,
+      "sound_material": 0,
+      "shoot_type": 1,
+      "archive": "arc\\frontier\\zeru_gl",
+      "model": "weapon\\zeru\\wh215",
+      "offhand_model": "weapon\\zeru\\wh215_off",
+      "forge_recipe": {
+        "materials": [
+          [50028, 3],
+          [50029, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 130,
+          "affinity": 0,
+          "element_value": 14,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "shoot_level": 1,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50027, 4],
+              [50028, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 145,
+          "affinity": 0,
+          "element_value": 17,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "shoot_level": 1,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [28142, 2],
+              [50029, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 0,
+          "element_value": 20,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "shoot_level": 2,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28143, 3],
+              [28146, 2],
+              [28175, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 0,
+          "element_value": 22,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "shoot_level": 2,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28135, 3],
+              [28144, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 260,
+          "affinity": 0,
+          "element_value": 27,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "shoot_level": 3,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28138, 4],
+              [28140, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 290,
+          "affinity": 0,
+          "element_value": 29,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "shoot_level": 3,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28141, 2],
+              [28137, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 315,
+          "affinity": 0,
+          "element_value": 32,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "shoot_level": 4,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "weapon": 2,
+  "equipments": [
+    {
+      "id": 15220,
+      "rarity": 3,
+      "name": {
+        "default": "Punky Crush",
+        "fre": "Marteau hérisson",
+        "spa": "Martillo Erizo",
+        "ger": "Igelhammer",
+        "ita": "Martello riccio",
+        "chT": "針纏錘【刺碎】",
+        "chS": "针缠锤【刺碎】"
+      },
+      "details": {
+        "default": "Someone put a handle on a hedgehog.\nThe hedgehog did not mind at all.",
+        "fre": "On a mis un manche à un hérisson.\nIl n'y a rien trouvé à redire.",
+        "spa": "Alguien le puso mango a un erizo.\nAl erizo no le importó nada.",
+        "ger": "Jemand gab einem Igel einen Griff.\nDen Igel hat es nicht gestört.",
+        "ita": "Qualcuno ha messo un manico a un\nriccio. Al riccio non dispiace.",
+        "chT": "有人替滿身尖針的牠裝上握柄。\n牠似乎毫不在意。",
+        "chS": "有人替满身尖针的它装上握柄。\n它似乎毫不在意。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 155,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\hyu_hammer",
+      "model": "weapon\\hyujikiki\\hyu_hammer",
+      "forge_recipe": {
+        "materials": [
+          [50005, 3],
+          [50006, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 10,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50007, 4],
+              [50005, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 10,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50009, 2],
+              [50007, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 15,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [50010, 3],
+              [50011, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "affinity": 20,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29651, 3],
+              [50009, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 25,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29652, 4],
+              [29653, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 280,
+          "affinity": 25,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29654, 2],
+              [29659, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "affinity": 30,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

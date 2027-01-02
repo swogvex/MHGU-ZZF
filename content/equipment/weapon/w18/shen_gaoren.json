@@ -1,0 +1,108 @@
+{
+  "weapon": 18,
+  "archive": "arc\\frontier\\gao_accel",
+  "equipments": [
+    {
+      "id": 50418,
+      "rarity": 3,
+      "name": {
+        "default": "Ember Bastion",
+        "fre": "Bastion de Braise",
+        "spa": "Bastión de Brasa",
+        "ger": "Glutbastion",
+        "ita": "Bastione di Brace",
+        "chT": "要塞加速斧【燼】",
+        "chS": "要塞加速斧【烬】"
+      },
+      "details": {
+        "default": "A wall with a fire inside.\nNo giant has put it out yet.",
+        "fre": "Un rempart avec un feu dedans.\nAucun géant ne l'a éteint.",
+        "spa": "Una muralla con fuego dentro.\nNingún gigante la ha apagado aún.",
+        "ger": "Eine Mauer mit Feuer im Inneren.\nKein Riese hat es je gelöscht.",
+        "ita": "Un muro con un fuoco dentro.\nNessun gigante l'ha mai spento.",
+        "chT": "城牆裡燃著火。\n巨人也無法將它熄滅。",
+        "chS": "城墙里燃着火。\n巨人也无法将它熄灭。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "model": "weapon\\gaoren\\accel",
+      "forge_recipe": {
+        "materials": [
+          [50022, 3],
+          [50023, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 130,
+          "affinity": 0,
+          "defense": 8,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50021, 4],
+              [50022, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 145,
+          "affinity": 0,
+          "defense": 9,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20545, 2],
+              [50021, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 0,
+          "defense": 10,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20981, 3],
+              [20544, 3],
+              [334, 3]
+            ]
+          }
+        },
+        {
+          "attack": 205,
+          "affinity": 0,
+          "defense": 15,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21867, 1],
+              [20543, 4],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 220,
+          "affinity": 0,
+          "defense": 20,
+          "sharpness": [55, 95, 165, 265, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 0
+        }
+      ]
+    }
+  ]
+}

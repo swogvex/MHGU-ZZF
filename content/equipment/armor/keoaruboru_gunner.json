@@ -1,0 +1,537 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\keoaruboru_11943_m",
+    "female": "arc\\frontier\\keoaruboru_11943_f"
+  },
+  "equipments": [
+    {
+      "id": 11943,
+      "part": 0,
+      "sort_id": 11943,
+      "symbol_color": 1,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Keo Cap",
+        "fre": "Calot Keo",
+        "spa": "Gorro de Keo",
+        "ger": "Keo-Kappe",
+        "ita": "Cappello Keo",
+        "chT": "焰岳帽",
+        "chS": "焰岳帽"
+      },
+      "details": {
+        "default": "The heat steadies the hand and dries\nthe powder. The boots do smoke.",
+        "fre": "La chaleur calme la main et sèche la\npoudre. Les bottes fument un peu.",
+        "spa": "El calor calma el pulso y seca la\npólvora. Las botas echan humo.",
+        "ger": "Die Wärme beruhigt die Hand, hält das\nPulver trocken. Die Stiefel rauchen.",
+        "ita": "Il calore ferma la mano e asciuga la\npolvere. Gli stivali fumano un po'.",
+        "chT": "熱氣使手穩定，火藥乾燥。\n只是靴子會冒煙。",
+        "chS": "热气使手稳定，火药干燥。\n只是靴子会冒烟。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [5, 0, 5, -5, -5],
+      "slots": 0,
+      "skills": [
+        [72, 2],
+        [69, 4],
+        [18, 3]
+      ],
+      "model": {
+        "male": "armor\\head\\m_11943",
+        "female": "armor\\head\\f_11943"
+      },
+      "chain": {
+        "male": "armor\\head\\m_11943"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29682, 3],
+          [29684, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 79,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 84,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 88,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 96,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29684, 1]
+            ]
+          }
+        },
+        {
+          "defense": 100,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29683, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11943,
+      "part": 1,
+      "sort_id": 11943,
+      "symbol_color": 1,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Keo Vest",
+        "fre": "Tunique Keo",
+        "spa": "Chaleco de Keo",
+        "ger": "Keo-Weste",
+        "ita": "Pettorina Keo",
+        "chT": "焰岳輕甲",
+        "chS": "焰岳轻甲"
+      },
+      "details": {
+        "default": "The heat steadies the hand and dries\nthe powder. The boots do smoke.",
+        "fre": "La chaleur calme la main et sèche la\npoudre. Les bottes fument un peu.",
+        "spa": "El calor calma el pulso y seca la\npólvora. Las botas echan humo.",
+        "ger": "Die Wärme beruhigt die Hand, hält das\nPulver trocken. Die Stiefel rauchen.",
+        "ita": "Il calore ferma la mano e asciuga la\npolvere. Gli stivali fumano un po'.",
+        "chT": "熱氣使手穩定，火藥乾燥。\n只是靴子會冒煙。",
+        "chS": "热气使手稳定，火药干燥。\n只是靴子会冒烟。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [5, 0, 5, -5, -5],
+      "slots": 0,
+      "skills": [
+        [72, 2],
+        [69, 3],
+        [18, 3],
+        [188, 3]
+      ],
+      "model": {
+        "male": "armor\\body\\m_11943",
+        "female": "armor\\body\\f_11943"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29684, 3],
+          [29685, 2],
+          [29683, 2],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 79,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 84,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 88,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 96,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29684, 1]
+            ]
+          }
+        },
+        {
+          "defense": 100,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29683, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11943,
+      "part": 2,
+      "sort_id": 11943,
+      "symbol_color": 1,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Keo Guard",
+        "fre": "Gardes Keo",
+        "spa": "Guardabr. de Keo",
+        "ger": "Keo-Armschutz",
+        "ita": "Protezioni Keo",
+        "chT": "焰岳手甲",
+        "chS": "焰岳手甲"
+      },
+      "details": {
+        "default": "The heat steadies the hand and dries\nthe powder. The boots do smoke.",
+        "fre": "La chaleur calme la main et sèche la\npoudre. Les bottes fument un peu.",
+        "spa": "El calor calma el pulso y seca la\npólvora. Las botas echan humo.",
+        "ger": "Die Wärme beruhigt die Hand, hält das\nPulver trocken. Die Stiefel rauchen.",
+        "ita": "Il calore ferma la mano e asciuga la\npolvere. Gli stivali fumano un po'.",
+        "chT": "熱氣使手穩定，火藥乾燥。\n只是靴子會冒煙。",
+        "chS": "热气使手稳定，火药干燥。\n只是靴子会冒烟。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [5, 0, 5, -5, -5],
+      "slots": 1,
+      "skills": [
+        [72, 2],
+        [18, 4],
+        [188, 3]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_11943",
+        "female": "armor\\arm\\f_11943"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29685, 3],
+          [29686, 2],
+          [338, 1]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 79,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 84,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 88,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 96,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29684, 1]
+            ]
+          }
+        },
+        {
+          "defense": 100,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29683, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11943,
+      "part": 3,
+      "sort_id": 11943,
+      "symbol_color": 1,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Keo Coat",
+        "fre": "Taille Keo",
+        "spa": "Cota de Keo",
+        "ger": "Keo-Waffenrock",
+        "ita": "Fiancale Keo",
+        "chT": "焰岳護腰",
+        "chS": "焰岳护腰"
+      },
+      "details": {
+        "default": "The heat steadies the hand and dries\nthe powder. The boots do smoke.",
+        "fre": "La chaleur calme la main et sèche la\npoudre. Les bottes fument un peu.",
+        "spa": "El calor calma el pulso y seca la\npólvora. Las botas echan humo.",
+        "ger": "Die Wärme beruhigt die Hand, hält das\nPulver trocken. Die Stiefel rauchen.",
+        "ita": "Il calore ferma la mano e asciuga la\npolvere. Gli stivali fumano un po'.",
+        "chT": "熱氣使手穩定，火藥乾燥。\n只是靴子會冒煙。",
+        "chS": "热气使手稳定，火药干燥。\n只是靴子会冒烟。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [5, 0, 5, -5, -5],
+      "slots": 0,
+      "skills": [
+        [72, 2],
+        [188, 4]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_11943",
+        "female": "armor\\wst\\f_11943"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29686, 3],
+          [29687, 2],
+          [29683, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 79,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 84,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 88,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 96,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29684, 1]
+            ]
+          }
+        },
+        {
+          "defense": 100,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29683, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11943,
+      "part": 4,
+      "sort_id": 11943,
+      "symbol_color": 1,
+      "rarity": 10,
+      "price": 14000,
+      "name": {
+        "default": "Keo Leggings",
+        "fre": "Cuissard Keo",
+        "spa": "Calzas de Keo",
+        "ger": "Keo-Gamaschen",
+        "ita": "Gambali Keo",
+        "chT": "焰岳脛甲",
+        "chS": "焰岳胫甲"
+      },
+      "details": {
+        "default": "The heat steadies the hand and dries\nthe powder. The boots do smoke.",
+        "fre": "La chaleur calme la main et sèche la\npoudre. Les bottes fument un peu.",
+        "spa": "El calor calma el pulso y seca la\npólvora. Las botas echan humo.",
+        "ger": "Die Wärme beruhigt die Hand, hält das\nPulver trocken. Die Stiefel rauchen.",
+        "ita": "Il calore ferma la mano e asciuga la\npolvere. Gli stivali fumano un po'.",
+        "chT": "熱氣使手穩定，火藥乾燥。\n只是靴子會冒煙。",
+        "chS": "热气使手稳定，火药干燥。\n只是靴子会冒烟。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [5, 0, 5, -5, -5],
+      "slots": 1,
+      "skills": [
+        [72, 2],
+        [69, 3]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_11943",
+        "female": "armor\\leg\\f_11943"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29687, 3],
+          [29680, 2],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 79,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 84,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 88,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 92,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 96,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29684, 1]
+            ]
+          }
+        },
+        {
+          "defense": 100,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29683, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

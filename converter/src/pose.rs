@@ -2,7 +2,7 @@
 use crate::glb::{Glb, index};
 use crate::gu::{Hanging, Mesh, Raw};
 use anyhow::{Context, Result, ensure};
-use glam::{DMat4, DQuat, DVec3, Vec3};
+use glam::{DMat4, DQuat, DVec3, Mat4, Vec3};
 use mhgu_resource::model::Vertex;
 use serde_json::Value;
 use std::collections::HashMap;
@@ -60,6 +60,41 @@ fn hanging(nodes: &Nodes, first: usize, scale: f64) -> Result<(Vec<usize>, Hangi
     );
     let from = nodes.hunter(*nodes.parent.get(&first).context("a loose bone")?)?;
     Ok((bones, Hanging { from, at }))
+}
+
+/// The bones under the same top bone as `bone`, in their order, and as GU's joints. mhgu-mods' Magnet Spikes and
+/// Tonfas move by Frontier's own bones; a Tonfa's two hands are two trees in one file.
+#[allow(clippy::type_complexity)]
+fn own(
+    nodes: &Nodes,
+    bone: usize,
+    scale: f64,
+) -> Result<(Vec<usize>, Vec<(Option<u8>, Mat4, Mat4)>)> {
+    // the node that holds the whole model is not a bone
+    let is_bone = |&i: &usize| nodes.name(i).contains("bone");
+    let top = |i| nodes.up(i).take_while(is_bone).last();
+    let tree = top(bone).context("a mesh without bones")?;
+    let bones: Vec<usize> = (0..nodes.nodes.len())
+        .filter(|&i| top(i) == Some(tree))
+        .collect();
+    let sized = |mut m: DMat4| {
+        m.w_axis = (m.w_axis.truncate() * scale).extend(1.);
+        m.as_mat4()
+    };
+    let joints = bones
+        .iter()
+        .map(|&i| {
+            let parent = nodes
+                .parent
+                .get(&i)
+                .and_then(|p| bones.iter().position(|b| b == p));
+            let world = nodes.rest(i);
+            let local = parent.map_or(world, |p| nodes.rest(bones[p]).inverse() * world);
+            (parent.map(|p| p as u8), sized(local), sized(world))
+        })
+        .collect();
+    ensure!(bones.len() < 64, "too many bones");
+    Ok((bones, joints))
 }
 
 /// A list of mesh numbers in models.json; `None` when it is not there.
@@ -152,7 +187,7 @@ impl<'a> Nodes<'a> {
 type Moving = (&'static str, u8, Option<[f64; 3]>, f64);
 fn moving(kind: &str) -> Result<&'static [Moving]> {
     Ok(match kind {
-        "weapon" | "armour" => &[],
+        "weapon" | "armour" | "magnet-spike" | "tonfa" => &[],
         "switch-axe" => &[
             ("03", 2, Some([0., 0., 133.]), 1.),
             ("04", 3, Some([0., 0., 133.]), 1.),
@@ -321,6 +356,8 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
         hanging_bones.is_empty() || armour && part["cape"].is_null() && hanging_bones.len() < 64,
         "models.json: \"hang\" is for armour, without \"cape\" and with less than 64 joints"
     );
+    let keeps = matches!(kind, "magnet-spike" | "tonfa");
+    let (mut own_bones, mut own_joints) = (Vec::new(), Vec::new());
     let mut meshes = Vec::new();
     let mut images = glb.images()?;
     if !part["dim"].is_null() {
@@ -363,6 +400,7 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
             [nor.len(), uv.len(), tied.len(), weight.len()] == [n; 4],
             "mesh {k}: uneven vertices"
         );
+        ensure!(n > 0, "mesh {k}: no vertices");
         let rows = glb.rows::<1>(&p["indices"])?;
         ensure!(
             rows.len() % 3 == 0 && rows.iter().all(|i| (i[0] as usize) < n.min(0xffff)),
@@ -384,6 +422,9 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
             "mesh {k}: bad joints"
         );
         pos.iter_mut().flatten().for_each(|x| *x *= 100.);
+        if keeps && own_bones.is_empty() {
+            (own_bones, own_joints) = own(&nodes, bones[tied[0][0] as usize], scale)?;
+        }
         let mut joint = vec![0; n];
         for (c, &bone) in bones.iter().enumerate() {
             let Some(&(_, to, rest, turn)) =
@@ -405,7 +446,16 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
             }
             parts[usize::from(to)].1 = rest.as_vec3();
         }
-        let hunter = if armour {
+        let blended = if keeps {
+            let at = |b| own_bones.iter().position(|o| o == b);
+            let used = tied.iter().zip(&weight);
+            ensure!(
+                used.flat_map(|(t, w)| t.iter().zip(w))
+                    .all(|(&t, &w)| w <= 0. || at(&bones[t as usize]).is_some()),
+                "mesh {k}: a mesh of the other hand"
+            );
+            bones.iter().map(|b| at(b).unwrap_or(0) as u8).collect()
+        } else if armour {
             bones
                 .iter()
                 .map(
@@ -425,12 +475,12 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
                     raise.apply(&mut position);
                 }
                 let (mut ids, mut weights) = ([joint[i], 0, 0, 0], [1., 0., 0., 0.]);
-                if armour {
+                if armour || keeps {
                     let total: f32 = weight[i].iter().sum();
                     weights = weight[i].map(|w| if total > 0. { w / total } else { 0. });
                     ids = std::array::from_fn(|k| {
                         if weights[k] > 0. {
-                            hunter[tied[i][k] as usize]
+                            blended[tied[i][k] as usize]
                         } else {
                             0
                         }
@@ -477,6 +527,7 @@ pub fn build(glb: &Glb, part: &Value) -> Result<Raw> {
         hanging: hanging_pieces,
         // GU hangs a gunlance's bolt from its barrel
         hung: (kind == "gunlance").then_some((2, 1)),
+        own: own_joints,
         meshes,
         images,
     })
@@ -493,6 +544,26 @@ mod tests {
     }
 
     #[test]
+    fn each_hand_of_a_tonfa_keeps_its_own_turned_bones() {
+        let json = serde_json::json!({"nodes": [
+            {"name": "w1bone00", "children": [1]},
+            {"name": "w1bone01", "translation": [0, 0.1, 0], "rotation": [0, 0, 1, 0]},
+            {"name": "w1bone02", "children": [3]},
+            {"name": "w1bone03", "translation": [0.2, 0, 0]},
+            {"name": "w1", "children": [0, 2]},
+        ]});
+        let nodes = Nodes::new(&json).unwrap();
+        let (bones, joints) = own(&nodes, 3, 0.5).unwrap();
+        assert_eq!(bones, [2, 3]);
+        assert_eq!((joints[0].0, joints[1].0), (None, Some(0)));
+        assert_eq!(joints[1].2.w_axis.truncate(), Vec3::new(10., 0., 0.));
+        let (bones, joints) = own(&nodes, 1, 1.).unwrap();
+        assert_eq!(bones, [0, 1]);
+        assert_eq!(joints[1].1.w_axis.truncate(), Vec3::new(0., 10., 0.));
+        assert_eq!(joints[1].1.x_axis.x, -1.);
+    }
+
+    #[test]
     fn curve_is_flat_past_its_ends() {
         let c = [(0., 1.), (10., 3.)];
         assert_eq!(
@@ -503,7 +574,24 @@ mod tests {
 
     #[test]
     fn zzf_own_axes_have_every_moving_part() {
-        for file in ["volja_kaldera", "zinogre_accel", "dora_accel", "varu_accel"] {
+        for file in [
+            "volja_kaldera",
+            "zinogre_accel",
+            "dora_accel",
+            "varu_accel",
+            "ina_accel",
+            "hyu_accel",
+            "toa_accel",
+            "keo_accel",
+            "esp_accel",
+            "ora_accel",
+            "wei_accel",
+            "disu_accel",
+            "elz_accel",
+            "gao_accel",
+            "yam_accel",
+            "zer_accel",
+        ] {
             let data =
                 std::fs::read(format!("{}/axes/{file}.glb", env!("CARGO_MANIFEST_DIR"))).unwrap();
             let part = serde_json::json!({ "kind": "accel-axe" });

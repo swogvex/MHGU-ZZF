@@ -1,0 +1,530 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\espinas_41608_m",
+    "female": "arc\\frontier\\espinas_41608_f"
+  },
+  "equipments": [
+    {
+      "id": 41608,
+      "part": 0,
+      "sort_id": 41608,
+      "symbol_color": 1,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Espinas B G Helm",
+        "fre": "Heaume Espinas B G",
+        "spa": "Casco de Espinas B G",
+        "ger": "Espinas-B-G-Helm",
+        "ita": "Elmo Espinas B G",
+        "chT": "棘茶龍G頭盔",
+        "chS": "棘茶龙G头盔"
+      },
+      "details": {
+        "default": "Its scales never cooled down. Winter\nis just another season in it.",
+        "fre": "Ses écailles n'ont jamais refroidi.\nL'hiver n'y fait rien.",
+        "spa": "Sus escamas nunca se enfriaron. Con\nella, el invierno ni se nota.",
+        "ger": "Die Schuppen wurden nie kalt. Den\nWinter spürt man darin kaum.",
+        "ita": "Le sue scaglie non si sono mai\nfreddate. L'inverno non si sente.",
+        "chT": "鱗片從未冷卻。\n穿上它，冬天也不算什麼。",
+        "chS": "鳞片从未冷却。\n穿上它，冬天也不算什么。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [0, -2, -1, 3, 1],
+      "slots": 1,
+      "skills": [
+        [70, 6]
+      ],
+      "model": {
+        "male": "armor\\head\\m_41608",
+        "female": "armor\\head\\f_41608"
+      },
+      "chain": {
+        "female": "armor\\head\\f_41608"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43515, 3],
+          [43516, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 123,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 130,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 137,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 144,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 151,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43521, 1]
+            ]
+          }
+        },
+        {
+          "defense": 158,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43520, 1]
+            ]
+          }
+        },
+        {
+          "defense": 165,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41608,
+      "part": 1,
+      "sort_id": 41608,
+      "symbol_color": 1,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Espinas B G Mail",
+        "fre": "Cotte Espinas B G",
+        "spa": "Malla de Espinas B G",
+        "ger": "Espinas-B-G-Harnisch",
+        "ita": "Cotta Espinas B G",
+        "chT": "棘茶龍G鎧甲",
+        "chS": "棘茶龙G铠甲"
+      },
+      "details": {
+        "default": "Its scales never cooled down. Winter\nis just another season in it.",
+        "fre": "Ses écailles n'ont jamais refroidi.\nL'hiver n'y fait rien.",
+        "spa": "Sus escamas nunca se enfriaron. Con\nella, el invierno ni se nota.",
+        "ger": "Die Schuppen wurden nie kalt. Den\nWinter spürt man darin kaum.",
+        "ita": "Le sue scaglie non si sono mai\nfreddate. L'inverno non si sente.",
+        "chT": "鱗片從未冷卻。\n穿上它，冬天也不算什麼。",
+        "chS": "鳞片从未冷却。\n穿上它，冬天也不算什么。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [0, -2, -1, 3, 1],
+      "slots": 1,
+      "skills": [
+        [70, 6]
+      ],
+      "model": {
+        "male": "armor\\body\\m_41608",
+        "female": "armor\\body\\f_41608"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43517, 3],
+          [43518, 2],
+          [43520, 1],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 123,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 130,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 137,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 144,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 151,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43521, 1]
+            ]
+          }
+        },
+        {
+          "defense": 158,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43520, 1]
+            ]
+          }
+        },
+        {
+          "defense": 165,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41608,
+      "part": 2,
+      "sort_id": 41608,
+      "symbol_color": 1,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Espinas B G Arms",
+        "fre": "Avant-bras Espinas B G",
+        "spa": "Brazales de Espinas B G",
+        "ger": "Espinas-B-G-Armschienen",
+        "ita": "Parabraccia Espinas B G",
+        "chT": "棘茶龍G腕甲",
+        "chS": "棘茶龙G腕甲"
+      },
+      "details": {
+        "default": "Its scales never cooled down. Winter\nis just another season in it.",
+        "fre": "Ses écailles n'ont jamais refroidi.\nL'hiver n'y fait rien.",
+        "spa": "Sus escamas nunca se enfriaron. Con\nella, el invierno ni se nota.",
+        "ger": "Die Schuppen wurden nie kalt. Den\nWinter spürt man darin kaum.",
+        "ita": "Le sue scaglie non si sono mai\nfreddate. L'inverno non si sente.",
+        "chT": "鱗片從未冷卻。\n穿上它，冬天也不算什麼。",
+        "chS": "鳞片从未冷却。\n穿上它，冬天也不算什么。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [0, -2, -1, 3, 1],
+      "slots": 1,
+      "skills": [
+        [70, 6]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_41608",
+        "female": "armor\\arm\\f_41608"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43519, 3],
+          [43521, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 123,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 130,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 137,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 144,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 151,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43521, 1]
+            ]
+          }
+        },
+        {
+          "defense": 158,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43520, 1]
+            ]
+          }
+        },
+        {
+          "defense": 165,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41608,
+      "part": 3,
+      "sort_id": 41608,
+      "symbol_color": 1,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Espinas B G Coil",
+        "fre": "Tassette Espinas B G",
+        "spa": "Muslera de Espinas B G",
+        "ger": "Espinas-B-G-Beinzeug",
+        "ita": "Falda Espinas B G",
+        "chT": "棘茶龍G護裙",
+        "chS": "棘茶龙G护裙"
+      },
+      "details": {
+        "default": "Its scales never cooled down. Winter\nis just another season in it.",
+        "fre": "Ses écailles n'ont jamais refroidi.\nL'hiver n'y fait rien.",
+        "spa": "Sus escamas nunca se enfriaron. Con\nella, el invierno ni se nota.",
+        "ger": "Die Schuppen wurden nie kalt. Den\nWinter spürt man darin kaum.",
+        "ita": "Le sue scaglie non si sono mai\nfreddate. L'inverno non si sente.",
+        "chT": "鱗片從未冷卻。\n穿上它，冬天也不算什麼。",
+        "chS": "鳞片从未冷却。\n穿上它，冬天也不算什么。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [0, -2, -1, 3, 1],
+      "slots": 1,
+      "skills": [
+        [70, 6],
+        [95, 4]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_41608",
+        "female": "armor\\wst\\f_41608"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43522, 3],
+          [43523, 2],
+          [43520, 1],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 123,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 130,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 137,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 144,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 151,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43521, 1]
+            ]
+          }
+        },
+        {
+          "defense": 158,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43520, 1]
+            ]
+          }
+        },
+        {
+          "defense": 165,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41608,
+      "part": 4,
+      "sort_id": 41608,
+      "symbol_color": 1,
+      "rarity": 10,
+      "price": 12500,
+      "name": {
+        "default": "Espinas B G Greaves",
+        "fre": "Grèves Espinas B G",
+        "spa": "Grebas de Espinas B G",
+        "ger": "Espinas-B-G-Beinschienen",
+        "ita": "Schinieri Espinas B G",
+        "chT": "棘茶龍G護腿",
+        "chS": "棘茶龙G护腿"
+      },
+      "details": {
+        "default": "Its scales never cooled down. Winter\nis just another season in it.",
+        "fre": "Ses écailles n'ont jamais refroidi.\nL'hiver n'y fait rien.",
+        "spa": "Sus escamas nunca se enfriaron. Con\nella, el invierno ni se nota.",
+        "ger": "Die Schuppen wurden nie kalt. Den\nWinter spürt man darin kaum.",
+        "ita": "Le sue scaglie non si sono mai\nfreddate. L'inverno non si sente.",
+        "chT": "鱗片從未冷卻。\n穿上它，冬天也不算什麼。",
+        "chS": "鳞片从未冷却。\n穿上它，冬天也不算什么。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [0, -2, -1, 3, 1],
+      "slots": 1,
+      "skills": [
+        [70, 6],
+        [18, 5]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_41608",
+        "female": "armor\\leg\\f_41608"
+      },
+      "forge_recipe": {
+        "materials": [
+          [43524, 3],
+          [43525, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 123,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 130,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 137,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 144,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 151,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43521, 1]
+            ]
+          }
+        },
+        {
+          "defense": 158,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [43520, 1]
+            ]
+          }
+        },
+        {
+          "defense": 165,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

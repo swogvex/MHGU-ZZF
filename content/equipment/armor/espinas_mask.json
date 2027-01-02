@@ -1,0 +1,141 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\espinas_41605_m",
+    "female": "arc\\frontier\\espinas_41605_f"
+  },
+  "equipments": [
+    {
+      "id": 41605,
+      "part": 0,
+      "sort_id": 41605,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Green Espi Mask",
+        "fre": "Masque Espi vert",
+        "spa": "Máscara Espi verde",
+        "ger": "Grüne Espi-Maske",
+        "ita": "Maschera Espi verde",
+        "chT": "棘龍面甲・綠",
+        "chS": "棘龙面甲・绿"
+      },
+      "details": {
+        "default": "The face of the sleeping one. Your\nyawns will look terrifying.",
+        "fre": "Le visage du dormeur. Vos bâillements\nferont très peur.",
+        "spa": "La cara del dormilón. Tus bostezos\ndarán muchísimo miedo.",
+        "ger": "Das Gesicht des Schläfers. Dein\nGähnen wird furchterregend sein.",
+        "ita": "Il volto del dormiglione. I tuoi\nsbadigli faranno paura.",
+        "chT": "沉睡者的面容。\n你打哈欠時會很嚇人。",
+        "chS": "沉睡者的面容。\n你打哈欠时会很吓人。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": true,
+      "resistances": [0, 0, 0, 0, 0],
+      "slots": 2,
+      "skills": [
+        [189, 10],
+        [21, 5]
+      ],
+      "model": {
+        "male": "armor\\head\\m_41605",
+        "female": "armor\\head\\f_41605"
+      },
+      "forge_recipe": {
+        "materials": [
+          [23720, 3],
+          [21052, 2],
+          [21051, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [23720, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21052, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43501, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43503, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

@@ -18,10 +18,20 @@ VERSION = 0xD4  # of a GU .mod
 MATERIALS = 0x2749C8A8  # and of a .mrl
 FURRY = "tf170"  # the models whose picture has see-through edges
 ROW = 60  # bytes of a material; at 28 how it is drawn, at 52 where its shader choices start
+FACES = 20  # and which faces
 SOLID, CUTOUT = 0x8C800000, 0x8D908000  # as GU's own weapons do it (weapon w00 162)
 ALPHA = {  # shader choice: what a solid material picks, what a cut-out one does
     0x1C76E57D: (0x9E8C857F, 0xA826A57E),
     0x171DD572: (0x171DD572, 0x8E54A573),
+}
+FRONT, BOTH = 0x108CF1C2, 0x923331D0  # GU's RSMesh and RSMeshCN
+BOTH_SIDES = {  # the materials that Frontier draws on both sides and the converted model on one
+    "em057_11": (30, 31, 32, 34, 35, 36),  # Howling Zinogre
+    "em111_00": (20, 21, 22, 23),  # Voljang
+    "em129_00": (10,),  # Inagami
+    "em150_00": tuple(range(53, 63)),  # Toa Tesukatora
+    "em160_00": (21, *range(38, 65), *range(66, 76)),  # Keoaruboru
+    "em210_00": (74,),  # Hyujikiki
 }
 ENTRY = 80
 SIZE = 0x1FFFFFFF  # the bits of an entry's third word that hold its unpacked size
@@ -63,6 +73,20 @@ def cut_out(data: bytes) -> bytes:
         if drawn != SOLID or found != len(ALPHA):
             raise ValueError("not the materials ZZF knows")
         struct.pack_into("<I", out, row + 28, CUTOUT)
+    return bytes(out)
+
+
+def both_sides(name: str, data: bytes) -> bytes:
+    """A monster's .mrl, its cut tail's too, with the faces that Frontier shows from behind."""
+    folder, _, last = name.rpartition("\\")
+    chosen = BOTH_SIDES.get(last.removesuffix("_tail"), ()) if folder.endswith("\\mod") else ()
+    (count,), (table,) = struct.unpack_from("<I", data, 8), struct.unpack_from("<I", data, 24)
+    out = bytearray(data)
+    for material in chosen:
+        at = table + ROW * material + FACES
+        if material >= count or struct.unpack_from("<I", data, at)[0] != FRONT:
+            raise ValueError(f"{name}: not the materials ZZF knows")
+        struct.pack_into("<I", out, at, BOTH)
     return bytes(out)
 
 

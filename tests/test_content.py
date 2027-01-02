@@ -14,10 +14,12 @@ MAX_ROWS = 9  # rows under a heading on a control page
 MAX_LINE = 38  # the smithy box (CONTRIBUTING.md, "Text and languages")
 MAX_MATERIALS = 4  # the smithy has four rows
 MAX_STYLE_LINE = 39  # the Change Style box
+MAX_NOTE_LINE, MAX_NOTE_LINES = 46, 8  # a page of the Hunter's Notes
+MAX_NOTICE = 54  # a quest notice: the longest one in Keoaruboru's plugin
 # every language MHGU has: English for the rest, so nothing falls back to Chinese
 LANGUAGES = {"default", "fre", "spa", "ger", "ita", "chT", "chS"}
 COLOURS, FULL_BAR = 7, 450  # of a sharpness bar
-GREEN, WHITE = 3, 5  # red is 0
+GREEN, BLUE, WHITE = 3, 4, 5  # red is 0
 LOW_RANK, HIGH_RANK, G_RANK = (
     (3,),
     (5, 6),
@@ -25,6 +27,7 @@ LOW_RANK, HIGH_RANK, G_RANK = (
 )  # rarities of materials, from 0 as GU stores them
 G4, FULL = 4, 100  # the reward rank of G-star 4; what a reward group's weights add up to
 MAX_QUEST_LINES = 7
+ESPINAS = ("espinas", "orange_espinas", "white_espinas")
 LOW_RANK_RARITY = 3  # these start in Low Rank, where GU has almost no blue
 
 
@@ -53,13 +56,29 @@ def test_every_weapon_has_its_own_id_and_text_in_every_language() -> None:
     magnet_spikes = [50300 + model for model in (2, 3, 5, 8, 19, 26, 37, 38, 39)]
     # game classes: 10000 + Frontier's number (Heavy Bowgun, Dual Blades, Long Sword, Horn, Axe)
     voljang = [13530, 24735, 24741, 24750, 24756]
-    own = [*range(50400, 50406)]  # ZZF's numbers: an Accel Axe per monster, two of Doragyurosu's
+    # ZZF's numbers: an Accel Axe per monster, two of Doragyurosu's, three thorn long swords
+    own = [*range(50400, 50421)]
     doragyurosu = [
         *(10921, 10922, 10942, 10943, 10956, 10959, 14855, 14858, 14887, 14890, 14914, 14917),
         *(14997, 15000, 15035, 15038, 15054, 15057, 15090, 15093, 24300, 24690),
     ]
     varusaburosu = [12922, 12927, 22813, 22818, 22823, 22828, 25072]
-    classes = sorted(voljang + doragyurosu + varusaburosu)
+    block = [*range(15219, 15237), *range(15245, 15253)]  # their pack's numbers, from Inagami on
+    block += [13784, 13788, 13916, 13920, 25606, 26104, 26108, 26112, 26944, 26960]
+    first_looks = [(852, 855, 858, 861, 864, 867, 870, 873), (188, 191, 194)]  # green Espinas
+    first_looks += [(975, 987, 998, 1006, 1043, 1050, 1058, 1066), (241, 248)]  # orange
+    first_looks += [(4085, 4088, 4091, 4094, 4097, 4100, 4103, 4106), (758, 760, 762)]  # white
+    espinas = [10000 + number for group in first_looks for number in group]
+    espinas += range(41501, 41544)  # their pack's numbers
+    disufiroa = [11905, 19021, 19046, 19072, 21599, 22840]
+    elzelion = [13859, *range(25872, 25877)]
+    giants = [10720, 16783, 14113, 14109, 14394, 10316, 15899, 10101, 10877, 11018]  # Shen Gaoren
+    giants += [16423, 10049, 15817, 14859, 14519, 10317, 14565, 10138, 15351, 10828, 10088]  # Yama
+    light = [*range(19685, 19692), 19708, 12092, 12097, 12102, 21602]  # Zerureusu
+    g_rank = disufiroa + elzelion
+    classes = sorted(
+        voljang + doragyurosu + varusaburosu + block + espinas + g_rank + giants + light
+    )
     assert sorted(ids) == prototypes + classes + tonfas + magnet_spikes + own
 
 
@@ -113,7 +132,8 @@ def test_every_upgrade_improves_the_sharpness_and_loses_nothing() -> None:
             if weapon["rarity"] <= LOW_RANK_RARITY:
                 assert tops[0][0] <= GREEN, weapon["id"]
             if weapon["id"] not in becomes_another:
-                assert tops[-1][0] >= WHITE, weapon["id"]  # all of them end in G Rank
+                high_only = path.stem in HIGH_WEAPONS
+                assert tops[-1][0] >= (BLUE if high_only else WHITE), weapon["id"]
 
 
 def used_ranks(recipes: list[dict[str, Any]], monster: str = "voljang") -> set[int]:
@@ -190,6 +210,134 @@ def test_varusaburosu_weapons_climb_the_three_ranks() -> None:
         assert all(ranks and ranks <= set(G_RANK) for ranks in used[5:]), path
 
 
+NEW_WEAPONS = {  # monster: how many weapons
+    "inagami": 19,
+    "hyujikiki": 11,
+    "toa_tesukatora": 5,
+    "keoaruboru": 5,
+    "zerureusu": 13,
+}
+G_WEAPONS = {"disufiroa": 7, "elzelion": 7}  # monsters met only in G Rank
+HIGH_WEAPONS = {"shen_gaoren": 11, "yama_tsukami": 12}  # Low and High Rank: theirs stop there
+HIGH_TOP_ATTACK = 220
+WITH_ARMOUR = (*NEW_WEAPONS, *G_WEAPONS, *HIGH_WEAPONS)
+ESPINAS_WEAPONS = {  # lines with two looks and weapons with one, for each Espinas
+    "espinas": (12, 3),
+    "orange_espinas": (11, 5),
+    "white_espinas": (12, 3),
+}
+
+
+@pytest.mark.parametrize("monster", NEW_WEAPONS)
+def test_low_rank_weapons_climb_the_three_ranks(monster: str) -> None:
+    high = {5, 6}
+    ranks = [{3}, {3}, {3, *high}, high, {*high, *G_RANK}, set(G_RANK), set(G_RANK)]
+    weapons = [
+        weapon
+        for path in (CONTENT / "equipment" / "weapon").rglob(f"{monster}.json")
+        for weapon in json.loads(path.read_text(encoding="utf-8"))["equipments"]
+    ]
+    assert len(weapons) == NEW_WEAPONS[monster]
+    asked: set[int] = set()
+    for weapon in weapons:
+        assert weapon["rarity"] == LOW_RANK_RARITY
+        recipes = [weapon["forge_recipe"], *(x["upgrade_recipe"] for x in weapon["levels"][:-1])]
+        for recipe, rank in zip(recipes, ranks, strict=True):
+            used = used_ranks([recipe], monster)
+            assert used and used <= rank, weapon["id"]
+            asked |= {item for item, _ in recipe["materials"]}
+    items = json.loads((CONTENT / "item" / f"{monster}.json").read_text(encoding="utf-8"))["items"]
+    assert {item["id"] for item in items} <= asked  # every part has its use
+
+
+@pytest.mark.parametrize("monster", G_WEAPONS)
+def test_g_rank_weapons_use_every_part_of_their_monster(monster: str) -> None:
+    weapons = [
+        weapon
+        for path in (CONTENT / "equipment" / "weapon").rglob(f"{monster}.json")
+        for weapon in json.loads(path.read_text(encoding="utf-8"))["equipments"]
+    ]
+    assert len(weapons) == G_WEAPONS[monster]
+    asked: set[int] = set()
+    for weapon in weapons:
+        assert (weapon["rarity"], len(weapon["levels"])) == (10, 3)
+        recipes = [weapon["forge_recipe"], *(x["upgrade_recipe"] for x in weapon["levels"][:-1])]
+        for recipe in recipes:
+            assert used_ranks([recipe], monster), weapon["id"]
+            asked |= {item for item, _ in recipe["materials"]}
+    items = json.loads((CONTENT / "item" / f"{monster}.json").read_text(encoding="utf-8"))["items"]
+    assert {item["id"] for item in items} <= asked
+
+
+@pytest.mark.parametrize("monster", HIGH_WEAPONS)
+def test_weapons_of_the_giants_use_every_part_and_stop_in_high_rank(monster: str) -> None:
+    weapons = {
+        weapon["id"]: weapon
+        for path in (CONTENT / "equipment" / "weapon").rglob(f"{monster}.json")
+        for weapon in json.loads(path.read_text(encoding="utf-8"))["equipments"]
+    }
+    assert len(weapons) == HIGH_WEAPONS[monster]
+    second = {w["derived_from"]["from"]: w for w in weapons.values() if "derived_from" in w}
+    asked: set[int] = set()
+    for number, weapon in weapons.items():
+        two_looks = number in second or "derived_from" in weapon
+        later = "derived_from" in weapon  # the second look: born in High Rank
+        assert weapon["rarity"] == (7 if later else LOW_RANK_RARITY)
+        assert len(weapon["levels"]) == (2 if later else 4 if two_looks else 5)
+        assert weapon["levels"][-1]["attack"] <= HIGH_TOP_ATTACK
+        recipes = [weapon["forge_recipe"], *(x["upgrade_recipe"] for x in weapon["levels"][:-1])]
+        if number in second:
+            after = second[number]
+            assert after["derived_from"]["level"] == len(weapon["levels"])
+            assert after["levels"][0]["attack"] > weapon["levels"][-1]["attack"]
+            recipes.append(after["derived_from"]["recipe"])
+        low, high = set(LOW_RANK), set(HIGH_RANK)
+        ranks = [high] * len(recipes) if later else [low, low, low | high, *[high] * 3]
+        for recipe, rank in zip(recipes, ranks, strict=False):
+            used = used_ranks([recipe], monster)
+            assert used and used <= rank, number
+            asked |= {item for item, _ in recipe["materials"]}
+    items = json.loads((CONTENT / "item" / f"{monster}.json").read_text(encoding="utf-8"))["items"]
+    assert {item["rarity"] for item in items} == {*LOW_RANK, *HIGH_RANK}
+    assert {item["id"] for item in items} <= asked
+
+
+@pytest.mark.parametrize("monster", ESPINAS_WEAPONS)
+def test_espinas_weapons_climb_the_three_ranks(monster: str) -> None:
+    high = {5, 6}
+    ranks = [{3}, {3}, {3, *high}, high, {*high, *G_RANK}, set(G_RANK), set(G_RANK)]
+    weapons = {
+        weapon["id"]: weapon
+        for path in (CONTENT / "equipment" / "weapon").rglob(f"{monster}.json")
+        for weapon in json.loads(path.read_text(encoding="utf-8"))["equipments"]
+    }
+    last = {w["derived_from"]["from"]: w for w in weapons.values() if "derived_from" in w}
+    asked: set[int] = set()
+    single = 0
+    for number, weapon in weapons.items():
+        if "derived_from" in weapon:
+            assert (weapon["rarity"], len(weapon["levels"])) == (8, 3)
+            assert used_ranks([weapon["forge_recipe"]], monster) <= set(G_RANK)
+            continue
+        assert weapon["rarity"] == LOW_RANK_RARITY
+        recipes = [weapon["forge_recipe"], *(x["upgrade_recipe"] for x in weapon["levels"][:-1])]
+        if number in last:
+            second = last[number]
+            assert (second["derived_from"]["level"], len(weapon["levels"])) == (4, 4)
+            assert second["levels"][0]["attack"] > weapon["levels"][-1]["attack"]
+            recipes += [second["derived_from"]["recipe"]]
+            recipes += [x["upgrade_recipe"] for x in second["levels"][:-1]]
+        else:
+            single += 1
+        for recipe, rank in zip(recipes, ranks, strict=True):
+            used = used_ranks([recipe], monster)
+            assert used and used <= rank, number
+            asked |= {item for item, _ in recipe["materials"]}
+    assert (len(last), single) == ESPINAS_WEAPONS[monster]
+    items = json.loads((CONTENT / "item" / f"{monster}.json").read_text(encoding="utf-8"))["items"]
+    assert {item["id"] for item in items} <= asked  # every part has its use
+
+
 def test_rarity_attack_and_price_go_together_as_in_the_game() -> None:
     # rarity: first attack, price; from GU's own 1187 weapons
     bands = {
@@ -205,7 +353,8 @@ def test_rarity_attack_and_price_go_together_as_in_the_game() -> None:
         10: ((250, 320), (52000, 70000)),
     }
     first_high, first_g = 4, 8  # GU's rarity says in which rank a weapon is born
-    monsters = ("voljang", "doragyurosu", "varusaburosu")
+    monsters = ("voljang", "doragyurosu", "varusaburosu", *NEW_WEAPONS, *ESPINAS, *G_WEAPONS)
+    monsters += tuple(HIGH_WEAPONS)
     for path in sorted((CONTENT / "equipment" / "weapon").rglob("*.json")):
         for weapon in json.loads(path.read_text(encoding="utf-8"))["equipments"]:
             rarity = weapon["rarity"]
@@ -232,7 +381,14 @@ def test_the_step_to_a_new_rank_takes_parts_of_both() -> None:
         order = (LOW_RANK, HIGH_RANK, G_RANK)
         return [i for i, x in enumerate(order) if used_ranks([recipe], monster) & set(x)]
 
-    for monster in ("voljang", "doragyurosu", "varusaburosu"):
+    for monster in (
+        "voljang",
+        "doragyurosu",
+        "varusaburosu",
+        *NEW_WEAPONS,
+        *ESPINAS,
+        *HIGH_WEAPONS,
+    ):
         for path in sorted((CONTENT / "equipment" / "weapon").rglob("*.json")):
             for weapon in json.loads(path.read_text(encoding="utf-8"))["equipments"]:
                 upgrades = [x["upgrade_recipe"] for x in weapon["levels"][:-1]]
@@ -293,7 +449,28 @@ def test_frontier_armour_has_whole_sets_of_its_ranks() -> None:
         ("doragyurosu_z_gunner", 12118, True, [10] * 4, 4),
         ("varusaburosu_blademaster", 11656, False, [10] * 3, 7),
         ("varusaburosu_gunner", 11657, True, [10] * 3, 7),
+        ("inagami_blademaster", 11550, False, [10, 10, 10, 15], 7),
+        ("inagami_gunner", 11551, True, [10, 10, 10, 15], 7),
+        ("inagami_g_blademaster", 11637, False, [10, 10, 10, 15], 5),
+        ("inagami_g_gunner", 11638, True, [10, 10, 10, 15], 5),
+        ("hyujikiki_blademaster", 11185, False, [10] * 4, 5),
+        ("hyujikiki_gunner", 11186, True, [10] * 4, 5),
+        ("toa_tesukatora_blademaster", 11875, False, [10, 10, 10, 15], 5),
+        ("toa_tesukatora_gunner", 11876, True, [10, 10, 10, 15], 5),
+        ("keoaruboru_blademaster", 11942, False, [10, 10, 15], 5),
+        ("keoaruboru_gunner", 11943, True, [10] * 4, 5),
+        ("disufiroa_blademaster", 14227, False, [10, 10, 15], 5),
+        ("disufiroa_gunner", 14230, True, [10, 10, 15], 5),
+        ("elzelion_blademaster", 22084, False, [10, 10, 15], 5),
+        ("elzelion_gunner", 22087, True, [10, 10, 15], 5),
+        ("shen_gaoren_blademaster", 10216, False, [10, 15, 15], 7),
+        ("shen_gaoren_gunner", 10217, True, [10] * 3, 7),
+        ("yama_tsukami_blademaster", 10220, False, [10, 10, 15], 7),
+        ("yama_tsukami_gunner", 10221, True, [10] * 3, 7),
+        ("zerureusu_blademaster", 14860, False, [10] * 3, 7),
+        ("zerureusu_gunner", 14865, True, [10] * 3, 7),
     )
+    born_in_high = ("veldora", "inagami_blademaster", "inagami_gunner", "zerureusu", *HIGH_WEAPONS)
     for name, number, gunner, skills, limit in sets:
         path = CONTENT / "equipment" / "armor" / f"{name}.json"
         parts = json.loads(path.read_text(encoding="utf-8"))["equipments"]
@@ -316,12 +493,51 @@ def test_frontier_armour_has_whole_sets_of_its_ranks() -> None:
             assert all("upgrade_recipe" in x for x in levels[:-1])
             assert "upgrade_recipe" not in levels[-1]
             varusa = name.startswith("varusaburosu")
-            used = used_ranks([part["forge_recipe"]], "varusaburosu" if varusa else "doragyurosu")
+            monster = next(
+                (x for x in ("varusaburosu", *WITH_ARMOUR) if name.startswith(x)),
+                "doragyurosu",
+            )
+            used = used_ranks([part["forge_recipe"]], monster)
             if varusa:  # its High Rank also gives the Low Rank ones
                 assert used == {*LOW_RANK, 6}, name
             else:
-                assert used and used <= set(HIGH_RANK if "veldora" in name else G_RANK), name
+                assert used and used <= set(
+                    HIGH_RANK if name.startswith(born_in_high) else G_RANK
+                ), name
         assert sorted(points.values()) == skills
+
+
+def test_espinas_armour_has_whole_sets_of_its_ranks() -> None:
+    folder = CONTENT / "equipment" / "armor"
+    numbers = []
+    for path in sorted(folder.glob("*espinas*.json")):
+        parts = json.loads(path.read_text(encoding="utf-8"))["equipments"]
+        mask, gunner = path.stem.endswith("_mask"), path.stem.endswith("_gunner")
+        g_rank = "_g_" in path.stem
+        monster = next(x for x in ("orange_espinas", "white_espinas", "espinas") if x in path.stem)
+        numbers.append(parts[0]["id"])
+        points = sum(n for part in parts for _, n in part["skills"] if n > 0)
+        assert (15 if mask else 30) <= points <= (15 if mask else 45), path.name
+        assert [part["part"] for part in parts] == list(range(1 if mask else 5))
+        for part in parts:
+            assert part["id"] == numbers[-1]
+            assert (part["gunner_wearable"], part["blade_wearable"]) == (
+                mask or gunner,
+                not gunner,
+            )
+            assert len(part["skills"]) <= len(parts) + 4 * mask
+            for text in (part["name"], part["details"]):
+                assert set(text) == LANGUAGES
+                for value in text.values():
+                    assert all(0 < len(x) <= MAX_LINE for x in value.split("\n")), value
+            levels = part["levels"]
+            assert levels == parts[0]["levels"]  # the SDK refuses a set with two ladders
+            defense = [level["defense"] for level in levels]
+            assert defense == sorted(set(defense))
+            assert [("upgrade_recipe" in x) for x in levels] == [True] * (len(levels) - 1) + [False]
+            used = used_ranks([part["forge_recipe"]], monster)
+            assert used and used <= set(G_RANK if g_rank else HIGH_RANK), path.name
+    assert sorted(numbers) == [*range(10403, 10409), *range(41601, 41616)]
 
 
 def test_hanging_armour_has_the_same_pieces_in_the_converter_and_the_tables() -> None:
@@ -341,7 +557,18 @@ def test_hanging_armour_has_the_same_pieces_in_the_converter_and_the_tables() ->
     assert hangs == chains
 
 
-@pytest.mark.parametrize(("monster", "parts"), [("doragyurosu", "12345"), ("varusaburosu", "1")])
+@pytest.mark.parametrize(
+    ("monster", "parts"),
+    [
+        ("doragyurosu", "12345"),
+        ("varusaburosu", "1"),
+        ("inagami", "123"),
+        ("hyujikiki", "e123"),  # e: "capture"
+        ("toa_tesukatora", "12"),
+        ("keoaruboru", "123"),
+        *((monster, "e1234") for monster in ESPINAS),
+    ],
+)
 def test_breaks_pay_the_materials_of_each_rank(monster: str, parts: str) -> None:
     def table(name: str) -> Any:
         return json.loads((CONTENT / name / f"{monster}.json").read_text(encoding="utf-8"))
@@ -355,6 +582,15 @@ def test_breaks_pay_the_materials_of_each_rank(monster: str, parts: str) -> None
             assert sum(entry["weight"] for entry in group["entries"]) == FULL
             paid = {rarity[entry["item"]] for entry in group["entries"]}
             assert paid <= set(ranks) and paid & set(ranks[-len(HIGH_RANK) :])
+
+
+def test_simplified_chinese_holds_no_traditional_letters() -> None:
+    # The ones a hand-made conversion left behind once.
+    left = set("別報帥爐獸環睏結聾荊藝許說達們這為時會還個無龍")
+    for path in CONTENT.rglob("*.json"):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if '"chS":' in line:
+                assert not left & set(line), f"{path.name}: {line.strip()}"
 
 
 def test_every_style_has_text_and_controls_in_every_language() -> None:
@@ -377,10 +613,13 @@ def test_every_style_has_text_and_controls_in_every_language() -> None:
         manual = [m for code, m in style["manual"].items() if not code.startswith("ch")]
         keys = [[sorted(re.findall(r"\{\w+\}", line)) for line in m] for m in manual]
         assert all(k == keys[0] for k in keys)
-    assert file["prompts"]  # the Magnet Spike's, by their Chinese text in its plugin
+    # the Magnet Spike's, by their Chinese text in its plugin; Keoaruboru's by their English one
+    assert file["prompts"]
     for source, text in file["prompts"].items():
         assert set(text) == LANGUAGES
-        assert all(0 < len(x) <= MAX_LINE for x in text.values()), source
+        seen = [re.sub(r"</?COL[^>]*>", "", x) for x in text.values()]
+        longest = MAX_NOTICE if source.isascii() else MAX_LINE
+        assert all(0 < len(x) <= longest for x in seen), source
 
 
 ITEM_LANGUAGES = LANGUAGES - {"default"} | {"eng"}  # the SDK's item tables name English
@@ -396,6 +635,41 @@ ITEM_LANGUAGES = LANGUAGES - {"default"} | {"eng"}  # the SDK's item tables name
             LOW_RANK + HIGH_RANK + G_RANK,
         ),
         ("varusaburosu", [*range(31183, 31195)], LOW_RANK + HIGH_RANK + G_RANK),
+        (
+            "inagami",
+            [29585, *range(29630, 29643), *range(50000, 50004)],
+            LOW_RANK + HIGH_RANK + G_RANK,
+        ),
+        (
+            "hyujikiki",
+            [*range(29650, 29660), *range(50004, 50012)],
+            LOW_RANK + HIGH_RANK + G_RANK,
+        ),
+        (
+            "toa_tesukatora",
+            [*range(29660, 29668), *range(32826, 32833), 50012],
+            LOW_RANK + HIGH_RANK + G_RANK,
+        ),
+        (
+            "keoaruboru",
+            [*range(29680, 29688), *range(50013, 50021)],
+            LOW_RANK + HIGH_RANK + G_RANK,
+        ),
+        (
+            "espinas",
+            [*range(21046, 21053), 23720, *range(43501, 43515)],
+            LOW_RANK + HIGH_RANK + G_RANK,
+        ),
+        (
+            "orange_espinas",
+            [*range(21053, 21061), *range(43515, 43531)],
+            LOW_RANK + HIGH_RANK + G_RANK,
+        ),
+        (
+            "white_espinas",
+            [*range(21868, 21876), *range(43531, 43546)],
+            LOW_RANK + HIGH_RANK + G_RANK,
+        ),
     ],
 )
 def test_materials_fit_the_game(monster: str, numbers: list[int], ranks: tuple[int, ...]) -> None:
@@ -415,6 +689,24 @@ def test_materials_fit_the_game(monster: str, numbers: list[int], ranks: tuple[i
                 assert len(rows) <= lines, value
                 limit = chinese if language[:2] == "ch" else latin
                 assert all(0 < len(row) <= limit for row in rows), value
+
+
+@pytest.mark.parametrize(
+    "monster", ["inagami", "hyujikiki", "toa_tesukatora", "keoaruboru", *ESPINAS]
+)
+def test_quests_of_the_new_monsters_fit_the_game(monster: str) -> None:
+    def table(name: str) -> Any:
+        return json.loads((CONTENT / name / f"{monster}.json").read_text(encoding="utf-8"))
+
+    stars = [quest["star"] for quest in table("quest")["quests"]]
+    assert stars[:2] == [3, 7] and set(stars[2:]) <= {13, 14}
+    for texts in table("quest_text").values():
+        assert set(texts) == ITEM_LANGUAGES
+        for language, text in texts.items():
+            rows = text["description"].split("\n")
+            assert len(rows) <= MAX_QUEST_LINES and all(
+                len(x) <= (17 if language[:2] == "ch" else 40) for x in rows
+            )
 
 
 def test_voljang_quests_and_rewards_fit_the_game() -> None:
@@ -468,3 +760,23 @@ def test_howling_zinogre_s_breaks_pay_the_materials_of_each_rank() -> None:
             paid = {entry["item"] for entry in group["entries"]}
             assert bool(paid & g_rank) == (row["rank"] == G4)
             assert (paid <= low_rank) == (row["rank"] == 1)
+
+
+def test_every_new_monster_has_its_page_in_every_language() -> None:
+    file = json.loads((CONTENT / "style" / "text.json").read_text(encoding="utf-8"))
+    assert [(n["em"], n.get("variant", 0)) for n in file["notes"]] == [
+        *((111, 0), (57, 11), (110, 9), (129, 0), (150, 0), (160, 0), (210, 0)),
+        *((180, 15), (181, 15), (190, 15), (166, 0), (107, 0)),
+        *((19, 2), (19, 3)),
+        (122, 0),
+    ]
+    for note in file["notes"]:
+        assert note["family"] in range(15) and note["danger"] in range(1, 9)
+        assert set(note.get("name", LANGUAGES)) == LANGUAGES
+        for text in (note["description"], note["tips"]):
+            assert set(text) == LANGUAGES
+            for language, value in text.items():
+                lines = value.split("\r\n")
+                assert len(lines) <= MAX_NOTE_LINES, value
+                widest = MAX_NOTE_LINE // (2 if language.startswith("ch") else 1)
+                assert all(0 < len(x) <= widest for x in lines), value

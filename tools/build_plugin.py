@@ -41,6 +41,18 @@ CONVERTER_FILES = (
     "axes/zinogre_accel.glb",
     "axes/dora_accel.glb",
     "axes/varu_accel.glb",
+    "axes/ina_accel.glb",
+    "axes/hyu_accel.glb",
+    "axes/toa_accel.glb",
+    "axes/keo_accel.glb",
+    "axes/esp_accel.glb",
+    "axes/ora_accel.glb",
+    "axes/wei_accel.glb",
+    "axes/disu_accel.glb",
+    "axes/elz_accel.glb",
+    "axes/gao_accel.glb",
+    "axes/yam_accel.glb",
+    "axes/zer_accel.glb",
 )
 LICENCES = ("LICENSE", "THIRD_PARTY_NOTICES.md")
 FILES = "zzf-files"  # everything of the zip that the player does not open
@@ -50,6 +62,7 @@ INSTALLER_FILES = (
     "make-player-files.ps1",
     "player-files.sha256",
     "UPDATE-ZZF.bat",
+    "UNINSTALL-ZZF.bat",
 )
 WINDOWS_LLVM = Path(os.environ.get("PROGRAMFILES", r"C:\Program Files")) / "LLVM" / "bin"
 TARGET = "armv7a-none-eabi"
@@ -89,12 +102,22 @@ ICONS = {
     "howling_zinogre.png": "romfs/nativeNX/GUI/frontier/species/em057_11.tex",
     "doragyurosu.png": "romfs/nativeNX/GUI/frontier/species/em110_09.tex",
     "varusaburosu.png": "romfs/nativeNX/GUI/frontier/species/em007_11.tex",
+    "inagami.png": "romfs/nativeNX/GUI/frontier/species/em129_00.tex",
+    "hyujikiki.png": "romfs/nativeNX/GUI/frontier/species/em210_00.tex",
+    "toa_tesukatora.png": "romfs/nativeNX/GUI/frontier/species/em150_00.tex",
+    "keoaruboru.png": "romfs/nativeNX/GUI/frontier/species/em160_00.tex",
+    "disufiroa.png": "romfs/nativeNX/GUI/frontier/species/em107_00.tex",
+    "elzelion.png": "romfs/nativeNX/GUI/frontier/species/em166_00.tex",
+    "zerureusu.png": "romfs/nativeNX/GUI/frontier/species/em122_00.tex",
+    "espinas.png": "romfs/nativeNX/GUI/frontier/species/em180_15.tex",
+    "orange_espinas.png": "romfs/nativeNX/GUI/frontier/species/em181_15.tex",
+    "white_espinas.png": "romfs/nativeNX/GUI/frontier/species/em190_15.tex",
 }
 # The tables the MHGU SDK reads (weapons, styles, texts); in the repository, without game folders.
 CONTENT = ROOT / "content"
 CONTENT_PATH = "romfs/nativeNX/table"
 QUEST_TEXT = CONTENT / "quest_text"  # tools/prepare_voljang.py writes it into the quest files
-UPDATER = "update-zzf.ps1"
+MOD_SCRIPTS = ("update-zzf.ps1", "uninstall-zzf.ps1")  # the two .bat files run them from the mod
 # A fixed date makes the zip depend on its files only.
 ZIP_DATE = (2026, 1, 1, 0, 0, 0)
 LDFLAGS = ["-shared", "--hash-style=sysv", "-z", "max-page-size=0x1000", "--no-undefined-version"]
@@ -178,7 +201,7 @@ def package(built: dict[str, Path], programs: list[Path], out: Path, ver: str) -
         if src.parent != QUEST_TEXT
     ]
     files.append((f"{mod}/version.txt", f"{ver}\n".encode()))
-    files.append((f"{mod}/{UPDATER}", (INSTALLER / UPDATER).read_bytes()))
+    files += [(f"{mod}/{name}", (INSTALLER / name).read_bytes()) for name in MOD_SCRIPTS]
     files += [(f"{FILES}/{name}", (INSTALLER / name).read_bytes()) for name in INSTALLER_FILES]
     files += [(f"{FILES}/{name}", (ROOT / name).read_bytes()) for name in LICENCES]
     files += [(f"converter/{exe.name}", exe.read_bytes()) for exe in programs]

@@ -1,0 +1,279 @@
+{
+  "weapon": 11,
+  "equipments": [
+    {
+      "id": 15233,
+      "rarity": 3,
+      "name": {
+        "default": "Graceful Crest Twins",
+        "fre": "Jumelles au blason",
+        "spa": "Gemelas del blasón grácil",
+        "ger": "Anmutige Wappenzwillinge",
+        "ita": "Gemelle dello stemma",
+        "chT": "雅翁雙劍【雲紋】",
+        "chS": "雅翁双剑【云纹】"
+      },
+      "details": {
+        "default": "Two clouds that drift side by side.\nBehind them comes a deep sleep.",
+        "fre": "Deux nuages qui vont côte à côte.\nDerrière eux vient le sommeil.",
+        "spa": "Dos nubes que pasan juntas.\nDetrás de ellas llega el sueño.",
+        "ger": "Zwei Wolken ziehen Seite an Seite.\nHinter ihnen kommt tiefer Schlaf.",
+        "ita": "Due nuvole che vanno affiancate.\nDietro di loro arriva il sonno.",
+        "chT": "兩朵並肩飄過的雲。\n隨後而來的，是深沉的睡意。",
+        "chS": "两朵并肩飘过的云。\n随后而来的，是深沉的睡意。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 8,
+      "sound_request": 33,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\ina_db",
+      "model": "weapon\\inagami\\ina_db",
+      "offhand_model": "weapon\\inagami\\ina_db_off",
+      "forge_recipe": {
+        "materials": [
+          [50000, 3],
+          [50001, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 0,
+          "element_value": 4,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50002, 4],
+              [50000, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 0,
+          "element_value": 5,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [29633, 2],
+              [50002, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 170,
+          "affinity": 0,
+          "element_value": 6,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29635, 3],
+              [29634, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 0,
+          "element_value": 7,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29638, 3],
+              [29633, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 245,
+          "affinity": 0,
+          "element_value": 8,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29639, 4],
+              [29641, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 270,
+          "affinity": 0,
+          "element_value": 9,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29642, 2],
+              [29640, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 295,
+          "affinity": 0,
+          "element_value": 10,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    },
+    {
+      "id": 15234,
+      "rarity": 3,
+      "name": {
+        "default": "Negurd Ektal",
+        "fre": "Negurd Ektal",
+        "spa": "Negurd Ektal",
+        "ger": "Negurd Ektal",
+        "ita": "Negurd Ektal",
+        "chT": "雅孔雙劍【常夜】",
+        "chS": "雅孔双剑【常夜】"
+      },
+      "details": {
+        "default": "Made for a night that has no morning.\nThe left one is the kinder of the two.",
+        "fre": "Faites pour une nuit sans matin.\nLa gauche est la plus tendre.",
+        "spa": "Hechas para una noche sin mañana.\nLa izquierda es la más amable.",
+        "ger": "Für eine Nacht ohne Morgen gemacht.\nDie linke ist die freundlichere.",
+        "ita": "Fatte per una notte senza mattino.\nLa sinistra è la più gentile.",
+        "chT": "為沒有黎明的夜而生。\n左邊那把，稍微溫柔一些。",
+        "chS": "为没有黎明的夜而生。\n左边那把，稍微温柔一些。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 8,
+      "sound_request": 174,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\neg_db",
+      "model": "weapon\\inagami\\neg_db",
+      "offhand_model": "weapon\\inagami\\neg_db_off",
+      "forge_recipe": {
+        "materials": [
+          [50001, 3],
+          [50002, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 5,
+          "element_value": 6,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50003, 4],
+              [50001, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 130,
+          "affinity": 5,
+          "element_value": 7,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [29635, 2],
+              [50003, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 170,
+          "affinity": 10,
+          "element_value": 8,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29630, 3],
+              [29585, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 185,
+          "affinity": 10,
+          "element_value": 9,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29639, 3],
+              [29635, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 240,
+          "affinity": 10,
+          "element_value": 11,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29641, 4],
+              [29642, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 265,
+          "affinity": 15,
+          "element_value": 12,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29636, 2],
+              [29640, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 290,
+          "affinity": 15,
+          "element_value": 13,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

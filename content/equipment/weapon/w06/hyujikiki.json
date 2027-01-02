@@ -1,0 +1,168 @@
+{
+  "weapon": 6,
+  "equipments": [
+    {
+      "id": 15221,
+      "rarity": 3,
+      "name": {
+        "default": "Hyuji Stinger",
+        "fre": "Dard d'Hyuji",
+        "spa": "Aguijón de Hyuji",
+        "ger": "Hyuji-Stachel",
+        "ita": "Pungiglione di Hyuji",
+        "chT": "針纏輕弩【飛針】",
+        "chS": "针缠轻弩【飞针】"
+      },
+      "details": {
+        "default": "It spits needles faster than you can\ncount. Better not to stand in front.",
+        "fre": "Il crache des aiguilles plus vite\nqu'on ne compte. Restez derrière.",
+        "spa": "Escupe agujas más rápido de lo que\ncuentas. Mejor no ponerse delante.",
+        "ger": "Er spuckt Nadeln schneller, als man\nzählen kann. Nie davor stehen.",
+        "ita": "Sputa aghi più in fretta di quanto\ntu conti. Meglio stare dietro.",
+        "chT": "吐針的速度快得數不清。\n最好別站在它前面。",
+        "chS": "吐针的速度快得数不清。\n最好别站在它前面。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 93,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\hyu_lbg",
+      "model": "weapon\\hyujikiki\\hyu_lbg",
+      "forge_recipe": {
+        "materials": [
+          [50006, 3],
+          [50007, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 10,
+          "deviation": 0,
+          "reload_speed": 3,
+          "recoil": 5,
+          "special_shots": [6, 2, 4, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [4, 4, 6, 3, 3, 3, 3, 3, 3, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 2, 1, 2, 1, 2, 1, 0, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50004, 4],
+              [50006, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 10,
+          "deviation": 0,
+          "reload_speed": 3,
+          "recoil": 5,
+          "special_shots": [6, 2, 4, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [5, 5, 7, 4, 4, 4, 4, 4, 4, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 2, 1, 2, 1, 2, 1, 0, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50010, 2],
+              [50004, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 15,
+          "deviation": 0,
+          "reload_speed": 3,
+          "recoil": 5,
+          "special_shots": [6, 2, 4, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [6, 6, 8, 4, 4, 4, 4, 4, 4, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 2, 1, 2, 1, 2, 1, 0, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [50008, 3],
+              [50011, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 20,
+          "deviation": 0,
+          "reload_speed": 3,
+          "recoil": 5,
+          "special_shots": [6, 2, 4, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [7, 7, 10, 5, 5, 5, 5, 5, 5, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 2, 1, 2, 1, 2, 1, 0, 0, 2, 2, 2],
+          "load_enable_shell": [1, 1, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29652, 3],
+              [50010, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 25,
+          "deviation": 0,
+          "reload_speed": 3,
+          "recoil": 5,
+          "special_shots": [6, 2, 4, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [8, 8, 11, 5, 5, 5, 5, 5, 5, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 3, 1, 3, 1, 3, 1, 0, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29653, 4],
+              [29654, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 285,
+          "affinity": 25,
+          "deviation": 0,
+          "reload_speed": 3,
+          "recoil": 5,
+          "special_shots": [6, 2, 4, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [9, 9, 11, 6, 6, 6, 6, 6, 6, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 3, 1, 3, 1, 3, 1, 0, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29655, 2],
+              [29659, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 30,
+          "deviation": 0,
+          "reload_speed": 3,
+          "recoil": 5,
+          "special_shots": [6, 2, 4, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [9, 9, 12, 6, 6, 6, 6, 6, 6, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 3, 1, 3, 1, 3, 1, 0, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1],
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

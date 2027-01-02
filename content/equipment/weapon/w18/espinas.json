@@ -1,0 +1,139 @@
+{
+  "weapon": 18,
+  "archive": "arc\\frontier\\esp_accel",
+  "equipments": [
+    {
+      "id": 50413,
+      "rarity": 3,
+      "name": {
+        "default": "Rosen Dorn",
+        "fre": "Rosen Dorn",
+        "spa": "Rosen Dorn",
+        "ger": "Rosen Dorn",
+        "ita": "Rosen Dorn",
+        "chT": "薔薇加速斧【刺】",
+        "chS": "蔷薇加速斧【刺】"
+      },
+      "details": {
+        "default": "It sleeps with one thorn out. Whoever\nsteps on it learns why.",
+        "fre": "Il dort, une épine dehors. Qui marche\ndessus comprend pourquoi.",
+        "spa": "Duerme con una espina fuera. Quien la\npisa aprende por qué.",
+        "ger": "Er schläft, ein Dorn steht heraus. Wer\ndarauf tritt, lernt warum.",
+        "ita": "Dorme con una spina di fuori. Chi la\ncalpesta scopre perché.",
+        "chT": "牠睡著時露出一根刺。\n踩到的人就會明白原因。",
+        "chS": "它睡着时露出一根刺。\n踩到的人就会明白原因。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 6,
+      "model": "weapon\\esp\\accel",
+      "forge_recipe": {
+        "materials": [
+          [21047, 3],
+          [21048, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 5,
+          "element_value": 14,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21049, 4],
+              [21046, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 5,
+          "element_value": 17,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21052, 2],
+              [21046, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 10,
+          "element_value": 20,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21050, 3],
+              [21051, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "affinity": 10,
+          "element_value": 22,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43502, 3],
+              [23720, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 15,
+          "element_value": 27,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43505, 4],
+              [43507, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 285,
+          "affinity": 20,
+          "element_value": 29,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43510, 2],
+              [43506, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 20,
+          "element_value": 32,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

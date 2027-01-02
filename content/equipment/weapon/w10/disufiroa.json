@@ -1,0 +1,85 @@
+{
+  "weapon": 10,
+  "equipments": [
+    {
+      "id": 11905,
+      "rarity": 10,
+      "name": {
+        "default": "Frozen Calamity Bow",
+        "fre": "Arc Calamité gelée",
+        "spa": "Arco Calamidad Helada",
+        "ger": "Frostunheil-Bogen",
+        "ita": "Arco Calamità gelida",
+        "chT": "凍災熾盛之弓",
+        "chS": "冻灾炽盛之弓"
+      },
+      "details": {
+        "default": "Wings of ice and flame on one string.\nEvery arrow is a small disaster.",
+        "fre": "Ailes de glace et de feu, une corde.\nChaque flèche est un désastre.",
+        "spa": "Alas de hielo y fuego en una cuerda.\nCada flecha es un pequeño desastre.",
+        "ger": "Flügel aus Eis und Glut, eine Sehne.\nJeder Pfeil ein kleines Unheil.",
+        "ita": "Ali di ghiaccio e fuoco, una corda.\nOgni freccia è un piccolo disastro.",
+        "chT": "冰與火之翼共用一弦。\n每一箭都是小小的災難。",
+        "chS": "冰与火之翼共用一弦。\n每一箭都是小小的灾难。"
+      },
+      "price": 60000,
+      "element": 1,
+      "sound_request": 150,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\disu_bow",
+      "model": "weapon\\disu\\wg687",
+      "offhand_model": "weapon\\disu\\wg687_off",
+      "forge_recipe": {
+        "materials": [
+          [26781, 4],
+          [26780, 3],
+          [26782, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 300,
+          "element_value": 15,
+          "arc_shot": 1,
+          "charge_levels": 4,
+          "charge_shots": [8, 13, 4, 14],
+          "coatings": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [26782, 3],
+              [26783, 3],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 320,
+          "element_value": 17,
+          "arc_shot": 1,
+          "charge_levels": 4,
+          "charge_shots": [8, 13, 4, 14],
+          "coatings": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [26784, 1],
+              [26780, 4],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 330,
+          "element_value": 18,
+          "arc_shot": 1,
+          "charge_levels": 4,
+          "charge_shots": [8, 13, 4, 14],
+          "coatings": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1],
+          "slots": 1
+        }
+      ]
+    }
+  ]
+}

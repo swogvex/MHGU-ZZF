@@ -1,0 +1,106 @@
+{
+  "weapon": 11,
+  "equipments": [
+    {
+      "id": 14394,
+      "rarity": 3,
+      "name": {
+        "default": "Shellking Adamant Twins",
+        "fre": "Jumelles Roi-carapace",
+        "spa": "Gemelas Rey Coraza",
+        "ger": "Panzerkönig-Zwillinge",
+        "ita": "Gemelle Re Corazza",
+        "chT": "城塞王雙劍【金剛】",
+        "chS": "城塞王双剑【金刚】"
+      },
+      "details": {
+        "default": "Two walls, one for each hand. Clap\nthem together to close the gate.",
+        "fre": "Deux murs, un par main. Joignez-les\npour fermer la porte.",
+        "spa": "Dos murallas, una en cada mano.\nJúntalas para cerrar la puerta.",
+        "ger": "Zwei Mauern, eine für jede Hand.\nZusammen schließen sie das Tor.",
+        "ita": "Due mura, una per mano. Uniscile per\nchiudere la porta.",
+        "chT": "兩手各拿一面牆。\n合起來就能關上大門。",
+        "chS": "两手各拿一面墙。\n合起来就能关上大门。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 146,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\gao_db",
+      "model": "weapon\\gaoren\\wf379",
+      "offhand_model": "weapon\\gaoren\\wf379_off",
+      "forge_recipe": {
+        "materials": [
+          [50023, 3],
+          [50021, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "defense": 13,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50022, 4],
+              [50023, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "defense": 14,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20543, 2],
+              [50022, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "defense": 16,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20543, 3],
+              [20544, 2],
+              [334, 3]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "defense": 18,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20981, 4],
+              [21867, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 210,
+          "defense": 20,
+          "sharpness": [55, 95, 165, 265, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    }
+  ]
+}

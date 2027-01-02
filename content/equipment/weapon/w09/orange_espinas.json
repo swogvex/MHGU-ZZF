@@ -1,0 +1,338 @@
+{
+  "weapon": 9,
+  "equipments": [
+    {
+      "id": 11066,
+      "rarity": 3,
+      "name": {
+        "default": "Kaktus Kanone",
+        "fre": "Kaktus Kanone",
+        "spa": "Kaktus Kanone",
+        "ger": "Kaktus Kanone",
+        "ita": "Kaktus Kanone",
+        "chT": "棘刺銃槍",
+        "chS": "棘刺铳枪"
+      },
+      "details": {
+        "default": "The dry season fits in its barrel.\nKeep it far from the straw.",
+        "fre": "La saison sèche tient dans son canon.\nLoin de la paille, merci.",
+        "spa": "La estación seca cabe en su cañón.\nNo la acerques a la paja.",
+        "ger": "Die Trockenzeit passt in ihr Rohr.\nBitte fern von Stroh halten.",
+        "ita": "La stagione secca sta nella sua canna.\nTienila lontana dalla paglia.",
+        "chT": "砲管裡裝著整個旱季。\n請遠離稻草。",
+        "chS": "炮管里装着整个旱季。\n请远离稻草。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 136,
+      "sound_material": 0,
+      "shoot_type": 2,
+      "archive": "arc\\frontier\\ora_gl",
+      "model": "weapon\\espinas\\we698",
+      "offhand_model": "weapon\\espinas\\we698_off",
+      "forge_recipe": {
+        "materials": [
+          [21056, 3],
+          [21053, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 10,
+          "element_value": 13,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "shoot_level": 1,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21054, 4],
+              [21055, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 10,
+          "element_value": 15,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "shoot_level": 1,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21059, 2],
+              [21055, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 20,
+          "element_value": 17,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "shoot_level": 2,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21057, 3],
+              [21058, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 25,
+          "element_value": 20,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "shoot_level": 2,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41522,
+      "rarity": 8,
+      "name": {
+        "default": "Kaktus Herrich",
+        "fre": "Kaktus Herrich",
+        "spa": "Kaktus Herrich",
+        "ger": "Kaktus Herrich",
+        "ita": "Kaktus Herrich",
+        "chT": "棘刺銃槍【壯麗】",
+        "chS": "棘刺铳枪【壮丽】"
+      },
+      "details": {
+        "default": "The dry season fits in its barrel.\nKeep it far from the straw.",
+        "fre": "La saison sèche tient dans son canon.\nLoin de la paille, merci.",
+        "spa": "La estación seca cabe en su cañón.\nNo la acerques a la paja.",
+        "ger": "Die Trockenzeit passt in ihr Rohr.\nBitte fern von Stroh halten.",
+        "ita": "La stagione secca sta nella sua canna.\nTienila lontana dalla paglia.",
+        "chT": "砲管裡裝著整個旱季。\n請遠離稻草。",
+        "chS": "炮管里装着整个旱季。\n请远离稻草。"
+      },
+      "price": 20000,
+      "element": 1,
+      "sound_request": 136,
+      "sound_material": 0,
+      "shoot_type": 2,
+      "archive": "arc\\frontier\\ora_gl",
+      "model": "weapon\\espinas\\we832",
+      "offhand_model": "weapon\\espinas\\we832_off",
+      "forge_recipe": {
+        "materials": [
+          [43523, 3],
+          [43524, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 250,
+          "affinity": 30,
+          "element_value": 24,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "shoot_level": 3,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43526, 4],
+              [43527, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 275,
+          "affinity": 35,
+          "element_value": 26,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "shoot_level": 3,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43530, 2],
+              [43520, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 300,
+          "affinity": 40,
+          "element_value": 28,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "shoot_level": 4,
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 11066,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43523, 3],
+            [21060, 3],
+            [330, 4]
+          ]
+        }
+      }
+    },
+    {
+      "id": 41527,
+      "rarity": 3,
+      "name": {
+        "default": "Kaktus Frist",
+        "fre": "Kaktus Frist",
+        "spa": "Kaktus Frist",
+        "ger": "Kaktus Frist",
+        "ita": "Kaktus Frist",
+        "chT": "棘刺銃槍【時限】",
+        "chS": "棘刺铳枪【时限】"
+      },
+      "details": {
+        "default": "It gives you a little more time. The\nprey gets a little less.",
+        "fre": "Elle vous donne un peu de temps. À la\nproie, un peu moins.",
+        "spa": "A ti te da un poco más de tiempo. A\nla presa, un poco menos.",
+        "ger": "Dir gibt sie etwas mehr Zeit. Der\nBeute etwas weniger.",
+        "ita": "A te regala un po' di tempo in più.\nAlla preda un po' meno.",
+        "chT": "給你多一點時間，\n給獵物少一點。",
+        "chS": "给你多一点时间，\n给猎物少一点。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 136,
+      "sound_material": 0,
+      "shoot_type": 1,
+      "archive": "arc\\frontier\\ora_frist",
+      "model": "weapon\\espinas\\wg181",
+      "offhand_model": "weapon\\espinas\\wg181_off",
+      "forge_recipe": {
+        "materials": [
+          [21055, 3],
+          [21056, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 5,
+          "element_value": 18,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "shoot_level": 1,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21053, 4],
+              [21054, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 5,
+          "element_value": 21,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "shoot_level": 1,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21057, 2],
+              [21054, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 10,
+          "element_value": 25,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "shoot_level": 2,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21060, 3],
+              [21058, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 10,
+          "element_value": 28,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "shoot_level": 2,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43530, 3],
+              [21059, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 15,
+          "element_value": 34,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "shoot_level": 3,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43517, 4],
+              [43518, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 285,
+          "affinity": 20,
+          "element_value": 37,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "shoot_level": 3,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43522, 2],
+              [43520, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 20,
+          "element_value": 40,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "shoot_level": 4,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

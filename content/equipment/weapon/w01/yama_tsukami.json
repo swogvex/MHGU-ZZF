@@ -1,0 +1,107 @@
+{
+  "weapon": 1,
+  "equipments": [
+    {
+      "id": 14859,
+      "rarity": 3,
+      "name": {
+        "default": "Shangri-La Dagger",
+        "fre": "Dague Shangri-La",
+        "spa": "Daga Shangri-La",
+        "ger": "Shangri-La-Dolch",
+        "ita": "Daga Shangri-La",
+        "chT": "浮岳龍劍【桃源】",
+        "chS": "浮岳龙剑【桃源】"
+      },
+      "details": {
+        "default": "A tiny leaf of a dagger. The numbness\nit leaves is not tiny at all.",
+        "fre": "Une dague petite comme une feuille.\nL'engourdissement, lui, est grand.",
+        "spa": "Una daga pequeña como una hoja. El\nhormigueo que deja no es pequeño.",
+        "ger": "Ein Dolch, klein wie ein Blatt. Die\nTaubheit danach ist gar nicht klein.",
+        "ita": "Una daga piccola come una foglia. Il\nformicolio che lascia non lo è.",
+        "chT": "小如葉片的短劍。\n留下的麻痺可一點也不小。",
+        "chS": "小如叶片的短剑。\n留下的麻痹可一点也不小。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 7,
+      "sound_request": 168,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\yam_sns",
+      "model": "weapon\\yama\\wf557",
+      "offhand_model": "weapon\\yama\\wf557_off",
+      "forge_recipe": {
+        "materials": [
+          [50024, 3],
+          [50025, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "element_value": 11,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50026, 4],
+              [50024, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "element_value": 13,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20590, 2],
+              [50026, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 170,
+          "element_value": 14,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20984, 3],
+              [20588, 2],
+              [334, 3]
+            ]
+          }
+        },
+        {
+          "attack": 185,
+          "element_value": 15,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20983, 4],
+              [22207, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "element_value": 17,
+          "sharpness": [55, 95, 165, 265, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    }
+  ]
+}

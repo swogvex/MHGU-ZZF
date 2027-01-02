@@ -1,0 +1,168 @@
+{
+  "weapon": 6,
+  "equipments": [
+    {
+      "id": 13916,
+      "rarity": 3,
+      "name": {
+        "default": "Inagami Gun \"Roberis\"",
+        "fre": "Fusil Inagami \"Roberis\"",
+        "spa": "Arma Inagami \"Roberis\"",
+        "ger": "Inagami-Büchse \"Roberis\"",
+        "ita": "Fucile Inagami \"Roberis\"",
+        "chT": "雅翁輕弩【白花】",
+        "chS": "雅翁轻弩【白花】"
+      },
+      "details": {
+        "default": "Each shot sounds like a closing door.\nThen the night comes, very softly.",
+        "fre": "Chaque tir est une porte qui se\nferme. Puis la nuit vient, douce.",
+        "spa": "Cada tiro suena a puerta que se\ncierra. Luego llega la noche.",
+        "ger": "Jeder Schuss klingt wie eine Tür,\ndie zufällt. Dann kommt die Nacht.",
+        "ita": "Ogni colpo è una porta che si\nchiude. Poi scende la notte.",
+        "chT": "每一槍都像關門聲。\n隨後，夜晚悄然降臨。",
+        "chS": "每一枪都像关门声。\n随后，夜晚悄然降临。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 142,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\ina_lbg",
+      "model": "weapon\\inagami\\ina_lbg",
+      "forge_recipe": {
+        "materials": [
+          [50003, 3],
+          [50000, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 130,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [3, 25, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [4, 4, 4, 2, 2, 0, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50001, 4],
+              [50003, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 145,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [3, 25, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [5, 5, 5, 3, 2, 0, 4, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [29630, 2],
+              [50001, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [3, 25, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [6, 6, 6, 4, 3, 0, 4, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 1, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29631, 3],
+              [29585, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 210,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [3, 25, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [6, 7, 7, 4, 3, 0, 5, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 2, 0, 0, 2, 0, 2, 2, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29639, 3],
+              [29630, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 270,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [3, 25, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [7, 8, 8, 4, 4, 0, 5, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 2, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29641, 4],
+              [29642, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 300,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [3, 25, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [8, 9, 9, 5, 4, 0, 6, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 2, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29636, 2],
+              [29640, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 325,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 6,
+          "special_shots": [3, 25, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [8, 9, 9, 5, 4, 0, 6, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 2, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

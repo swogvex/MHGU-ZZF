@@ -1,0 +1,191 @@
+{
+  "weapon": 4,
+  "equipments": [
+    {
+      "id": 10101,
+      "rarity": 3,
+      "name": {
+        "default": "Gaoren's Fire",
+        "fre": "Feu de Gaoren",
+        "spa": "Fuego de Gaoren",
+        "ger": "Gaorens Feuer",
+        "ita": "Fuoco di Gaoren",
+        "chT": "要塞蟹重弩",
+        "chS": "要塞蟹重弩"
+      },
+      "details": {
+        "default": "A small cannon from the wall of the\nfort. Nobody has asked for it back.",
+        "fre": "Petit canon du rempart du fort.\nPersonne ne l'a réclamé.",
+        "spa": "Un cañón pequeño de la muralla del\nfuerte. Nadie lo ha pedido de vuelta.",
+        "ger": "Eine kleine Kanone von der Mauer der\nFestung. Niemand fragt nach ihr.",
+        "ita": "Un piccolo cannone dalle mura del\nforte. Nessuno lo rivuole.",
+        "chT": "要塞城牆上的小型大砲。\n還沒有人要求歸還。",
+        "chS": "要塞城墙上的小型大炮。\n还没有人要求归还。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 8,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\gao_hbg",
+      "model": "weapon\\gaoren\\we303",
+      "forge_recipe": {
+        "materials": [
+          [50023, 3],
+          [50021, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "defense": 14,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [3, 6, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [6, 6, 6, 4, 3, 2, 4, 0, 0, 2, 1, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50022, 4],
+              [50023, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "defense": 16,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [3, 6, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [7, 8, 7, 4, 3, 3, 4, 0, 0, 3, 2, 0, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20545, 2],
+              [50022, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "defense": 18,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [3, 6, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [8, 9, 8, 5, 4, 3, 5, 0, 0, 3, 2, 0, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20545, 3],
+              [20546, 2],
+              [334, 3]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "defense": 20,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [3, 6, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [8, 9, 8, 5, 4, 3, 5, 0, 0, 3, 2, 0, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 0
+        }
+      ]
+    },
+    {
+      "id": 10877,
+      "rarity": 7,
+      "name": {
+        "default": "Giant Star Shellking",
+        "fre": "Roi-carapace Étoile",
+        "spa": "Rey Coraza Gran Estrella",
+        "ger": "Panzerkönig Riesenstern",
+        "ita": "Re Corazza Gran Stella",
+        "chT": "城塞王重弩【巨星】",
+        "chS": "城塞王重弩【巨星】"
+      },
+      "details": {
+        "default": "A small cannon from the wall of the\nfort. Nobody has asked for it back.",
+        "fre": "Petit canon du rempart du fort.\nPersonne ne l'a réclamé.",
+        "spa": "Un cañón pequeño de la muralla del\nfuerte. Nadie lo ha pedido de vuelta.",
+        "ger": "Eine kleine Kanone von der Mauer der\nFestung. Niemand fragt nach ihr.",
+        "ita": "Un piccolo cannone dalle mura del\nforte. Nessuno lo rivuole.",
+        "chT": "要塞城牆上的小型大砲。\n還沒有人要求歸還。",
+        "chS": "要塞城墙上的小型大炮。\n还没有人要求归还。"
+      },
+      "price": 20000,
+      "sound_request": 8,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\gao_hbg",
+      "model": "weapon\\gaoren\\wf496",
+      "forge_recipe": {
+        "materials": [
+          [20545, 4],
+          [21867, 1],
+          [329, 4],
+          [334, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 205,
+          "defense": 22,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [3, 6, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [8, 9, 8, 5, 4, 3, 5, 0, 0, 3, 2, 0, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20543, 4],
+              [20546, 3],
+              [21867, 2],
+              [334, 5]
+            ]
+          }
+        },
+        {
+          "attack": 220,
+          "defense": 25,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [3, 6, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [8, 9, 8, 5, 4, 3, 5, 0, 0, 3, 2, 0, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1
+        }
+      ],
+      "derived_from": {
+        "from": 10101,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [20544, 4],
+            [21867, 1],
+            [334, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

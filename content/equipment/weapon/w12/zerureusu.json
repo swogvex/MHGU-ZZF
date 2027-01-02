@@ -1,0 +1,149 @@
+{
+  "weapon": 12,
+  "equipments": [
+    {
+      "id": 19708,
+      "rarity": 3,
+      "name": {
+        "default": "Zeru Note",
+        "fre": "Note de Zeru",
+        "spa": "Cornamusa de Zeru",
+        "ger": "Zeru-Klang",
+        "ita": "Nota di Zeru",
+        "chT": "輝界笛",
+        "chS": "辉界笛"
+      },
+      "details": {
+        "default": "Its song can be seen. On dark nights\nthe whole village follows it home.",
+        "fre": "Son chant se voit. Par nuit noire,\ntout le village le suit.",
+        "spa": "Su canción se ve. En las noches\noscuras guía a todo el pueblo.",
+        "ger": "Man kann ihr Lied sehen. Nachts führt\nes das ganze Dorf nach Hause.",
+        "ita": "La sua canzone si vede. Di notte guida\na casa tutto il villaggio.",
+        "chT": "它的歌聲看得見。\n夜裡，全村都跟著它回家。",
+        "chS": "它的歌声看得见。\n夜里，全村都跟着它回家。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 3,
+      "sound_request": 55,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\zeru_horn",
+      "model": "weapon\\zeru\\wh219",
+      "forge_recipe": {
+        "materials": [
+          [50029, 3],
+          [50027, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 0,
+          "element_value": 14,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "music_type": 2,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50028, 4],
+              [50029, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 0,
+          "element_value": 17,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "music_type": 2,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [28148, 2],
+              [50027, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 0,
+          "element_value": 20,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "music_type": 2,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28149, 3],
+              [28143, 2],
+              [28175, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 0,
+          "element_value": 22,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "music_type": 2,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28141, 3],
+              [28142, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 0,
+          "element_value": 27,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "music_type": 2,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28134, 4],
+              [28138, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 285,
+          "affinity": 0,
+          "element_value": 29,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "music_type": 2,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28139, 2],
+              [28137, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 0,
+          "element_value": 32,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "music_type": 2,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

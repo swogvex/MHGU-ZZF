@@ -1,0 +1,198 @@
+{
+  "weapon": 10,
+  "equipments": [
+    {
+      "id": 10762,
+      "rarity": 3,
+      "name": {
+        "default": "Perlenbogen",
+        "fre": "Perlenbogen",
+        "spa": "Perlenbogen",
+        "ger": "Perlenbogen",
+        "ita": "Perlenbogen",
+        "chT": "珍珠弓",
+        "chS": "珍珠弓"
+      },
+      "details": {
+        "default": "The arrow shines once in the sky and\nis gone. Make your wish quickly.",
+        "fre": "La flèche brille une fois au ciel.\nFaites vite un vœu.",
+        "spa": "La flecha brilla una vez en el cielo\ny se va. Pide pronto un deseo.",
+        "ger": "Der Pfeil blitzt einmal am Himmel.\nWünsch dir schnell etwas.",
+        "ita": "La freccia brilla una volta in cielo.\nEsprimi in fretta un desiderio.",
+        "chT": "箭矢在空中一閃而逝。\n許願要快。",
+        "chS": "箭矢在空中一闪而逝。\n许愿要快。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 7,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\wei_bow",
+      "model": "weapon\\espinas\\wf234",
+      "offhand_model": "weapon\\espinas\\wf234_off",
+      "forge_recipe": {
+        "materials": [
+          [21870, 3],
+          [21871, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 140,
+          "affinity": 0,
+          "element_value": 14,
+          "arc_shot": 2,
+          "charge_levels": 3,
+          "charge_shots": [1, 12, 13, 14],
+          "coatings": [1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21868, 4],
+              [21869, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 155,
+          "affinity": 0,
+          "element_value": 17,
+          "arc_shot": 2,
+          "charge_levels": 3,
+          "charge_shots": [1, 12, 13, 14],
+          "coatings": [1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21874, 2],
+              [21869, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "affinity": 0,
+          "element_value": 20,
+          "arc_shot": 2,
+          "charge_levels": 3,
+          "charge_shots": [1, 12, 13, 14],
+          "coatings": [1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21872, 3],
+              [21873, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 220,
+          "affinity": 0,
+          "element_value": 22,
+          "arc_shot": 2,
+          "charge_levels": 3,
+          "charge_shots": [1, 12, 13, 14],
+          "coatings": [1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0],
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41540,
+      "rarity": 8,
+      "name": {
+        "default": "Perlen Sichel",
+        "fre": "Perlen Sichel",
+        "spa": "Perlen Sichel",
+        "ger": "Perlen Sichel",
+        "ita": "Perlen Sichel",
+        "chT": "珍珠弓【鐮月】",
+        "chS": "珍珠弓【镰月】"
+      },
+      "details": {
+        "default": "The arrow shines once in the sky and\nis gone. Make your wish quickly.",
+        "fre": "La flèche brille une fois au ciel.\nFaites vite un vœu.",
+        "spa": "La flecha brilla una vez en el cielo\ny se va. Pide pronto un deseo.",
+        "ger": "Der Pfeil blitzt einmal am Himmel.\nWünsch dir schnell etwas.",
+        "ita": "La freccia brilla una volta in cielo.\nEsprimi in fretta un desiderio.",
+        "chT": "箭矢在空中一閃而逝。\n許願要快。",
+        "chS": "箭矢在空中一闪而逝。\n许愿要快。"
+      },
+      "price": 20000,
+      "element": 1,
+      "sound_request": 7,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\wei_bow",
+      "model": "weapon\\espinas\\wf279",
+      "offhand_model": "weapon\\espinas\\wf279_off",
+      "forge_recipe": {
+        "materials": [
+          [43542, 3],
+          [43543, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 280,
+          "affinity": 0,
+          "element_value": 27,
+          "arc_shot": 2,
+          "charge_levels": 3,
+          "charge_shots": [1, 12, 13, 14],
+          "coatings": [1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43545, 4],
+              [43531, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 315,
+          "affinity": 0,
+          "element_value": 29,
+          "arc_shot": 2,
+          "charge_levels": 4,
+          "charge_shots": [1, 12, 13, 14],
+          "coatings": [1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43534, 2],
+              [43536, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 340,
+          "affinity": 0,
+          "element_value": 32,
+          "arc_shot": 2,
+          "charge_levels": 4,
+          "charge_shots": [1, 12, 13, 14],
+          "coatings": [1, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0],
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 10762,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43542, 3],
+            [21875, 3],
+            [330, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

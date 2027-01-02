@@ -1,5 +1,5 @@
-# Makes some of the player files (player-files.sha256) on the player's own PC: ZZF's four Accel Axes, from the player's
-# MHGU, and the four Frontier maps, from the player's MHGU and Frontier client. Both games are only read.
+# Makes some of the player files (player-files.sha256) on the player's own PC: ZZF's sixteen Accel Axes, from the player's
+# MHGU, and the Frontier maps, from the player's MHGU and Frontier client. Both games are only read.
 param(
     [string]$RecompDir = '',   # the folder with mhgurecomp.exe; default: the folder of MAKE-PLAYER-FILES.bat, else asked
     [string]$Frontier = '',    # the Frontier client, or its dat folder; asked when missing, empty = no maps
@@ -32,7 +32,7 @@ if ($RecompDir -eq '' -or -not (Test-Path -LiteralPath "$game\arc")) {
     Stop-Make "there is no game in '$game'." "no hay ningun juego en '$game'."
 }
 if ($Frontier -eq '') {
-    $Frontier = Read-Folder 'Monster Hunter Frontier folder, for the four maps (Enter = without maps) / Carpeta de Monster Hunter Frontier, para los cuatro mapas (Intro = sin mapas)'
+    $Frontier = Read-Folder 'Monster Hunter Frontier folder, for the maps (Enter = without maps) / Carpeta de Monster Hunter Frontier, para los mapas (Intro = sin mapas)'
 }
 $dat = ''
 if ($Frontier -ne '') {
@@ -65,10 +65,13 @@ try {
     $list = @([IO.File]::ReadAllLines((Join-Path $PSScriptRoot 'player-files.sha256')))
     $made = @(Get-ChildItem -LiteralPath $work -Recurse -File)
     $expected = (Get-Content -LiteralPath (Join-Path $axes 'axes.json') -Raw | ConvertFrom-Json).Count
-    if ($dat) { $expected += 108 }  # files of the maps
+    if ($dat) { $expected += 656 }  # files of the maps
     if ($made.Count -ne $expected) {
         Stop-Make "$($made.Count) files made instead of $expected. Is your game complete?" "se han creado $($made.Count) archivos en vez de $expected. Tu juego esta completo?"
     }
+    # World's End is finished later, with Disufiroa's own arena and music (tools/prepare_disufiroa.py)
+    $unfinished = '/(m76d/(a01|m76d)\.arc|m76a0[01]d\.opus)$'
+    $later = 0
     $other = @()
     $kept = @()
     foreach ($file in $made) {
@@ -81,7 +84,7 @@ try {
                 $old = (Get-FileHash -LiteralPath $target -Algorithm SHA256).Hash.ToLowerInvariant()
                 if ($list -ccontains "$old  $name") { $kept += $name; continue }
             }
-            $other += $name
+            if ($name -match $unfinished) { $later++ } else { $other += $name }
         }
         [IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($target)) | Out-Null
         [IO.File]::Copy($file.FullName, $target, $true)
@@ -99,8 +102,13 @@ if ($kept.Count -gt 0) {
     Say "$($kept.Count) files you already had are the right ones and the new ones are not: yours stay." `
         "$($kept.Count) archivos que ya tenias son los correctos y los nuevos no: se quedan los tuyos."
 }
-Say "Done: $($made.Count) files in '$PlayerFiles', $($made.Count - $other.Count) of them checked." `
-    "Listo: $($made.Count) archivos en '$PlayerFiles', $($made.Count - $other.Count) comprobados."
-if (-not $dat) { Say 'The four maps were not made.' 'Los cuatro mapas no se han creado.' }
+if ($later -gt 0) {
+    Say "$later files of World's End are finished in the next step, with Disufiroa's (INSTALL.md, section 2)." `
+        "$later archivos del Fin del mundo se terminan en el paso siguiente, con los de Disufiroa (INSTALL.es.md, apartado 2)."
+}
+$checked = $made.Count - $other.Count - $later
+Say "Done: $($made.Count) files in '$PlayerFiles', $checked of them checked." `
+    "Listo: $($made.Count) archivos en '$PlayerFiles', $checked comprobados."
+if (-not $dat) { Say 'The maps were not made.' 'Los mapas no se han creado.' }
 Say 'Once the other player files are there too (INSTALL.md, section 2), open INSTALL-ZZF.bat.' `
     'Cuando esten tambien los demas archivos del jugador (INSTALL.es.md, apartado 2), abre INSTALL-ZZF.bat.'

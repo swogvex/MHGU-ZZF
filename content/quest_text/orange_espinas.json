@@ -1,0 +1,178 @@
+{
+  "11020029": {
+    "eng": {
+      "title": "Rust on the Tower",
+      "client": "Tower Bricklayer",
+      "objective": "Hunt an Orange Espinas",
+      "description": "I was sent to mend the Ancient Tower,\nand I took an Orange Espinas for a heap\nof rusty bricks. I hit it with my\nhammer! It melted my trowel with its\nacid. Hunt it, and I will finish the\nwall some other year."
+    },
+    "fre": {
+      "title": "Rouille sur la tour",
+      "client": "Maçon de la tour",
+      "objective": "Chasser 1 Espinas orange",
+      "description": "On m'a envoyé réparer la Tour ancienne,\net j'ai pris un Espinas orange pour un\ntas de briques. J'ai tapé dessus ! Son\nacide a fondu ma truelle. Chassez-le,\nje finirai le mur une autre année."
+    },
+    "spa": {
+      "title": "Óxido en la torre",
+      "client": "Albañil de la torre",
+      "objective": "Caza un Espinas naranja",
+      "description": "Me mandaron a arreglar la Torre antigua\ny confundí a un Espinas naranja con un\nmontón de ladrillos. ¡Le di un\nmartillazo! Su ácido me derritió la\npaleta. Cázalo, y ya acabaré el muro\notro año."
+    },
+    "ger": {
+      "title": "Rost auf dem Turm",
+      "client": "Maurer am Turm",
+      "objective": "Jage einen Orange-Espinas.",
+      "description": "Ich sollte den Alten Turm ausbessern\nund hielt einen Orange-Espinas für\neinen Haufen Ziegel. Ich schlug mit dem\nHammer drauf! Seine Säure schmolz meine\nKelle. Jage ihn, die Mauer mache ich\nein andermal."
+    },
+    "ita": {
+      "title": "Ruggine sulla torre",
+      "client": "Muratore della torre",
+      "objective": "Caccia un Espinas arancione",
+      "description": "Mi hanno mandato a riparare la Torre\nantica e ho scambiato un Espinas\narancione per un mucchio di mattoni.\nL'ho preso a martellate! Il suo acido\nmi ha sciolto la cazzuola. Caccialo, il\nmuro può aspettare."
+    },
+    "chT": {
+      "title": "古塔上的茶影",
+      "client": "古塔的泥瓦匠",
+      "objective": "狩獵1頭棘茶龍",
+      "description": "我被派去修補古塔，\n卻把一頭棘茶龍看成石堆，\n還用鎚子敲了下去！\n結果牠的酸液\n把我的抹刀給熔了。\n請狩獵牠，\n那面牆改年再修吧。"
+    },
+    "chS": {
+      "title": "古塔上的茶影",
+      "client": "古塔的泥瓦匠",
+      "objective": "狩猎1头棘茶龙",
+      "description": "我被派去修补古塔，\n却把一头棘茶龙看成石堆，\n还用锤子敲了下去！\n结果它的酸液\n把我的抹刀给熔了。\n请狩猎它，\n那面墙改年再修吧。"
+    }
+  },
+  "11020030": {
+    "eng": {
+      "title": "All-Out Strike",
+      "client": "Hunter's Guild",
+      "objective": "Hunt an Orange Espinas",
+      "description": "An Orange Espinas has made the Ancient\nTower its home. It sleeps less soundly\nthan the green one, and it can throw\nall its strength into a single blast of\nfire. When it draws a deep breath, get\nout of the way!"
+    },
+    "fre": {
+      "title": "De toutes ses forces",
+      "client": "Guilde des chasseurs",
+      "objective": "Chasser 1 Espinas orange",
+      "description": "Un Espinas orange s'est installé dans\nla Tour ancienne. Il a le sommeil plus\nléger que le vert, et peut mettre toute\nsa force dans un seul souffle de feu.\nS'il inspire à fond, écartez-vous !"
+    },
+    "spa": {
+      "title": "Golpe con toda el alma",
+      "client": "Gremio de cazadores",
+      "objective": "Caza un Espinas naranja",
+      "description": "Un Espinas naranja se ha instalado en\nla Torre antigua. Tiene el sueño más\nligero que el verde y puede poner toda\nsu fuerza en una sola llamarada. Cuando\ntome aire hasta el fondo, ¡apártate!"
+    },
+    "ger": {
+      "title": "Schlag mit aller Kraft",
+      "client": "Jägergilde",
+      "objective": "Jage einen Orange-Espinas.",
+      "description": "Ein Orange-Espinas haust im Alten Turm.\nEr schläft leichter als der grüne und\nkann all seine Kraft in einen einzigen\nFeuerstoß legen. Holt er tief Luft,\ndann geh ihm aus dem Weg!"
+    },
+    "ita": {
+      "title": "Colpo a piena forza",
+      "client": "Gilda dei cacciatori",
+      "objective": "Caccia un Espinas arancione",
+      "description": "Un Espinas arancione si è stabilito\nnella Torre antica. Ha il sonno più\nleggero di quello verde e sa mettere\ntutta la sua forza in un'unica\nfiammata. Quando inspira a fondo,\ntogliti di mezzo!"
+    },
+    "chT": {
+      "title": "渾身一擊",
+      "client": "獵人公會",
+      "objective": "狩獵1頭棘茶龍",
+      "description": "一頭棘茶龍在古塔住了下來。\n牠比綠色的同類淺眠，\n還能把全身力量\n灌注在一發火焰之中。\n看到牠深深吸氣時，\n請立刻避開！"
+    },
+    "chS": {
+      "title": "浑身一击",
+      "client": "猎人公会",
+      "objective": "狩猎1头棘茶龙",
+      "description": "一头棘茶龙在古塔住了下来。\n它比绿色的同类浅眠，\n还能把全身力量\n灌注在一发火焰之中。\n看到它深深吸气时，\n请立刻避开！"
+    }
+  },
+  "11020031": {
+    "eng": {
+      "title": "Dodge the Miasma Blast!",
+      "client": "Brown-Bearded Elder",
+      "objective": "Hunt an Orange Espinas",
+      "description": "In my youth I dodged the great blast of\nan Orange Espinas by a hair. My beard\nwas white back then; it has been this\ncolour ever since. Go to the Ancient\nTower and show me that young hunters\ncan still do it."
+    },
+    "fre": {
+      "title": "Esquivez le miasme !",
+      "client": "Vieillard à barbe brune",
+      "objective": "Chasser 1 Espinas orange",
+      "description": "Dans ma jeunesse, j'ai évité d'un poil\nle grand souffle d'un Espinas orange.\nMa barbe était blanche ; elle a cette\ncouleur depuis. Allez à la Tour\nancienne montrer que les jeunes en sont\nencore capables."
+    },
+    "spa": {
+      "title": "¡Esquiva el miasma!",
+      "client": "Anciano de barba castaña",
+      "objective": "Caza un Espinas naranja",
+      "description": "De joven esquivé por un pelo la gran\nllamarada de un Espinas naranja.\nEntonces tenía la barba blanca; desde\naquel día es de este color. Ve a la\nTorre antigua y demuéstrame que los\njóvenes aún podéis hacerlo."
+    },
+    "ger": {
+      "title": "Weiche dem Miasma aus!",
+      "client": "Alter mit braunem Bart",
+      "objective": "Jage einen Orange-Espinas.",
+      "description": "In meiner Jugend entging ich um ein\nHaar dem Feuerstoß eines\nOrange-Espinas. Mein Bart war weiß,\nseitdem hat er diese Farbe. Geh zum\nAlten Turm und zeig mir, dass die\nJugend das noch kann."
+    },
+    "ita": {
+      "title": "Schiva il miasma!",
+      "client": "Vecchio barbuto",
+      "objective": "Caccia un Espinas arancione",
+      "description": "Da giovane schivai per un pelo la\ngrande fiammata di un Espinas\narancione. La mia barba era bianca: da\nallora ha questo colore. Va' alla Torre\nantica e mostrami che i giovani ne sono\nancora capaci."
+    },
+    "chT": {
+      "title": "閃過瘴炎一擊！",
+      "client": "茶鬍子老人",
+      "objective": "狩獵1頭棘茶龍",
+      "description": "我年輕時，\n曾在千鈞一髮之際\n躲過棘茶龍的瘴炎。\n那時我的鬍子還是白的，\n從此就變成了這個顏色。\n到古塔去，\n讓我看看年輕人的本事！"
+    },
+    "chS": {
+      "title": "闪过瘴炎一击！",
+      "client": "茶胡子老人",
+      "objective": "狩猎1头棘茶龙",
+      "description": "我年轻时，\n曾在千钧一发之际\n躲过棘茶龙的瘴炎。\n那时我的胡子还是白的，\n从此就变成了这个颜色。\n到古塔去，\n让我看看年轻人的本事！"
+    }
+  },
+  "11020032": {
+    "eng": {
+      "title": "The Blow through the Tower",
+      "client": "Hunter's Guild",
+      "objective": "Hunt an Orange Espinas",
+      "description": "There is a new hole in the Ancient\nTower, and you can see the sky through\nsix walls. It was one shot from an\nOrange Espinas. If it fires again, the\nwhole tower may come down. Hunt it\nfirst, and count your steps well."
+    },
+    "fre": {
+      "title": "Le coup dans la tour",
+      "client": "Guilde des chasseurs",
+      "objective": "Chasser 1 Espinas orange",
+      "description": "La Tour ancienne a un nouveau trou : on\nvoit le ciel à travers six murs. Un\nseul tir d'un Espinas orange a suffi.\nS'il recommence, toute la tour peut\ntomber. Chassez-le avant."
+    },
+    "spa": {
+      "title": "El golpe en la torre",
+      "client": "Gremio de cazadores",
+      "objective": "Caza un Espinas naranja",
+      "description": "La Torre antigua tiene un agujero\nnuevo, y se ve el cielo a través de\nseis muros. Fue un solo disparo de un\nEspinas naranja. Si repite, puede caer\nla torre entera. Cázalo antes y mide\nbien tus pasos."
+    },
+    "ger": {
+      "title": "Der Schlag im Turm",
+      "client": "Jägergilde",
+      "objective": "Jage einen Orange-Espinas.",
+      "description": "Im Alten Turm klafft ein neues Loch:\nDurch sechs Mauern sieht man den\nHimmel. Das war ein einziger Schuss\neines Orange-Espinas. Beim nächsten\nkönnte der ganze Turm fallen. Jage ihn\nvorher."
+    },
+    "ita": {
+      "title": "Il colpo nella torre",
+      "client": "Gilda dei cacciatori",
+      "objective": "Caccia un Espinas arancione",
+      "description": "La Torre antica ha un buco nuovo, e\nattraverso sei muri si vede il cielo. È\nbastato un colpo di un Espinas\narancione. Se ne spara un altro, può\ncrollare tutta la torre. Caccialo\nprima."
+    },
+    "chT": {
+      "title": "貫穿古塔的一擊",
+      "client": "獵人公會",
+      "objective": "狩獵1頭棘茶龍",
+      "description": "古塔多了一個大洞，\n隔著六道牆都看得見天空。\n那只是棘茶龍的一擊。\n要是再來一發，\n整座塔都可能倒塌。\n請在那之前狩獵牠，\n每一步都要小心。"
+    },
+    "chS": {
+      "title": "贯穿古塔的一击",
+      "client": "猎人公会",
+      "objective": "狩猎1头棘茶龙",
+      "description": "古塔多了一个大洞，\n隔着六道墙都看得见天空。\n那只是棘茶龙的一击。\n要是再来一发，\n整座塔都可能倒塌。\n请在那之前狩猎它，\n每一步都要小心。"
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "weapon": 18,
+  "archive": "arc\\frontier\\toa_accel",
+  "equipments": [
+    {
+      "id": 50408,
+      "rarity": 3,
+      "name": {
+        "default": "Riven Glacier",
+        "fre": "Glacier fendu",
+        "spa": "Glaciar Partido",
+        "ger": "Gletscherbruch",
+        "ita": "Ghiacciaio spezzato",
+        "chT": "凍裂加速斧【冰河】",
+        "chS": "冻裂加速斧【冰河】"
+      },
+      "details": {
+        "default": "One roar split the glacier in two.\nIts claws still hold both halves.",
+        "fre": "Un rugissement fendit le glacier.\nSes griffes le tiennent toujours.",
+        "spa": "Un rugido partió el glaciar en dos.\nSus garras aún sujetan las mitades.",
+        "ger": "Ein Brüllen spaltete den Gletscher.\nKrallen halten noch beide Hälften.",
+        "ita": "Un ruggito spaccò il ghiacciaio.\nGli artigli ne reggono le metà.",
+        "chT": "一聲咆哮，將冰河劈成兩半。\n利爪至今仍緊抓著它們。",
+        "chS": "一声咆哮，将冰河劈成两半。\n利爪至今仍紧抓着它们。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 5,
+      "model": "weapon\\toa\\accel",
+      "forge_recipe": {
+        "materials": [
+          [32827, 3],
+          [32832, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 0,
+          "element_value": 20,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [32826, 4],
+              [32827, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 0,
+          "element_value": 24,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [32830, 2],
+              [32826, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 0,
+          "element_value": 28,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [32831, 3],
+              [32829, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "affinity": 0,
+          "element_value": 32,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29664, 3],
+              [32830, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 0,
+          "element_value": 38,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29662, 4],
+              [29661, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 280,
+          "affinity": 0,
+          "element_value": 41,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29664, 2],
+              [29667, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "affinity": 0,
+          "element_value": 44,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

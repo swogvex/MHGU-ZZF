@@ -1,0 +1,238 @@
+{
+  "items": [
+    {
+      "id": 20543,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 12,
+      "icon_color": 9,
+      "name": {
+        "eng": "Shen Gaoren Shell",
+        "fre": "Shen Gaoren : carapace",
+        "spa": "Caparazón de Gaoren",
+        "ger": "Gaoren-Panzer",
+        "ita": "Gaoren: guscio",
+        "chT": "要塞蟹的甲殼",
+        "chS": "要塞蟹的甲壳"
+      },
+      "description": {
+        "eng": "A piece of the giant crab's shell.\nCannonballs only scratch it.",
+        "fre": "Morceau de la carapace du crabe\ngéant. Les boulets l'égratignent.",
+        "spa": "Trozo de caparazón del cangrejo\ngigante. Los cañones solo lo arañan.",
+        "ger": "Ein Stück vom Panzer der\nRiesenkrabbe. Kugeln kratzen ihn\nnur.",
+        "ita": "Un pezzo del guscio del granchio\ngigante. I cannoni lo graffiano.",
+        "chT": "巨蟹的甲殼。砲彈也只能留下刮痕。",
+        "chS": "巨蟹的甲壳。炮弹也只能留下刮痕。"
+      }
+    },
+    {
+      "id": 20544,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 13,
+      "icon_color": 9,
+      "name": {
+        "eng": "Shen Gaoren Spine",
+        "fre": "Shen Gaoren : épine",
+        "spa": "Espina de Gaoren",
+        "ger": "Gaoren-Stachel",
+        "ita": "Gaoren: spina",
+        "chT": "要塞蟹的棘刺",
+        "chS": "要塞蟹的棘刺"
+      },
+      "description": {
+        "eng": "A spine from its long legs. Smiths\nuse one as a pillar.",
+        "fre": "Épine de ses longues pattes. Les\nforgerons en font des piliers.",
+        "spa": "Espina de sus largas patas. Los\nherreros la usan de pilar.",
+        "ger": "Ein Stachel seiner langen Beine.\nSchmiede nutzen ihn als Pfeiler.",
+        "ita": "Una spina delle sue lunghe zampe. I\nfabbri ne fanno un pilastro.",
+        "chT": "長腿上的棘刺。鐵匠拿它當柱子。",
+        "chS": "长腿上的棘刺。铁匠拿它当柱子。"
+      }
+    },
+    {
+      "id": 20545,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 10,
+      "icon_color": 9,
+      "name": {
+        "eng": "Shen Gaoren Pincer",
+        "fre": "Shen Gaoren : pince",
+        "spa": "Pinza de Gaoren",
+        "ger": "Gaoren-Schere",
+        "ita": "Gaoren: chela",
+        "chT": "要塞蟹的蟹鉗",
+        "chS": "要塞蟹的蟹钳"
+      },
+      "description": {
+        "eng": "A heavy pincer. It folds as slowly\nas a drawbridge.",
+        "fre": "Pince très lourde. Elle se referme\ncomme un pont-levis.",
+        "spa": "Una pinza muy pesada. Se cierra tan\ndespacio como un puente levadizo.",
+        "ger": "Eine schwere Schere. Sie schließt\nsich langsam wie eine Zugbrücke.",
+        "ita": "Una chela pesante. Si chiude lenta\ncome un ponte levatoio.",
+        "chT": "沉重的蟹鉗。合起來像吊橋一樣慢。",
+        "chS": "沉重的蟹钳。合起来像吊桥一样慢。"
+      }
+    },
+    {
+      "id": 20546,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 10,
+      "icon_color": 0,
+      "name": {
+        "eng": "Shen Gaoren Claw",
+        "fre": "Shen Gaoren : griffe",
+        "spa": "Garra de Gaoren",
+        "ger": "Gaoren-Klaue",
+        "ita": "Gaoren: artiglio",
+        "chT": "要塞蟹的利爪",
+        "chS": "要塞蟹的利爪"
+      },
+      "description": {
+        "eng": "The tip of a claw that cut through\nthe gate of a fort.",
+        "fre": "Pointe de la griffe qui a percé la\nporte d'un fort.",
+        "spa": "La punta de una garra que atravesó\nla puerta de un fuerte.",
+        "ger": "Die Spitze einer Klaue, die das Tor\neiner Festung durchschlug.",
+        "ita": "La punta di un artiglio che ha\nsfondato la porta di un forte.",
+        "chT": "曾經貫穿要塞大門的爪尖。",
+        "chS": "曾经贯穿要塞大门的爪尖。"
+      }
+    },
+    {
+      "id": 20981,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 50,
+      "icon_color": 9,
+      "name": {
+        "eng": "Shen Gaoren Carapace",
+        "fre": "Gaoren : carapace dure",
+        "spa": "Coraza de Gaoren",
+        "ger": "Gaoren-Rückenpanzer",
+        "ita": "Gaoren: corazza",
+        "chT": "要塞蟹的堅殼",
+        "chS": "要塞蟹的坚壳"
+      },
+      "description": {
+        "eng": "The thickest part of the shell.\nHammers break before it does.",
+        "fre": "La partie la plus épaisse. Les\nmarteaux cassent avant elle.",
+        "spa": "La parte más gruesa del caparazón.\nAntes se rompe el martillo.",
+        "ger": "Der dickste Teil des Panzers. Eher\nbricht der Hammer.",
+        "ita": "La parte più spessa del guscio. Si\nrompe prima il martello.",
+        "chT": "甲殼最厚的部分。鐵鎚會比它先碎。",
+        "chS": "甲壳最厚的部分。铁锤会比它先碎。"
+      }
+    },
+    {
+      "id": 21867,
+      "rarity": 6,
+      "max_carry": 99,
+      "sell_price": 5000,
+      "icon_type": 36,
+      "icon_color": 9,
+      "name": {
+        "eng": "Shen Gaoren Proof",
+        "fre": "Preuve de Gaoren",
+        "spa": "Prueba de Gaoren",
+        "ger": "Gaoren-Beweis",
+        "ita": "Prova di Gaoren",
+        "chT": "要塞蟹討伐之證",
+        "chS": "要塞蟹讨伐之证"
+      },
+      "description": {
+        "eng": "Proof of the hunters who stood at\nthe gate and did not step back.",
+        "fre": "Preuve des chasseurs restés devant\nla porte sans reculer.",
+        "spa": "Prueba de quienes esperaron en la\npuerta y no dieron un paso atrás.",
+        "ger": "Beweis der Jäger, die vor dem Tor\nstanden und nicht wichen.",
+        "ita": "Prova dei cacciatori rimasti davanti\nalla porta senza arretrare.",
+        "chT": "守在大門前、一步也不退的獵人之證。",
+        "chS": "守在大门前、一步也不退的猎人之证。"
+      }
+    },
+    {
+      "id": 50021,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 50,
+      "icon_color": 9,
+      "name": {
+        "eng": "Gaoren Thin Shell",
+        "fre": "Gaoren : carapace fine",
+        "spa": "Caparazón fino de Gaoren",
+        "ger": "Dünner Gaoren-Panzer",
+        "ita": "Gaoren: guscio sottile",
+        "chT": "要塞蟹的薄殼",
+        "chS": "要塞蟹的薄壳"
+      },
+      "description": {
+        "eng": "A flake of a young giant's shell. It\nrings like a bell.",
+        "fre": "Éclat de la carapace d'un jeune\ngéant. Il sonne comme une cloche.",
+        "spa": "Una lasca del caparazón de un\ngigante joven. Suena como una\ncampana.",
+        "ger": "Splitter vom Panzer eines jungen\nRiesen. Er klingt wie eine Glocke.",
+        "ita": "Scheggia del guscio di un giovane\ngigante. Suona come una campana.",
+        "chT": "年輕巨蟹的殼片。敲起來像鐘聲。",
+        "chS": "年轻巨蟹的壳片。敲起来像钟声。"
+      }
+    },
+    {
+      "id": 50022,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 14,
+      "icon_color": 9,
+      "name": {
+        "eng": "Gaoren Leg Shard",
+        "fre": "Gaoren : éclat de patte",
+        "spa": "Astilla de pata de Gaoren",
+        "ger": "Gaoren-Beinsplitter",
+        "ita": "Gaoren: scheggia",
+        "chT": "要塞蟹的腿片",
+        "chS": "要塞蟹的腿片"
+      },
+      "description": {
+        "eng": "A splinter of a long leg. It is as\ntall as a hunter.",
+        "fre": "Éclat d'une longue patte. Il est\naussi grand qu'un chasseur.",
+        "spa": "Una astilla de sus largas patas. Es\ntan alta como un cazador.",
+        "ger": "Ein Splitter eines langen Beins. So\ngroß wie ein Jäger.",
+        "ita": "Una scheggia di una lunga zampa. È\nalta come un cacciatore.",
+        "chT": "長腿的碎片。和獵人一樣高。",
+        "chS": "长腿的碎片。和猎人一样高。"
+      }
+    },
+    {
+      "id": 50023,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 10,
+      "icon_color": 9,
+      "name": {
+        "eng": "Gaoren Claw Tip",
+        "fre": "Gaoren : bout de griffe",
+        "spa": "Punta de garra de Gaoren",
+        "ger": "Gaoren-Klauenspitze",
+        "ita": "Gaoren: punta",
+        "chT": "要塞蟹的爪尖",
+        "chS": "要塞蟹的爪尖"
+      },
+      "description": {
+        "eng": "A worn claw tip. It scraped a whole\nroad on its way here.",
+        "fre": "Bout de griffe usé. Il a raclé toute\nune route en venant.",
+        "spa": "Una punta de garra gastada. Arañó un\ncamino entero al venir.",
+        "ger": "Eine stumpfe Klauenspitze. Sie hat\neine ganze Straße zerkratzt.",
+        "ita": "Una punta d'artiglio consumata. Ha\ngraffiato un'intera strada.",
+        "chT": "磨損的爪尖。一路刮壞了整條路。",
+        "chS": "磨损的爪尖。一路刮坏了整条路。"
+      }
+    }
+  ]
+}

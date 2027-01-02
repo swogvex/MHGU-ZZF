@@ -1,0 +1,142 @@
+{
+  "weapon": 3,
+  "equipments": [
+    {
+      "id": 15251,
+      "rarity": 3,
+      "name": {
+        "default": "Blazing Peak Lance",
+        "fre": "Lance du pic ardent",
+        "spa": "Lanza del Pico Ardiente",
+        "ger": "Lanze des Glutgipfels",
+        "ita": "Lancia del picco ardente",
+        "chT": "焰岳槍",
+        "chS": "焰岳枪"
+      },
+      "details": {
+        "default": "Its shield could be a castle gate.\nIts point is what broke the last one.",
+        "fre": "Son bouclier vaut une porte de fort.\nSa pointe a brisé la dernière.",
+        "spa": "Su escudo parece la puerta de un\nfuerte. Su punta rompió la última.",
+        "ger": "Ihr Schild gleicht einem Burgtor.\nIhre Spitze zerbrach das letzte.",
+        "ita": "Lo scudo pare la porta di un forte.\nLa punta ha rotto l'ultima.",
+        "chT": "盾如城門般厚重。\n上一扇城門，正是被它刺穿的。",
+        "chS": "盾如城门般厚重。\n上一扇城门，正是被它刺穿的。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 28,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\keo_lance",
+      "model": "weapon\\keo\\keo_lance",
+      "offhand_model": "weapon\\keo\\keo_lance_off",
+      "forge_recipe": {
+        "materials": [
+          [50015, 3],
+          [50016, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 0,
+          "element_value": 16,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50013, 4],
+              [50015, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 0,
+          "element_value": 19,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50019, 2],
+              [50013, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 0,
+          "element_value": 22,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [50017, 3],
+              [50020, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 0,
+          "element_value": 24,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29682, 3],
+              [50019, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 250,
+          "affinity": 0,
+          "element_value": 30,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29684, 4],
+              [29685, 3],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 275,
+          "affinity": 0,
+          "element_value": 32,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29686, 4],
+              [29683, 3],
+              [338, 2]
+            ]
+          }
+        },
+        {
+          "attack": 300,
+          "affinity": 0,
+          "element_value": 35,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

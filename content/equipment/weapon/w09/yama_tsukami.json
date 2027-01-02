@@ -1,0 +1,173 @@
+{
+  "weapon": 9,
+  "equipments": [
+    {
+      "id": 10138,
+      "rarity": 3,
+      "name": {
+        "default": "Dragonwood Gunlance",
+        "fre": "Lancecanon bois de dragon",
+        "spa": "Lanza pist. dracomadera",
+        "ger": "Drachenholz-Gewehrlanze",
+        "ita": "Lancia-fucile dracolegno",
+        "chT": "龍木銃槍",
+        "chS": "龙木铳枪"
+      },
+      "details": {
+        "default": "An old trunk that learnt to spit\nfire. The moss did not mind.",
+        "fre": "Un vieux tronc qui a appris à cracher\ndu feu. La mousse s'en moque.",
+        "spa": "Un tronco viejo que aprendió a echar\nfuego. Al musgo no le importó.",
+        "ger": "Ein alter Stamm, der Feuer zu spucken\nlernte. Dem Moos war es egal.",
+        "ita": "Un vecchio tronco che ha imparato a\nsputare fuoco. Il muschio tace.",
+        "chT": "學會噴火的老樹幹。\n苔蘚一點也不介意。",
+        "chS": "学会喷火的老树干。\n苔藓一点也不介意。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 7,
+      "sound_request": 41,
+      "sound_material": 0,
+      "shoot_type": 1,
+      "archive": "arc\\frontier\\yam_gl",
+      "model": "weapon\\yama\\we286",
+      "offhand_model": "weapon\\yama\\we286_off",
+      "forge_recipe": {
+        "materials": [
+          [50026, 3],
+          [50024, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 110,
+          "element_value": 10,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "shoot_level": 1,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50025, 4],
+              [50026, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 125,
+          "element_value": 12,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "shoot_level": 1,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20983, 2],
+              [50025, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 150,
+          "element_value": 13,
+          "sharpness": [55, 100, 175, 285, 315, 450, 450],
+          "sharpness_level": 6,
+          "shoot_level": 2,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20984, 3],
+              [20588, 2],
+              [334, 3]
+            ]
+          }
+        },
+        {
+          "attack": 165,
+          "element_value": 14,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "shoot_level": 2,
+          "slots": 0
+        }
+      ]
+    },
+    {
+      "id": 15351,
+      "rarity": 7,
+      "name": {
+        "default": "Fairyland Gunspear",
+        "fre": "Lancecanon Pays des fées",
+        "spa": "Lanza pist. País de Hadas",
+        "ger": "Feenland-Gewehrspeer",
+        "ita": "Lancia-fucile Paese Fatato",
+        "chT": "浮岳龍銃槍【仙境】",
+        "chS": "浮岳龙铳枪【仙境】"
+      },
+      "details": {
+        "default": "An old trunk that learnt to spit\nfire. The moss did not mind.",
+        "fre": "Un vieux tronc qui a appris à cracher\ndu feu. La mousse s'en moque.",
+        "spa": "Un tronco viejo que aprendió a echar\nfuego. Al musgo no le importó.",
+        "ger": "Ein alter Stamm, der Feuer zu spucken\nlernte. Dem Moos war es egal.",
+        "ita": "Un vecchio tronco che ha imparato a\nsputare fuoco. Il muschio tace.",
+        "chT": "學會噴火的老樹幹。\n苔蘚一點也不介意。",
+        "chS": "学会喷火的老树干。\n苔藓一点也不介意。"
+      },
+      "price": 20000,
+      "element": 7,
+      "sound_request": 41,
+      "sound_material": 0,
+      "shoot_type": 0,
+      "archive": "arc\\frontier\\yam_gl",
+      "model": "weapon\\yama\\wf659",
+      "offhand_model": "weapon\\yama\\wf659_off",
+      "forge_recipe": {
+        "materials": [
+          [20984, 4],
+          [22207, 1],
+          [329, 4],
+          [334, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 180,
+          "element_value": 16,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "shoot_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20590, 4],
+              [20588, 3],
+              [22207, 2],
+              [334, 5]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "element_value": 18,
+          "sharpness": [55, 95, 165, 265, 365, 450, 450],
+          "sharpness_level": 8,
+          "shoot_level": 3,
+          "slots": 1
+        }
+      ],
+      "derived_from": {
+        "from": 10138,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [20983, 4],
+            [22207, 1],
+            [334, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

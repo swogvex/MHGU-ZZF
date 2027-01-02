@@ -1,0 +1,683 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\espinas_41612_m",
+    "female": "arc\\frontier\\espinas_41612_f"
+  },
+  "equipments": [
+    {
+      "id": 41612,
+      "part": 0,
+      "sort_id": 41612,
+      "symbol_color": 0,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Weiss Cap",
+        "fre": "Calot Weiss",
+        "spa": "Gorro Weiss",
+        "ger": "Weiss-Kappe",
+        "ita": "Cappello Weiss",
+        "chT": "棘白龍帽",
+        "chS": "棘白龙帽"
+      },
+      "details": {
+        "default": "The purple of its hem climbs a little\nmore after every hunt.",
+        "fre": "Le pourpre de l'ourlet monte un peu\naprès chaque chasse.",
+        "spa": "El morado del borde sube un poco más\ndespués de cada caza.",
+        "ger": "Das Purpur am Saum steigt nach jeder\nJagd ein wenig höher.",
+        "ita": "Il viola dell'orlo sale un po' di più\ndopo ogni caccia.",
+        "chT": "每次狩獵之後，\n下襬的紫色便再往上一點。",
+        "chS": "每次狩猎之后，\n下摆的紫色便再往上一点。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [4, -2, 3, 0, 1],
+      "slots": 1,
+      "skills": [
+        [67, 3],
+        [46, 2],
+        [78, 2],
+        [121, -2]
+      ],
+      "model": {
+        "male": "armor\\head\\m_41612",
+        "female": "armor\\head\\f_41612"
+      },
+      "chain": {
+        "female": "armor\\head\\f_41612"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21872, 3],
+          [21875, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21874, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21872, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43532, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43534, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43536, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41612,
+      "part": 1,
+      "sort_id": 41612,
+      "symbol_color": 0,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Weiss Vest",
+        "fre": "Tunique Weiss",
+        "spa": "Chaleco Weiss",
+        "ger": "Weiss-Weste",
+        "ita": "Pettorina Weiss",
+        "chT": "棘白龍輕甲",
+        "chS": "棘白龙轻甲"
+      },
+      "details": {
+        "default": "The purple of its hem climbs a little\nmore after every hunt.",
+        "fre": "Le pourpre de l'ourlet monte un peu\naprès chaque chasse.",
+        "spa": "El morado del borde sube un poco más\ndespués de cada caza.",
+        "ger": "Das Purpur am Saum steigt nach jeder\nJagd ein wenig höher.",
+        "ita": "Il viola dell'orlo sale un po' di più\ndopo ogni caccia.",
+        "chT": "每次狩獵之後，\n下襬的紫色便再往上一點。",
+        "chS": "每次狩猎之后，\n下摆的紫色便再往上一点。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [4, -2, 3, 0, 1],
+      "slots": 1,
+      "skills": [
+        [67, 3],
+        [46, 2],
+        [78, 2],
+        [121, -2]
+      ],
+      "model": {
+        "male": "armor\\body\\m_41612",
+        "female": "armor\\body\\f_41612"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21874, 3],
+          [21872, 2],
+          [21873, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21874, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21872, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43532, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43534, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43536, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41612,
+      "part": 2,
+      "sort_id": 41612,
+      "symbol_color": 0,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Weiss Guard",
+        "fre": "Gardes Weiss",
+        "spa": "Guardabr. Weiss",
+        "ger": "Weiss-Armschutz",
+        "ita": "Protezioni Weiss",
+        "chT": "棘白龍手甲",
+        "chS": "棘白龙手甲"
+      },
+      "details": {
+        "default": "The purple of its hem climbs a little\nmore after every hunt.",
+        "fre": "Le pourpre de l'ourlet monte un peu\naprès chaque chasse.",
+        "spa": "El morado del borde sube un poco más\ndespués de cada caza.",
+        "ger": "Das Purpur am Saum steigt nach jeder\nJagd ein wenig höher.",
+        "ita": "Il viola dell'orlo sale un po' di più\ndopo ogni caccia.",
+        "chT": "每次狩獵之後，\n下襬的紫色便再往上一點。",
+        "chS": "每次狩猎之后，\n下摆的紫色便再往上一点。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [4, -2, 3, 0, 1],
+      "slots": 1,
+      "skills": [
+        [67, 3],
+        [46, 2],
+        [78, 2],
+        [121, -2]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_41612",
+        "female": "armor\\arm\\f_41612"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21875, 3],
+          [21874, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21874, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21872, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43532, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43534, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43536, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41612,
+      "part": 3,
+      "sort_id": 41612,
+      "symbol_color": 0,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Weiss Coat",
+        "fre": "Taille Weiss",
+        "spa": "Cota Weiss",
+        "ger": "Weiss-Waffenrock",
+        "ita": "Fiancale Weiss",
+        "chT": "棘白龍護腰",
+        "chS": "棘白龙护腰"
+      },
+      "details": {
+        "default": "The purple of its hem climbs a little\nmore after every hunt.",
+        "fre": "Le pourpre de l'ourlet monte un peu\naprès chaque chasse.",
+        "spa": "El morado del borde sube un poco más\ndespués de cada caza.",
+        "ger": "Das Purpur am Saum steigt nach jeder\nJagd ein wenig höher.",
+        "ita": "Il viola dell'orlo sale un po' di più\ndopo ogni caccia.",
+        "chT": "每次狩獵之後，\n下襬的紫色便再往上一點。",
+        "chS": "每次狩猎之后，\n下摆的紫色便再往上一点。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [4, -2, 3, 0, 1],
+      "slots": 1,
+      "skills": [
+        [67, 3],
+        [46, 2],
+        [78, 2],
+        [121, -2]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_41612",
+        "female": "armor\\wst\\f_41612"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21872, 3],
+          [21875, 2],
+          [21873, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21874, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21872, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43532, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43534, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43536, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41612,
+      "part": 4,
+      "sort_id": 41612,
+      "symbol_color": 0,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Weiss Leggings",
+        "fre": "Cuissard Weiss",
+        "spa": "Calzas Weiss",
+        "ger": "Weiss-Gamaschen",
+        "ita": "Gambali Weiss",
+        "chT": "棘白龍脛甲",
+        "chS": "棘白龙胫甲"
+      },
+      "details": {
+        "default": "The purple of its hem climbs a little\nmore after every hunt.",
+        "fre": "Le pourpre de l'ourlet monte un peu\naprès chaque chasse.",
+        "spa": "El morado del borde sube un poco más\ndespués de cada caza.",
+        "ger": "Das Purpur am Saum steigt nach jeder\nJagd ein wenig höher.",
+        "ita": "Il viola dell'orlo sale un po' di più\ndopo ogni caccia.",
+        "chT": "每次狩獵之後，\n下襬的紫色便再往上一點。",
+        "chS": "每次狩猎之后，\n下摆的紫色便再往上一点。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [4, -2, 3, 0, 1],
+      "slots": 1,
+      "skills": [
+        [67, 3],
+        [46, 2],
+        [78, 2],
+        [121, -2]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_41612",
+        "female": "armor\\leg\\f_41612"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21874, 3],
+          [21872, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [21874, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21872, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43532, 1]
+            ]
+          }
+        },
+        {
+          "defense": 63,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43534, 1]
+            ]
+          }
+        },
+        {
+          "defense": 67,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43536, 1]
+            ]
+          }
+        },
+        {
+          "defense": 73,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

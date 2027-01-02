@@ -1,0 +1,420 @@
+{
+  "items": [
+    {
+      "id": 29680,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 11,
+      "icon_color": 10,
+      "name": {
+        "eng": "Keo Charcoal Hide",
+        "fre": "Peau charbon de Keo",
+        "spa": "Pellejo de carbón de Keo",
+        "ger": "Keo-Kohlehaut",
+        "ita": "Keo: pelle di carbone",
+        "chT": "焰岳龍的厚炭皮",
+        "chS": "焰岳龙的厚炭皮"
+      },
+      "description": {
+        "eng": "Thick hide, black as coal. It keeps\nthe heat inside.",
+        "fre": "Peau épaisse, noire comme le\ncharbon. Elle garde la chaleur.",
+        "spa": "Pellejo grueso, negro como el\ncarbón. Guarda el calor en su\ninterior.",
+        "ger": "Dicke Haut, schwarz wie Kohle. Sie\nhält die Hitze im Inneren.",
+        "ita": "Pelle spessa, nera come il carbone.\nTrattiene il calore.",
+        "chT": "厚重的炭黑色外皮，\n能將熱量封在體內。",
+        "chS": "厚重的炭黑色外皮，\n能将热量封在体内。"
+      }
+    },
+    {
+      "id": 29681,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 14,
+      "icon_color": 0,
+      "name": {
+        "eng": "Keo Large Bone",
+        "fre": "Grand os de Keo",
+        "spa": "Hueso grande de Keo",
+        "ger": "Keo-Großknochen",
+        "ita": "Keo: osso grande",
+        "chT": "焰岳龍的大堅骨",
+        "chS": "焰岳龙的大坚骨"
+      },
+      "description": {
+        "eng": "It holds up a huge body and shows on\nthe back as an outer shell.",
+        "fre": "Il porte un corps immense et sort\nsur le dos comme une carapace.",
+        "spa": "Sostiene un cuerpo enorme y asoma en\nla espalda como un caparazón.",
+        "ger": "Er trägt einen riesigen Leib und\ntritt am Rücken als Panzer hervor.",
+        "ita": "Regge un corpo enorme e spunta sul\ndorso come una corazza.",
+        "chT": "支撐焰岳龍巨軀的骨骼，\n露出背部的部分形成外骨骼。",
+        "chS": "支撑焰岳龙巨躯的骨骼，\n露出背部的部分形成外骨骼。"
+      }
+    },
+    {
+      "id": 29682,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 22,
+      "icon_color": 1,
+      "name": {
+        "eng": "Keo Boiling Fluid",
+        "fre": "Fluide brûlant de Keo",
+        "spa": "Fluido ardiente de Keo",
+        "ger": "Keo-Siedeblut",
+        "ita": "Keo: fluido bollente",
+        "chT": "焰岳龍的高熱液",
+        "chS": "焰岳龙的高热液"
+      },
+      "description": {
+        "eng": "Burning blood that runs through the\nwhole body of a Keoaruboru.",
+        "fre": "Sang brûlant qui parcourt tout le\ncorps d'un Keoaruboru.",
+        "spa": "Sangre hirviente que recorre todo el\ncuerpo de un Keoaruboru.",
+        "ger": "Kochendes Blut, das durch den ganzen\nKörper des Keoaruboru fließt.",
+        "ita": "Sangue bollente che scorre in tutto\nil corpo di un Keoaruboru.",
+        "chT": "在焰岳龍體內循環的灼熱血液。",
+        "chS": "在焰岳龙体内循环的灼热血液。"
+      }
+    },
+    {
+      "id": 29683,
+      "rarity": 8,
+      "max_carry": 99,
+      "sell_price": 12000,
+      "icon_type": 28,
+      "icon_color": 1,
+      "name": {
+        "eng": "Keo Large Gem",
+        "fre": "Grande gemme de Keo",
+        "spa": "Gema grande de Keo",
+        "ger": "Keo-Großjuwel",
+        "ita": "Keo: gemma grande",
+        "chT": "焰岳龍的大焰玉",
+        "chS": "焰岳龙的大焰玉"
+      },
+      "description": {
+        "eng": "A beautiful jewel. Flames dance\ninside it.",
+        "fre": "Un joyau magnifique. Des flammes\ndansent à l'intérieur.",
+        "spa": "Una joya preciosa. Dentro de ella\nbailan las llamas.",
+        "ger": "Ein wunderschönes Juwel. In seinem\nInneren tanzen Flammen.",
+        "ita": "Un gioiello splendido. Al suo\ninterno danzano le fiamme.",
+        "chT": "焰岳龍體內凝成的寶玉，\n內部彷彿有火焰躍動。",
+        "chS": "焰岳龙体内凝成的宝玉，\n内部仿佛有火焰跃动。"
+      }
+    },
+    {
+      "id": 29684,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 13,
+      "icon_color": 7,
+      "name": {
+        "eng": "Keo Great Tail",
+        "fre": "Grande queue de Keo",
+        "spa": "Cola enorme de Keo",
+        "ger": "Keo-Riesenschweif",
+        "ita": "Keo: coda enorme",
+        "chT": "焰岳龍的超重尾",
+        "chS": "焰岳龙的超重尾"
+      },
+      "description": {
+        "eng": "A tail as big as a small wyvern.",
+        "fre": "Une queue aussi grande qu'une petite\nwyverne.",
+        "spa": "Una cola tan grande como un wyvern\npequeño.",
+        "ger": "Ein Schweif, so groß wie ein kleiner\nWyvern.",
+        "ita": "Una coda grande quanto una piccola\nviverna.",
+        "chT": "足以媲美一頭小型飛龍的超重尾。",
+        "chS": "足以媲美一头小型飞龙的超重尾。"
+      }
+    },
+    {
+      "id": 29685,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 10,
+      "icon_color": 1,
+      "name": {
+        "eng": "Keo Burning Horn",
+        "fre": "Corne ardente de Keo",
+        "spa": "Cuerno ardiente de Keo",
+        "ger": "Keo-Gluthorn",
+        "ita": "Keo: corno ardente",
+        "chT": "焰岳龍的放熱角",
+        "chS": "焰岳龙的放热角"
+      },
+      "description": {
+        "eng": "This horn stays hot long after it\nhas been broken.",
+        "fre": "Cette corne reste chaude longtemps\naprès avoir été brisée.",
+        "spa": "Este cuerno sigue caliente mucho\ndespués de romperse.",
+        "ger": "Dieses Horn bleibt noch lange heiß,\nnachdem es zerbrochen ist.",
+        "ita": "Questo corno resta caldo a lungo\nanche dopo essere stato spezzato.",
+        "chT": "積蓄著熱量的角，\n即使折斷也久久不涼。",
+        "chS": "积蓄着热量的角，\n即使折断也久久不凉。"
+      }
+    },
+    {
+      "id": 29686,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 10,
+      "icon_color": 1,
+      "name": {
+        "eng": "Keo Large Claw",
+        "fre": "Grande griffe de Keo",
+        "spa": "Garra grande de Keo",
+        "ger": "Keo-Großklaue",
+        "ita": "Keo: artiglio grande",
+        "chT": "焰岳龍的大鈍爪",
+        "chS": "焰岳龙的大钝爪"
+      },
+      "description": {
+        "eng": "A claw as tall as a hunter.",
+        "fre": "Une griffe aussi haute qu'un\nchasseur.",
+        "spa": "Una garra tan alta como un cazador.",
+        "ger": "Eine Klaue, so groß wie ein Jäger.",
+        "ita": "Un artiglio alto quanto un\ncacciatore.",
+        "chT": "與獵人等身的利爪，\n幾乎可以直接當作武器。",
+        "chS": "与猎人等身的利爪，\n几乎可以直接当作武器。"
+      }
+    },
+    {
+      "id": 29687,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 50,
+      "icon_color": 0,
+      "name": {
+        "eng": "Keo Back Shell",
+        "fre": "Carapace dorsale de Keo",
+        "spa": "Coraza dorsal de Keo",
+        "ger": "Keo-Rückenpanzer",
+        "ita": "Keo: corazza dorsale",
+        "chT": "焰岳龍的異形殼",
+        "chS": "焰岳龙的异形壳"
+      },
+      "description": {
+        "eng": "A wide shell that makes this elder\ndragon look even greater.",
+        "fre": "Large carapace qui rend ce dragon\nancien encore plus imposant.",
+        "spa": "Coraza ancha que hace aún más\nimponente a este dragón anciano.",
+        "ger": "Breiter Panzer, der diesen\nDrachenältesten noch größer wirken\nlässt.",
+        "ita": "Ampia corazza che rende questo drago\nanziano ancora più imponente.",
+        "chT": "生於背部的外骨骼，\n焰岳龍藉此展示威勢。",
+        "chS": "生于背部的外骨骼，\n焰岳龙借此展示威势。"
+      }
+    },
+    {
+      "id": 50013,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 11,
+      "icon_color": 10,
+      "name": {
+        "eng": "Keo Ash Hide",
+        "fre": "Peau de cendre de Keo",
+        "spa": "Pellejo de ceniza de Keo",
+        "ger": "Keo-Aschehaut",
+        "ita": "Keo: pelle di cenere",
+        "chT": "焰岳龍的灰皮",
+        "chS": "焰岳龙的灰皮"
+      },
+      "description": {
+        "eng": "Hide covered in fine ash. Shake it\nwell before you use it.",
+        "fre": "Peau couverte de cendre fine. À bien\nsecouer avant l'emploi.",
+        "spa": "Pellejo cubierto de ceniza fina.\nSacúdelo bien antes de usarlo.",
+        "ger": "Haut voller feiner Asche. Vor der\nArbeit gut ausklopfen.",
+        "ita": "Pelle coperta di cenere fine.\nScuotila bene prima di usarla.",
+        "chT": "覆滿細灰的外皮。\n使用之前請先好好抖一抖。",
+        "chS": "覆满细灰的外皮。\n使用之前请先好好抖一抖。"
+      }
+    },
+    {
+      "id": 50014,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 14,
+      "icon_color": 0,
+      "name": {
+        "eng": "Keo Bone Shard",
+        "fre": "Éclat d'os de Keo",
+        "spa": "Trozo de hueso de Keo",
+        "ger": "Keo-Knochensplitter",
+        "ita": "Keo: scheggia d'osso",
+        "chT": "焰岳龍的骨片",
+        "chS": "焰岳龙的骨片"
+      },
+      "description": {
+        "eng": "A broken piece of bone. Even so, two\nhunters must carry it.",
+        "fre": "Morceau d'os brisé. Il faut pourtant\ndeux chasseurs pour le porter.",
+        "spa": "Un pedazo de hueso roto. Aun así,\nhacen falta dos para cargarlo.",
+        "ger": "Ein Stück Knochen. Trotzdem müssen\nes zwei Jäger tragen.",
+        "ita": "Un pezzo d'osso rotto. Eppure\nservono due cacciatori per portarlo.",
+        "chT": "斷裂的骨頭碎片。\n即便如此也要兩人才能搬動。",
+        "chS": "断裂的骨头碎片。\n即便如此也要两人才能搬动。"
+      }
+    },
+    {
+      "id": 50015,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 22,
+      "icon_color": 1,
+      "name": {
+        "eng": "Keo Warm Fluid",
+        "fre": "Fluide tiède de Keo",
+        "spa": "Fluido tibio de Keo",
+        "ger": "Warmes Keo-Blut",
+        "ita": "Keo: fluido tiepido",
+        "chT": "焰岳龍的溫熱液",
+        "chS": "焰岳龙的温热液"
+      },
+      "description": {
+        "eng": "A fluid that never cools down. Handy\non a winter's day.",
+        "fre": "Fluide qui ne refroidit jamais. Bien\nutile en hiver.",
+        "spa": "Fluido que nunca se enfría. Viene\nbien en un día de invierno.",
+        "ger": "Eine Flüssigkeit, die nie abkühlt.\nPraktisch im Winter.",
+        "ita": "Fluido che non si raffredda mai.\nComodo in una giornata d'inverno.",
+        "chT": "永遠不會冷卻的液體。\n在冬天格外好用。",
+        "chS": "永远不会冷却的液体。\n在冬天格外好用。"
+      }
+    },
+    {
+      "id": 50016,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 10,
+      "icon_color": 1,
+      "name": {
+        "eng": "Keo Claw Tip",
+        "fre": "Bout de griffe de Keo",
+        "spa": "Punta de garra de Keo",
+        "ger": "Keo-Klauenspitze",
+        "ita": "Keo: punta d'artiglio",
+        "chT": "焰岳龍的爪尖",
+        "chS": "焰岳龙的爪尖"
+      },
+      "description": {
+        "eng": "The worn tip of a huge claw. It is\nstill as big as a shield.",
+        "fre": "Bout usé d'une griffe énorme. Il\nreste grand comme un bouclier.",
+        "spa": "Punta gastada de una garra enorme.\nAún es grande como un escudo.",
+        "ger": "Stumpfe Spitze einer Riesenklaue.\nImmer noch groß wie ein Schild.",
+        "ita": "Punta consumata di un artiglio\nenorme. È ancora grande come uno\nscudo.",
+        "chT": "巨爪磨損後的尖端。\n仍然有一面盾牌那麼大。",
+        "chS": "巨爪磨损后的尖端。\n仍然有一面盾牌那么大。"
+      }
+    },
+    {
+      "id": 50017,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 11,
+      "icon_color": 10,
+      "name": {
+        "eng": "Keo Scorched Hide",
+        "fre": "Peau brûlée de Keo",
+        "spa": "Pellejo tostado de Keo",
+        "ger": "Verbrannte Keo-Haut",
+        "ita": "Keo: pelle bruciata",
+        "chT": "焰岳龍的焦皮",
+        "chS": "焰岳龙的焦皮"
+      },
+      "description": {
+        "eng": "Hide burnt black by its own heat.\nFire can no longer harm it.",
+        "fre": "Peau noircie par sa propre chaleur.\nLe feu ne peut plus l'abîmer.",
+        "spa": "Pellejo quemado por su propio calor.\nEl fuego ya no le hace nada.",
+        "ger": "Von der eigenen Hitze geschwärzt.\nFeuer kann ihr nichts anhaben.",
+        "ita": "Pelle annerita dal suo stesso\ncalore. Il fuoco non le fa più\nnulla.",
+        "chT": "被自身熱量烤焦的外皮。\n火焰再也傷不了它。",
+        "chS": "被自身热量烤焦的外皮。\n火焰再也伤不了它。"
+      }
+    },
+    {
+      "id": 50018,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 14,
+      "icon_color": 0,
+      "name": {
+        "eng": "Keo Thick Bone",
+        "fre": "Os épais de Keo",
+        "spa": "Hueso grueso de Keo",
+        "ger": "Dicker Keo-Knochen",
+        "ita": "Keo: osso spesso",
+        "chT": "焰岳龍的粗骨",
+        "chS": "焰岳龙的粗骨"
+      },
+      "description": {
+        "eng": "A dense bone that bears the weight\nof a walking mountain.",
+        "fre": "Os dense qui porte le poids d'une\nmontagne qui marche.",
+        "spa": "Hueso denso que soporta el peso de\nuna montaña andante.",
+        "ger": "Dichter Knochen, der das Gewicht\neines wandelnden Berges trägt.",
+        "ita": "Osso denso che regge il peso di una\nmontagna che cammina.",
+        "chT": "支撐著如山般身軀的緻密骨頭。",
+        "chS": "支撑着如山般身躯的致密骨头。"
+      }
+    },
+    {
+      "id": 50019,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 10,
+      "icon_color": 1,
+      "name": {
+        "eng": "Keo Claw",
+        "fre": "Griffe de Keo",
+        "spa": "Garra de Keo",
+        "ger": "Keo-Klaue",
+        "ita": "Keo: artiglio",
+        "chT": "焰岳龍的鈍爪",
+        "chS": "焰岳龙的钝爪"
+      },
+      "description": {
+        "eng": "A heavy claw that leaves deep holes\nwherever it steps.",
+        "fre": "Lourde griffe qui creuse le sol à\nchaque pas.",
+        "spa": "Garra pesada que deja hoyos\nprofundos allí donde pisa.",
+        "ger": "Schwere Klaue, die bei jedem Schritt\ntiefe Löcher hinterlässt.",
+        "ita": "Artiglio pesante che a ogni passo\nlascia buche profonde.",
+        "chT": "沉重的爪子。\n每走一步都會留下深深的坑洞。",
+        "chS": "沉重的爪子。\n每走一步都会留下深深的坑洞。"
+      }
+    },
+    {
+      "id": 50020,
+      "rarity": 6,
+      "max_carry": 99,
+      "sell_price": 5000,
+      "icon_type": 28,
+      "icon_color": 1,
+      "name": {
+        "eng": "Keo Flame Gem",
+        "fre": "Gemme de feu de Keo",
+        "spa": "Gema de llama de Keo",
+        "ger": "Keo-Flammenjuwel",
+        "ita": "Keo: gemma di fiamma",
+        "chT": "焰岳龍的焰玉",
+        "chS": "焰岳龙的焰玉"
+      },
+      "description": {
+        "eng": "A small gem with a spark inside. In\nthe dark it glows like an ember.",
+        "fre": "Petite gemme à l'étincelle vive.\nDans le noir, elle luit en braise.",
+        "spa": "Gema pequeña con una chispa dentro.\nA oscuras brilla como una brasa.",
+        "ger": "Kleines Juwel mit einem Funken. Im\nDunkeln glüht es wie Kohle.",
+        "ita": "Piccola gemma con una scintilla. Al\nbuio brilla come una brace.",
+        "chT": "內含火花的小寶玉。\n在黑暗中如餘燼般發光。",
+        "chS": "内含火花的小宝玉。\n在黑暗中如余烬般发光。"
+      }
+    }
+  ]
+}

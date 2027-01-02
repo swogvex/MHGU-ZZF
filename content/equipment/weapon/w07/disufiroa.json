@@ -1,0 +1,81 @@
+{
+  "weapon": 7,
+  "equipments": [
+    {
+      "id": 19021,
+      "rarity": 10,
+      "name": {
+        "default": "Frostbloom Blade",
+        "fre": "Lame Fleur de givre",
+        "spa": "Filo Flor de Escarcha",
+        "ger": "Frostblüten-Klinge",
+        "ita": "Lama Fiore di brina",
+        "chT": "凍土綻放之刃",
+        "chS": "冻土绽放之刃"
+      },
+      "details": {
+        "default": "A flower that opened on frozen ground.\nIt never learned to feel the cold.",
+        "fre": "Une fleur éclose sur un sol gelé.\nLe froid ne lui a rien appris.",
+        "spa": "Una flor que se abrió en suelo helado.\nNunca aprendió a sentir el frío.",
+        "ger": "Eine Blume, auf Eis erblüht. Kälte\nhat sie nie kennengelernt.",
+        "ita": "Un fiore sbocciato sul gelo. Non ha\nmai imparato a sentire freddo.",
+        "chT": "綻放在冰封大地上的花。\n從不知道什麼是寒冷。",
+        "chS": "绽放在冰封大地上的花。\n从不知道什么是寒冷。"
+      },
+      "price": 60000,
+      "element": 1,
+      "sound_request": 116,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\disu_ls",
+      "model": "weapon\\disu\\wg681",
+      "forge_recipe": {
+        "materials": [
+          [26780, 4],
+          [26781, 3],
+          [26782, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 300,
+          "affinity": 0,
+          "element_value": 17,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [26782, 3],
+              [26783, 3],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 320,
+          "affinity": 5,
+          "element_value": 18,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [26784, 1],
+              [26781, 4],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 340,
+          "affinity": 5,
+          "element_value": 20,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1
+        }
+      ]
+    }
+  ]
+}

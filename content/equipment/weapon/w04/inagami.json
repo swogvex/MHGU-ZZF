@@ -1,0 +1,168 @@
+{
+  "weapon": 4,
+  "equipments": [
+    {
+      "id": 13920,
+      "rarity": 3,
+      "name": {
+        "default": "Inagami Cannon \"Planatas\"",
+        "fre": "Canon Inagami \"Platane\"",
+        "spa": "Cañón Inagami \"Gran Árbol\"",
+        "ger": "Inagami-Kanone \"Platane\"",
+        "ita": "Cannone Inagami \"Platano\"",
+        "chT": "雅翁重弩【大樹】",
+        "chS": "雅翁重弩【大树】"
+      },
+      "details": {
+        "default": "Carved from a tree that slept for\nages. Its dreams are contagious.",
+        "fre": "Taillé dans un arbre qui dormit\ndes siècles. Ses rêves se partagent.",
+        "spa": "Tallado de un árbol que durmió\nsiglos. Sus sueños se contagian.",
+        "ger": "Aus einem Baum, der ewig schlief.\nSeine Träume stecken an.",
+        "ita": "Da un albero che dormì per secoli.\nI suoi sogni sono contagiosi.",
+        "chT": "取自沉睡千年的大樹。\n它的夢會傳染。",
+        "chS": "取自沉睡千年的大树。\n它的梦会传染。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 142,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\ina_hbg",
+      "model": "weapon\\inagami\\ina_hbg",
+      "forge_recipe": {
+        "materials": [
+          [50000, 3],
+          [50001, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 140,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [25, 5, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [4, 4, 4, 3, 2, 2, 2, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50002, 4],
+              [50000, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 155,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [25, 5, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [5, 5, 5, 4, 3, 3, 3, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [29631, 2],
+              [50002, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [25, 5, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [6, 6, 6, 4, 4, 4, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 2, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29632, 3],
+              [29634, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 220,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [25, 5, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [6, 7, 7, 5, 4, 4, 4, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 2, 0, 0, 2, 0, 2, 2, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29641, 3],
+              [29631, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 280,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [25, 5, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [7, 8, 8, 5, 4, 4, 4, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 3, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29642, 4],
+              [29636, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 315,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [25, 5, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [8, 9, 9, 6, 5, 5, 5, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 3, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29637, 2],
+              [29640, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 340,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [25, 5, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [8, 9, 9, 6, 5, 5, 5, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 3, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "weapon": 2,
+  "equipments": [
+    {
+      "id": 15247,
+      "rarity": 3,
+      "name": {
+        "default": "Frostpeak Monarch Hammer",
+        "fre": "Marteau Monarque des cimes",
+        "spa": "Martillo Monarca de cumbre",
+        "ger": "Frostgipfel-Hammer",
+        "ita": "Martello Monarca di vetta",
+        "chT": "凍王始錘【凍晴】",
+        "chS": "冻王始锤【冻晴】"
+      },
+      "details": {
+        "default": "The tip of a peak that never thaws.\nIt falls like the first avalanche.",
+        "fre": "La pointe d'un pic toujours gelé.\nIl tombe comme une avalanche.",
+        "spa": "La punta de un pico que no se derrite.\nCae como la primera avalancha.",
+        "ger": "Die Spitze eines ewigen Eisgipfels.\nEr fällt wie die erste Lawine.",
+        "ita": "La punta di un picco sempre gelato.\nCade come la prima valanga.",
+        "chT": "取自永不融化的山巔。\n落下時，猶如第一場雪崩。",
+        "chS": "取自永不融化的山巅。\n落下时，犹如第一场雪崩。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 5,
+      "sound_request": 20,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\toa_hammer",
+      "model": "weapon\\toa\\toa_hammer",
+      "forge_recipe": {
+        "materials": [
+          [32828, 3],
+          [32832, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 0,
+          "element_value": 22,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [32826, 4],
+              [32828, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 0,
+          "element_value": 26,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [32831, 2],
+              [32826, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 0,
+          "element_value": 31,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [50012, 3],
+              [32829, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "affinity": 0,
+          "element_value": 35,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29662, 3],
+              [32831, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 0,
+          "element_value": 42,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29664, 4],
+              [29665, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 280,
+          "affinity": 0,
+          "element_value": 46,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29666, 2],
+              [29663, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "affinity": 0,
+          "element_value": 50,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

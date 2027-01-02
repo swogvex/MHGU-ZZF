@@ -217,7 +217,7 @@ try {
     $lines += $ZZF_FOLDER
     if (Test-Path -LiteralPath $order) { (Get-Item -LiteralPath $order).IsReadOnly = $false }
     [IO.File]::WriteAllText($order, (($lines -join "`n") + "`n"))  # UTF-8 without BOM, as Recomp writes it
-    Copy-Item -LiteralPath (Join-Path $here 'UPDATE-ZZF.bat') -Destination $RecompDir -Force
+    foreach ($name in 'UPDATE-ZZF.bat', 'UNINSTALL-ZZF.bat') { Copy-Item -LiteralPath (Join-Path $here $name) -Destination $RecompDir -Force }
     Say "load_order.txt: $($lines -join ', ')" "load_order.txt: $($lines -join ', ')"
 } catch {
     $why = $_.Exception.Message

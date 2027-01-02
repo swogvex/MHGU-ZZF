@@ -1,0 +1,547 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\inagami_11637_m",
+    "female": "arc\\frontier\\inagami_11637_f"
+  },
+  "equipments": [
+    {
+      "id": 11637,
+      "part": 0,
+      "sort_id": 11637,
+      "symbol_color": 4,
+      "rarity": 10,
+      "price": 12000,
+      "name": {
+        "default": "Inagami G Helm",
+        "fre": "Heaume Inagami G",
+        "spa": "Casco de Inagami G",
+        "ger": "Inagami-G-Helm",
+        "ita": "Elmo Inagami G",
+        "chT": "雅翁G頭盔",
+        "chS": "雅翁G头盔"
+      },
+      "details": {
+        "default": "The deepest part of the grove, where\nno sound comes in or goes out.",
+        "fre": "Le coeur du bosquet, là où aucun\nbruit n'entre ni ne sort.",
+        "spa": "Lo más hondo del bosque, donde no\nentra ni sale ningún ruido.",
+        "ger": "Der tiefste Teil des Hains, wo kein\nLaut hinein- oder hinausdringt.",
+        "ita": "Il cuore del bosco, dove nessun\nrumore entra né esce.",
+        "chT": "竹林的最深處。\n聲音進不來，也出不去。",
+        "chS": "竹林的最深处。\n声音进不来，也出不去。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-4, 3, -2, 3, -2],
+      "slots": 0,
+      "skills": [
+        [70, 3],
+        [44, 2],
+        [5, 2],
+        [75, 2]
+      ],
+      "model": {
+        "male": "armor\\head\\m_11637",
+        "female": "armor\\head\\f_11637"
+      },
+      "chain": {
+        "male": "armor\\head\\m_11637",
+        "female": "armor\\head\\f_11637"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29641, 3],
+          [29642, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 124,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 131,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 138,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 145,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 152,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29642, 1]
+            ]
+          }
+        },
+        {
+          "defense": 159,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29640, 1]
+            ]
+          }
+        },
+        {
+          "defense": 166,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11637,
+      "part": 1,
+      "sort_id": 11637,
+      "symbol_color": 4,
+      "rarity": 10,
+      "price": 12000,
+      "name": {
+        "default": "Inagami G Mail",
+        "fre": "Cotte Inagami G",
+        "spa": "Malla de Inagami G",
+        "ger": "Inagami-G-Harnisch",
+        "ita": "Cotta Inagami G",
+        "chT": "雅翁G鎧甲",
+        "chS": "雅翁G铠甲"
+      },
+      "details": {
+        "default": "The deepest part of the grove, where\nno sound comes in or goes out.",
+        "fre": "Le coeur du bosquet, là où aucun\nbruit n'entre ni ne sort.",
+        "spa": "Lo más hondo del bosque, donde no\nentra ni sale ningún ruido.",
+        "ger": "Der tiefste Teil des Hains, wo kein\nLaut hinein- oder hinausdringt.",
+        "ita": "Il cuore del bosco, dove nessun\nrumore entra né esce.",
+        "chT": "竹林的最深處。\n聲音進不來，也出不去。",
+        "chS": "竹林的最深处。\n声音进不来，也出不去。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-4, 3, -2, 3, -2],
+      "slots": 1,
+      "skills": [
+        [70, 3],
+        [44, 2],
+        [5, 2],
+        [75, 2]
+      ],
+      "model": {
+        "male": "armor\\body\\m_11637",
+        "female": "armor\\body\\f_11637"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29642, 3],
+          [29636, 2],
+          [29640, 1],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 124,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 131,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 138,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 145,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 152,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29642, 1]
+            ]
+          }
+        },
+        {
+          "defense": 159,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29640, 1]
+            ]
+          }
+        },
+        {
+          "defense": 166,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11637,
+      "part": 2,
+      "sort_id": 11637,
+      "symbol_color": 4,
+      "rarity": 10,
+      "price": 12000,
+      "name": {
+        "default": "Inagami G Arms",
+        "fre": "Avant-bras Inagami G",
+        "spa": "Brazales de Inagami G",
+        "ger": "Inagami-G-Armschienen",
+        "ita": "Parabraccia Inagami G",
+        "chT": "雅翁G腕甲",
+        "chS": "雅翁G腕甲"
+      },
+      "details": {
+        "default": "The deepest part of the grove, where\nno sound comes in or goes out.",
+        "fre": "Le coeur du bosquet, là où aucun\nbruit n'entre ni ne sort.",
+        "spa": "Lo más hondo del bosque, donde no\nentra ni sale ningún ruido.",
+        "ger": "Der tiefste Teil des Hains, wo kein\nLaut hinein- oder hinausdringt.",
+        "ita": "Il cuore del bosco, dove nessun\nrumore entra né esce.",
+        "chT": "竹林的最深處。\n聲音進不來，也出不去。",
+        "chS": "竹林的最深处。\n声音进不来，也出不去。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-4, 3, -2, 3, -2],
+      "slots": 1,
+      "skills": [
+        [70, 3],
+        [44, 2],
+        [5, 2],
+        [75, 2]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_11637",
+        "female": "armor\\arm\\f_11637"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29636, 3],
+          [29637, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 124,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 131,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 138,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 145,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 152,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29642, 1]
+            ]
+          }
+        },
+        {
+          "defense": 159,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29640, 1]
+            ]
+          }
+        },
+        {
+          "defense": 166,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11637,
+      "part": 3,
+      "sort_id": 11637,
+      "symbol_color": 4,
+      "rarity": 10,
+      "price": 12000,
+      "name": {
+        "default": "Inagami G Coil",
+        "fre": "Tassette Inagami G",
+        "spa": "Muslera de Inagami G",
+        "ger": "Inagami-G-Beinzeug",
+        "ita": "Falda Inagami G",
+        "chT": "雅翁G護裙",
+        "chS": "雅翁G护裙"
+      },
+      "details": {
+        "default": "The deepest part of the grove, where\nno sound comes in or goes out.",
+        "fre": "Le coeur du bosquet, là où aucun\nbruit n'entre ni ne sort.",
+        "spa": "Lo más hondo del bosque, donde no\nentra ni sale ningún ruido.",
+        "ger": "Der tiefste Teil des Hains, wo kein\nLaut hinein- oder hinausdringt.",
+        "ita": "Il cuore del bosco, dove nessun\nrumore entra né esce.",
+        "chT": "竹林的最深處。\n聲音進不來，也出不去。",
+        "chS": "竹林的最深处。\n声音进不来，也出不去。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-4, 3, -2, 3, -2],
+      "slots": 0,
+      "skills": [
+        [70, 3],
+        [44, 2],
+        [5, 2],
+        [75, 2]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_11637",
+        "female": "armor\\wst\\f_11637"
+      },
+      "chain": {
+        "male": "armor\\wst\\m_11637"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29637, 3],
+          [29638, 2],
+          [29640, 1],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 124,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 131,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 138,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 145,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 152,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29642, 1]
+            ]
+          }
+        },
+        {
+          "defense": 159,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29640, 1]
+            ]
+          }
+        },
+        {
+          "defense": 166,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11637,
+      "part": 4,
+      "sort_id": 11637,
+      "symbol_color": 4,
+      "rarity": 10,
+      "price": 12000,
+      "name": {
+        "default": "Inagami G Greaves",
+        "fre": "Grèves Inagami G",
+        "spa": "Grebas de Inagami G",
+        "ger": "Inagami-G-Beinschienen",
+        "ita": "Schinieri Inagami G",
+        "chT": "雅翁G護腿",
+        "chS": "雅翁G护腿"
+      },
+      "details": {
+        "default": "The deepest part of the grove, where\nno sound comes in or goes out.",
+        "fre": "Le coeur du bosquet, là où aucun\nbruit n'entre ni ne sort.",
+        "spa": "Lo más hondo del bosque, donde no\nentra ni sale ningún ruido.",
+        "ger": "Der tiefste Teil des Hains, wo kein\nLaut hinein- oder hinausdringt.",
+        "ita": "Il cuore del bosco, dove nessun\nrumore entra né esce.",
+        "chT": "竹林的最深處。\n聲音進不來，也出不去。",
+        "chS": "竹林的最深处。\n声音进不来，也出不去。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [-4, 3, -2, 3, -2],
+      "slots": 0,
+      "skills": [
+        [70, 3],
+        [44, 2],
+        [5, 2],
+        [75, 2]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_11637",
+        "female": "armor\\leg\\f_11637"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29638, 3],
+          [29639, 2],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 124,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 131,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 138,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 145,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 152,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29642, 1]
+            ]
+          }
+        },
+        {
+          "defense": 159,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29640, 1]
+            ]
+          }
+        },
+        {
+          "defense": 166,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "weapon": 17,
+  "equipments": [
+    {
+      "id": 26112,
+      "rarity": 3,
+      "name": {
+        "default": "Inagami Tonfa \"Zephyr\"",
+        "fre": "Tonfa d'Inagami \"Zéphyr\"",
+        "spa": "Tonfa Inagami \"Céfiro\"",
+        "ger": "Inagami-Tonfa \"Zephir\"",
+        "ita": "Tonfa Inagami \"Zefiro\"",
+        "chT": "雅翁穿龍棍【微風】",
+        "chS": "雅翁穿龙棍【微风】"
+      },
+      "details": {
+        "default": "Two light gusts from an old mountain.\nThey leave no mark, only sleep.",
+        "fre": "Deux brises d'une vieille montagne.\nElles ne laissent que le sommeil.",
+        "spa": "Dos brisas de una montaña antigua.\nNo dejan marca, solo sueño.",
+        "ger": "Zwei Brisen von einem alten Berg.\nSie hinterlassen nur Schlaf.",
+        "ita": "Due brezze di un monte antico.\nNon lasciano segni, solo sonno.",
+        "chT": "來自古老深山的兩陣風。\n不留痕跡，只留下睡意。",
+        "chS": "来自古老深山的两阵风。\n不留痕迹，只留下睡意。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 8,
+      "archive": "arc\\frontier\\ina_tonfa",
+      "model": "weapon\\inagami\\ina_tonfa",
+      "offhand_model": "weapon\\inagami\\ina_tonfa_off",
+      "forge_recipe": {
+        "materials": [
+          [50002, 3],
+          [50003, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 130,
+          "affinity": 0,
+          "element_value": 8,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50000, 4],
+              [50002, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 145,
+          "affinity": 0,
+          "element_value": 10,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [29635, 2],
+              [50000, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 0,
+          "element_value": 11,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29630, 3],
+              [29634, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 0,
+          "element_value": 13,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29638, 3],
+              [29635, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 260,
+          "affinity": 0,
+          "element_value": 15,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29639, 4],
+              [29641, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 290,
+          "affinity": 0,
+          "element_value": 17,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29642, 2],
+              [29640, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 315,
+          "affinity": 0,
+          "element_value": 18,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

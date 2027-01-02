@@ -1,0 +1,142 @@
+{
+  "weapon": 9,
+  "equipments": [
+    {
+      "id": 15222,
+      "rarity": 3,
+      "name": {
+        "default": "D921 Fimknights Gore",
+        "fre": "Lancecanon hérisson",
+        "spa": "Lanza pistola Erizo",
+        "ger": "Igel-Gewehrlanze",
+        "ita": "Lancia-fucile riccio",
+        "chT": "針纏銃槍【貫殺】",
+        "chS": "针缠铳枪【贯杀】"
+      },
+      "details": {
+        "default": "First the needle, then the powder.\nThe order matters, so do not mix it.",
+        "fre": "D'abord l'aiguille, puis la poudre.\nL'ordre compte, ne l'oubliez pas.",
+        "spa": "Primero la aguja, luego la pólvora.\nEl orden importa: no lo cambies.",
+        "ger": "Erst die Nadel, dann das Pulver.\nDie Reihenfolge ist wichtig.",
+        "ita": "Prima l'ago, poi la polvere.\nL'ordine conta: non cambiarlo.",
+        "chT": "先是針，然後是火藥。\n順序很重要，別弄反了。",
+        "chS": "先是针，然后是火药。\n顺序很重要，别弄反了。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 9,
+      "sound_material": 0,
+      "shoot_type": 1,
+      "archive": "arc\\frontier\\hyu_gl",
+      "model": "weapon\\hyujikiki\\hyu_gl",
+      "offhand_model": "weapon\\hyujikiki\\hyu_gl_off",
+      "forge_recipe": {
+        "materials": [
+          [50007, 3],
+          [50004, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 135,
+          "affinity": 5,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "shoot_level": 1,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50005, 4],
+              [50007, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 150,
+          "affinity": 5,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "shoot_level": 1,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50008, 2],
+              [50005, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 10,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "shoot_level": 2,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [50009, 3],
+              [50011, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 210,
+          "affinity": 10,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "shoot_level": 2,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29653, 3],
+              [50008, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 275,
+          "affinity": 10,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "shoot_level": 3,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29654, 4],
+              [29655, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "affinity": 15,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "shoot_level": 3,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29656, 2],
+              [29659, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 330,
+          "affinity": 15,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "shoot_level": 4,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

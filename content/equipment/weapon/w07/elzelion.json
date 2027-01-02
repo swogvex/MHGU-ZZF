@@ -1,0 +1,80 @@
+{
+  "weapon": 7,
+  "equipments": [
+    {
+      "id": 25874,
+      "rarity": 10,
+      "name": {
+        "default": "Burning Zero Dragon Ken",
+        "fre": "Ken Dragon Zéro ardent",
+        "spa": "Ken Dragón Cero Ígneo",
+        "ger": "Glutnulldrachen-Ken",
+        "ita": "Ken Drago Zero ardente",
+        "chT": "灼零龍刀",
+        "chS": "灼零龙刀"
+      },
+      "details": {
+        "default": "Long, white and very quiet. The snow\nfalls first, then the sword.",
+        "fre": "Longue, blanche, silencieuse. La\nneige tombe, puis la lame.",
+        "spa": "Larga, blanca y muy callada. Primero\ncae la nieve y luego la espada.",
+        "ger": "Lang, weiß und sehr still. Erst\nfällt der Schnee, dann das Schwert.",
+        "ita": "Lunga, bianca e silenziosa. Prima\ncade la neve, poi la spada.",
+        "chT": "又長又白，悄然無聲。\n雪先落下，劍才落下。",
+        "chS": "又长又白，悄然无声。\n雪先落下，剑才落下。"
+      },
+      "price": 60000,
+      "element": 5,
+      "sound_request": 93,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\elz_ls",
+      "model": "weapon\\elz\\wk157",
+      "forge_recipe": {
+        "materials": [
+          [34356, 4],
+          [34357, 3],
+          [34361, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 290,
+          "element_value": 27,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [34361, 3],
+              [34363, 3],
+              [34358, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "element_value": 29,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [34359, 1],
+              [34355, 1],
+              [34364, 2],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 320,
+          "element_value": 32,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1
+        }
+      ]
+    }
+  ]
+}

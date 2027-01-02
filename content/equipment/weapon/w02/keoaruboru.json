@@ -1,0 +1,141 @@
+{
+  "weapon": 2,
+  "equipments": [
+    {
+      "id": 15250,
+      "rarity": 3,
+      "name": {
+        "default": "Blazing Peak Mallet",
+        "fre": "Maillet du pic ardent",
+        "spa": "Mazo del Pico Ardiente",
+        "ger": "Hammer des Glutgipfels",
+        "ita": "Maglio del picco ardente",
+        "chT": "焰岳錘",
+        "chS": "焰岳锤"
+      },
+      "details": {
+        "default": "Each blow sounds like a rockslide.\nThe sparks come a moment later.",
+        "fre": "Chaque coup gronde comme un éboulis.\nLes étincelles suivent de peu.",
+        "spa": "Cada golpe suena a derrumbe.\nLas chispas llegan un poco después.",
+        "ger": "Jeder Hieb klingt wie ein Bergsturz.\nDie Funken folgen gleich danach.",
+        "ita": "Ogni colpo suona come una frana.\nLe scintille arrivano subito dopo.",
+        "chT": "每一擊都如山崩般轟鳴。\n火花則會稍晚一步。",
+        "chS": "每一击都如山崩般轰鸣。\n火花则会稍晚一步。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 8,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\keo_hammer",
+      "model": "weapon\\keo\\keo_hammer",
+      "forge_recipe": {
+        "materials": [
+          [50014, 3],
+          [50015, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 0,
+          "element_value": 15,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50016, 4],
+              [50014, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 0,
+          "element_value": 18,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50018, 2],
+              [50016, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 0,
+          "element_value": 21,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [50019, 3],
+              [50020, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 0,
+          "element_value": 24,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29681, 3],
+              [50018, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 0,
+          "element_value": 29,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29682, 4],
+              [29684, 3],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 285,
+          "affinity": 0,
+          "element_value": 31,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29685, 4],
+              [29683, 3],
+              [338, 2]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 0,
+          "element_value": 34,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

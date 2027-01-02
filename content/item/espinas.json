@@ -1,0 +1,576 @@
+{
+  "items": [
+    {
+      "id": 21046,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 11,
+      "icon_color": 2,
+      "name": {
+        "eng": "Espinas Scale",
+        "fre": "Écaille d'Espinas",
+        "spa": "Escama de Espinas",
+        "ger": "Espinas-Schuppe",
+        "ita": "Espinas: scaglia",
+        "chT": "棘龍的鱗",
+        "chS": "棘龙的鳞"
+      },
+      "description": {
+        "eng": "A scale covered in tiny thorns. It\npricks through thin gloves.",
+        "fre": "Écaille couverte de petites épines.\nElle pique à travers les gants fins.",
+        "spa": "Escama cubierta de púas diminutas.\nPincha a través de los guantes\nfinos.",
+        "ger": "Schuppe voller winziger Dornen. Sie\nsticht durch dünne Handschuhe.",
+        "ita": "Scaglia coperta di piccole spine.\nPunge attraverso i guanti sottili.",
+        "chT": "布滿細小棘刺的鱗片。會刺穿薄手套。",
+        "chS": "布满细小棘刺的鳞片。会刺穿薄手套。"
+      }
+    },
+    {
+      "id": 21047,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 12,
+      "icon_color": 2,
+      "name": {
+        "eng": "Espinas Shell",
+        "fre": "Carapace d'Espinas",
+        "spa": "Caparazón de Espinas",
+        "ger": "Espinas-Panzer",
+        "ita": "Espinas: corazza",
+        "chT": "棘龍的甲殼",
+        "chS": "棘龙的甲壳"
+      },
+      "description": {
+        "eng": "Thick shell that softens only when\nthe monster is in a rage.",
+        "fre": "Carapace épaisse qui ne s'attendrit\nque lorsque le monstre enrage.",
+        "spa": "Caparazón grueso que solo se ablanda\ncuando el monstruo se enfurece.",
+        "ger": "Dicker Panzer, der nur weich wird,\nwenn das Monster wütet.",
+        "ita": "Corazza spessa che si ammorbidisce\nsolo quando il mostro è furioso.",
+        "chT": "厚實的甲殼。只有在憤怒時才會變軟。",
+        "chS": "厚实的甲壳。只有在愤怒时才会变软。"
+      }
+    },
+    {
+      "id": 21048,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 13,
+      "icon_color": 2,
+      "name": {
+        "eng": "Espinas Spike",
+        "fre": "Épine d'Espinas",
+        "spa": "Púa de Espinas",
+        "ger": "Espinas-Dorn",
+        "ita": "Espinas: spina",
+        "chT": "棘龍的棘",
+        "chS": "棘龙的棘"
+      },
+      "description": {
+        "eng": "A spike from the back. The tip still\nholds a little venom.",
+        "fre": "Épine du dos. Sa pointe garde encore\nun peu de venin.",
+        "spa": "Púa del lomo. La punta aún guarda un\npoco de veneno.",
+        "ger": "Dorn vom Rücken. In der Spitze\nsteckt noch etwas Gift.",
+        "ita": "Spina del dorso. La punta conserva\nancora un po' di veleno.",
+        "chT": "背上的棘刺。尖端仍殘留少量毒液。",
+        "chS": "背上的棘刺。尖端仍残留少量毒液。"
+      }
+    },
+    {
+      "id": 21049,
+      "rarity": 3,
+      "max_carry": 99,
+      "sell_price": 1700,
+      "icon_type": 12,
+      "icon_color": 2,
+      "name": {
+        "eng": "Espinas Scalp",
+        "fre": "Calotte d'Espinas",
+        "spa": "Testuz de Espinas",
+        "ger": "Espinas-Schädeldach",
+        "ita": "Espinas: calotta",
+        "chT": "棘龍的頭殼",
+        "chS": "棘龙的头壳"
+      },
+      "description": {
+        "eng": "The hard top of the head, where the\nhorn grows.",
+        "fre": "Le dessus dur de la tête, là où\npousse la corne.",
+        "spa": "La parte dura de la cabeza, donde\nnace el cuerno.",
+        "ger": "Die harte Oberseite des Kopfes, aus\nder das Horn wächst.",
+        "ita": "La parte dura della testa, dove\ncresce il corno.",
+        "chT": "頭頂的堅硬外殼。角就從這裡長出。",
+        "chS": "头顶的坚硬外壳。角就从这里长出。"
+      }
+    },
+    {
+      "id": 23720,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 13,
+      "icon_color": 2,
+      "name": {
+        "eng": "Espinas Rage Spike",
+        "fre": "Épine rouge d'Espinas",
+        "spa": "Púa furiosa de Espinas",
+        "ger": "Espinas-Wutdorn",
+        "ita": "Espinas: spina irata",
+        "chT": "棘龍的怒棘",
+        "chS": "棘龙的怒棘"
+      },
+      "description": {
+        "eng": "A spike that turned red in a rage.\nIt is still warm.",
+        "fre": "Épine devenue rouge sous la colère.\nElle est encore tiède.",
+        "spa": "Púa que se volvió roja con la furia.\nTodavía está tibia.",
+        "ger": "Ein Dorn, den die Wut rot gefärbt\nhat. Er ist noch warm.",
+        "ita": "Spina diventata rossa per la furia.\nÈ ancora tiepida.",
+        "chT": "因憤怒而染紅的棘刺。仍留有餘溫。",
+        "chS": "因愤怒而染红的棘刺。仍留有余温。"
+      }
+    },
+    {
+      "id": 21052,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 13,
+      "icon_color": 2,
+      "name": {
+        "eng": "Espinas Horn",
+        "fre": "Corne d'Espinas",
+        "spa": "Cuerno de Espinas",
+        "ger": "Espinas-Horn",
+        "ita": "Espinas: corno",
+        "chT": "棘龍的角",
+        "chS": "棘龙的角"
+      },
+      "description": {
+        "eng": "The horn it lowers before a charge.\nIt pierces rock.",
+        "fre": "La corne qu'il baisse avant de\ncharger. Elle perce la roche.",
+        "spa": "El cuerno que baja antes de\nembestir. Atraviesa la roca.",
+        "ger": "Das Horn, das es vor dem Ansturm\nsenkt. Es durchbohrt Fels.",
+        "ita": "Il corno che abbassa prima di\ncaricare. Perfora la roccia.",
+        "chT": "衝撞前會壓低的角。連岩石都能刺穿。",
+        "chS": "冲撞前会压低的角。连岩石都能刺穿。"
+      }
+    },
+    {
+      "id": 21050,
+      "rarity": 5,
+      "max_carry": 99,
+      "sell_price": 3000,
+      "icon_type": 12,
+      "icon_color": 2,
+      "name": {
+        "eng": "Espinas Tail",
+        "fre": "Queue d'Espinas",
+        "spa": "Cola de Espinas",
+        "ger": "Espinas-Schweif",
+        "ita": "Espinas: coda",
+        "chT": "棘龍的尾巴",
+        "chS": "棘龙的尾巴"
+      },
+      "description": {
+        "eng": "A heavy tail with thorns on both\nsides.",
+        "fre": "Queue lourde, bordée d'épines des\ndeux côtés.",
+        "spa": "Cola pesada, con púas a los dos\nlados.",
+        "ger": "Ein schwerer Schweif mit Dornen auf\nbeiden Seiten.",
+        "ita": "Coda pesante, con spine su entrambi\ni lati.",
+        "chT": "沉重的尾巴。兩側長滿棘刺。",
+        "chS": "沉重的尾巴。两侧长满棘刺。"
+      }
+    },
+    {
+      "id": 21051,
+      "rarity": 6,
+      "max_carry": 99,
+      "sell_price": 5000,
+      "icon_type": 28,
+      "icon_color": 1,
+      "name": {
+        "eng": "Espinas Ruby",
+        "fre": "Rubis d'Espinas",
+        "spa": "Rubí de Espinas",
+        "ger": "Espinas-Rubin",
+        "ita": "Espinas: rubino",
+        "chT": "棘龍的紅玉",
+        "chS": "棘龙的红玉"
+      },
+      "description": {
+        "eng": "A red jewel that grows inside its\nbody. Very rare.",
+        "fre": "Joyau rouge qui se forme dans son\ncorps. Très rare.",
+        "spa": "Joya roja que se forma dentro de su\ncuerpo. Muy rara.",
+        "ger": "Ein rotes Juwel, das in seinem\nKörper wächst. Sehr selten.",
+        "ita": "Gioiello rosso che si forma nel suo\ncorpo. Molto raro.",
+        "chT": "在體內形成的紅色寶玉。非常稀有。",
+        "chS": "在体内形成的红色宝玉。非常稀有。"
+      }
+    },
+    {
+      "id": 43501,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 11,
+      "icon_color": 2,
+      "name": {
+        "eng": "Espinas Scale+",
+        "fre": "Écaille d'Espinas+",
+        "spa": "Escama de Espinas+",
+        "ger": "Espinas-Schuppe+",
+        "ita": "Espinas: scaglia+",
+        "chT": "棘龍的上鱗",
+        "chS": "棘龙的上鳞"
+      },
+      "description": {
+        "eng": "A G Rank scale. Its thorns are as\nhard as nails.",
+        "fre": "Écaille de rang G. Ses épines sont\ndures comme des clous.",
+        "spa": "Escama de Rango G. Sus púas son\nduras como clavos.",
+        "ger": "G-Rang-Schuppe. Ihre Dornen sind\nhart wie Nägel.",
+        "ita": "Scaglia di grado G. Le sue spine\nsono dure come chiodi.",
+        "chT": "G級的鱗片。棘刺堅硬如釘。",
+        "chS": "G级的鳞片。棘刺坚硬如钉。"
+      }
+    },
+    {
+      "id": 43502,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 12,
+      "icon_color": 2,
+      "name": {
+        "eng": "Espinas Shell+",
+        "fre": "Carapace d'Espinas+",
+        "spa": "Caparazón de Espinas+",
+        "ger": "Espinas-Panzer+",
+        "ita": "Espinas: corazza+",
+        "chT": "棘龍的堅殼",
+        "chS": "棘龙的坚壳"
+      },
+      "description": {
+        "eng": "A G Rank shell. Most blades bounce\noff it.",
+        "fre": "Carapace de rang G. La plupart des\nlames y rebondissent.",
+        "spa": "Caparazón de Rango G. Casi todas las\nhojas rebotan en él.",
+        "ger": "G-Rang-Panzer. Die meisten Klingen\nprallen davon ab.",
+        "ita": "Corazza di grado G. Quasi tutte le\nlame ci rimbalzano.",
+        "chT": "G級的甲殼。大部分刀刃都會被彈開。",
+        "chS": "G级的甲壳。大部分刀刃都会被弹开。"
+      }
+    },
+    {
+      "id": 43503,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 13,
+      "icon_color": 2,
+      "name": {
+        "eng": "Espinas Spike+",
+        "fre": "Épine d'Espinas+",
+        "spa": "Púa de Espinas+",
+        "ger": "Espinas-Dorn+",
+        "ita": "Espinas: spina+",
+        "chT": "棘龍的上棘",
+        "chS": "棘龙的上棘"
+      },
+      "description": {
+        "eng": "A G Rank spike, long as an arm and\nfull of venom.",
+        "fre": "Épine de rang G, longue comme un\nbras et pleine de venin.",
+        "spa": "Púa de Rango G, larga como un brazo\ny llena de veneno.",
+        "ger": "G-Rang-Dorn, lang wie ein Arm und\nvoller Gift.",
+        "ita": "Spina di grado G, lunga come un\nbraccio e piena di veleno.",
+        "chT": "G級的棘刺。長如手臂，充滿毒液。",
+        "chS": "G级的棘刺。长如手臂，充满毒液。"
+      }
+    },
+    {
+      "id": 43504,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 12,
+      "icon_color": 2,
+      "name": {
+        "eng": "Espinas Skull",
+        "fre": "Crâne d'Espinas",
+        "spa": "Cráneo de Espinas",
+        "ger": "Espinas-Schädel",
+        "ita": "Espinas: cranio",
+        "chT": "棘龍的頭骨",
+        "chS": "棘龙的头骨"
+      },
+      "description": {
+        "eng": "The whole skull. It takes two\nhunters to carry it.",
+        "fre": "Le crâne entier. Il faut deux\nchasseurs pour le porter.",
+        "spa": "El cráneo entero. Hacen falta dos\ncazadores para cargarlo.",
+        "ger": "Der ganze Schädel. Zwei Jäger müssen\nihn tragen.",
+        "ita": "Il cranio intero. Servono due\ncacciatori per portarlo.",
+        "chT": "完整的頭骨。需要兩名獵人才搬得動。",
+        "chS": "完整的头骨。需要两名猎人才搬得动。"
+      }
+    },
+    {
+      "id": 43505,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 12,
+      "icon_color": 2,
+      "name": {
+        "eng": "Espinas Tail+",
+        "fre": "Queue d'Espinas+",
+        "spa": "Cola de Espinas+",
+        "ger": "Espinas-Schweif+",
+        "ita": "Espinas: coda+",
+        "chT": "棘龍的剛尾",
+        "chS": "棘龙的刚尾"
+      },
+      "description": {
+        "eng": "A G Rank tail. One swing of it\nbrings down trees.",
+        "fre": "Queue de rang G. D'un seul coup,\nelle abat des arbres.",
+        "spa": "Cola de Rango G. De un solo golpe\nderriba árboles.",
+        "ger": "G-Rang-Schweif. Ein Schlag damit\nfällt Bäume.",
+        "ita": "Coda di grado G. Con un solo colpo\nabbatte gli alberi.",
+        "chT": "G級的尾巴。一揮就能掃倒樹木。",
+        "chS": "G级的尾巴。一挥就能扫倒树木。"
+      }
+    },
+    {
+      "id": 43506,
+      "rarity": 8,
+      "max_carry": 99,
+      "sell_price": 12000,
+      "icon_type": 28,
+      "icon_color": 1,
+      "name": {
+        "eng": "Espinas Ruby+",
+        "fre": "Rubis d'Espinas+",
+        "spa": "Rubí de Espinas+",
+        "ger": "Espinas-Rubin+",
+        "ita": "Espinas: rubino+",
+        "chT": "棘龍的大紅玉",
+        "chS": "棘龙的大红玉"
+      },
+      "description": {
+        "eng": "A flawless G Rank ruby. Smiths dream\nof holding one.",
+        "fre": "Rubis de rang G sans défaut. Tout\nforgeron rêve d'en tenir un.",
+        "spa": "Rubí perfecto de Rango G. Todo\nherrero sueña con tener uno.",
+        "ger": "Makelloser G-Rang-Rubin. Der Traum\njedes Schmieds.",
+        "ita": "Rubino perfetto di grado G. Il sogno\ndi ogni fabbro.",
+        "chT": "G級的完美紅玉。\n每個鐵匠都夢寐以求。",
+        "chS": "G级的完美红玉。\n每个铁匠都梦寐以求。"
+      }
+    },
+    {
+      "id": 43507,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 13,
+      "icon_color": 2,
+      "name": {
+        "eng": "Espinas Horn+",
+        "fre": "Corne d'Espinas+",
+        "spa": "Cuerno de Espinas+",
+        "ger": "Espinas-Horn+",
+        "ita": "Espinas: corno+",
+        "chT": "棘龍的尖角",
+        "chS": "棘龙的尖角"
+      },
+      "description": {
+        "eng": "A G Rank horn, sharp from years of\ncharging at rocks.",
+        "fre": "Corne de rang G, affûtée par des\nannées de charges.",
+        "spa": "Cuerno de Rango G, afilado por años\nde embestir rocas.",
+        "ger": "G-Rang-Horn, geschärft von\njahrelangen Anstürmen.",
+        "ita": "Corno di grado G, affilato da anni\ndi cariche.",
+        "chT": "G級的角。因長年衝撞岩石而鋒利。",
+        "chS": "G级的角。因长年冲撞岩石而锋利。"
+      }
+    },
+    {
+      "id": 43508,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 13,
+      "icon_color": 2,
+      "name": {
+        "eng": "Espinas Greatspike",
+        "fre": "Épine géante d'Espinas",
+        "spa": "Gran púa de Espinas",
+        "ger": "Espinas-Riesendorn",
+        "ita": "Espinas: gran spina",
+        "chT": "棘龍的豪棘",
+        "chS": "棘龙的豪棘"
+      },
+      "description": {
+        "eng": "The biggest spike of its back. It\nweighs like a sword.",
+        "fre": "La plus grande épine du dos. Elle\npèse autant qu'une épée.",
+        "spa": "La púa más grande del lomo. Pesa\ncomo una espada.",
+        "ger": "Der größte Dorn des Rückens. Schwer\nwie ein Schwert.",
+        "ita": "La spina più grande del dorso. Pesa\ncome una spada.",
+        "chT": "背上最大的棘刺。重得像一把劍。",
+        "chS": "背上最大的棘刺。重得像一把剑。"
+      }
+    },
+    {
+      "id": 43509,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 13,
+      "icon_color": 2,
+      "name": {
+        "eng": "Espinas Swiftspike",
+        "fre": "Épine vive d'Espinas",
+        "spa": "Púa veloz de Espinas",
+        "ger": "Espinas-Flinkdorn",
+        "ita": "Espinas: spina rapida",
+        "chT": "棘龍的快棘",
+        "chS": "棘龙的快棘"
+      },
+      "description": {
+        "eng": "A slim, light spike. It flies\nstraight as an arrow.",
+        "fre": "Épine fine et légère. Elle vole\ndroit comme une flèche.",
+        "spa": "Púa fina y ligera. Vuela recta como\nuna flecha.",
+        "ger": "Schlanker, leichter Dorn. Er fliegt\ngerade wie ein Pfeil.",
+        "ita": "Spina sottile e leggera. Vola dritta\ncome una freccia.",
+        "chT": "細長而輕巧的棘刺。\n能像箭一樣筆直飛出。",
+        "chS": "细长而轻巧的棘刺。\n能像箭一样笔直飞出。"
+      }
+    },
+    {
+      "id": 43510,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 12,
+      "icon_color": 2,
+      "name": {
+        "eng": "Espinas Pure Shell",
+        "fre": "Carapace pure d'Espinas",
+        "spa": "Coraza pura de Espinas",
+        "ger": "Espinas-Reinpanzer",
+        "ita": "Espinas: corazza pura",
+        "chT": "棘龍的仙殼",
+        "chS": "棘龙的仙壳"
+      },
+      "description": {
+        "eng": "A shell without a single mark. Few\nhunters ever see one.",
+        "fre": "Carapace sans une seule marque. Peu\nde chasseurs en voient une.",
+        "spa": "Coraza sin una sola marca. Pocos\ncazadores ven una.",
+        "ger": "Panzer ohne einen Kratzer. Nur\nwenige Jäger sehen je einen.",
+        "ita": "Corazza senza un solo segno. Pochi\ncacciatori ne vedono una.",
+        "chT": "毫無傷痕的甲殼。很少有獵人見過。",
+        "chS": "毫无伤痕的甲壳。很少有猎人见过。"
+      }
+    },
+    {
+      "id": 43511,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 13,
+      "icon_color": 2,
+      "name": {
+        "eng": "Espinas Blade Thorn",
+        "fre": "Épine-lame d'Espinas",
+        "spa": "Púa filosa de Espinas",
+        "ger": "Espinas-Klingendorn",
+        "ita": "Espinas: spina lama",
+        "chT": "棘龍的劍棘",
+        "chS": "棘龙的剑棘"
+      },
+      "description": {
+        "eng": "A flat thorn with an edge on both\nsides, like a dagger.",
+        "fre": "Épine plate, tranchante des deux\ncôtés comme une dague.",
+        "spa": "Púa plana con filo por los dos\nlados, como una daga.",
+        "ger": "Flacher Dorn, beidseitig scharf wie\nein Dolch.",
+        "ita": "Spina piatta, affilata sui due lati\ncome un pugnale.",
+        "chT": "又薄又平的棘刺。\n兩側像匕首一樣鋒利。",
+        "chS": "又薄又平的棘刺。\n两侧像匕首一样锋利。"
+      }
+    },
+    {
+      "id": 43512,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 12,
+      "icon_color": 2,
+      "name": {
+        "eng": "Espinas Deep Shell",
+        "fre": "Coque sombre d'Espinas",
+        "spa": "Coraza oscura de Espinas",
+        "ger": "Espinas-Dunkelpanzer",
+        "ita": "Espinas: corazza scura",
+        "chT": "棘龍的濃殼",
+        "chS": "棘龙的浓壳"
+      },
+      "description": {
+        "eng": "A shell of dark, deep colour. The\nolder, the darker.",
+        "fre": "Coque d'une teinte profonde. Plus il\nest vieux, plus elle fonce.",
+        "spa": "Coraza de color intenso. Cuanto más\nvieja, más oscura.",
+        "ger": "Panzer von tiefer Farbe. Je älter,\ndesto dunkler.",
+        "ita": "Corazza di colore intenso. Più è\nvecchia, più è scura.",
+        "chT": "顏色深沉的甲殼。\n年歲越長，顏色越深。",
+        "chS": "颜色深沉的甲壳。\n年岁越长，颜色越深。"
+      }
+    },
+    {
+      "id": 43513,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 11,
+      "icon_color": 2,
+      "name": {
+        "eng": "Espinas Pure Scale",
+        "fre": "Écaille pure d'Espinas",
+        "spa": "Escama pura de Espinas",
+        "ger": "Espinas-Reinschuppe",
+        "ita": "Espinas: scaglia pura",
+        "chT": "棘龍的仙鱗",
+        "chS": "棘龙的仙鳞"
+      },
+      "description": {
+        "eng": "A scale that shines like polished\nglass.",
+        "fre": "Écaille qui brille comme du verre\npoli.",
+        "spa": "Escama que brilla como el cristal\npulido.",
+        "ger": "Schuppe, die wie poliertes Glas\nglänzt.",
+        "ita": "Scaglia che brilla come vetro\nlucidato.",
+        "chT": "像水晶一樣閃亮的鱗片。",
+        "chS": "像水晶一样闪亮的鳞片。"
+      }
+    },
+    {
+      "id": 43514,
+      "rarity": 7,
+      "max_carry": 99,
+      "sell_price": 7500,
+      "icon_type": 13,
+      "icon_color": 2,
+      "name": {
+        "eng": "Espinas Toxin Spine",
+        "fre": "Épine toxique d'Espinas",
+        "spa": "Púa tóxica de Espinas",
+        "ger": "Espinas-Giftdorn",
+        "ita": "Espinas: spina tossica",
+        "chT": "棘龍的毒棘",
+        "chS": "棘龙的毒棘"
+      },
+      "description": {
+        "eng": "It poisons and numbs at once. Do not\ntouch the tip.",
+        "fre": "Elle empoisonne et paralyse. Ne\ntouchez pas la pointe.",
+        "spa": "Envenena y paraliza a la vez. No\ntoques la punta.",
+        "ger": "Vergiftet und lähmt zugleich. Nicht\ndie Spitze berühren.",
+        "ita": "Avvelena e paralizza insieme. Non\ntoccare la punta.",
+        "chT": "能同時使人中毒又麻痺。\n切勿觸碰尖端。",
+        "chS": "能同时使人中毒又麻痹。\n切勿触碰尖端。"
+      }
+    }
+  ]
+}

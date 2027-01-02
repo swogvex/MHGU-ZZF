@@ -1,0 +1,515 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\yam_10221_m",
+    "female": "arc\\frontier\\yam_10221_f"
+  },
+  "equipments": [
+    {
+      "id": 10221,
+      "part": 0,
+      "sort_id": 10221,
+      "symbol_color": 2,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Yama Gun Cap",
+        "fre": "Calot Yama tir",
+        "spa": "Gorro Yama Tiro",
+        "ger": "Yama-S-Kappe",
+        "ita": "Cappello Yama tiro",
+        "chT": "浮岳射帽",
+        "chS": "浮岳射帽"
+      },
+      "details": {
+        "default": "Cloth as light as a cloud and an\nangry mask. The prey sees the mask.",
+        "fre": "Étoffe légère comme un nuage, masque\nen colère. La proie voit le masque.",
+        "spa": "Tela ligera como una nube y máscara\nde enfado. La presa ve la máscara.",
+        "ger": "Stoff, leicht wie eine Wolke, und\neine zornige Maske. Die sieht man.",
+        "ita": "Stoffa leggera come una nuvola e\nmaschera irata. La preda la vede.",
+        "chT": "輕如雲朵的布料與憤怒的面具。\n獵物只看得見面具。",
+        "chS": "轻如云朵的布料与愤怒的面具。\n猎物只看得见面具。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [2, 3, 1, -1, -1],
+      "slots": 1,
+      "skills": [
+        [115, 2],
+        [48, 2],
+        [45, 2]
+      ],
+      "model": {
+        "male": "armor\\head\\m_10221",
+        "female": "armor\\head\\f_10221"
+      },
+      "forge_recipe": {
+        "materials": [
+          [20983, 3],
+          [20984, 2],
+          [329, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58
+        }
+      ]
+    },
+    {
+      "id": 10221,
+      "part": 1,
+      "sort_id": 10221,
+      "symbol_color": 2,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Yama Gun Vest",
+        "fre": "Tunique Yama tir",
+        "spa": "Chaleco Yama Tiro",
+        "ger": "Yama-S-Weste",
+        "ita": "Pettorina Yama tiro",
+        "chT": "浮岳射輕甲",
+        "chS": "浮岳射轻甲"
+      },
+      "details": {
+        "default": "Cloth as light as a cloud and an\nangry mask. The prey sees the mask.",
+        "fre": "Étoffe légère comme un nuage, masque\nen colère. La proie voit le masque.",
+        "spa": "Tela ligera como una nube y máscara\nde enfado. La presa ve la máscara.",
+        "ger": "Stoff, leicht wie eine Wolke, und\neine zornige Maske. Die sieht man.",
+        "ita": "Stoffa leggera come una nuvola e\nmaschera irata. La preda la vede.",
+        "chT": "輕如雲朵的布料與憤怒的面具。\n獵物只看得見面具。",
+        "chS": "轻如云朵的布料与愤怒的面具。\n猎物只看得见面具。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [2, 3, 1, -1, -1],
+      "slots": 1,
+      "skills": [
+        [115, 2],
+        [48, 2],
+        [45, 2]
+      ],
+      "model": {
+        "male": "armor\\body\\m_10221",
+        "female": "armor\\body\\f_10221"
+      },
+      "forge_recipe": {
+        "materials": [
+          [20984, 3],
+          [20588, 2],
+          [22207, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58
+        }
+      ]
+    },
+    {
+      "id": 10221,
+      "part": 2,
+      "sort_id": 10221,
+      "symbol_color": 2,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Yama Gun Guard",
+        "fre": "Gardes Yama tir",
+        "spa": "Guardabr. Yama Tiro",
+        "ger": "Yama-S-Armschutz",
+        "ita": "Protezioni Yama tiro",
+        "chT": "浮岳射手甲",
+        "chS": "浮岳射手甲"
+      },
+      "details": {
+        "default": "Cloth as light as a cloud and an\nangry mask. The prey sees the mask.",
+        "fre": "Étoffe légère comme un nuage, masque\nen colère. La proie voit le masque.",
+        "spa": "Tela ligera como una nube y máscara\nde enfado. La presa ve la máscara.",
+        "ger": "Stoff, leicht wie eine Wolke, und\neine zornige Maske. Die sieht man.",
+        "ita": "Stoffa leggera come una nuvola e\nmaschera irata. La preda la vede.",
+        "chT": "輕如雲朵的布料與憤怒的面具。\n獵物只看得見面具。",
+        "chS": "轻如云朵的布料与愤怒的面具。\n猎物只看得见面具。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [2, 3, 1, -1, -1],
+      "slots": 1,
+      "skills": [
+        [115, 2],
+        [48, 2],
+        [45, 2]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_10221",
+        "female": "armor\\arm\\f_10221"
+      },
+      "forge_recipe": {
+        "materials": [
+          [20588, 3],
+          [20590, 2],
+          [329, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58
+        }
+      ]
+    },
+    {
+      "id": 10221,
+      "part": 3,
+      "sort_id": 10221,
+      "symbol_color": 2,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Yama Gun Coat",
+        "fre": "Taille Yama tir",
+        "spa": "Cota Yama Tiro",
+        "ger": "Yama-S-Waffenrock",
+        "ita": "Fiancale Yama tiro",
+        "chT": "浮岳射護腰",
+        "chS": "浮岳射护腰"
+      },
+      "details": {
+        "default": "Cloth as light as a cloud and an\nangry mask. The prey sees the mask.",
+        "fre": "Étoffe légère comme un nuage, masque\nen colère. La proie voit le masque.",
+        "spa": "Tela ligera como una nube y máscara\nde enfado. La presa ve la máscara.",
+        "ger": "Stoff, leicht wie eine Wolke, und\neine zornige Maske. Die sieht man.",
+        "ita": "Stoffa leggera come una nuvola e\nmaschera irata. La preda la vede.",
+        "chT": "輕如雲朵的布料與憤怒的面具。\n獵物只看得見面具。",
+        "chS": "轻如云朵的布料与愤怒的面具。\n猎物只看得见面具。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [2, 3, 1, -1, -1],
+      "slots": 1,
+      "skills": [
+        [115, 2],
+        [48, 2],
+        [45, 2]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_10221",
+        "female": "armor\\wst\\f_10221"
+      },
+      "forge_recipe": {
+        "materials": [
+          [20590, 3],
+          [20983, 2],
+          [22207, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58
+        }
+      ]
+    },
+    {
+      "id": 10221,
+      "part": 4,
+      "sort_id": 10221,
+      "symbol_color": 2,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Yama Gun Leggings",
+        "fre": "Cuissard Yama tir",
+        "spa": "Calzas Yama Tiro",
+        "ger": "Yama-S-Gamaschen",
+        "ita": "Gambali Yama tiro",
+        "chT": "浮岳射脛甲",
+        "chS": "浮岳射胫甲"
+      },
+      "details": {
+        "default": "Cloth as light as a cloud and an\nangry mask. The prey sees the mask.",
+        "fre": "Étoffe légère comme un nuage, masque\nen colère. La proie voit le masque.",
+        "spa": "Tela ligera como una nube y máscara\nde enfado. La presa ve la máscara.",
+        "ger": "Stoff, leicht wie eine Wolke, und\neine zornige Maske. Die sieht man.",
+        "ita": "Stoffa leggera come una nuvola e\nmaschera irata. La preda la vede.",
+        "chT": "輕如雲朵的布料與憤怒的面具。\n獵物只看得見面具。",
+        "chS": "轻如云朵的布料与愤怒的面具。\n猎物只看得见面具。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [2, 3, 1, -1, -1],
+      "slots": 1,
+      "skills": [
+        [115, 2],
+        [48, 2],
+        [45, 2]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_10221",
+        "female": "armor\\leg\\f_10221"
+      },
+      "forge_recipe": {
+        "materials": [
+          [20983, 3],
+          [20984, 2],
+          [329, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 35,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 39,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 43,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 47,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 52,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 55,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 58
+        }
+      ]
+    }
+  ]
+}

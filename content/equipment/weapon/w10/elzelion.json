@@ -1,0 +1,87 @@
+{
+  "weapon": 10,
+  "equipments": [
+    {
+      "id": 13859,
+      "rarity": 10,
+      "name": {
+        "default": "Burning Zero Dragon Bow",
+        "fre": "Arc Dragon Zéro ardent",
+        "spa": "Arco Dragón Cero Ígneo",
+        "ger": "Glutnulldrachen-Bogen",
+        "ita": "Arco Drago Zero ardente",
+        "chT": "灼零龍弓",
+        "chS": "灼零龙弓"
+      },
+      "details": {
+        "default": "Pull it and winter leans back. Let\nit go and winter leaves the string.",
+        "fre": "Tendez-le, l'hiver se cambre.\nLâchez, et l'hiver s'envole.",
+        "spa": "Al tensarlo, el invierno se inclina.\nAl soltarlo, el invierno sale volando.",
+        "ger": "Spann ihn, und der Winter lehnt sich\nzurück. Lass los, und er fliegt.",
+        "ita": "Tendilo e l'inverno si piega. Lascia\nandare e l'inverno vola via.",
+        "chT": "拉開它，冬天便後仰。\n放開它，冬天便離弦。",
+        "chS": "拉开它，冬天便后仰。\n放开它，冬天便离弦。"
+      },
+      "price": 60000,
+      "element": 5,
+      "sound_request": 90,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\elz_bow",
+      "model": "weapon\\elz\\wk159",
+      "offhand_model": "weapon\\elz\\wk159_off",
+      "forge_recipe": {
+        "materials": [
+          [34357, 4],
+          [34356, 3],
+          [34362, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 280,
+          "element_value": 27,
+          "arc_shot": 0,
+          "charge_levels": 4,
+          "charge_shots": [8, 8, 14, 4],
+          "coatings": [1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [34360, 3],
+              [34362, 3],
+              [34358, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 295,
+          "element_value": 29,
+          "arc_shot": 0,
+          "charge_levels": 4,
+          "charge_shots": [8, 8, 14, 4],
+          "coatings": [1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [34359, 1],
+              [34355, 1],
+              [34364, 2],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "element_value": 32,
+          "arc_shot": 0,
+          "charge_levels": 4,
+          "charge_shots": [8, 8, 14, 4],
+          "coatings": [1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1],
+          "slots": 1
+        }
+      ]
+    }
+  ]
+}

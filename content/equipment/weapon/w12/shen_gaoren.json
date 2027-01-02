@@ -1,0 +1,167 @@
+{
+  "weapon": 12,
+  "equipments": [
+    {
+      "id": 10316,
+      "rarity": 3,
+      "name": {
+        "default": "Gaoren Bell",
+        "fre": "Cloche de Gaoren",
+        "spa": "Campana de Gaoren",
+        "ger": "Gaoren-Glocke",
+        "ita": "Campana di Gaoren",
+        "chT": "要塞蟹之鐘",
+        "chS": "要塞蟹之钟"
+      },
+      "details": {
+        "default": "The bell that warned the fort. Now it\nwarns the monsters.",
+        "fre": "La cloche qui alertait le fort.\nElle alerte maintenant les monstres.",
+        "spa": "La campana que avisaba al fuerte.\nAhora avisa a los monstruos.",
+        "ger": "Die Glocke warnte einst die Festung.\nJetzt warnt sie die Monster.",
+        "ita": "La campana che avvisava il forte.\nOra avvisa i mostri.",
+        "chT": "曾為要塞示警的鐘。\n如今改為警告魔物。",
+        "chS": "曾为要塞示警的钟。\n如今改为警告魔物。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 120,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\gao_horn",
+      "model": "weapon\\gaoren\\we268",
+      "forge_recipe": {
+        "materials": [
+          [50021, 3],
+          [50022, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "defense": 6,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "music_type": 18,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50023, 4],
+              [50021, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "defense": 7,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "music_type": 18,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20544, 2],
+              [50023, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 165,
+          "defense": 8,
+          "sharpness": [55, 100, 175, 285, 315, 450, 450],
+          "sharpness_level": 6,
+          "music_type": 18,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20544, 3],
+              [20545, 2],
+              [334, 3]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "defense": 10,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "music_type": 18,
+          "slots": 0
+        }
+      ]
+    },
+    {
+      "id": 15899,
+      "rarity": 7,
+      "name": {
+        "default": "Great Shell Horn \"Power\"",
+        "fre": "Grand cor conque \"Force\"",
+        "spa": "Gran caracola \"Fuerza\"",
+        "ger": "Großes Muschelhorn „Kraft“",
+        "ita": "Gran corno \"Forza\"",
+        "chT": "大法螺笛【力】",
+        "chS": "大法螺笛【力】"
+      },
+      "details": {
+        "default": "The bell that warned the fort. Now it\nwarns the monsters.",
+        "fre": "La cloche qui alertait le fort.\nElle alerte maintenant les monstres.",
+        "spa": "La campana que avisaba al fuerte.\nAhora avisa a los monstruos.",
+        "ger": "Die Glocke warnte einst die Festung.\nJetzt warnt sie die Monster.",
+        "ita": "La campana che avvisava il forte.\nOra avvisa i mostri.",
+        "chT": "曾為要塞示警的鐘。\n如今改為警告魔物。",
+        "chS": "曾为要塞示警的钟。\n如今改为警告魔物。"
+      },
+      "price": 20000,
+      "sound_request": 120,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\gao_horn",
+      "model": "weapon\\gaoren\\wf881",
+      "forge_recipe": {
+        "materials": [
+          [20544, 4],
+          [21867, 1],
+          [329, 4],
+          [334, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 195,
+          "defense": 11,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "music_type": 18,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20981, 4],
+              [20545, 3],
+              [21867, 2],
+              [334, 5]
+            ]
+          }
+        },
+        {
+          "attack": 210,
+          "defense": 12,
+          "sharpness": [55, 95, 165, 265, 365, 450, 450],
+          "sharpness_level": 8,
+          "music_type": 18,
+          "slots": 1
+        }
+      ],
+      "derived_from": {
+        "from": 10316,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [20543, 4],
+            [21867, 1],
+            [334, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

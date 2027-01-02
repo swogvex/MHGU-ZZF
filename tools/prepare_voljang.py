@@ -17,6 +17,9 @@ The whites of his skin come down, as in his armour; the reds of his rage stay. T
 shatters gets the colour of stone: Frontier's texture is white and its arena's light tints it.
 Varusaburosu's three quests, in Voljang's volcanic arena, get the same health and attack too. His
 blood and gem stay out of Low Rank.
+The older monsters' sounds get Frontier's groups and limits, as mhgu-mods' converter writes them
+since 2026-12-23: they all shared one place, so a footstep cut the roar or the lightning before it.
+Voljang's and Howling Zinogre's thin pieces are seen from behind too, as in Frontier.
 The files are the player's own: neither folder belongs in this repository.
 """
 
@@ -25,7 +28,7 @@ import struct
 import sys
 from pathlib import Path
 
-from fix_weapon_models import ENTRY, fix_archive, stored
+from fix_weapon_models import ENTRY, MATERIALS, both_sides, fix_archive, stored
 
 TEXTS = Path(__file__).resolve().parent.parent / "content" / "quest_text" / "voljang.json"
 PARTS = 0x1BBC291E  # GU's resource types: a monster's parts table (.dtp), a text (.gmd),
@@ -37,6 +40,20 @@ SUPPLIES = 0x54539AEE  # and what the blue box holds
 CARVES = 0x33A84E14  # and what a monster's body and tail give
 REWARDS = 0x5B3C302D  # and what completing a quest gives
 TEXTURE = 0x241F5DEB
+SOUNDS = 0x1BCC4966  # and what each sound request of a monster plays (.srqr)
+REQUEST, REQUESTS = 132, 52  # a request, and where the first one starts
+ALONE_BANK, TWO_BANKS = (0, 6), (2, 0x4606)  # whose sounds share a limit: one bank's, one monster's
+GROUPS = {  # and Frontier's number of each monster
+    "em057_11": (*TWO_BANKS, 146),
+    "em107_00": (*TWO_BANKS, 107),
+    "em110_09": (*TWO_BANKS, 95),
+    "em111_00": (*ALONE_BANK, 158),
+    "em166_00": (*TWO_BANKS, 166),
+}
+WORN, COMMON, URGENT = 100, 50, 55  # how much a sound matters: as it was, and Frontier's two
+CUES, MATTERS, LONE = 100, 67, 70  # sounds of a bank; the first ones that go before the others
+# (roars, mostly) and that stop the one before
+MARKED = 256  # added to a second bank's request once it belongs to one monster
 SKIN = "em110_09\\tex\\em110_09_"  # Doragyurosu's textures; number 06 is a flash of light
 FLASH = SKIN + "06"
 ROCK = "effect\\frontier_em110_09\\t2"
@@ -224,13 +241,14 @@ def pack(files: dict[str, tuple[int, bytes]]) -> bytes:
     return head.ljust(start, b"\0") + bytes(body)
 
 
-def reward_breaks(data: bytes) -> bytes:
+def reward_breaks(data: bytes, breaks: dict[tuple[int, int], int]) -> bytes:
+    """The parts table with the reward slot of each part and its hits."""
     rows = [ROWS + 4 * i for i in range(data[8])] if data[:4] == b"DTP\0" else []
-    if {(data[at], data[at + 1]) for at in rows} != set(BREAKS):
-        raise ValueError("not Voljang's parts table")
+    if {(data[at], data[at + 1]) for at in rows} != set(breaks):
+        raise ValueError("not the parts table of Voljang or Inagami")
     out = bytearray(data)
     for at in rows:
-        out[at + 3] = BREAKS[data[at], data[at + 1]]
+        out[at + 3] = breaks[data[at], data[at + 1]]
     return bytes(out)
 
 
@@ -242,6 +260,8 @@ def quest_text(data: bytes, text: dict[str, str]) -> bytes:
         raise ValueError("not a quest text")
     fields[0], fields[1], fields[4] = text["title"], text["client"], text["objective"]
     fields[2] = text["description"].replace("\n", "\r\n")
+    if "failure" in text:  # else the game's own line stays
+        fields[5] = text["failure"].replace("\n", "\r\n")
     body = "\0".join(fields).encode("utf-8")
     out = bytearray(data[:start]) + body
     struct.pack_into("<I", out, 32, len(body))
@@ -485,9 +505,47 @@ def stony(texture: bytes) -> bytes:
     return bytes(out)
 
 
+def sound_requests(data: bytes, group: tuple[int, int, int], second: bool) -> bytes:
+    """Frontier's groups, priorities and limits; a second bank's requests come twice: the second
+    time, 256 higher, they belong to one monster, as newer plugins ask for them."""
+    (count,) = struct.unpack_from("<I", data, 8)
+    table, end = bytearray(), REQUESTS + REQUEST * count
+    scope, slot, species = group
+    if all(data[at + 20] in (COMMON, URGENT) for at in range(REQUESTS, end, REQUEST)):
+        return data  # written by a newer converter
+    for mark in (0, MARKED) if second else (0,):
+        for at in range(REQUESTS, end, REQUEST):
+            row = bytearray(data[at : at + REQUEST])
+            number = struct.unpack_from("<H", row)[0] - 4096
+            if number not in range(CUES) or row[12] or row[20] != WORN or row[24] != 1:
+                raise ValueError("not the sound requests ZZF knows")
+            struct.pack_into("<H", row, 0, 4096 + number + mark)
+            shared = second and not mark
+            keys = (slot, 0, 0) if shared else (slot, species, 30 if number >= LONE else 0)
+            row[12] = 1 if shared else scope
+            struct.pack_into("<3h", row, 14, *keys)
+            row[20], row[24] = URGENT if number >= MATTERS else COMMON, 1 if number >= LONE else 22
+            table += row
+    grown = len(table) - (end - REQUESTS)
+    out = bytearray(data[:REQUESTS] + table + data[end:])
+    struct.pack_into("<I", out, 8, len(table) // REQUEST)
+    for at in (*range(32, REQUESTS, 4), REQUESTS + len(table)):  # places in the file
+        struct.pack_into("<I", out, at, struct.unpack_from("<I", out, at)[0] + grown)
+    return bytes(out)
+
+
+def sounds(name: str, data: bytes) -> bytes:
+    *_, monster, bank = name.split("\\")
+    return sound_requests(data, GROUPS[monster], bank == "plus") if monster in GROUPS else data
+
+
 def change(name: str, kind: int, data: bytes) -> bytes:
+    if kind == SOUNDS:
+        data = sounds(name, data)
     if kind == PARTS and not any(x in name for x in HAVE_SLOTS):
-        return reward_breaks(data)
+        return reward_breaks(data, BREAKS)
+    if kind == MATERIALS:
+        data = both_sides(name, data)
     if kind == TEXTURE:
         if name == ROCK:
             data = stony(data)

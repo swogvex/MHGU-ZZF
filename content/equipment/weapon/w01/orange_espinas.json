@@ -1,0 +1,184 @@
+{
+  "weapon": 1,
+  "equipments": [
+    {
+      "id": 10975,
+      "rarity": 3,
+      "name": {
+        "default": "Kaktus Messer",
+        "fre": "Kaktus Messer",
+        "spa": "Kaktus Messer",
+        "ger": "Kaktus Messer",
+        "ita": "Kaktus Messer",
+        "chT": "棘刺劍",
+        "chS": "棘刺剑"
+      },
+      "details": {
+        "default": "A dry leaf and a hot thorn. Do not\ncarry both in the same pocket.",
+        "fre": "Une feuille sèche, une épine chaude.\nPas dans la même poche.",
+        "spa": "Una hoja seca y una espina caliente.\nNo las lleves en el mismo bolsillo.",
+        "ger": "Trockenes Blatt und heißer Dorn. Nie\nbeide in dieselbe Tasche stecken.",
+        "ita": "Una foglia secca e una spina calda.\nMai nella stessa tasca.",
+        "chT": "乾葉與熱刺。\n別放進同一個口袋。",
+        "chS": "干叶与热刺。\n别放进同一个口袋。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 16,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\ora_sns",
+      "model": "weapon\\espinas\\we693",
+      "offhand_model": "weapon\\espinas\\we693_off",
+      "forge_recipe": {
+        "materials": [
+          [21053, 3],
+          [21054, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 10,
+          "element_value": 16,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21055, 4],
+              [21056, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 10,
+          "element_value": 19,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21060, 2],
+              [21056, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 20,
+          "element_value": 22,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21059, 3],
+              [21058, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 25,
+          "element_value": 24,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41515,
+      "rarity": 8,
+      "name": {
+        "default": "Kaktus Unterbrecher",
+        "fre": "Kaktus Unterbrecher",
+        "spa": "Kaktus Unterbrecher",
+        "ger": "Kaktus Unterbrecher",
+        "ita": "Kaktus Unterbrecher",
+        "chT": "棘刺劍【繁盛】",
+        "chS": "棘刺剑【繁盛】"
+      },
+      "details": {
+        "default": "A dry leaf and a hot thorn. Do not\ncarry both in the same pocket.",
+        "fre": "Une feuille sèche, une épine chaude.\nPas dans la même poche.",
+        "spa": "Una hoja seca y una espina caliente.\nNo las lleves en el mismo bolsillo.",
+        "ger": "Trockenes Blatt und heißer Dorn. Nie\nbeide in dieselbe Tasche stecken.",
+        "ita": "Una foglia secca e una spina calda.\nMai nella stessa tasca.",
+        "chT": "乾葉與熱刺。\n別放進同一個口袋。",
+        "chS": "干叶与热刺。\n别放进同一个口袋。"
+      },
+      "price": 20000,
+      "element": 1,
+      "sound_request": 16,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\ora_sns",
+      "model": "weapon\\espinas\\we827",
+      "offhand_model": "weapon\\espinas\\we827_off",
+      "forge_recipe": {
+        "materials": [
+          [43515, 3],
+          [43516, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 255,
+          "affinity": 30,
+          "element_value": 30,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43518, 4],
+              [43519, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 285,
+          "affinity": 35,
+          "element_value": 32,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43523, 2],
+              [43520, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 40,
+          "element_value": 35,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 10975,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43515, 3],
+            [21057, 3],
+            [330, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

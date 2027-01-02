@@ -17,6 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PATCH = ROOT / "sdk" / "zzf.patch"
+ZERUREUSU = ROOT / "sdk" / "zerureusu.patch"  # his plugin's source: nothing built here uses it
 OUT = ROOT / "build" / "sdk"
 NRO = OUT / "mhgu-sdk.nro"
 MAPS = OUT / "frontier_maps.nro"
@@ -58,7 +59,7 @@ def build() -> None:
     git = ["git", "-C", str(source)]
     subprocess.run([*git, "checkout", "--quiet", "--force", COMMIT], check=True)
     subprocess.run([*git, "clean", "-fdq"], check=True)
-    subprocess.run([*git, "apply", str(PATCH)], check=True)
+    subprocess.run([*git, "apply", str(PATCH), str(ZERUREUSU)], check=True)
     home = Path.home()
     folders = {source: "mhgu-mods", home / ".cargo": "cargo", home / ".rustup": "rustup"}
     flags = [f"--remap-path-prefix={folder}={name}" for folder, name in folders.items()]

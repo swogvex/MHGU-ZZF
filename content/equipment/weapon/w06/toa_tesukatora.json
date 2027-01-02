@@ -1,0 +1,168 @@
+{
+  "weapon": 6,
+  "equipments": [
+    {
+      "id": 15248,
+      "rarity": 3,
+      "name": {
+        "default": "Snowcrown Monarch Gun",
+        "fre": "Arbalète Monarque de neige",
+        "spa": "Ballesta Monarca nevada",
+        "ger": "Schneekronen-Büchse",
+        "ita": "Balestra Monarca di neve",
+        "chT": "凍王始輕弩【大雪】",
+        "chS": "冻王始轻弩【大雪】"
+      },
+      "details": {
+        "default": "White and silent as fresh snow.\nOnly the echo tells you it fired.",
+        "fre": "Blanche et muette comme la neige.\nSeul l'écho trahit son tir.",
+        "spa": "Blanca y callada como la nieve.\nSolo el eco dice que ha disparado.",
+        "ger": "Weiß und still wie frischer Schnee.\nNur das Echo verrät den Schuss.",
+        "ita": "Bianca e muta come la neve fresca.\nSolo l'eco dice che ha sparato.",
+        "chT": "潔白安靜，宛如新雪。\n只有回聲證明它開過火。",
+        "chS": "洁白安静，宛如新雪。\n只有回声证明它开过火。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 93,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\toa_lbg",
+      "model": "weapon\\toa\\toa_lbg",
+      "forge_recipe": {
+        "materials": [
+          [32832, 3],
+          [32826, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 135,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 7,
+          "special_shots": [3, 0, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [4, 4, 6, 3, 3, 3, 3, 3, 3, 1, 1, 1, 1, 1, 1, 0, 0, 0, 3, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [32827, 4],
+              [32832, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 150,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 7,
+          "special_shots": [3, 0, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [5, 5, 7, 4, 4, 4, 4, 4, 4, 1, 1, 1, 1, 1, 1, 0, 0, 0, 4, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50012, 2],
+              [32827, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 7,
+          "special_shots": [3, 0, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [6, 6, 8, 4, 4, 4, 4, 4, 4, 1, 1, 1, 1, 1, 1, 0, 0, 0, 4, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [32830, 3],
+              [32829, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 210,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 7,
+          "special_shots": [3, 0, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [7, 7, 10, 5, 5, 5, 5, 5, 5, 2, 2, 2, 2, 2, 2, 0, 0, 0, 5, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2],
+          "load_enable_shell": [1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29664, 3],
+              [50012, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 275,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 7,
+          "special_shots": [3, 0, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [8, 8, 11, 5, 5, 5, 5, 5, 5, 2, 2, 2, 2, 2, 2, 0, 0, 0, 5, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29665, 4],
+              [29666, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 7,
+          "special_shots": [3, 0, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [9, 9, 11, 6, 6, 6, 6, 6, 6, 2, 2, 2, 2, 2, 2, 0, 0, 0, 6, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29660, 2],
+              [29667, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 330,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 5,
+          "recoil": 7,
+          "special_shots": [3, 0, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [9, 9, 12, 6, 6, 6, 6, 6, 6, 2, 2, 2, 2, 2, 2, 0, 0, 0, 6, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1],
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

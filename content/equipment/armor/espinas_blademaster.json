@@ -1,0 +1,678 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\espinas_41601_m",
+    "female": "arc\\frontier\\espinas_41601_f"
+  },
+  "equipments": [
+    {
+      "id": 41601,
+      "part": 0,
+      "sort_id": 41601,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espinas Helm",
+        "fre": "Heaume Espinas",
+        "spa": "Casco de Espinas",
+        "ger": "Espinas-Helm",
+        "ita": "Elmo Espinas",
+        "chT": "棘龍頭盔",
+        "chS": "棘龙头盔"
+      },
+      "details": {
+        "default": "Black cloth and green thorns. It is\nnot made for hugs.",
+        "fre": "Tissu noir et épines vertes. Pas\nfaite pour les câlins.",
+        "spa": "Tela negra y espinas verdes. No está\nhecha para dar abrazos.",
+        "ger": "Schwarzer Stoff und grüne Dornen.\nNichts für Umarmungen.",
+        "ita": "Stoffa nera e spine verdi. Non è\nfatta per gli abbracci.",
+        "chT": "黑布與綠刺。\n並不適合擁抱。",
+        "chS": "黑布与绿刺。\n并不适合拥抱。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [2, 0, 3, -1, 0],
+      "slots": 1,
+      "skills": [
+        [98, 3],
+        [1, 2],
+        [4, 2]
+      ],
+      "model": {
+        "male": "armor\\head\\m_41601",
+        "female": "armor\\head\\f_41601"
+      },
+      "chain": {
+        "female": "armor\\head\\f_41601"
+      },
+      "forge_recipe": {
+        "materials": [
+          [23720, 3],
+          [21052, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [23720, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21052, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43501, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43503, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41601,
+      "part": 1,
+      "sort_id": 41601,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espinas Mail",
+        "fre": "Cotte Espinas",
+        "spa": "Malla de Espinas",
+        "ger": "Espinas-Harnisch",
+        "ita": "Cotta Espinas",
+        "chT": "棘龍鎧甲",
+        "chS": "棘龙铠甲"
+      },
+      "details": {
+        "default": "Black cloth and green thorns. It is\nnot made for hugs.",
+        "fre": "Tissu noir et épines vertes. Pas\nfaite pour les câlins.",
+        "spa": "Tela negra y espinas verdes. No está\nhecha para dar abrazos.",
+        "ger": "Schwarzer Stoff und grüne Dornen.\nNichts für Umarmungen.",
+        "ita": "Stoffa nera e spine verdi. Non è\nfatta per gli abbracci.",
+        "chT": "黑布與綠刺。\n並不適合擁抱。",
+        "chS": "黑布与绿刺。\n并不适合拥抱。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [2, 0, 3, -1, 0],
+      "slots": 1,
+      "skills": [
+        [98, 3],
+        [1, 2],
+        [4, 2]
+      ],
+      "model": {
+        "male": "armor\\body\\m_41601",
+        "female": "armor\\body\\f_41601"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21050, 3],
+          [23720, 2],
+          [21051, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [23720, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21052, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43501, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43503, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41601,
+      "part": 2,
+      "sort_id": 41601,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espinas Arms",
+        "fre": "Avant-bras Espinas",
+        "spa": "Brazales de Espinas",
+        "ger": "Espinas-Armschienen",
+        "ita": "Parabraccia Espinas",
+        "chT": "棘龍腕甲",
+        "chS": "棘龙腕甲"
+      },
+      "details": {
+        "default": "Black cloth and green thorns. It is\nnot made for hugs.",
+        "fre": "Tissu noir et épines vertes. Pas\nfaite pour les câlins.",
+        "spa": "Tela negra y espinas verdes. No está\nhecha para dar abrazos.",
+        "ger": "Schwarzer Stoff und grüne Dornen.\nNichts für Umarmungen.",
+        "ita": "Stoffa nera e spine verdi. Non è\nfatta per gli abbracci.",
+        "chT": "黑布與綠刺。\n並不適合擁抱。",
+        "chS": "黑布与绿刺。\n并不适合拥抱。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [2, 0, 3, -1, 0],
+      "slots": 1,
+      "skills": [
+        [98, 3],
+        [1, 2],
+        [4, 2]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_41601",
+        "female": "armor\\arm\\f_41601"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21052, 3],
+          [21050, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [23720, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21052, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43501, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43503, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41601,
+      "part": 3,
+      "sort_id": 41601,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espinas Coil",
+        "fre": "Tassette Espinas",
+        "spa": "Muslera de Espinas",
+        "ger": "Espinas-Beinzeug",
+        "ita": "Falda Espinas",
+        "chT": "棘龍護裙",
+        "chS": "棘龙护裙"
+      },
+      "details": {
+        "default": "Black cloth and green thorns. It is\nnot made for hugs.",
+        "fre": "Tissu noir et épines vertes. Pas\nfaite pour les câlins.",
+        "spa": "Tela negra y espinas verdes. No está\nhecha para dar abrazos.",
+        "ger": "Schwarzer Stoff und grüne Dornen.\nNichts für Umarmungen.",
+        "ita": "Stoffa nera e spine verdi. Non è\nfatta per gli abbracci.",
+        "chT": "黑布與綠刺。\n並不適合擁抱。",
+        "chS": "黑布与绿刺。\n并不适合拥抱。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [2, 0, 3, -1, 0],
+      "slots": 1,
+      "skills": [
+        [98, 3],
+        [1, 2],
+        [4, 2]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_41601",
+        "female": "armor\\wst\\f_41601"
+      },
+      "forge_recipe": {
+        "materials": [
+          [23720, 3],
+          [21052, 2],
+          [21051, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [23720, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21052, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43501, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43503, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 41601,
+      "part": 4,
+      "sort_id": 41601,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espinas Greaves",
+        "fre": "Grèves Espinas",
+        "spa": "Grebas de Espinas",
+        "ger": "Espinas-Beinschienen",
+        "ita": "Schinieri Espinas",
+        "chT": "棘龍護腿",
+        "chS": "棘龙护腿"
+      },
+      "details": {
+        "default": "Black cloth and green thorns. It is\nnot made for hugs.",
+        "fre": "Tissu noir et épines vertes. Pas\nfaite pour les câlins.",
+        "spa": "Tela negra y espinas verdes. No está\nhecha para dar abrazos.",
+        "ger": "Schwarzer Stoff und grüne Dornen.\nNichts für Umarmungen.",
+        "ita": "Stoffa nera e spine verdi. Non è\nfatta per gli abbracci.",
+        "chT": "黑布與綠刺。\n並不適合擁抱。",
+        "chS": "黑布与绿刺。\n并不适合拥抱。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [2, 0, 3, -1, 0],
+      "slots": 1,
+      "skills": [
+        [98, 3],
+        [1, 2],
+        [4, 2]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_41601",
+        "female": "armor\\leg\\f_41601"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21050, 3],
+          [23720, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [23720, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21052, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43501, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43503, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

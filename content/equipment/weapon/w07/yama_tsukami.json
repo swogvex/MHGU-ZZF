@@ -1,0 +1,163 @@
+{
+  "weapon": 7,
+  "equipments": [
+    {
+      "id": 10049,
+      "rarity": 3,
+      "name": {
+        "default": "Dragonwood Long Sword",
+        "fre": "Lame longue bois de dragon",
+        "spa": "Espada larga dracomadera",
+        "ger": "Drachenholz-Langschwert",
+        "ita": "Spada lunga dracolegno",
+        "chT": "龍木太刀",
+        "chS": "龙木太刀"
+      },
+      "details": {
+        "default": "Carved from wood that once floated.\nOn windy days, hold it tight.",
+        "fre": "Taillée dans un bois qui flottait.\nTenez-la bien les jours de vent.",
+        "spa": "Tallada en madera que flotaba. Los\ndías de viento, agárrala bien.",
+        "ger": "Aus Holz, das einst schwebte. An\nwindigen Tagen gut festhalten.",
+        "ita": "Intagliata in un legno che fluttuava.\nCol vento, tienila stretta.",
+        "chT": "以曾經飄浮的木頭製成。\n起風的日子請握緊。",
+        "chS": "以曾经飘浮的木头制成。\n起风的日子请握紧。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 7,
+      "sound_request": 44,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\yam_ls",
+      "model": "weapon\\yama\\we250",
+      "forge_recipe": {
+        "materials": [
+          [50025, 3],
+          [50026, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 110,
+          "element_value": 12,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50024, 4],
+              [50025, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 125,
+          "element_value": 14,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20590, 2],
+              [50024, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 155,
+          "element_value": 15,
+          "sharpness": [55, 100, 175, 285, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20983, 3],
+              [20984, 2],
+              [334, 3]
+            ]
+          }
+        },
+        {
+          "attack": 170,
+          "element_value": 17,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 0
+        }
+      ]
+    },
+    {
+      "id": 15817,
+      "rarity": 7,
+      "name": {
+        "default": "Floating Peak LS \"White\"",
+        "fre": "Pic flottant \"Blanc\"",
+        "spa": "Pico Flotante \"Blanca\"",
+        "ger": "Schwebegipfel „Weiß“",
+        "ita": "Vetta Fluttuante \"Bianca\"",
+        "chT": "浮岳太刀【白】",
+        "chS": "浮岳太刀【白】"
+      },
+      "details": {
+        "default": "Carved from wood that once floated.\nOn windy days, hold it tight.",
+        "fre": "Taillée dans un bois qui flottait.\nTenez-la bien les jours de vent.",
+        "spa": "Tallada en madera que flotaba. Los\ndías de viento, agárrala bien.",
+        "ger": "Aus Holz, das einst schwebte. An\nwindigen Tagen gut festhalten.",
+        "ita": "Intagliata in un legno che fluttuava.\nCol vento, tienila stretta.",
+        "chT": "以曾經飄浮的木頭製成。\n起風的日子請握緊。",
+        "chS": "以曾经飘浮的木头制成。\n起风的日子请握紧。"
+      },
+      "price": 20000,
+      "element": 7,
+      "sound_request": 44,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\yam_ls",
+      "model": "weapon\\yama\\wf884",
+      "forge_recipe": {
+        "materials": [
+          [20983, 4],
+          [22207, 1],
+          [329, 4],
+          [334, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 185,
+          "element_value": 19,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [20588, 4],
+              [20984, 3],
+              [22207, 2],
+              [334, 5]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "element_value": 21,
+          "sharpness": [55, 95, 165, 265, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 10049,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [20590, 4],
+            [22207, 1],
+            [334, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "weapon": 7,
+  "equipments": [
+    {
+      "id": 10861,
+      "rarity": 3,
+      "name": {
+        "default": "Rosen Schwinden",
+        "fre": "Rosen Schwinden",
+        "spa": "Rosen Schwinden",
+        "ger": "Rosen Schwinden",
+        "ita": "Rosen Schwinden",
+        "chT": "薔薇太刀",
+        "chS": "蔷薇太刀"
+      },
+      "details": {
+        "default": "A thin red thorn. The forest pricks\nfirst and asks later.",
+        "fre": "Une fine épine rouge. La forêt pique\nd'abord et questionne ensuite.",
+        "spa": "Una fina espina roja. El bosque\npincha primero y pregunta después.",
+        "ger": "Ein feiner roter Dorn. Der Wald\nsticht erst und fragt später.",
+        "ita": "Una sottile spina rossa. Il bosco\npunge prima e chiede poi.",
+        "chT": "細長的紅色尖刺。\n森林總是先刺再問。",
+        "chS": "细长的红色尖刺。\n森林总是先刺再问。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 6,
+      "sound_request": 156,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\esp_ls",
+      "model": "weapon\\espinas\\we545",
+      "forge_recipe": {
+        "materials": [
+          [21049, 3],
+          [21046, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 5,
+          "element_value": 14,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21047, 4],
+              [21048, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 5,
+          "element_value": 17,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [23720, 2],
+              [21048, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 10,
+          "element_value": 20,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21052, 3],
+              [21051, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 10,
+          "element_value": 22,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41504,
+      "rarity": 8,
+      "name": {
+        "default": "Rosen Himmel",
+        "fre": "Rosen Himmel",
+        "spa": "Rosen Himmel",
+        "ger": "Rosen Himmel",
+        "ita": "Rosen Himmel",
+        "chT": "薔薇太刀【天空】",
+        "chS": "蔷薇太刀【天空】"
+      },
+      "details": {
+        "default": "A thin red thorn. The forest pricks\nfirst and asks later.",
+        "fre": "Une fine épine rouge. La forêt pique\nd'abord et questionne ensuite.",
+        "spa": "Una fina espina roja. El bosque\npincha primero y pregunta después.",
+        "ger": "Ein feiner roter Dorn. Der Wald\nsticht erst und fragt später.",
+        "ita": "Una sottile spina rossa. Il bosco\npunge prima e chiede poi.",
+        "chT": "細長的紅色尖刺。\n森林總是先刺再問。",
+        "chS": "细长的红色尖刺。\n森林总是先刺再问。"
+      },
+      "price": 20000,
+      "element": 6,
+      "sound_request": 156,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\esp_ls",
+      "model": "weapon\\espinas\\we546",
+      "forge_recipe": {
+        "materials": [
+          [43504, 3],
+          [43505, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 250,
+          "affinity": 15,
+          "element_value": 27,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43508, 4],
+              [43509, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 275,
+          "affinity": 20,
+          "element_value": 29,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43512, 2],
+              [43506, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 300,
+          "affinity": 20,
+          "element_value": 32,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 10861,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43504, 3],
+            [21050, 3],
+            [330, 4]
+          ]
+        }
+      }
+    },
+    {
+      "id": 50410,
+      "rarity": 3,
+      "name": {
+        "default": "Green Thorn",
+        "fre": "Épine verte",
+        "spa": "Espina verde",
+        "ger": "Grüner Dorn",
+        "ita": "Spina verde",
+        "chT": "棘綠太刀",
+        "chS": "棘绿太刀"
+      },
+      "details": {
+        "default": "Its sap numbs the hand that touches\nit. Hold it only by the grip.",
+        "fre": "Sa sève engourdit la main. Ne la\ntenez que par la poignée.",
+        "spa": "Su savia duerme la mano que la toca.\nCógela solo por la empuñadura.",
+        "ger": "Sein Saft betäubt die Hand. Nur am\nGriff anfassen.",
+        "ita": "La sua linfa addormenta la mano.\nAfferrala solo dall'impugnatura.",
+        "chT": "它的汁液會使手麻痺。\n只能握住刀柄。",
+        "chS": "它的汁液会使手麻痹。\n只能握住刀柄。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 7,
+      "sound_request": 156,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\esp_thorn",
+      "model": "weapon\\espinas\\wf699",
+      "offhand_model": "weapon\\espinas\\wf699_off",
+      "forge_recipe": {
+        "materials": [
+          [21049, 3],
+          [21046, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 135,
+          "affinity": 0,
+          "element_value": 16,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21047, 4],
+              [21048, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 150,
+          "affinity": 0,
+          "element_value": 19,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21050, 2],
+              [21048, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "affinity": 0,
+          "element_value": 22,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [23720, 3],
+              [21051, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 215,
+          "affinity": 0,
+          "element_value": 24,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41512,
+      "rarity": 8,
+      "name": {
+        "default": "Lacquer Thorn",
+        "fre": "Épine laquée",
+        "spa": "Espina lacada",
+        "ger": "Lackdorn",
+        "ita": "Spina laccata",
+        "chT": "棘綠太刀【野漆】",
+        "chS": "棘绿太刀【野漆】"
+      },
+      "details": {
+        "default": "Its sap numbs the hand that touches\nit. Hold it only by the grip.",
+        "fre": "Sa sève engourdit la main. Ne la\ntenez que par la poignée.",
+        "spa": "Su savia duerme la mano que la toca.\nCógela solo por la empuñadura.",
+        "ger": "Sein Saft betäubt die Hand. Nur am\nGriff anfassen.",
+        "ita": "La sua linfa addormenta la mano.\nAfferrala solo dall'impugnatura.",
+        "chT": "它的汁液會使手麻痺。\n只能握住刀柄。",
+        "chS": "它的汁液会使手麻痹。\n只能握住刀柄。"
+      },
+      "price": 20000,
+      "element": 7,
+      "sound_request": 156,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\esp_thorn",
+      "model": "weapon\\espinas\\wf744",
+      "offhand_model": "weapon\\espinas\\wf744_off",
+      "forge_recipe": {
+        "materials": [
+          [43513, 3],
+          [43514, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 275,
+          "affinity": 0,
+          "element_value": 30,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43502, 4],
+              [43503, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 0,
+          "element_value": 32,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43507, 2],
+              [43506, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 335,
+          "affinity": 0,
+          "element_value": 35,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 50410,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43513, 3],
+            [21052, 3],
+            [330, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

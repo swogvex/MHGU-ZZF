@@ -1,0 +1,134 @@
+{
+  "11020048": {
+    "eng": {
+      "title": "Wings of Light",
+      "client": "Sleepy Lookout",
+      "objective": "Slay a Zerureusu",
+      "description": "Something shines on top of the Ancient\nTower, and it is not the sun. I have\nnot slept for three nights! It is a\nyoung Zerureusu. Please turn off that\nlight."
+    },
+    "fre": {
+      "title": "Ailes de lumière",
+      "client": "Guetteur endormi",
+      "objective": "Tuer 1 Zerureusu",
+      "description": "Quelque chose brille en haut de la Tour\nantique, et ce n'est pas le soleil. Je\nn'ai pas dormi depuis trois nuits !\nC'est un jeune Zerureusu. Éteignez-moi\ncette lumière."
+    },
+    "spa": {
+      "title": "Alas de luz",
+      "client": "Vigía con sueño",
+      "objective": "Abate un Zerureusu",
+      "description": "Algo brilla en lo alto de la Torre\nantigua, y no es el sol. ¡Llevo tres\nnoches sin dormir! Es un Zerureusu\njoven. Apaga esa luz, por favor."
+    },
+    "ger": {
+      "title": "Flügel aus Licht",
+      "client": "Müder Späher",
+      "objective": "Erlege einen Zerureusu.",
+      "description": "Etwas leuchtet auf dem Alten Turm, und\nes ist nicht die Sonne. Ich habe drei\nNächte nicht geschlafen! Es ist ein\njunger Zerureusu. Bitte macht das Licht\naus."
+    },
+    "ita": {
+      "title": "Ali di luce",
+      "client": "Vedetta assonnata",
+      "objective": "Uccidi uno Zerureusu",
+      "description": "Qualcosa brilla in cima alla Torre\nantica, e non è il sole. Non dormo da\ntre notti! È un giovane Zerureusu.\nSpegnete quella luce, per favore."
+    },
+    "chT": {
+      "title": "塔上的光翼",
+      "client": "想睡的哨兵",
+      "objective": "討伐1頭輝界龍",
+      "description": "古塔頂上有東西在發光，\n而且那不是太陽。\n我已經三天沒睡了！\n那是年輕的輝界龍。\n請把那道光關掉。"
+    },
+    "chS": {
+      "title": "塔上的光翼",
+      "client": "想睡的哨兵",
+      "objective": "讨伐1头辉界龙",
+      "description": "古塔顶上有东西在发光，\n而且那不是太阳。\n我已经三天没睡了！\n那是年轻的辉界龙。\n请把那道光关掉。"
+    }
+  },
+  "11020049": {
+    "eng": {
+      "title": "Urgent: Zerureusu",
+      "client": "Hunter's Guild",
+      "objective": "Slay a Zerureusu",
+      "description": "A Zerureusu has taken the top of the\nAncient Tower. He gathers light in his\nwings and throws it as rays. Do not\nstay in front of him, and cut his tail\nif you can."
+    },
+    "fre": {
+      "title": "Urgent : Zerureusu",
+      "client": "Guilde des chasseurs",
+      "objective": "Tuer 1 Zerureusu",
+      "description": "Un Zerureusu occupe le sommet de la\nTour antique. Il rassemble la lumière\ndans ses ailes et la lance en rayons.\nNe restez pas devant lui, et coupez sa\nqueue si vous le pouvez."
+    },
+    "spa": {
+      "title": "Urgente: Zerureusu",
+      "client": "Gremio de cazadores",
+      "objective": "Abate un Zerureusu",
+      "description": "Un Zerureusu ha ocupado la cima de la\nTorre antigua. Junta luz en las alas y\nla lanza en forma de rayos. No te\nquedes delante de él y córtale la cola\nsi puedes."
+    },
+    "ger": {
+      "title": "Dringend: Zerureusu",
+      "client": "Jägergilde",
+      "objective": "Erlege einen Zerureusu.",
+      "description": "Ein Zerureusu hat die Spitze des Alten\nTurms besetzt. Er sammelt Licht in den\nFlügeln und schießt Strahlen. Bleibt\nnicht vor ihm stehen und trennt ihm den\nSchweif ab."
+    },
+    "ita": {
+      "title": "Urgente: Zerureusu",
+      "client": "Gilda dei cacciatori",
+      "objective": "Uccidi uno Zerureusu",
+      "description": "Uno Zerureusu ha occupato la cima della\nTorre antica. Raccoglie luce nelle ali\ne la lancia in raggi. Non restategli\ndavanti e, se potete, tagliategli la\ncoda."
+    },
+    "chT": {
+      "title": "緊急：輝界龍",
+      "client": "獵人公會",
+      "objective": "討伐1頭輝界龍",
+      "description": "輝界龍占據了古塔頂端。\n牠把光聚在翅膀上，\n再化為光線射出。\n請別站在牠的前面，\n可以的話就砍斷尾巴。"
+    },
+    "chS": {
+      "title": "紧急：辉界龙",
+      "client": "猎人公会",
+      "objective": "讨伐1头辉界龙",
+      "description": "辉界龙占据了古塔顶端。\n它把光聚在翅膀上，\n再化为光线射出。\n请别站在它的前面，\n可以的话就砍断尾巴。"
+    }
+  },
+  "11020050": {
+    "eng": {
+      "title": "Lancer of the Sky",
+      "client": "Blinded Veteran",
+      "objective": "Slay a Zerureusu",
+      "description": "I looked at him for one second and saw\nwhite for a week. This Zerureusu is the\nstrongest of all. His light falls from\nthe sky like lances. Bring friends, and\ndo not blink."
+    },
+    "fre": {
+      "title": "Lancier du ciel",
+      "client": "Vétéran ébloui",
+      "objective": "Tuer 1 Zerureusu",
+      "description": "Je l'ai regardé une seconde et j'ai vu\nblanc toute une semaine. Ce Zerureusu\nest le plus fort de tous. Sa lumière\ntombe du ciel comme des lances. Venez à\nplusieurs."
+    },
+    "spa": {
+      "title": "Lancero del cielo",
+      "client": "Veterano deslumbrado",
+      "objective": "Abate un Zerureusu",
+      "description": "Lo miré un segundo y lo vi todo blanco\nuna semana. Este Zerureusu es el más\nfuerte de todos. Su luz cae del cielo\ncomo lanzas. Ve con amigos y no\nparpadees."
+    },
+    "ger": {
+      "title": "Lanzenreiter des Himmels",
+      "client": "Geblendeter Veteran",
+      "objective": "Erlege einen Zerureusu.",
+      "description": "Ich sah ihn eine Sekunde an und eine\nWoche lang nur Weiß. Dieser Zerureusu\nist der stärkste von allen. Sein Licht\nfällt wie Lanzen vom Himmel. Nehmt\nFreunde mit."
+    },
+    "ita": {
+      "title": "Lanciere del cielo",
+      "client": "Veterano abbagliato",
+      "objective": "Uccidi uno Zerureusu",
+      "description": "L'ho guardato un secondo e ho visto\nbianco per una settimana. Questo\nZerureusu è il più forte di tutti. La\nsua luce cade dal cielo come lance.\nPortate degli amici."
+    },
+    "chT": {
+      "title": "天空的閃槍",
+      "client": "目眩的老獵人",
+      "objective": "討伐1頭輝界龍",
+      "description": "我只看了牠一眼，\n眼前就白了整整一週。\n這是最強的輝界龍。\n牠的光像長槍一樣\n從天空落下。\n請帶上同伴，別眨眼。"
+    },
+    "chS": {
+      "title": "天空的闪枪",
+      "client": "目眩的老猎人",
+      "objective": "讨伐1头辉界龙",
+      "description": "我只看了它一眼，\n眼前就白了整整一周。\n这是最强的辉界龙。\n它的光像长枪一样\n从天空落下。\n请带上同伴，别眨眼。"
+    }
+  }
+}

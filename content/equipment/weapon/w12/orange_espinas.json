@@ -1,0 +1,189 @@
+{
+  "weapon": 12,
+  "equipments": [
+    {
+      "id": 11050,
+      "rarity": 3,
+      "name": {
+        "default": "Kaktus Gitarre",
+        "fre": "Kaktus Gitarre",
+        "spa": "Kaktus Gitarre",
+        "ger": "Kaktus Gitarre",
+        "ita": "Kaktus Gitarre",
+        "chT": "棘刺笛",
+        "chS": "棘刺笛"
+      },
+      "details": {
+        "default": "Its notes are dry and hot. Drink\nsomething before the second song.",
+        "fre": "Ses notes sont sèches et chaudes.\nBuvez avant le second morceau.",
+        "spa": "Sus notas son secas y calientes. Bebe\nalgo antes de la segunda canción.",
+        "ger": "Seine Töne sind trocken und heiß.\nTrink etwas vor dem zweiten Lied.",
+        "ita": "Le sue note sono secche e calde. Bevi\nqualcosa prima del secondo brano.",
+        "chT": "音色又乾又燙。\n第二首歌之前先喝點水。",
+        "chS": "音色又干又烫。\n第二首歌之前先喝点水。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 125,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\ora_horn",
+      "model": "weapon\\espinas\\we700",
+      "forge_recipe": {
+        "materials": [
+          [21054, 3],
+          [21055, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 10,
+          "element_value": 16,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "music_type": 6,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21056, 4],
+              [21053, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 130,
+          "affinity": 10,
+          "element_value": 19,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "music_type": 6,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21057, 2],
+              [21053, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 170,
+          "affinity": 20,
+          "element_value": 22,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "music_type": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21060, 3],
+              [21058, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 185,
+          "affinity": 20,
+          "element_value": 24,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "music_type": 6,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41520,
+      "rarity": 8,
+      "name": {
+        "default": "Kaktus Seele",
+        "fre": "Kaktus Seele",
+        "spa": "Kaktus Seele",
+        "ger": "Kaktus Seele",
+        "ita": "Kaktus Seele",
+        "chT": "棘刺笛【靈魂】",
+        "chS": "棘刺笛【灵魂】"
+      },
+      "details": {
+        "default": "Its notes are dry and hot. Drink\nsomething before the second song.",
+        "fre": "Ses notes sont sèches et chaudes.\nBuvez avant le second morceau.",
+        "spa": "Sus notas son secas y calientes. Bebe\nalgo antes de la segunda canción.",
+        "ger": "Seine Töne sind trocken und heiß.\nTrink etwas vor dem zweiten Lied.",
+        "ita": "Le sue note sono secche e calde. Bevi\nqualcosa prima del secondo brano.",
+        "chT": "音色又乾又燙。\n第二首歌之前先喝點水。",
+        "chS": "音色又干又烫。\n第二首歌之前先喝点水。"
+      },
+      "price": 20000,
+      "element": 1,
+      "sound_request": 125,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\ora_horn",
+      "model": "weapon\\espinas\\we834",
+      "forge_recipe": {
+        "materials": [
+          [43521, 3],
+          [43522, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 240,
+          "affinity": 30,
+          "element_value": 30,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "music_type": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43524, 4],
+              [43525, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 265,
+          "affinity": 30,
+          "element_value": 32,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "music_type": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43528, 2],
+              [43520, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 290,
+          "affinity": 35,
+          "element_value": 35,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "music_type": 6,
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 11050,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43521, 3],
+            [21059, 3],
+            [330, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

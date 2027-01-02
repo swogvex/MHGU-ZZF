@@ -1,0 +1,182 @@
+{
+  "weapon": 2,
+  "equipments": [
+    {
+      "id": 10864,
+      "rarity": 3,
+      "name": {
+        "default": "Rosen Brecher",
+        "fre": "Rosen Brecher",
+        "spa": "Rosen Brecher",
+        "ger": "Rosen Brecher",
+        "ita": "Rosen Brecher",
+        "chT": "薔薇錘",
+        "chS": "蔷薇锤"
+      },
+      "details": {
+        "default": "His head still wants to sleep. Every\nblow finds it a new pillow.",
+        "fre": "Sa tête veut encore dormir. Chaque\ncoup lui trouve un oreiller.",
+        "spa": "Su cabeza aún quiere dormir. Cada\ngolpe le busca una almohada.",
+        "ger": "Der Kopf will noch immer schlafen.\nJeder Hieb findet ihm ein Kissen.",
+        "ita": "La testa vuole ancora dormire. Ogni\ncolpo le trova un cuscino.",
+        "chT": "這顆頭仍想睡覺。\n每一擊都替它找到新枕頭。",
+        "chS": "这颗头仍想睡觉。\n每一击都替它找到新枕头。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 6,
+      "sound_request": 16,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\esp_hammer",
+      "model": "weapon\\espinas\\we551",
+      "forge_recipe": {
+        "materials": [
+          [21046, 3],
+          [21047, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 5,
+          "element_value": 11,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21048, 4],
+              [21049, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 5,
+          "element_value": 13,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21052, 2],
+              [21049, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 10,
+          "element_value": 15,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21050, 3],
+              [21051, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 10,
+          "element_value": 17,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41505,
+      "rarity": 8,
+      "name": {
+        "default": "Rosen Ende",
+        "fre": "Rosen Ende",
+        "spa": "Rosen Ende",
+        "ger": "Rosen Ende",
+        "ita": "Rosen Ende",
+        "chT": "薔薇錘【風暴】",
+        "chS": "蔷薇锤【风暴】"
+      },
+      "details": {
+        "default": "His head still wants to sleep. Every\nblow finds it a new pillow.",
+        "fre": "Sa tête veut encore dormir. Chaque\ncoup lui trouve un oreiller.",
+        "spa": "Su cabeza aún quiere dormir. Cada\ngolpe le busca una almohada.",
+        "ger": "Der Kopf will noch immer schlafen.\nJeder Hieb findet ihm ein Kissen.",
+        "ita": "La testa vuole ancora dormire. Ogni\ncolpo le trova un cuscino.",
+        "chT": "這顆頭仍想睡覺。\n每一擊都替它找到新枕頭。",
+        "chS": "这颗头仍想睡觉。\n每一击都替它找到新枕头。"
+      },
+      "price": 20000,
+      "element": 6,
+      "sound_request": 16,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\esp_hammer",
+      "model": "weapon\\espinas\\we552",
+      "forge_recipe": {
+        "materials": [
+          [43505, 3],
+          [43507, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 255,
+          "affinity": 15,
+          "element_value": 20,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43509, 4],
+              [43510, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 285,
+          "affinity": 20,
+          "element_value": 22,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43513, 2],
+              [43506, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 20,
+          "element_value": 24,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 10864,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43505, 3],
+            [23720, 3],
+            [330, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,678 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\espinas_10405_m",
+    "female": "arc\\frontier\\espinas_10405_f"
+  },
+  "equipments": [
+    {
+      "id": 10405,
+      "part": 0,
+      "sort_id": 10405,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espi Yellow Helm",
+        "fre": "Heaume Espi jaune",
+        "spa": "Casco Espi amarillo",
+        "ger": "Espi-Gelb-Helm",
+        "ita": "Elmo Espi giallo",
+        "chT": "棘龍黃頭盔",
+        "chS": "棘龙黄头盔"
+      },
+      "details": {
+        "default": "The same thorns with a new dye. The\ntailor lost three needles in it.",
+        "fre": "Mêmes épines, autre teinture. Le\ntailleur y a perdu trois aiguilles.",
+        "spa": "Las mismas espinas con otro tinte. El\nsastre perdió tres agujas en ella.",
+        "ger": "Gleiche Dornen, neue Farbe. Der\nSchneider verlor drei Nadeln darin.",
+        "ita": "Stesse spine, nuova tinta. Il sarto\nci ha perso tre aghi.",
+        "chT": "刺還是那些刺，只是換了顏色。\n裁縫在裡面丟了三根針。",
+        "chS": "刺还是那些刺，只是换了颜色。\n裁缝在里面丢了三根针。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [2, 0, 3, -1, 0],
+      "slots": 1,
+      "skills": [
+        [98, 3],
+        [1, 2],
+        [4, 2]
+      ],
+      "model": {
+        "male": "armor\\head\\m_10405",
+        "female": "armor\\head\\f_10405"
+      },
+      "chain": {
+        "female": "armor\\head\\f_10405"
+      },
+      "forge_recipe": {
+        "materials": [
+          [23720, 3],
+          [21052, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [23720, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21052, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43501, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43503, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 10405,
+      "part": 1,
+      "sort_id": 10405,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espi Yellow Mail",
+        "fre": "Cotte Espi jaune",
+        "spa": "Malla Espi amarillo",
+        "ger": "Espi-Gelb-Harnisch",
+        "ita": "Cotta Espi giallo",
+        "chT": "棘龍黃鎧甲",
+        "chS": "棘龙黄铠甲"
+      },
+      "details": {
+        "default": "The same thorns with a new dye. The\ntailor lost three needles in it.",
+        "fre": "Mêmes épines, autre teinture. Le\ntailleur y a perdu trois aiguilles.",
+        "spa": "Las mismas espinas con otro tinte. El\nsastre perdió tres agujas en ella.",
+        "ger": "Gleiche Dornen, neue Farbe. Der\nSchneider verlor drei Nadeln darin.",
+        "ita": "Stesse spine, nuova tinta. Il sarto\nci ha perso tre aghi.",
+        "chT": "刺還是那些刺，只是換了顏色。\n裁縫在裡面丟了三根針。",
+        "chS": "刺还是那些刺，只是换了颜色。\n裁缝在里面丢了三根针。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [2, 0, 3, -1, 0],
+      "slots": 1,
+      "skills": [
+        [98, 3],
+        [1, 2],
+        [4, 2]
+      ],
+      "model": {
+        "male": "armor\\body\\m_10405",
+        "female": "armor\\body\\f_10405"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21050, 3],
+          [23720, 2],
+          [21051, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [23720, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21052, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43501, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43503, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 10405,
+      "part": 2,
+      "sort_id": 10405,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espi Yellow Arms",
+        "fre": "Avant-bras Espi jaune",
+        "spa": "Brazales Espi amarillo",
+        "ger": "Espi-Gelb-Armschienen",
+        "ita": "Parabraccia Espi giallo",
+        "chT": "棘龍黃腕甲",
+        "chS": "棘龙黄腕甲"
+      },
+      "details": {
+        "default": "The same thorns with a new dye. The\ntailor lost three needles in it.",
+        "fre": "Mêmes épines, autre teinture. Le\ntailleur y a perdu trois aiguilles.",
+        "spa": "Las mismas espinas con otro tinte. El\nsastre perdió tres agujas en ella.",
+        "ger": "Gleiche Dornen, neue Farbe. Der\nSchneider verlor drei Nadeln darin.",
+        "ita": "Stesse spine, nuova tinta. Il sarto\nci ha perso tre aghi.",
+        "chT": "刺還是那些刺，只是換了顏色。\n裁縫在裡面丟了三根針。",
+        "chS": "刺还是那些刺，只是换了颜色。\n裁缝在里面丢了三根针。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [2, 0, 3, -1, 0],
+      "slots": 1,
+      "skills": [
+        [98, 3],
+        [1, 2],
+        [4, 2]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_10405",
+        "female": "armor\\arm\\f_10405"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21052, 3],
+          [21050, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [23720, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21052, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43501, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43503, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 10405,
+      "part": 3,
+      "sort_id": 10405,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espi Yellow Coil",
+        "fre": "Tassette Espi jaune",
+        "spa": "Muslera Espi amarillo",
+        "ger": "Espi-Gelb-Beinzeug",
+        "ita": "Falda Espi giallo",
+        "chT": "棘龍黃護裙",
+        "chS": "棘龙黄护裙"
+      },
+      "details": {
+        "default": "The same thorns with a new dye. The\ntailor lost three needles in it.",
+        "fre": "Mêmes épines, autre teinture. Le\ntailleur y a perdu trois aiguilles.",
+        "spa": "Las mismas espinas con otro tinte. El\nsastre perdió tres agujas en ella.",
+        "ger": "Gleiche Dornen, neue Farbe. Der\nSchneider verlor drei Nadeln darin.",
+        "ita": "Stesse spine, nuova tinta. Il sarto\nci ha perso tre aghi.",
+        "chT": "刺還是那些刺，只是換了顏色。\n裁縫在裡面丟了三根針。",
+        "chS": "刺还是那些刺，只是换了颜色。\n裁缝在里面丢了三根针。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [2, 0, 3, -1, 0],
+      "slots": 1,
+      "skills": [
+        [98, 3],
+        [1, 2],
+        [4, 2]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_10405",
+        "female": "armor\\wst\\f_10405"
+      },
+      "forge_recipe": {
+        "materials": [
+          [23720, 3],
+          [21052, 2],
+          [21051, 1],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [23720, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21052, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43501, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43503, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 10405,
+      "part": 4,
+      "sort_id": 10405,
+      "symbol_color": 4,
+      "rarity": 7,
+      "price": 11000,
+      "name": {
+        "default": "Espi Yellow Greaves",
+        "fre": "Grèves Espi jaune",
+        "spa": "Grebas Espi amarillo",
+        "ger": "Espi-Gelb-Beinschienen",
+        "ita": "Schinieri Espi giallo",
+        "chT": "棘龍黃護腿",
+        "chS": "棘龙黄护腿"
+      },
+      "details": {
+        "default": "The same thorns with a new dye. The\ntailor lost three needles in it.",
+        "fre": "Mêmes épines, autre teinture. Le\ntailleur y a perdu trois aiguilles.",
+        "spa": "Las mismas espinas con otro tinte. El\nsastre perdió tres agujas en ella.",
+        "ger": "Gleiche Dornen, neue Farbe. Der\nSchneider verlor drei Nadeln darin.",
+        "ita": "Stesse spine, nuova tinta. Il sarto\nci ha perso tre aghi.",
+        "chT": "刺還是那些刺，只是換了顏色。\n裁縫在裡面丟了三根針。",
+        "chS": "刺还是那些刺，只是换了颜色。\n裁缝在里面丢了三根针。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": true,
+      "gunner_wearable": false,
+      "resistances": [2, 0, 3, -1, 0],
+      "slots": 1,
+      "skills": [
+        [98, 3],
+        [1, 2],
+        [4, 2]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_10405",
+        "female": "armor\\leg\\f_10405"
+      },
+      "forge_recipe": {
+        "materials": [
+          [21050, 3],
+          [23720, 2],
+          [334, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 70,
+          "upgrade_recipe": {
+            "materials": [
+              [348, 1]
+            ]
+          }
+        },
+        {
+          "defense": 78,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 86,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1]
+            ]
+          }
+        },
+        {
+          "defense": 94,
+          "upgrade_recipe": {
+            "materials": [
+              [349, 1],
+              [23720, 1]
+            ]
+          }
+        },
+        {
+          "defense": 104,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1]
+            ]
+          }
+        },
+        {
+          "defense": 110,
+          "upgrade_recipe": {
+            "materials": [
+              [350, 1],
+              [21052, 1]
+            ]
+          }
+        },
+        {
+          "defense": 116,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43501, 1]
+            ]
+          }
+        },
+        {
+          "defense": 126,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43503, 1]
+            ]
+          }
+        },
+        {
+          "defense": 134,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1],
+              [43506, 1]
+            ]
+          }
+        },
+        {
+          "defense": 146,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

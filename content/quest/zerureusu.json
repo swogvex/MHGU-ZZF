@@ -1,0 +1,61 @@
+{
+  "quests": [
+    {
+      "quest_id": 11020048,
+      "category": "hub",
+      "star": 3,
+      "group": [
+        0,
+        0,
+        0
+      ],
+      "unlock": {
+        "kind": "mirror",
+        "quest_id": 10334
+      },
+      "required_species": 122,
+      "required_map": 81,
+      "icons": [
+        10122
+      ]
+    },
+    {
+      "quest_id": 11020049,
+      "category": "hub",
+      "star": 7,
+      "group": [
+        0,
+        0,
+        0
+      ],
+      "unlock": {
+        "kind": "mirror",
+        "quest_id": 10701
+      },
+      "required_species": 122,
+      "required_map": 81,
+      "icons": [
+        10122
+      ]
+    },
+    {
+      "quest_id": 11020050,
+      "category": "hub",
+      "star": 14,
+      "group": [
+        0,
+        0,
+        1
+      ],
+      "unlock": {
+        "kind": "mirror",
+        "quest_id": 11408
+      },
+      "required_species": 122,
+      "required_map": 81,
+      "icons": [
+        10122
+      ]
+    }
+  ]
+}

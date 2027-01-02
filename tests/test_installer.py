@@ -1,4 +1,4 @@
-"""install-zzf.ps1 and update-zzf.ps1 on a fake Recomp folder with fake player files."""
+"""The installer, updater and uninstaller scripts on a fake Recomp folder with fake player files."""
 
 import hashlib
 import json
@@ -28,8 +28,10 @@ def setup(tmp: Path) -> tuple[Path, Path]:
     (files / "MHGU-ZZF" / PLUGINS).mkdir(parents=True)
     (files / "MHGU-ZZF" / PLUGINS / "zzf.nro").write_bytes(b"new zzf")
     (files / "MHGU-ZZF" / "version.txt").write_bytes(b"0.5.0\n")
-    shutil.copy(ROOT / "installer" / "update-zzf.ps1", files / "MHGU-ZZF")
-    for name in ("install-zzf.ps1", "UPDATE-ZZF.bat"):
+    (files / "MHGU-ZZF" / PLUGINS / "mhgu-sdk.nro").write_bytes(b"sdk")
+    for name in ("update-zzf.ps1", "uninstall-zzf.ps1"):
+        shutil.copy(ROOT / "installer" / name, files / "MHGU-ZZF")
+    for name in ("install-zzf.ps1", "UPDATE-ZZF.bat", "UNINSTALL-ZZF.bat"):
         shutil.copy(ROOT / "installer" / name, files)
     names = (f"{PLUGINS}/tonfa.nro", "romfs/nativeNX/arc/frontier/tonfa.arc")
     for name in names:
@@ -397,3 +399,37 @@ def test_the_list_has_the_accel_axe_the_installer_changes() -> None:
     values = dict(re.findall(r"\$(AXE\w*) = '([^']+)'", script))
     table = (ROOT / "installer" / "player-files.sha256").read_text(encoding="ascii")
     assert f"{values['AXE_FROM']}  {values['AXE']}\n" in table
+
+
+def test_uninstalls_and_installs_again_with_nothing_lost(tmp_path: Path) -> None:
+    rel, recomp = setup(tmp_path)
+    assert run(rel, recomp, "-Yes")[0] == 0
+    (recomp / "save_0").mkdir()
+    (recomp / "save_0" / "system").write_bytes(b"save")
+    mods = recomp / "mods"
+    installed = snapshot(mods)
+    shutil.rmtree(rel / "player-files")  # the second install takes them from the backup
+    code, out = shell(mods / "MHGU-ZZF" / "uninstall-zzf.ps1")
+    assert code == 0, out
+    assert snapshot(mods) == {
+        f"MHGU-ZZF/{PLUGINS}/mhgu-sdk.nro": b"sdk",
+        "load_order.txt": installed["load_order.txt"],
+    }
+    assert not list(recomp.glob("*.bat"))
+    assert (recomp / "save_0" / "system").read_bytes() == b"save"
+    code, out = run(rel, recomp)
+    assert code == 0, out
+    assert snapshot(mods) == installed
+    assert (recomp / "UNINSTALL-ZZF.bat").exists()
+
+
+def test_uninstaller_changes_nothing_when_it_fails(tmp_path: Path) -> None:
+    rel, recomp = setup(tmp_path)
+    assert run(rel, recomp, "-Yes")[0] == 0
+    before = snapshot(recomp)
+    mod = recomp / "mods" / "MHGU-ZZF"
+    with (mod / PLUGINS / "zzf.nro").open("rb"):  # a file in use: Windows refuses the move
+        code, out = shell(mod / "uninstall-zzf.ps1")
+    if sys.platform == "win32":
+        assert code == 1, out
+        assert snapshot(recomp) == before

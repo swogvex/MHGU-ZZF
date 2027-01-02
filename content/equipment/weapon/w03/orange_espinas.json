@@ -1,0 +1,184 @@
+{
+  "weapon": 3,
+  "equipments": [
+    {
+      "id": 11058,
+      "rarity": 3,
+      "name": {
+        "default": "Kaktus Lanze",
+        "fre": "Kaktus Lanze",
+        "spa": "Kaktus Lanze",
+        "ger": "Kaktus Lanze",
+        "ita": "Kaktus Lanze",
+        "chT": "棘刺槍",
+        "chS": "棘刺枪"
+      },
+      "details": {
+        "default": "A cactus flower that opens only once,\nand always at the front.",
+        "fre": "Une fleur de cactus qui n'éclot\nqu'une fois, toujours devant.",
+        "spa": "Una flor de cactus que se abre una\nsola vez, y siempre por delante.",
+        "ger": "Eine Kaktusblüte, die nur einmal\naufgeht, und immer vorn.",
+        "ita": "Un fiore di cactus che si apre una\nvolta sola, e sempre davanti.",
+        "chT": "只綻放一次的仙人掌花，\n而且總是朝向前方。",
+        "chS": "只绽放一次的仙人掌花，\n而且总是朝向前方。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "sound_request": 28,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\ora_lance",
+      "model": "weapon\\espinas\\we697",
+      "offhand_model": "weapon\\espinas\\we697_off",
+      "forge_recipe": {
+        "materials": [
+          [21055, 3],
+          [21056, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 10,
+          "element_value": 15,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21053, 4],
+              [21054, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 10,
+          "element_value": 18,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21060, 2],
+              [21054, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 20,
+          "element_value": 21,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21059, 3],
+              [21058, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 25,
+          "element_value": 24,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41521,
+      "rarity": 8,
+      "name": {
+        "default": "Kaktus Verführerin",
+        "fre": "Kaktus Verführerin",
+        "spa": "Kaktus Verführerin",
+        "ger": "Kaktus Verführerin",
+        "ita": "Kaktus Verführerin",
+        "chT": "棘刺槍【渴望】",
+        "chS": "棘刺枪【渴望】"
+      },
+      "details": {
+        "default": "A cactus flower that opens only once,\nand always at the front.",
+        "fre": "Une fleur de cactus qui n'éclot\nqu'une fois, toujours devant.",
+        "spa": "Una flor de cactus que se abre una\nsola vez, y siempre por delante.",
+        "ger": "Eine Kaktusblüte, die nur einmal\naufgeht, und immer vorn.",
+        "ita": "Un fiore di cactus che si apre una\nvolta sola, e sempre davanti.",
+        "chT": "只綻放一次的仙人掌花，\n而且總是朝向前方。",
+        "chS": "只绽放一次的仙人掌花，\n而且总是朝向前方。"
+      },
+      "price": 20000,
+      "element": 1,
+      "sound_request": 28,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\ora_lance",
+      "model": "weapon\\espinas\\we831",
+      "offhand_model": "weapon\\espinas\\we831_off",
+      "forge_recipe": {
+        "materials": [
+          [43522, 3],
+          [43523, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 250,
+          "affinity": 30,
+          "element_value": 29,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43525, 4],
+              [43526, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 275,
+          "affinity": 35,
+          "element_value": 31,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43529, 2],
+              [43520, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 300,
+          "affinity": 40,
+          "element_value": 34,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 11058,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43522, 3],
+            [21057, 3],
+            [330, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

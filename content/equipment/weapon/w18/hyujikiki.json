@@ -1,0 +1,131 @@
+{
+  "weapon": 18,
+  "archive": "arc\\frontier\\hyu_accel",
+  "equipments": [
+    {
+      "id": 50407,
+      "rarity": 3,
+      "name": {
+        "default": "Curled Bristletail",
+        "fre": "Queue hérissée",
+        "spa": "Cola Erizada",
+        "ger": "Stachelschweif",
+        "ita": "Coda irta",
+        "chT": "針纏加速斧【捲尾】",
+        "chS": "针缠加速斧【卷尾】"
+      },
+      "details": {
+        "default": "It curls up to rest, like its owner.\nDo not try to pet it.",
+        "fre": "Comme la bête, elle s'enroule pour\ndormir. Ne la caressez pas.",
+        "spa": "Se enrosca para dormir, como su\ndueño. No intentes acariciarla.",
+        "ger": "Wie sein Herr rollt er sich zum\nSchlafen ein. Nicht streicheln!",
+        "ita": "Come la belva, si arrotola per\ndormire. Meglio non accarezzarla.",
+        "chT": "像主人一樣蜷起來睡覺。\n千萬別伸手去摸。",
+        "chS": "像主人一样蜷起来睡觉。\n千万别伸手去摸。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "model": "weapon\\hyujikiki\\accel",
+      "forge_recipe": {
+        "materials": [
+          [50007, 3],
+          [50006, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 120,
+          "affinity": 10,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50006, 4],
+              [50005, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 135,
+          "affinity": 10,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50010, 2],
+              [50006, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 20,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [50009, 3],
+              [50011, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 25,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29652, 3],
+              [50010, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 250,
+          "affinity": 30,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29654, 4],
+              [29655, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 275,
+          "affinity": 35,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29653, 2],
+              [29659, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 300,
+          "affinity": 40,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

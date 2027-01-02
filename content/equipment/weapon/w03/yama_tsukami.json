@@ -1,0 +1,107 @@
+{
+  "weapon": 3,
+  "equipments": [
+    {
+      "id": 14565,
+      "rarity": 3,
+      "name": {
+        "default": "Sukhavati Lotus",
+        "fre": "Lotus Sukhavati",
+        "spa": "Loto Sukhavati",
+        "ger": "Sukhavati-Lotus",
+        "ita": "Loto Sukhavati",
+        "chT": "浮岳龍槍【極樂】",
+        "chS": "浮岳龙枪【极乐】"
+      },
+      "details": {
+        "default": "Seven seeds on the shield, one thorn\nin the hand. Water is not needed.",
+        "fre": "Sept graines au bouclier, une épine\nen main. Inutile d'arroser.",
+        "spa": "Siete semillas en el escudo y una\nespina en la mano. No hay que regar.",
+        "ger": "Sieben Samen am Schild, ein Dorn in\nder Hand. Gießen ist nicht nötig.",
+        "ita": "Sette semi sullo scudo, una spina in\nmano. Non serve annaffiare.",
+        "chT": "盾上七顆種子，手中一根刺。\n不需要水。",
+        "chS": "盾上七颗种子，手中一根刺。\n不需要水。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 7,
+      "sound_request": 39,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\yam_lance",
+      "model": "weapon\\yama\\wf384",
+      "offhand_model": "weapon\\yama\\wf384_off",
+      "forge_recipe": {
+        "materials": [
+          [50026, 3],
+          [50024, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 115,
+          "element_value": 14,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50025, 4],
+              [50026, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 130,
+          "element_value": 16,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20984, 2],
+              [50025, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 160,
+          "element_value": 18,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20983, 3],
+              [20984, 2],
+              [334, 3]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "element_value": 20,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20590, 4],
+              [22207, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "element_value": 22,
+          "sharpness": [55, 95, 165, 265, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1
+        }
+      ]
+    }
+  ]
+}

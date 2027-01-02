@@ -1,0 +1,142 @@
+{
+  "weapon": 0,
+  "equipments": [
+    {
+      "id": 19687,
+      "rarity": 3,
+      "name": {
+        "default": "Zeru Render",
+        "fre": "Fendoir de Zeru",
+        "spa": "Mandoble de Zeru",
+        "ger": "Zeru-Spalter",
+        "ita": "Spadone di Zeru",
+        "chT": "輝界大劍",
+        "chS": "辉界大剑"
+      },
+      "details": {
+        "default": "A beam of light with a handle.\nIt cuts before you see it move.",
+        "fre": "Un rayon de lumière avec un manche.\nIl tranche avant qu'on le voie.",
+        "spa": "Un rayo de luz con empuñadura.\nCorta antes de que lo veas moverse.",
+        "ger": "Ein Lichtstrahl mit einem Griff.\nEr schneidet, ehe man ihn sieht.",
+        "ita": "Un raggio di luce con il manico.\nTaglia prima che tu lo veda.",
+        "chT": "有握柄的一道光。\n還沒看見它動，就已經砍完了。",
+        "chS": "有握柄的一道光。\n还没看见它动，就已经砍完了。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 3,
+      "sound_request": 68,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\zeru_gs",
+      "model": "weapon\\zeru\\wh209",
+      "forge_recipe": {
+        "materials": [
+          [50027, 3],
+          [50028, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 130,
+          "affinity": 0,
+          "element_value": 20,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50029, 4],
+              [50027, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 145,
+          "affinity": 0,
+          "element_value": 24,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [28142, 2],
+              [50028, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 0,
+          "element_value": 28,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28143, 3],
+              [28146, 2],
+              [28145, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 210,
+          "affinity": 0,
+          "element_value": 31,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28134, 3],
+              [28144, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 270,
+          "affinity": 0,
+          "element_value": 38,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28135, 4],
+              [28139, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 300,
+          "affinity": 0,
+          "element_value": 41,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28140, 2],
+              [28136, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 325,
+          "affinity": 0,
+          "element_value": 45,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

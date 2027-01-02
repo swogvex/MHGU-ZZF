@@ -1,0 +1,155 @@
+{
+  "11020023": {
+    "eng": {
+      "title": "The Hill Got Up",
+      "client": "Fort Cook",
+      "objective": "Slay a Keoaruboru",
+      "description": "I was making soup at the fort when the\nhill outside got up and walked. It is a\nKeoaruboru! Strike the parts that glow\nuntil they cool down, or it will cook\nus before the soup is done. Use the\ncannons, and save my pot!",
+      "failure": "Reward hits 0, time expires,\nor the fort falls"
+    },
+    "fre": {
+      "title": "La colline s'est levée",
+      "client": "Cuisinier du fort",
+      "objective": "Tuer 1 Keoaruboru",
+      "description": "Je faisais la soupe au fort quand la\ncolline d'en face s'est levée. C'est un\nKeoaruboru ! Frappez ce qui rougeoie\npour le refroidir, sinon il nous cuira\navant la soupe. Servez-vous des canons\net sauvez ma marmite !",
+      "failure": "Prime à 0/Temps expiré\nFort détruit"
+    },
+    "spa": {
+      "title": "La colina se levantó",
+      "client": "Cocinero del fuerte",
+      "objective": "Abate un Keoaruboru",
+      "description": "Hacía sopa en el fuerte cuando la\ncolina de fuera se levantó y echó a\nandar. ¡Es un Keoaruboru! Golpea lo que\nle brille hasta que se enfríe, o nos\ncocerá antes que a la sopa. Usa los\ncañones ¡y salva mi olla!",
+      "failure": "La recompensa cae a 0, se acaba\nel tiempo o cae el fuerte."
+    },
+    "ger": {
+      "title": "Der Hügel stand auf",
+      "client": "Festungskoch",
+      "objective": "Erlege einen Keoaruboru.",
+      "description": "Ich kochte Suppe in der Festung, da\nstand draußen der Hügel auf und lief\nlos. Ein Keoaruboru! Schlag auf alles,\nwas glüht, bis es abkühlt, sonst kocht\ner uns vor der Suppe. Nimm die Kanonen\nund rette meinen Topf!",
+      "failure": "Belohnung auf 0, Zeit läuft ab\noder die Festung fällt."
+    },
+    "ita": {
+      "title": "La collina si è alzata",
+      "client": "Cuoco del forte",
+      "objective": "Uccidi un Keoaruboru",
+      "description": "Preparavo la zuppa al forte quando la\ncollina là fuori si è alzata e ha\ncamminato. È un Keoaruboru! Colpisci\nciò che brilla finché si raffredda, o\ncuocerà noi prima della zuppa. Usa i\ncannoni e salva la mia pentola!",
+      "failure": "Premio a zero, tempo scaduto\no forte distrutto"
+    },
+    "chT": {
+      "title": "山丘站起來了",
+      "client": "要塞的廚師",
+      "objective": "討伐1頭焰岳龍",
+      "description": "我在要塞煮湯時，\n外面的山丘竟然站起來走動了。\n那是焰岳龍！\n請攻擊發亮的部位讓牠降溫，\n不然湯還沒好，我們就先熟了。\n大砲隨你用，\n拜託保住我的鍋子！",
+      "failure": "報酬金0、時間結束\n或要塞被攻破"
+    },
+    "chS": {
+      "title": "山丘站起来了",
+      "client": "要塞的厨师",
+      "objective": "讨伐1头焰岳龙",
+      "description": "我在要塞煮汤时，\n外面的山丘竟然站起来走动了。\n那是焰岳龙！\n请攻击发亮的部位让它降温，\n不然汤还没好，我们就先熟了。\n大炮随你用，\n拜托保住我的锅子！",
+      "failure": "报酬金额为零、时间耗尽\n或要塞被攻破"
+    }
+  },
+  "11020024": {
+    "eng": {
+      "title": "The Wall Is Getting Warm",
+      "client": "Fort Watchman",
+      "objective": "Slay a Keoaruboru",
+      "description": "I lean on this wall every night, and\ntonight it burnt my back. There is a\nKeoaruboru on the other side! Load the\ncannons and fire the Dragonator when it\ncomes close. If the fort falls, I lose\nmy wall and my job.",
+      "failure": "Reward hits 0, time expires,\nor the fort falls"
+    },
+    "fre": {
+      "title": "Le mur chauffe",
+      "client": "Guetteur du fort",
+      "objective": "Tuer 1 Keoaruboru",
+      "description": "Je m'appuie sur ce mur chaque nuit, et\nce soir il m'a brûlé le dos. Il y a un\nKeoaruboru derrière ! Chargez les\ncanons et l'épieu tueur de dragons. Si\nle fort tombe, je perds mon mur et mon\nposte.",
+      "failure": "Prime à 0/Temps expiré\nFort détruit"
+    },
+    "spa": {
+      "title": "El muro está caliente",
+      "client": "Vigía del fuerte",
+      "objective": "Abate un Keoaruboru",
+      "description": "Me apoyo en este muro todas las noches,\ny hoy me ha quemado la espalda. ¡Al\notro lado hay un Keoaruboru! Carga los\ncañones y usa el matadragones cuando se\nacerque. Si el fuerte cae, me quedo sin\nmuro y sin trabajo.",
+      "failure": "La recompensa cae a 0, se acaba\nel tiempo o cae el fuerte."
+    },
+    "ger": {
+      "title": "Die Mauer wird warm",
+      "client": "Festungswächter",
+      "objective": "Erlege einen Keoaruboru.",
+      "description": "Jede Nacht lehne ich an dieser Mauer,\nund heute hat sie mir den Rücken\nverbrannt. Dahinter steht ein\nKeoaruboru! Lade die Kanonen und nutze\nden Drachenspeer. Fällt die Festung,\nbin ich Mauer und Stelle los.",
+      "failure": "Belohnung auf 0, Zeit läuft ab\noder die Festung fällt."
+    },
+    "ita": {
+      "title": "Il muro si scalda",
+      "client": "Vedetta del forte",
+      "objective": "Uccidi un Keoaruboru",
+      "description": "Mi appoggio a questo muro ogni notte, e\nstasera mi ha scottato la schiena.\nDall'altra parte c'è un Keoaruboru!\nCarica i cannoni e usa l'Ammazzadraghi\nquando si avvicina. Se il forte cade,\naddio muro e lavoro.",
+      "failure": "Premio a zero, tempo scaduto\no forte distrutto"
+    },
+    "chT": {
+      "title": "城牆變燙了",
+      "client": "要塞的哨兵",
+      "objective": "討伐1頭焰岳龍",
+      "description": "我每晚都靠著這面城牆，\n今晚背卻被燙傷了。\n牆外有一頭焰岳龍！\n請裝填大砲，\n等牠靠近時啟動擊龍槍。\n要是要塞被攻破，\n我的牆和工作就都沒了。",
+      "failure": "報酬金0、時間結束\n或要塞被攻破"
+    },
+    "chS": {
+      "title": "城墙变烫了",
+      "client": "要塞的哨兵",
+      "objective": "讨伐1头焰岳龙",
+      "description": "我每晚都靠着这面城墙，\n今晚背却被烫伤了。\n墙外有一头焰岳龙！\n请装填大炮，\n等它靠近时启动击龙枪。\n要是要塞被攻破，\n我的墙和工作就都没了。",
+      "failure": "报酬金额为零、时间耗尽\n或要塞被攻破"
+    }
+  },
+  "11026043": {
+    "eng": {
+      "title": "The Flaming Peak Marches",
+      "client": "Hunter's Guild",
+      "objective": "Slay a Keoaruboru",
+      "description": "Urgent news! A giant monster,\nKeoaruboru, is marching on the fort.\nThere is so little time that we can\nonly ask hunters who have proven their\nworth. Get ready, hurry to the fort and\nslay it before the walls come down!",
+      "failure": "Reward hits 0, time expires,\nor the fort falls"
+    },
+    "fre": {
+      "title": "Le pic en feu avance",
+      "client": "Guilde des chasseurs",
+      "objective": "Tuer 1 Keoaruboru",
+      "description": "Urgent ! Un monstre géant, le\nKeoaruboru, marche sur le fort. Le\ntemps presse : nous ne pouvons faire\nappel qu'aux chasseurs qui ont fait\nleurs preuves. Préparez-vous, courez au\nfort et tuez-le avant que les murs\ncèdent !",
+      "failure": "Prime à 0/Temps expiré\nFort détruit"
+    },
+    "spa": {
+      "title": "La cumbre en llamas avanza",
+      "client": "Gremio de cazadores",
+      "objective": "Abate un Keoaruboru",
+      "description": "¡Aviso urgente! Un monstruo gigante,\nKeoaruboru, avanza hacia el fuerte. Hay\ntan poco tiempo que solo podemos acudir\na cazadores de probado valor.\nPrepárate, corre al fuerte y abátelo\nantes de que caigan los muros.",
+      "failure": "La recompensa cae a 0, se acaba\nel tiempo o cae el fuerte."
+    },
+    "ger": {
+      "title": "Der Flammenberg naht",
+      "client": "Jägergilde",
+      "objective": "Erlege einen Keoaruboru.",
+      "description": "Dringend! Ein riesiges Monster,\nKeoaruboru, marschiert auf die Festung\nzu. Die Zeit ist so knapp, dass wir nur\nbewährte Jäger rufen können. Mach dich\nbereit, eile zur Festung und erlege es,\nehe die Mauern fallen!",
+      "failure": "Belohnung auf 0, Zeit läuft ab\noder die Festung fällt."
+    },
+    "ita": {
+      "title": "La vetta in fiamme avanza",
+      "client": "Gilda dei cacciatori",
+      "objective": "Uccidi un Keoaruboru",
+      "description": "Notizia urgente! Un mostro gigante, il\nKeoaruboru, marcia sul forte. C'è così\npoco tempo che possiamo chiamare solo\ncacciatori di provato valore.\nPreparati, corri al forte e uccidilo\nprima che le mura cedano!",
+      "failure": "Premio a zero, tempo scaduto\no forte distrutto"
+    },
+    "chT": {
+      "title": "焰岳龍迎擊戰！",
+      "client": "獵人公會",
+      "objective": "討伐1頭焰岳龍",
+      "description": "緊急通報！\n一頭巨大的怪物焰岳龍\n正朝要塞逼近。\n時間緊迫，\n這次只能委託立過戰功的獵人。\n請做好準備，火速趕往要塞，\n在城牆倒下前討伐牠！",
+      "failure": "報酬金0、時間結束\n或要塞被攻破"
+    },
+    "chS": {
+      "title": "焰岳龙迎击战！",
+      "client": "猎人公会",
+      "objective": "讨伐1头焰岳龙",
+      "description": "紧急通报！\n一头巨大的怪物焰岳龙\n正朝要塞逼近。\n时间紧迫，\n这次只能委托立过战功的猎人。\n请做好准备，火速赶往要塞，\n在城墙倒下前讨伐它！",
+      "failure": "报酬金额为零、时间耗尽\n或要塞被攻破"
+    }
+  }
+}

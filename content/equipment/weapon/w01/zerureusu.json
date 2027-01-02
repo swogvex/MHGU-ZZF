@@ -1,0 +1,143 @@
+{
+  "weapon": 1,
+  "equipments": [
+    {
+      "id": 19685,
+      "rarity": 3,
+      "name": {
+        "default": "Zeru Cutter",
+        "fre": "Coupoir de Zeru",
+        "spa": "Espada de Zeru",
+        "ger": "Zeru-Schneider",
+        "ita": "Spada di Zeru",
+        "chT": "輝界劍",
+        "chS": "辉界剑"
+      },
+      "details": {
+        "default": "The shield is so bright that monsters\nlook away from it.",
+        "fre": "Le bouclier brille tant que les\nmonstres en détournent les yeux.",
+        "spa": "El escudo brilla tanto que los\nmonstruos apartan la mirada.",
+        "ger": "Der Schild ist so hell, dass Monster\nden Blick abwenden.",
+        "ita": "Lo scudo brilla tanto che i mostri\ndistolgono lo sguardo.",
+        "chT": "盾牌太過耀眼，\n連魔物都會移開視線。",
+        "chS": "盾牌太过耀眼，\n连魔物都会移开视线。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 3,
+      "sound_request": 65,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\zeru_sns",
+      "model": "weapon\\zeru\\wh205",
+      "offhand_model": "weapon\\zeru\\wh205_off",
+      "forge_recipe": {
+        "materials": [
+          [50029, 3],
+          [50027, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 130,
+          "affinity": 0,
+          "element_value": 16,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50028, 4],
+              [50029, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 145,
+          "affinity": 0,
+          "element_value": 19,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [28144, 2],
+              [50027, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 185,
+          "affinity": 0,
+          "element_value": 22,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28146, 3],
+              [28148, 2],
+              [28145, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 205,
+          "affinity": 0,
+          "element_value": 25,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28138, 3],
+              [28147, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 265,
+          "affinity": 0,
+          "element_value": 31,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28139, 4],
+              [28141, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 295,
+          "affinity": 0,
+          "element_value": 33,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [28134, 2],
+              [28136, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 320,
+          "affinity": 0,
+          "element_value": 36,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

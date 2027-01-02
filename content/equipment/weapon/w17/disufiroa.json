@@ -1,0 +1,77 @@
+{
+  "weapon": 17,
+  "equipments": [
+    {
+      "id": 21599,
+      "rarity": 10,
+      "name": {
+        "default": "Frozen Guilt Tonfa",
+        "fre": "Tonfa Faute gelée",
+        "spa": "Tonfa Culpa Helada",
+        "ger": "Frostschuld-Tonfa",
+        "ita": "Tonfa Colpa gelata",
+        "chT": "熾罪凍咎之棍",
+        "chS": "炽罪冻咎之棍"
+      },
+      "details": {
+        "default": "One hand burns, the other freezes.\nNeither one says sorry.",
+        "fre": "Une main brûle, l'autre gèle.\nAucune ne demande pardon.",
+        "spa": "Una mano quema y la otra congela.\nNinguna de las dos pide perdón.",
+        "ger": "Eine Hand brennt, die andere friert.\nKeine von beiden entschuldigt sich.",
+        "ita": "Una mano brucia, l'altra gela.\nNessuna delle due chiede scusa.",
+        "chT": "一手燃燒，一手結冰。\n兩隻都不會道歉。",
+        "chS": "一手燃烧，一手结冰。\n两只都不会道歉。"
+      },
+      "price": 60000,
+      "element": 1,
+      "archive": "arc\\frontier\\disu_tonfa",
+      "model": "weapon\\disu\\wh673",
+      "offhand_model": "weapon\\disu\\wh673_off",
+      "forge_recipe": {
+        "materials": [
+          [26780, 4],
+          [26781, 3],
+          [26782, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 300,
+          "element_value": 15,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [26782, 3],
+              [26783, 3],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 320,
+          "element_value": 17,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [26784, 1],
+              [26781, 4],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 330,
+          "element_value": 18,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1
+        }
+      ]
+    }
+  ]
+}

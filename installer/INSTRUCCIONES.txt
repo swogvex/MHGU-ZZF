@@ -14,20 +14,19 @@ INSTALAR
 
 ACTUALIZAR
   Haz doble clic en UPDATE-ZZF.bat, que el instalador deja junto a mhgurecomp.exe. Nunca toca tu partida.
-  ¿Vienes de la 0.6.1 o anterior? Necesitas archivos del jugador NUEVOS: pon antes la carpeta "player-files"
+  ¿Vienes de la 0.7.0 o anterior? Necesitas archivos del jugador NUEVOS: pon antes la carpeta "player-files"
   nueva junto a mhgurecomp.exe.
   Desde la 0.6.0 o anterior, actualiza también MHGU Recomp con mhgurecomp-updater.exe: esta versión está
   probada en la 0.24.2.
   Si en mhgurecomp.ini pone "Updates = Off", cámbialo antes a "Ask".
 
 ANDROID
-  Los .bat no funcionan en un móvil. Instala ZZF en un PC y copia la carpeta ya terminada,
-  mods\MHGU-ZZF, en la carpeta "mods" de la aplicación. Para actualizar, cierra el juego,
-  borra la MHGU-ZZF antigua y copia la nueva.
-  Pasos y carpetas de ejemplo: https://github.com/swogvex/MHGU-ZZF/blob/main/INSTALL.es.md#android
+  No necesitas este zip ni un PC: instala ZZF.apk, de la misma página de la versión, y pulsa su botón dorado.
+  Pasos: https://github.com/swogvex/MHGU-ZZF/blob/main/INSTALL.es.md#android
 
 QUITARLO
-  No borres la carpeta del mod sin más: sigue https://github.com/swogvex/MHGU-ZZF/blob/main/UNINSTALL.es.md
+  Haz doble clic en UNINSTALL-ZZF.bat, junto a mhgurecomp.exe. Tu equipo de ZZF se queda en la partida.
+  No borres la carpeta del mod sin más: https://github.com/swogvex/MHGU-ZZF/blob/main/UNINSTALL.es.md
 
 QUÉ HAY EN ESTE ZIP
   INSTALL-ZZF.bat   instala ZZF

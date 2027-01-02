@@ -1,0 +1,139 @@
+{
+  "weapon": 18,
+  "archive": "arc\\frontier\\keo_accel",
+  "equipments": [
+    {
+      "id": 50409,
+      "rarity": 3,
+      "name": {
+        "default": "Waking Peak",
+        "fre": "Cime éveillée",
+        "spa": "Cumbre Despierta",
+        "ger": "Erwachter Gipfel",
+        "ita": "Vetta risvegliata",
+        "chT": "焰岳加速斧【山醒】",
+        "chS": "焰岳加速斧【山醒】"
+      },
+      "details": {
+        "default": "The hill opened its eyes and walked.\nThis fell off along the way.",
+        "fre": "La colline ouvrit les yeux et partit.\nVoici ce qu'elle a perdu en route.",
+        "spa": "La colina abrió los ojos y echó a\nandar. Esto se le cayó por el camino.",
+        "ger": "Der Hügel erwachte und lief los.\nDas hier fiel unterwegs ab.",
+        "ita": "Il colle aprì gli occhi e partì.\nQuesto è ciò che perse per strada.",
+        "chT": "山醒了，開始行走。\n這是它路上掉下的碎塊。",
+        "chS": "山醒了，开始行走。\n这是它路上掉下的碎块。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 1,
+      "model": "weapon\\keo\\accel",
+      "forge_recipe": {
+        "materials": [
+          [50014, 3],
+          [50013, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 0,
+          "element_value": 16,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50015, 4],
+              [50014, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 0,
+          "element_value": 19,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50019, 2],
+              [50015, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 0,
+          "element_value": 22,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [50018, 3],
+              [50020, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 0,
+          "element_value": 25,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29685, 3],
+              [50019, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 255,
+          "affinity": 0,
+          "element_value": 30,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29682, 4],
+              [29680, 3],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 285,
+          "affinity": 0,
+          "element_value": 33,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [29685, 4],
+              [29683, 3],
+              [338, 2]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 0,
+          "element_value": 35,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}

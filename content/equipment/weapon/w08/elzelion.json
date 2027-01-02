@@ -1,0 +1,84 @@
+{
+  "weapon": 8,
+  "equipments": [
+    {
+      "id": 25876,
+      "rarity": 10,
+      "name": {
+        "default": "Burning Zero Dragon Axe",
+        "fre": "Hache Dragon Zéro ardent",
+        "spa": "Hacha Dragón Cero Ígneo",
+        "ger": "Glutnulldrachen-Axt",
+        "ita": "Ascia Drago Zero ardente",
+        "chT": "灼零龍斧",
+        "chS": "灼零龙斧"
+      },
+      "details": {
+        "default": "An axe for the cold mornings, a sword\nfor the hot afternoons.",
+        "fre": "Hache pour les matins froids, épée\npour les après-midi chauds.",
+        "spa": "Hacha para las mañanas frías y espada\npara las tardes de calor.",
+        "ger": "Eine Axt für kalte Morgen, ein\nSchwert für heiße Nachmittage.",
+        "ita": "Ascia per le mattine fredde, spada\nper i pomeriggi caldi.",
+        "chT": "寒冷的早晨用斧，\n炎熱的下午用劍。",
+        "chS": "寒冷的早晨用斧，\n炎热的下午用剑。"
+      },
+      "price": 60000,
+      "element": 5,
+      "sound_request": 73,
+      "sound_material": 1,
+      "bin_type": 1,
+      "pwl": {
+        "gmk_mot_no": 20
+      },
+      "archive": "arc\\frontier\\elz_sa",
+      "model": "weapon\\elz\\wk160",
+      "forge_recipe": {
+        "materials": [
+          [34356, 4],
+          [34357, 3],
+          [34363, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 290,
+          "element_value": 31,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [34361, 3],
+              [34363, 3],
+              [34358, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "element_value": 34,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [34359, 1],
+              [34355, 1],
+              [34357, 4],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 320,
+          "element_value": 37,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1
+        }
+      ]
+    }
+  ]
+}

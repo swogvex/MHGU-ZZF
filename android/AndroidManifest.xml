@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="io.github.swogvex.zzf">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- the mods folder of either Recomp is in the phone's shared storage -->
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29" />
+    <queries>
+        <package android:name="com.mhgu.recomp" />
+        <package android:name="io.github.morerokk.mhgurecomp" />
+    </queries>
+    <application android:label="ZZF" android:icon="@drawable/icon" android:allowBackup="false"
+        android:requestLegacyExternalStorage="true" android:theme="@android:style/Theme.Material.NoActionBar">
+        <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|uiMode|density|fontScale">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="zzf" android:host="conectar" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

@@ -1,0 +1,208 @@
+{
+  "weapon": 4,
+  "equipments": [
+    {
+      "id": 10758,
+      "rarity": 3,
+      "name": {
+        "default": "Perlenkugel",
+        "fre": "Perlenkugel",
+        "spa": "Perlenkugel",
+        "ger": "Perlenkugel",
+        "ita": "Perlenkugel",
+        "chT": "珍珠重弩",
+        "chS": "珍珠重弩"
+      },
+      "details": {
+        "default": "It aims with great calm. After all,\nits first owner was never in a hurry.",
+        "fre": "Elle vise avec calme. Son premier\nmaître n'était jamais pressé.",
+        "spa": "Apunta con mucha calma. Su primer\ndueño nunca tenía prisa.",
+        "ger": "Sie zielt mit großer Ruhe. Ihr erster\nBesitzer hatte es nie eilig.",
+        "ita": "Mira con molta calma. Il suo primo\npadrone non aveva mai fretta.",
+        "chT": "瞄準時從容不迫。\n畢竟原主從不趕時間。",
+        "chS": "瞄准时从容不迫。\n毕竟原主从不赶时间。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 8,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\wei_hbg",
+      "model": "weapon\\espinas\\wf232",
+      "forge_recipe": {
+        "materials": [
+          [21868, 3],
+          [21869, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 140,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [16, 6, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [4, 4, 4, 3, 3, 3, 2, 0, 0, 1, 0, 0, 1, 0, 0, 4, 0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21870, 4],
+              [21871, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 160,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [16, 6, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [5, 5, 5, 4, 4, 4, 3, 0, 0, 1, 0, 0, 1, 0, 0, 4, 0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21872, 2],
+              [21871, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [16, 6, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [6, 6, 6, 4, 4, 4, 4, 0, 0, 1, 0, 0, 1, 0, 0, 5, 0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21875, 3],
+              [21873, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 225,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [16, 6, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [6, 7, 7, 5, 5, 5, 4, 0, 0, 2, 0, 0, 2, 0, 0, 6, 0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41538,
+      "rarity": 8,
+      "name": {
+        "default": "Perle Prima",
+        "fre": "Perle Prima",
+        "spa": "Perle Prima",
+        "ger": "Perle Prima",
+        "ita": "Perle Prima",
+        "chT": "珍珠重弩【至上】",
+        "chS": "珍珠重弩【至上】"
+      },
+      "details": {
+        "default": "It aims with great calm. After all,\nits first owner was never in a hurry.",
+        "fre": "Elle vise avec calme. Son premier\nmaître n'était jamais pressé.",
+        "spa": "Apunta con mucha calma. Su primer\ndueño nunca tenía prisa.",
+        "ger": "Sie zielt mit großer Ruhe. Ihr erster\nBesitzer hatte es nie eilig.",
+        "ita": "Mira con molta calma. Il suo primo\npadrone non aveva mai fretta.",
+        "chT": "瞄準時從容不迫。\n畢竟原主從不趕時間。",
+        "chS": "瞄准时从容不迫。\n毕竟原主从不赶时间。"
+      },
+      "price": 20000,
+      "sound_request": 8,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\wei_hbg",
+      "model": "weapon\\espinas\\wf277",
+      "forge_recipe": {
+        "materials": [
+          [43540, 3],
+          [43541, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 280,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [16, 6, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [7, 8, 8, 5, 5, 5, 4, 0, 0, 2, 0, 0, 2, 0, 0, 6, 0, 0, 0, 0, 3, 1, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43543, 4],
+              [43544, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 325,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [16, 6, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [8, 9, 9, 6, 6, 6, 5, 0, 0, 2, 0, 0, 2, 0, 0, 7, 0, 0, 0, 0, 3, 1, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43532, 2],
+              [43536, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 350,
+          "affinity": 0,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [16, 6, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [8, 9, 9, 6, 6, 6, 5, 0, 0, 2, 0, 0, 2, 0, 0, 7, 0, 0, 0, 0, 3, 1, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 10758,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43540, 3],
+            [21874, 3],
+            [330, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

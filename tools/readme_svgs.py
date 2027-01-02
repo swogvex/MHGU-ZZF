@@ -44,43 +44,51 @@ ROADMAP = [
     (
         "0.1 - 0.4",
         DONE,
-        ("Foundations", "own base, languages"),
-        ("Cimientos", "base propia, idiomas"),
+        ("Foundations", "base, languages"),
+        ("Cimientos", "base, idiomas"),
     ),
     (
         "0.5.0",
         DONE,
-        ("Voljang", "3 weapon types, 6 styles"),
-        ("Voljang", "3 tipos de arma, 6 estilos"),
+        ("Voljang", "weapons, styles"),
+        ("Voljang", "armas, estilos"),
     ),
     (
         "0.6.0",
         DONE,
-        ("First maps", "new quests, weapons"),
-        ("Primeros mapas", "misiones y armas"),
+        ("First maps", "quests, weapons"),
+        ("Mapas", "misiones, armas"),
     ),
     (
         "0.7.0",
         DONE,
-        ("Two new monsters", "Low Rank, two maps"),
-        ("Dos monstruos más", "rango bajo, dos mapas"),
+        ("2 monsters", "Low Rank, maps"),
+        ("2 monstruos", "rango bajo, mapas"),
+    ),
+    (
+        "0.7.29",
+        DONE,
+        ("12 monsters", "maps, Android app"),
+        ("12 monstruos", "mapas, app Android"),
     ),
     ("0.8.0 +", NOW, ("Mezeporta", "and more monsters"), ("Mezeporta", "y más monstruos")),
-    ("1.0.0", NEXT, ("Full journey", "from Low to Zenith"), ("Viaje completo", "de Bajo a Zenith")),
+    ("1.0.0", NEXT, ("Full journey", "Low to Zenith"), ("Viaje completo", "de Bajo a Zenith")),
 ]
 
 TEXT: dict[str, dict[str, Any]] = {
     "en": {
         "roadmap_alt": "Roadmap. Done: 0.1 to 0.4 foundations, 0.5.0 Voljang with three weapon "
         "types and six styles, 0.6.0 first maps, new quests and weapons, 0.7.0 two new monsters, "
-        "two maps and Low Rank hunts. Next: 0.8.0 and later Mezeporta and more monsters. Planned:"
+        "two maps and Low Rank hunts, 0.7.29 twelve more monsters, ten maps and "
+        "the Android app. Next: 0.8.0 and later Mezeporta and more monsters. Planned:"
         " 1.0.0 the full journey",
         "how_alt": "How it works. 1, your files: MHGU 1.4.0, MHGU Recomp and the player files. 2, "
         "INSTALL-ZZF.bat checks them and builds one mod. 3, play. UPDATE-ZZF.bat brings each new "
         "version and never touches your save",
         "way_alt": "The way up. Frontier opens beside the base game: Frontier Low from Hub 3-star,"
-        " three monsters; Frontier High with High Rank, four monsters at Hub 7-star; Frontier G "
-        "with G Rank, four monsters at G4; Supremacy and Zenith after G4, planned",
+        " thirteen monsters; Frontier High with High Rank, fourteen monsters at Hub 7-star; "
+        "Frontier G with G Rank, fourteen monsters from G1 to G4; Supremacy "
+        "and Zenith after G4, planned",
         "steps": [
             ("Your files", "MHGU 1.4.0 and MHGU Recomp", "+ the player files"),
             ("INSTALL-ZZF.bat", "checks every file, keeps a backup", "and builds one mod"),
@@ -91,23 +99,24 @@ TEXT: dict[str, dict[str, Any]] = {
         "frontier": "Frontier",
         "gates": ("Low Rank", "High Rank", "G Rank", "After G★4"),
         "tiers": (
-            ("Frontier Low", "3 monsters · Hub 3★", True),
-            ("Frontier High", "4 monsters · Hub 7★", True),
-            ("Frontier G", "4 monsters · G★4", True),
+            ("Frontier Low", "13 monsters · Hub 3★", True),
+            ("Frontier High", "14 monsters · Hub 7★", True),
+            ("Frontier G", "14 monsters · G★1-4", True),
             ("Supremacy · Zenith", "planned", False),
         ),
     },
     "es": {
         "roadmap_alt": "Hoja de ruta. Hecho: de la 0.1 a la 0.4 los cimientos, 0.5.0 Voljang con "
         "tres tipos de arma y seis estilos, 0.6.0 primeros mapas, misiones y armas nuevas, 0.7.0 "
-        "dos monstruos más, dos mapas y cazas de rango bajo. Siguiente: 0.8.0 y siguientes "
+        "dos monstruos más, dos mapas y cazas de rango bajo, 0.7.29 doce monstruos más, diez "
+        "mapas y la app de Android. Siguiente: 0.8.0 y siguientes "
         "Mezeporta y más monstruos. Previsto: 1.0.0 el viaje completo",
         "how_alt": "Cómo funciona. 1, tus archivos: MHGU 1.4.0, MHGU Recomp y los archivos del "
         "jugador. 2, INSTALL-ZZF.bat los comprueba y crea un solo mod. 3, a jugar. UPDATE-ZZF.bat "
         "trae cada versión nueva y nunca toca la partida",
         "way_alt": "El camino. Frontier se abre junto al juego base: Frontier Bajo desde "
-        "Campamento 3 estrellas, tres monstruos; Frontier Alto con el rango alto, cuatro "
-        "monstruos en Campamento 7 estrellas; Frontier G con el rango G, cuatro monstruos en G4; "
+        "Campamento 3 estrellas, trece monstruos; Frontier Alto con el rango alto, catorce "
+        "monstruos en Campamento 7 estrellas; Frontier G con el rango G, catorce de G1 a G4; "
         "Supremacía y Zenith tras G4, previsto",
         "steps": [
             ("Tus archivos", "MHGU 1.4.0 y MHGU Recomp", "+ los archivos del jugador"),
@@ -119,9 +128,9 @@ TEXT: dict[str, dict[str, Any]] = {
         "frontier": "Frontier",
         "gates": ("Rango bajo", "Rango alto", "Rango G", "Tras G★4"),
         "tiers": (
-            ("Frontier Bajo", "3 monstruos · Camp. 3★", True),
-            ("Frontier Alto", "4 monstruos · Camp. 7★", True),
-            ("Frontier G", "4 monstruos · Taberna G★4", True),
+            ("Frontier Bajo", "13 monstruos · Camp. 3★", True),
+            ("Frontier Alto", "14 monstruos · Camp. 7★", True),
+            ("Frontier G", "14 monstruos · G★1-4", True),
             ("Supremacía · Zenith", "previsto", False),
         ),
     },

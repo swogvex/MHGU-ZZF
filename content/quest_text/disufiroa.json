@@ -1,0 +1,90 @@
+{
+  "11020040": {
+    "eng": {
+      "title": "Embers of the Crimson Moon",
+      "client": "Keeper of Legends",
+      "objective": "Slay a Disufiroa",
+      "description": "When the moon turns red over World's\nEnd, an old fire wakes in the ice. The\nsongs call it Disufiroa. I always\nthought they were only songs, but last\nnight the moon began to redden. Go, and\ndo not look away from the sky."
+    },
+    "fre": {
+      "title": "Braises de la lune rouge",
+      "client": "Gardien des légendes",
+      "objective": "Tuer 1 Disufiroa",
+      "description": "Quand la lune rougit sur le Bout du\nmonde, un feu ancien s'éveille dans la\nglace. Les chants le nomment Disufiroa.\nJe n'y croyais pas, mais la nuit\ndernière, la lune a commencé à rougir.\nAllez, et veillez le ciel."
+    },
+    "spa": {
+      "title": "Brasas de la luna carmesí",
+      "client": "Guardián de leyendas",
+      "objective": "Abate un Disufiroa",
+      "description": "Cuando la luna se tiñe de rojo sobre el\nFin del mundo, un fuego antiguo\ndespierta en el hielo. Los cantos lo\nllaman Disufiroa. Creí que eran solo\ncantos, pero anoche la luna empezó a\nenrojecer. Ve y vigila el cielo."
+    },
+    "ger": {
+      "title": "Glut des roten Mondes",
+      "client": "Hüter der Legenden",
+      "objective": "Erlege einen Disufiroa.",
+      "description": "Rötet sich der Mond über dem Ende der\nWelt, erwacht im Eis ein altes Feuer.\nDie Lieder nennen es Disufiroa. Ich\nhielt es für ein Märchen, doch gestern\nbegann der Mond, rot zu werden. Geh!"
+    },
+    "ita": {
+      "title": "Braci della luna rossa",
+      "client": "Custode di leggende",
+      "objective": "Uccidi un Disufiroa",
+      "description": "Quando la luna si tinge di rosso sui\nConfini del mondo, un antico fuoco si\ndesta nel ghiaccio. I canti lo chiamano\nDisufiroa. Credevo fossero solo canti,\nma ieri notte la luna ha iniziato ad\narrossire. Va'!"
+    },
+    "chT": {
+      "title": "紅月與甦醒的熾火",
+      "client": "傳說的守護者",
+      "objective": "討伐1頭熾凍龍",
+      "description": "當世界盡頭的月亮染紅，\n冰中的古老火焰就會甦醒。\n歌謠稱牠為熾凍龍。\n我一直以為只是傳說，\n但前晚月亮開始變紅了。\n請你前往討伐，\n並時刻留意天空。"
+    },
+    "chS": {
+      "title": "红月与苏醒的炽火",
+      "client": "传说的守护者",
+      "objective": "讨伐1头炽冻龙",
+      "description": "当世界尽头的月亮染红，\n冰中的古老火焰就会苏醒。\n歌谣称它为炽冻龙。\n我一直以为只是传说，\n但前晚月亮开始变红了。\n请你前往讨伐，\n并时刻留意天空。"
+    }
+  },
+  "11020041": {
+    "eng": {
+      "title": "End of the Crimson Moon",
+      "client": "Hunter's Guild",
+      "objective": "Slay a Disufiroa",
+      "description": "The crimson moon will not set. The\nDisufiroa of World's End grows stronger\nevery night, and its fire and ice can\nalready be seen from the sea. If it is\nnot stopped, there will be no dawn.\nHunters, end this moon."
+    },
+    "fre": {
+      "title": "Fin de la lune rouge",
+      "client": "Guilde des chasseurs",
+      "objective": "Tuer 1 Disufiroa",
+      "description": "La lune rouge ne se couche plus. Le\nDisufiroa du Bout du monde se renforce\nchaque nuit, et l'on voit déjà son feu\net sa glace depuis la mer. Sans vous,\nil n'y aura plus d'aube. Mettez fin à\ncette lune."
+    },
+    "spa": {
+      "title": "El fin de la luna carmesí",
+      "client": "Gremio de cazadores",
+      "objective": "Abate un Disufiroa",
+      "description": "La luna carmesí ya no se pone. El\nDisufiroa del Fin del mundo es más\nfuerte cada noche, y su fuego y su\nhielo se ven ya desde el mar. Si nadie\nlo detiene, no habrá amanecer. Poned\nfin a esta luna."
+    },
+    "ger": {
+      "title": "Ende des roten Mondes",
+      "client": "Jägergilde",
+      "objective": "Erlege einen Disufiroa.",
+      "description": "Der rote Mond geht nicht mehr unter.\nDer Disufiroa am Ende der Welt wird\njede Nacht stärker; sein Feuer und Eis\nsieht man schon vom Meer aus. Hält ihn\nniemand auf, wird es nie mehr Tag."
+    },
+    "ita": {
+      "title": "Fine della luna rossa",
+      "client": "Gilda dei cacciatori",
+      "objective": "Uccidi un Disufiroa",
+      "description": "La luna rossa non tramonta più. Il\nDisufiroa dei Confini del mondo è più\nforte ogni notte, e il suo fuoco e il\nsuo ghiaccio si vedono già dal mare. Se\nnessuno lo ferma, non ci sarà alba."
+    },
+    "chT": {
+      "title": "紅月的盡頭",
+      "client": "獵人公會",
+      "objective": "討伐1頭熾凍龍",
+      "description": "紅月不再落下。\n世界盡頭的熾凍龍\n每晚都變得更強，\n從海上也看得見\n牠的火焰與寒冰。\n若無人阻止就不會有黎明。\n獵人啊，終結這輪紅月！"
+    },
+    "chS": {
+      "title": "红月的尽头",
+      "client": "猎人公会",
+      "objective": "讨伐1头炽冻龙",
+      "description": "红月不再落下。\n世界尽头的炽冻龙\n每晚都变得更强，\n从海上也看得见\n它的火焰与寒冰。\n若无人阻止就不会有黎明。\n猎人啊，终结这轮红月！"
+    }
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "11020019": {
+    "eng": {
+      "title": "Needles in the Wool",
+      "client": "Highland Shepherd",
+      "objective": "Hunt a Hyujikiki",
+      "description": "Someone keeps leaving needles in my\nwool! I followed them across the\nHighlands and found no tailor, but a\nHyujikiki with its coat standing on\nend. My sheep have gone bald with\nfright. Hunt it, and mind where you\nsit."
+    },
+    "fre": {
+      "title": "Aiguilles dans la laine",
+      "client": "Berger des hauteurs",
+      "objective": "Chasser 1 Hyujikiki",
+      "description": "Quelqu'un laisse des aiguilles dans ma\nlaine ! J'ai suivi leur trace dans les\nHautes terres : pas de tailleur, mais\nun Hyujikiki tout hérissé. De peur, mes\nmoutons sont chauves. Chassez-le, et\ngare où vous vous asseyez."
+    },
+    "spa": {
+      "title": "Agujas en la lana",
+      "client": "Pastor de las alturas",
+      "objective": "Caza un Hyujikiki",
+      "description": "¡Alguien me deja agujas en la lana! Las\nseguí por las Tierras altas y no\nencontré a un sastre, sino a un\nHyujikiki con el pelo de punta. Mis\novejas se han quedado calvas del susto.\nCázalo, y mira dónde te sientas."
+    },
+    "ger": {
+      "title": "Nadeln in der Wolle",
+      "client": "Schäfer im Hochland",
+      "objective": "Jage einen Hyujikiki.",
+      "description": "Jemand lässt Nadeln in meiner Wolle!\nIch folgte ihnen durchs Hochland und\nfand keinen Schneider, sondern einen\nHyujikiki mit gesträubtem Fell. Meine\nSchafe sind kahl vor Schreck. Jage ihn\nund pass auf, wo du sitzt."
+    },
+    "ita": {
+      "title": "Aghi nella lana",
+      "client": "Pastore di montagna",
+      "objective": "Caccia un Hyujikiki",
+      "description": "Qualcuno lascia aghi nella mia lana! Li\nho seguiti sull'Altopiano e non c'era\nun sarto, ma un Hyujikiki con il pelo\nritto. Dallo spavento le mie pecore\nsono calve. Caccialo, e bada a dove ti\nsiedi."
+    },
+    "chT": {
+      "title": "羊毛裡的針",
+      "client": "高地的牧羊人",
+      "objective": "狩獵1頭針纏龍",
+      "description": "一直有人在我的羊毛裡留下針！\n我沿著針一路走到高地，\n那裡沒有裁縫，\n只有一頭豎起針毛的針纏龍。\n我的羊都嚇到掉毛了。\n請去狩獵牠，坐下前記得看清楚！"
+    },
+    "chS": {
+      "title": "羊毛里的针",
+      "client": "高地的牧羊人",
+      "objective": "狩猎1头针缠龙",
+      "description": "一直有人在我的羊毛里留下针！\n我沿着针一路走到高地，\n那里没有裁缝，\n只有一头竖起针毛的针缠龙。\n我的羊都吓到掉毛了。\n请去狩猎它，坐下前记得看清楚！"
+    }
+  },
+  "11020020": {
+    "eng": {
+      "title": "The Bush That Jumps",
+      "client": "Bandaged Botanist",
+      "objective": "Hunt a Hyujikiki",
+      "description": "I saw a lovely thorn bush in the\nHighlands and knelt down to draw it. It\njumped on me! It was a Hyujikiki. Some\nof its needles poison you, some numb\nyou and some put you to sleep. I know\nit well: I tried all three."
+    },
+    "fre": {
+      "title": "Le buisson sauteur",
+      "client": "Botaniste bandée",
+      "objective": "Chasser 1 Hyujikiki",
+      "description": "Dans les Hautes terres, j'ai vu un joli\nbuisson d'épines et je voulais le\ndessiner. Il m'a sauté dessus ! Un\nHyujikiki. Ses aiguilles empoisonnent,\nparalysent ou endorment. Je le sais :\nj'ai testé les trois."
+    },
+    "spa": {
+      "title": "El arbusto que salta",
+      "client": "Botánica con vendas",
+      "objective": "Caza un Hyujikiki",
+      "description": "Vi un arbusto de espinas precioso en\nlas Tierras altas y me agaché a\ndibujarlo. ¡Me saltó encima! Era un\nHyujikiki. Unas agujas envenenan, otras\nparalizan y otras te duermen. Lo sé\nbien: probé las tres."
+    },
+    "ger": {
+      "title": "Der springende Busch",
+      "client": "Verbundene Botanikerin",
+      "objective": "Jage einen Hyujikiki.",
+      "description": "Im Hochland sah ich einen hübschen\nDornbusch und wollte ihn zeichnen. Er\nsprang mich an! Ein Hyujikiki. Manche\nNadeln vergiften, manche lähmen, manche\nschläfern ein. Ich weiß es: Ich hatte\nalle drei."
+    },
+    "ita": {
+      "title": "Il cespuglio che salta",
+      "client": "Botanica bendata",
+      "objective": "Caccia un Hyujikiki",
+      "description": "Sull'Altopiano ho visto un bel\ncespuglio di spine e volevo disegnarlo.\nMi è saltato addosso! Era un Hyujikiki.\nAlcuni aghi avvelenano, altri\nparalizzano, altri addormentano. Lo so:\nli ho provati tutti."
+    },
+    "chT": {
+      "title": "會跳的荊棘叢",
+      "client": "纏著繃帶的植物學者",
+      "objective": "狩獵1頭針纏龍",
+      "description": "我在高地看到一叢漂亮的荊棘，\n正想蹲下來畫，它就撲了過來！\n原來是針纏龍。\n牠的針有的有毒，有的會麻痺，\n還有的會讓人睡著。\n我很清楚，因為三種我都試過了。"
+    },
+    "chS": {
+      "title": "会跳的荆棘丛",
+      "client": "缠着绷带的植物学者",
+      "objective": "狩猎1头针缠龙",
+      "description": "我在高地看到一丛漂亮的荆棘，\n正想蹲下来画，它就扑了过来！\n原来是针缠龙。\n它的针有的有毒，有的会麻痹，\n还有的会让人睡着。\n我很清楚，因为三种我都试过了。"
+    }
+  },
+  "11021101": {
+    "eng": {
+      "title": "The Wyvern Clad in Needles",
+      "client": "Hunter's Guild",
+      "objective": "Hunt a Hyujikiki",
+      "description": "Hyujikiki is quick and fierce, and it\nattacks all that comes near. The\nHighlands have suffered greatly because\nof it. To find a way to deal with it,\nwe must first learn how it lives.\nPlease help us with our survey."
+    },
+    "fre": {
+      "title": "La wyverne aux aiguilles",
+      "client": "Guilde des chasseurs",
+      "objective": "Chasser 1 Hyujikiki",
+      "description": "Vif et féroce, l'Hyujikiki attaque tout\nce qui l'approche. Les Hautes terres en\nont beaucoup souffert. Pour savoir\ncomment y faire face, il faut d'abord\nétudier son mode de vie. Aidez-nous\ndans cette enquête."
+    },
+    "spa": {
+      "title": "El wyvern de agujas",
+      "client": "Gremio de cazadores",
+      "objective": "Caza un Hyujikiki",
+      "description": "Hyujikiki es rápido y feroz, y ataca a\ntodo lo que se le acerca. Las Tierras\naltas han sufrido mucho por su culpa.\nPara saber cómo hacerle frente, antes\nhay que saber cómo vive. Ayúdanos con\nel estudio."
+    },
+    "ger": {
+      "title": "Der Wyvern im Nadelkleid",
+      "client": "Jägergilde",
+      "objective": "Jage einen Hyujikiki.",
+      "description": "Hyujikiki ist flink und wild und greift\nalles an, was ihm nahe kommt. Das\nHochland hat schwer gelitten. Um ihm zu\nbegegnen, müssen wir erst wissen, wie\ner lebt. Bitte hilf uns bei der\nUntersuchung."
+    },
+    "ita": {
+      "title": "Il wyvern degli aghi",
+      "client": "Gilda dei cacciatori",
+      "objective": "Caccia un Hyujikiki",
+      "description": "L'Hyujikiki è agile e feroce e attacca\ntutto ciò che si avvicina. L'Altopiano\nne ha sofferto molto. Per sapere come\naffrontarlo, dobbiamo prima capire come\nvive. Aiutaci con questo studio."
+    },
+    "chT": {
+      "title": "身披針刺的龍",
+      "client": "獵人公會",
+      "objective": "狩獵1頭針纏龍",
+      "description": "針纏龍動作敏捷，生性好鬥，\n會襲擊所有靠近牠的東西。\n高地已經損失慘重。\n想找出對付牠的方法，\n就得先了解牠的習性。\n請協助我們進行調查。"
+    },
+    "chS": {
+      "title": "身披针刺的龙",
+      "client": "猎人公会",
+      "objective": "狩猎1头针缠龙",
+      "description": "针缠龙动作敏捷，生性好斗，\n会袭击所有靠近它的东西。\n高地已经损失惨重。\n想找出对付它的方法，\n就得先了解它的习性。\n请协助我们进行调查。"
+    }
+  },
+  "11021102": {
+    "eng": {
+      "title": "Needles Honed by the Storm",
+      "client": "Explorer",
+      "objective": "Hunt a Hyujikiki",
+      "description": "While I was exploring the Highlands, I\nfound a sharp needle on the ground. I\nhad never seen one like it... What if\nit comes from a dangerous monster? Once\nsomething happens, it will be too late.\nCould you go at once?"
+    },
+    "fre": {
+      "title": "Aiguilles de tempête",
+      "client": "Explorateur",
+      "objective": "Chasser 1 Hyujikiki",
+      "description": "En explorant les Hautes terres, j'ai\ntrouvé au sol une aiguille acérée. Je\nn'en avais jamais vu de telle... Et si\nelle venait d'un monstre dangereux ?\nAprès un malheur, il sera trop tard.\nPouvez-vous y aller vite ?"
+    },
+    "spa": {
+      "title": "Agujas de tormenta",
+      "client": "Explorador",
+      "objective": "Caza un Hyujikiki",
+      "description": "Explorando las Tierras altas encontré\nen el suelo una aguja muy afilada.\nNunca había visto una así... ¿Y si es\nde un monstruo peligroso? Cuando pase\nalgo ya será tarde. ¿Podrías ir ahora\nmismo?"
+    },
+    "ger": {
+      "title": "Vom Sturm geschärft",
+      "client": "Entdecker",
+      "objective": "Jage einen Hyujikiki.",
+      "description": "Im Hochland fand ich eine spitze Nadel\nam Boden. So eine habe ich noch nie\ngesehen... Und wenn sie von einem\ngefährlichen Monster stammt? Wenn erst\netwas passiert, ist es zu spät. Kannst\ndu sofort hingehen?"
+    },
+    "ita": {
+      "title": "Aghi temprati in tempesta",
+      "client": "Esploratore",
+      "objective": "Caccia un Hyujikiki",
+      "description": "Esplorando l'Altopiano ho trovato a\nterra un ago affilato. Non ne avevo mai\nvisto uno simile... E se fosse di un\nmostro pericoloso? Quando accadrà\nqualcosa, sarà tardi. Puoi andarci\nsubito?"
+    },
+    "chT": {
+      "title": "暴雨磨利的針毛",
+      "client": "探險家",
+      "objective": "狩獵1頭針纏龍",
+      "description": "我在高地探險時，\n在地上發現了一根尖銳的針。\n我從來沒見過這樣的針……\n會不會是危險的怪物留下的？\n等出事就太遲了。\n能請你馬上去調查嗎？"
+    },
+    "chS": {
+      "title": "暴雨磨利的针毛",
+      "client": "探险家",
+      "objective": "狩猎1头针缠龙",
+      "description": "我在高地探险时，\n在地上发现了一根尖锐的针。\n我从来没见过这样的针……\n会不会是危险的怪物留下的？\n等出事就太迟了。\n能请你马上去调查吗？"
+    }
+  }
+}

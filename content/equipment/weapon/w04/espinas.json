@@ -1,0 +1,208 @@
+{
+  "weapon": 4,
+  "equipments": [
+    {
+      "id": 10188,
+      "rarity": 3,
+      "name": {
+        "default": "Rosen Kugel",
+        "fre": "Rosen Kugel",
+        "spa": "Rosen Kugel",
+        "ger": "Rosen Kugel",
+        "ita": "Rosen Kugel",
+        "chT": "薔薇重弩",
+        "chS": "蔷薇重弩"
+      },
+      "details": {
+        "default": "A whole bush with a trigger. It\nsows thorns from far away.",
+        "fre": "Un buisson entier avec une détente.\nIl sème des épines de loin.",
+        "spa": "Un arbusto entero con gatillo.\nSiembra espinas desde muy lejos.",
+        "ger": "Ein ganzer Busch mit Abzug. Er sät\nDornen aus weiter Ferne.",
+        "ita": "Un cespuglio intero col grilletto.\nSemina spine da lontano.",
+        "chT": "裝上扳機的整叢灌木。\n從遠方播下尖刺。",
+        "chS": "装上扳机的整丛灌木。\n从远方播下尖刺。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "sound_request": 8,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\esp_hbg",
+      "model": "weapon\\espinas\\we555",
+      "forge_recipe": {
+        "materials": [
+          [21046, 3],
+          [21047, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 135,
+          "affinity": 5,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [16, 3, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [4, 4, 4, 3, 3, 3, 2, 0, 0, 1, 0, 0, 1, 0, 0, 2, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21048, 4],
+              [21049, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 150,
+          "affinity": 5,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [16, 3, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [5, 5, 5, 4, 4, 4, 3, 0, 0, 1, 0, 0, 1, 0, 0, 3, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21050, 2],
+              [21049, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 5,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [16, 3, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [6, 6, 6, 4, 4, 4, 4, 0, 0, 1, 0, 0, 1, 0, 0, 4, 0, 0, 0, 0, 3, 2, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [23720, 3],
+              [21051, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 210,
+          "affinity": 5,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [16, 3, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [6, 7, 7, 5, 5, 5, 4, 0, 0, 2, 0, 0, 2, 0, 0, 4, 0, 0, 0, 0, 3, 2, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 2],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41509,
+      "rarity": 8,
+      "name": {
+        "default": "Rosen Prima",
+        "fre": "Rosen Prima",
+        "spa": "Rosen Prima",
+        "ger": "Rosen Prima",
+        "ita": "Rosen Prima",
+        "chT": "薔薇重弩【至上】",
+        "chS": "蔷薇重弩【至上】"
+      },
+      "details": {
+        "default": "A whole bush with a trigger. It\nsows thorns from far away.",
+        "fre": "Un buisson entier avec une détente.\nIl sème des épines de loin.",
+        "spa": "Un arbusto entero con gatillo.\nSiembra espinas desde muy lejos.",
+        "ger": "Ein ganzer Busch mit Abzug. Er sät\nDornen aus weiter Ferne.",
+        "ita": "Un cespuglio intero col grilletto.\nSemina spine da lontano.",
+        "chT": "裝上扳機的整叢灌木。\n從遠方播下尖刺。",
+        "chS": "装上扳机的整丛灌木。\n从远方播下尖刺。"
+      },
+      "price": 20000,
+      "sound_request": 8,
+      "sound_material": 1,
+      "archive": "arc\\frontier\\esp_hbg",
+      "model": "weapon\\espinas\\we556",
+      "forge_recipe": {
+        "materials": [
+          [43510, 3],
+          [43511, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 275,
+          "affinity": 10,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [16, 3, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [7, 8, 8, 5, 5, 5, 4, 0, 0, 2, 0, 0, 2, 0, 0, 4, 0, 0, 0, 0, 4, 3, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43513, 4],
+              [43514, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 305,
+          "affinity": 10,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [16, 3, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [8, 9, 9, 6, 6, 6, 5, 0, 0, 2, 0, 0, 2, 0, 0, 5, 0, 0, 0, 0, 4, 3, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43503, 2],
+              [43506, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 330,
+          "affinity": 10,
+          "deviation": 0,
+          "reload_speed": 4,
+          "recoil": 6,
+          "special_shots": [16, 3, 0, 0, 0],
+          "unique_shell": [74, 74, 74, 74, 74],
+          "load_shell_count": [8, 9, 9, 6, 6, 6, 5, 0, 0, 2, 0, 0, 2, 0, 0, 5, 0, 0, 0, 0, 4, 3, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 3],
+          "load_enable_shell": [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1],
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 10188,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43510, 3],
+            [21052, 3],
+            [330, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

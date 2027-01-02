@@ -1,0 +1,122 @@
+{
+  "weapon": 10,
+  "equipments": [
+    {
+      "id": 10088,
+      "rarity": 3,
+      "name": {
+        "default": "Dragon Bow \"Eclipse\"",
+        "fre": "Arc du dragon \"Éclipse\"",
+        "spa": "Arco Dragón \"Eclipse\"",
+        "ger": "Drachenbogen „Finsternis“",
+        "ita": "Arco del drago \"Eclissi\"",
+        "chT": "龍弓【日輪】",
+        "chS": "龙弓【日轮】"
+      },
+      "details": {
+        "default": "Strung with a storm from above the\ntower. It hums before the shot.",
+        "fre": "Sa corde vient d'un orage au-dessus\nde la tour. Il vibre avant le tir.",
+        "spa": "Su cuerda es una tormenta de encima\nde la torre. Zumba antes de tirar.",
+        "ger": "Bespannt mit einem Sturm vom Turm.\nVor dem Schuss summt er leise.",
+        "ita": "La corda è una tempesta raccolta\nsulla torre. Ronza prima del tiro.",
+        "chT": "弓弦來自高塔上的雷雲。\n放箭前會嗡嗡作響。",
+        "chS": "弓弦来自高塔上的雷云。\n放箭前会嗡嗡作响。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 3,
+      "sound_request": 14,
+      "sound_material": 0,
+      "archive": "arc\\frontier\\yam_bow",
+      "model": "weapon\\yama\\we313",
+      "offhand_model": "weapon\\yama\\we313_off",
+      "forge_recipe": {
+        "materials": [
+          [50024, 3],
+          [50025, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 115,
+          "affinity": 5,
+          "element_value": 10,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [7, 8, 13, 14],
+          "coatings": [1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [50026, 4],
+              [50024, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 130,
+          "affinity": 5,
+          "element_value": 11,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [7, 8, 13, 14],
+          "coatings": [1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20984, 2],
+              [50026, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 160,
+          "affinity": 10,
+          "element_value": 12,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [7, 8, 13, 14],
+          "coatings": [1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20590, 3],
+              [20983, 2],
+              [334, 3]
+            ]
+          }
+        },
+        {
+          "attack": 175,
+          "affinity": 10,
+          "element_value": 14,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [7, 8, 13, 14],
+          "coatings": [1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1],
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [20588, 4],
+              [22207, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 190,
+          "affinity": 10,
+          "element_value": 15,
+          "arc_shot": 0,
+          "charge_levels": 3,
+          "charge_shots": [7, 8, 13, 14],
+          "coatings": [1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1],
+          "slots": 1
+        }
+      ]
+    }
+  ]
+}

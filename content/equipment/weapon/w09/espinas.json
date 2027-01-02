@@ -1,0 +1,193 @@
+{
+  "weapon": 9,
+  "equipments": [
+    {
+      "id": 10873,
+      "rarity": 3,
+      "name": {
+        "default": "Rosenkanone",
+        "fre": "Rosenkanone",
+        "spa": "Rosenkanone",
+        "ger": "Rosenkanone",
+        "ita": "Rosenkanone",
+        "chT": "薔薇銃槍",
+        "chS": "蔷薇铳枪"
+      },
+      "details": {
+        "default": "A rose with gunpowder at its root.\nIt blooms with a loud bang.",
+        "fre": "Une rose à la racine de poudre.\nElle fleurit à grand fracas.",
+        "spa": "Una rosa con pólvora en la raíz.\nFlorece con un buen estruendo.",
+        "ger": "Eine Rose mit Pulver an der Wurzel.\nSie blüht mit lautem Knall.",
+        "ita": "Una rosa con la polvere nella radice.\nFiorisce con un gran botto.",
+        "chT": "根部藏著火藥的薔薇。\n綻放時總是震耳欲聾。",
+        "chS": "根部藏着火药的蔷薇。\n绽放时总是震耳欲聋。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 6,
+      "sound_request": 2,
+      "sound_material": 0,
+      "shoot_type": 1,
+      "archive": "arc\\frontier\\esp_gl",
+      "model": "weapon\\espinas\\we549",
+      "offhand_model": "weapon\\espinas\\we549_off",
+      "forge_recipe": {
+        "materials": [
+          [21049, 3],
+          [21046, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 125,
+          "affinity": 10,
+          "element_value": 15,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "shoot_level": 1,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21047, 4],
+              [21048, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 140,
+          "affinity": 10,
+          "element_value": 18,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "shoot_level": 1,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21052, 2],
+              [21048, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 180,
+          "affinity": 15,
+          "element_value": 21,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "shoot_level": 2,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21050, 3],
+              [21051, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 200,
+          "affinity": 20,
+          "element_value": 24,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "shoot_level": 2,
+          "slots": 1
+        }
+      ]
+    },
+    {
+      "id": 41508,
+      "rarity": 8,
+      "name": {
+        "default": "Rosenherrlich",
+        "fre": "Rosenherrlich",
+        "spa": "Rosenherrlich",
+        "ger": "Rosenherrlich",
+        "ita": "Rosenherrlich",
+        "chT": "薔薇銃槍【壯麗】",
+        "chS": "蔷薇铳枪【壮丽】"
+      },
+      "details": {
+        "default": "A rose with gunpowder at its root.\nIt blooms with a loud bang.",
+        "fre": "Une rose à la racine de poudre.\nElle fleurit à grand fracas.",
+        "spa": "Una rosa con pólvora en la raíz.\nFlorece con un buen estruendo.",
+        "ger": "Eine Rose mit Pulver an der Wurzel.\nSie blüht mit lautem Knall.",
+        "ita": "Una rosa con la polvere nella radice.\nFiorisce con un gran botto.",
+        "chT": "根部藏著火藥的薔薇。\n綻放時總是震耳欲聾。",
+        "chS": "根部藏着火药的蔷薇。\n绽放时总是震耳欲聋。"
+      },
+      "price": 20000,
+      "element": 6,
+      "sound_request": 2,
+      "sound_material": 0,
+      "shoot_type": 1,
+      "archive": "arc\\frontier\\esp_gl",
+      "model": "weapon\\espinas\\we550",
+      "offhand_model": "weapon\\espinas\\we550_off",
+      "forge_recipe": {
+        "materials": [
+          [43509, 3],
+          [43510, 2],
+          [330, 4]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 255,
+          "affinity": 25,
+          "element_value": 29,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "shoot_level": 3,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43512, 4],
+              [43513, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 285,
+          "affinity": 25,
+          "element_value": 31,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "shoot_level": 3,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43502, 2],
+              [43506, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 30,
+          "element_value": 34,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "shoot_level": 4,
+          "slots": 2
+        }
+      ],
+      "derived_from": {
+        "from": 10873,
+        "level": 4,
+        "recipe": {
+          "materials": [
+            [43509, 3],
+            [23720, 3],
+            [330, 4]
+          ]
+        }
+      }
+    }
+  ]
+}

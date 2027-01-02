@@ -1,0 +1,536 @@
+{
+  "archive": {
+    "male": "arc\\frontier\\hyujikiki_11186_m",
+    "female": "arc\\frontier\\hyujikiki_11186_f"
+  },
+  "equipments": [
+    {
+      "id": 11186,
+      "part": 0,
+      "sort_id": 11186,
+      "symbol_color": 7,
+      "rarity": 9,
+      "price": 11200,
+      "name": {
+        "default": "Hyuji Cap",
+        "fre": "Calot Hyuji",
+        "spa": "Gorro de Hyuji",
+        "ger": "Hyuji-Kappe",
+        "ita": "Cappello Hyuji",
+        "chT": "針纏帽",
+        "chS": "针缠帽"
+      },
+      "details": {
+        "default": "Light enough to climb a tree in it.\nThe tree will need time to heal.",
+        "fre": "Assez légère pour grimper aux arbres.\nL'arbre s'en remettra un jour.",
+        "spa": "Tan ligera que podrías trepar a un\nárbol. El árbol tardará en curarse.",
+        "ger": "Leicht genug, um damit zu klettern.\nDer Baum braucht danach Ruhe.",
+        "ita": "Così leggera che puoi arrampicarti.\nL'albero ci metterà un po' a guarire.",
+        "chT": "輕得可以穿著爬樹。\n不過樹需要時間療傷。",
+        "chS": "轻得可以穿着爬树。\n不过树需要时间疗伤。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-2, 1, 0, 4, 3],
+      "slots": 1,
+      "skills": [
+        [65, 3],
+        [18, 3],
+        [45, 3],
+        [75, 4]
+      ],
+      "model": {
+        "male": "armor\\head\\m_11186",
+        "female": "armor\\head\\f_11186"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29652, 3],
+          [29653, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 77,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 81,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 85,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 89,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29653, 1]
+            ]
+          }
+        },
+        {
+          "defense": 93,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29659, 1]
+            ]
+          }
+        },
+        {
+          "defense": 97,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11186,
+      "part": 1,
+      "sort_id": 11186,
+      "symbol_color": 7,
+      "rarity": 9,
+      "price": 11200,
+      "name": {
+        "default": "Hyuji Vest",
+        "fre": "Tunique Hyuji",
+        "spa": "Chaleco de Hyuji",
+        "ger": "Hyuji-Weste",
+        "ita": "Pettorina Hyuji",
+        "chT": "針纏輕甲",
+        "chS": "针缠轻甲"
+      },
+      "details": {
+        "default": "Light enough to climb a tree in it.\nThe tree will need time to heal.",
+        "fre": "Assez légère pour grimper aux arbres.\nL'arbre s'en remettra un jour.",
+        "spa": "Tan ligera que podrías trepar a un\nárbol. El árbol tardará en curarse.",
+        "ger": "Leicht genug, um damit zu klettern.\nDer Baum braucht danach Ruhe.",
+        "ita": "Così leggera che puoi arrampicarti.\nL'albero ci metterà un po' a guarire.",
+        "chT": "輕得可以穿著爬樹。\n不過樹需要時間療傷。",
+        "chS": "轻得可以穿着爬树。\n不过树需要时间疗伤。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-2, 1, 0, 4, 3],
+      "slots": 0,
+      "skills": [
+        [65, 1],
+        [18, 1],
+        [45, 4],
+        [75, 2]
+      ],
+      "model": {
+        "male": "armor\\body\\m_11186",
+        "female": "armor\\body\\f_11186"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29653, 3],
+          [29654, 2],
+          [29659, 1],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 77,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 81,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 85,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 89,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29653, 1]
+            ]
+          }
+        },
+        {
+          "defense": 93,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29659, 1]
+            ]
+          }
+        },
+        {
+          "defense": 97,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11186,
+      "part": 2,
+      "sort_id": 11186,
+      "symbol_color": 7,
+      "rarity": 9,
+      "price": 11200,
+      "name": {
+        "default": "Hyuji Guard",
+        "fre": "Gardes Hyuji",
+        "spa": "Guardabr. de Hyuji",
+        "ger": "Hyuji-Armschutz",
+        "ita": "Protezioni Hyuji",
+        "chT": "針纏手甲",
+        "chS": "针缠手甲"
+      },
+      "details": {
+        "default": "Light enough to climb a tree in it.\nThe tree will need time to heal.",
+        "fre": "Assez légère pour grimper aux arbres.\nL'arbre s'en remettra un jour.",
+        "spa": "Tan ligera que podrías trepar a un\nárbol. El árbol tardará en curarse.",
+        "ger": "Leicht genug, um damit zu klettern.\nDer Baum braucht danach Ruhe.",
+        "ita": "Così leggera che puoi arrampicarti.\nL'albero ci metterà un po' a guarire.",
+        "chT": "輕得可以穿著爬樹。\n不過樹需要時間療傷。",
+        "chS": "轻得可以穿着爬树。\n不过树需要时间疗伤。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-2, 1, 0, 4, 3],
+      "slots": 0,
+      "skills": [
+        [65, 3],
+        [18, 2]
+      ],
+      "model": {
+        "male": "armor\\arm\\m_11186",
+        "female": "armor\\arm\\f_11186"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29654, 3],
+          [29655, 2],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 77,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 81,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 85,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 89,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29653, 1]
+            ]
+          }
+        },
+        {
+          "defense": 93,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29659, 1]
+            ]
+          }
+        },
+        {
+          "defense": 97,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11186,
+      "part": 3,
+      "sort_id": 11186,
+      "symbol_color": 7,
+      "rarity": 9,
+      "price": 11200,
+      "name": {
+        "default": "Hyuji Coat",
+        "fre": "Taille Hyuji",
+        "spa": "Cota de Hyuji",
+        "ger": "Hyuji-Waffenrock",
+        "ita": "Fiancale Hyuji",
+        "chT": "針纏護腰",
+        "chS": "针缠护腰"
+      },
+      "details": {
+        "default": "Light enough to climb a tree in it.\nThe tree will need time to heal.",
+        "fre": "Assez légère pour grimper aux arbres.\nL'arbre s'en remettra un jour.",
+        "spa": "Tan ligera que podrías trepar a un\nárbol. El árbol tardará en curarse.",
+        "ger": "Leicht genug, um damit zu klettern.\nDer Baum braucht danach Ruhe.",
+        "ita": "Così leggera che puoi arrampicarti.\nL'albero ci metterà un po' a guarire.",
+        "chT": "輕得可以穿著爬樹。\n不過樹需要時間療傷。",
+        "chS": "轻得可以穿着爬树。\n不过树需要时间疗伤。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-2, 1, 0, 4, 3],
+      "slots": 1,
+      "skills": [
+        [65, 2],
+        [18, 3],
+        [45, 3],
+        [75, 4]
+      ],
+      "model": {
+        "male": "armor\\wst\\m_11186",
+        "female": "armor\\wst\\f_11186"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29655, 3],
+          [29656, 2],
+          [29659, 1],
+          [330, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 77,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 81,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 85,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 89,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29653, 1]
+            ]
+          }
+        },
+        {
+          "defense": 93,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29659, 1]
+            ]
+          }
+        },
+        {
+          "defense": 97,
+          "limit": true
+        }
+      ]
+    },
+    {
+      "id": 11186,
+      "part": 4,
+      "sort_id": 11186,
+      "symbol_color": 7,
+      "rarity": 9,
+      "price": 11200,
+      "name": {
+        "default": "Hyuji Leggings",
+        "fre": "Cuissard Hyuji",
+        "spa": "Calzas de Hyuji",
+        "ger": "Hyuji-Gamaschen",
+        "ita": "Gambali Hyuji",
+        "chT": "針纏脛甲",
+        "chS": "针缠胫甲"
+      },
+      "details": {
+        "default": "Light enough to climb a tree in it.\nThe tree will need time to heal.",
+        "fre": "Assez légère pour grimper aux arbres.\nL'arbre s'en remettra un jour.",
+        "spa": "Tan ligera que podrías trepar a un\nárbol. El árbol tardará en curarse.",
+        "ger": "Leicht genug, um damit zu klettern.\nDer Baum braucht danach Ruhe.",
+        "ita": "Così leggera che puoi arrampicarti.\nL'albero ci metterà un po' a guarire.",
+        "chT": "輕得可以穿著爬樹。\n不過樹需要時間療傷。",
+        "chS": "轻得可以穿着爬树。\n不过树需要时间疗伤。"
+      },
+      "male_wearable": true,
+      "female_wearable": true,
+      "blade_wearable": false,
+      "gunner_wearable": true,
+      "resistances": [-2, 1, 0, 4, 3],
+      "slots": 1,
+      "skills": [
+        [65, 1],
+        [18, 1]
+      ],
+      "model": {
+        "male": "armor\\leg\\m_11186",
+        "female": "armor\\leg\\f_11186"
+      },
+      "forge_recipe": {
+        "materials": [
+          [29656, 3],
+          [29657, 2],
+          [333, 2]
+        ]
+      },
+      "levels": [
+        {
+          "defense": 72,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 77,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 81,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 1]
+            ]
+          }
+        },
+        {
+          "defense": 85,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2]
+            ]
+          }
+        },
+        {
+          "defense": 89,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29653, 1]
+            ]
+          }
+        },
+        {
+          "defense": 93,
+          "limit": true,
+          "upgrade_recipe": {
+            "materials": [
+              [352, 2],
+              [29659, 1]
+            ]
+          }
+        },
+        {
+          "defense": 97,
+          "limit": true
+        }
+      ]
+    }
+  ]
+}

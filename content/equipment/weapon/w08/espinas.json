@@ -1,0 +1,145 @@
+{
+  "weapon": 8,
+  "equipments": [
+    {
+      "id": 41514,
+      "rarity": 3,
+      "name": {
+        "default": "Rosen Acanta",
+        "fre": "Rosen Acanta",
+        "spa": "Rosen Acanta",
+        "ger": "Rosen Acanta",
+        "ita": "Rosen Acanta",
+        "chT": "薔薇斬斧",
+        "chS": "蔷薇斩斧"
+      },
+      "details": {
+        "default": "Axe by day, thorn by night. It never\ndecides, and it does not need to.",
+        "fre": "Hache le jour, épine la nuit. Elle\nn'a jamais besoin de choisir.",
+        "spa": "Hacha de día y espina de noche. No\nse decide, ni falta que le hace.",
+        "ger": "Tags eine Axt, nachts ein Dorn. Sie\nmuss sich nie entscheiden.",
+        "ita": "Ascia di giorno, spina di notte. Non\nha bisogno di scegliere.",
+        "chT": "白天是斧，夜裡是刺。\n從不抉擇，也無需抉擇。",
+        "chS": "白天是斧，夜里是刺。\n从不抉择，也无需抉择。"
+      },
+      "price": 3000,
+      "price_change_level": 3,
+      "element": 6,
+      "sound_request": 117,
+      "sound_material": 1,
+      "bin_type": 1,
+      "archive": "arc\\frontier\\esp_sa",
+      "model": "weapon\\espinas\\wi706",
+      "pwl": {
+        "gmk_mot_no": 20
+      },
+      "forge_recipe": {
+        "materials": [
+          [21046, 3],
+          [21047, 2],
+          [320, 5]
+        ]
+      },
+      "levels": [
+        {
+          "attack": 135,
+          "affinity": 0,
+          "element_value": 15,
+          "sharpness": [50, 90, 155, 240, 450, 450, 450],
+          "sharpness_level": 3,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [21048, 4],
+              [21049, 3],
+              [325, 4]
+            ]
+          }
+        },
+        {
+          "attack": 150,
+          "affinity": 0,
+          "element_value": 18,
+          "sharpness": [50, 95, 160, 290, 450, 450, 450],
+          "sharpness_level": 5,
+          "slots": 0,
+          "upgrade_recipe": {
+            "materials": [
+              [23720, 2],
+              [21049, 3],
+              [329, 4]
+            ]
+          }
+        },
+        {
+          "attack": 195,
+          "affinity": 0,
+          "element_value": 21,
+          "sharpness": [55, 95, 165, 270, 315, 450, 450],
+          "sharpness_level": 6,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [21052, 3],
+              [21051, 1],
+              [334, 4]
+            ]
+          }
+        },
+        {
+          "attack": 215,
+          "affinity": 0,
+          "element_value": 24,
+          "sharpness": [55, 100, 175, 285, 365, 450, 450],
+          "sharpness_level": 8,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43514, 3],
+              [21050, 3],
+              [330, 4]
+            ]
+          }
+        },
+        {
+          "attack": 275,
+          "affinity": 0,
+          "element_value": 29,
+          "sharpness": [50, 95, 160, 260, 360, 390, 450],
+          "sharpness_level": 9,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43503, 4],
+              [43504, 2],
+              [333, 3]
+            ]
+          }
+        },
+        {
+          "attack": 310,
+          "affinity": 0,
+          "element_value": 31,
+          "sharpness": [50, 95, 165, 265, 370, 415, 450],
+          "sharpness_level": 10,
+          "slots": 1,
+          "upgrade_recipe": {
+            "materials": [
+              [43508, 2],
+              [43506, 1],
+              [338, 1]
+            ]
+          }
+        },
+        {
+          "attack": 335,
+          "affinity": 0,
+          "element_value": 34,
+          "sharpness": [50, 90, 160, 255, 355, 415, 450],
+          "sharpness_level": 10,
+          "slots": 2
+        }
+      ]
+    }
+  ]
+}
